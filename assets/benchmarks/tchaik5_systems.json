@@ -1,0 +1,38 @@
+{
+ "name": "T5-S - the systems of Tchaikovsky's Symphony No. 5 (Breitkopf & Haertel c. 1930, IMSLP #791971), pages 1-16: every system's staves top-down as instrument slots",
+ "labelled_by": "AI assistant, 2026-11-03, from the printed labels of the page images (output/tchaik5_labels.png, output/tchaik5_labels_9_16.png); pages 9-16 typed before any code read them",
+ "split": {"development": [1, 2, 3, 4, 5, 6, 7, 8], "held_out": [9, 10, 11, 12, 13, 14, 15, 16]},
+ "slots": {
+  "Fl1": "Flute I (also a staff labelled Fl. / Fl. I II / Fl. I II III)", "Fl2": "Flute II on its own staff (or II III)",
+  "Fl3": "Flute III (Piccolo) on its own staff", "Ob": "Oboe I II", "Kl": "Clarinet in A I II", "Fg": "Bassoon I II",
+  "Hr1": "Horn in F (I II, or all four on one staff)", "Hr3": "Horn III IV (or III)", "Trp": "Trumpet in A I II",
+  "Pos1": "Trombone I II", "Pos3": "Trombone III (with Tuba)", "Pk": "Timpani", "Vl1": "Violin I", "Vl2": "Violin II",
+  "Vla": "Viola", "Vc": "Violoncello", "Kb": "Contrabass"
+ },
+ "pages": {
+  "1": [["Fl1", "Fl3", "Ob", "Kl", "Fg", "Hr1", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+        ["Kl", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "2": [["Kl", "Fg", "Vl1", "Vl2", "Vla", "Vc", "Kb"], ["Kl", "Fg", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+        ["Kl", "Fg", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "3": [["Fl1", "Kl", "Fg", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+        ["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "4": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+        ["Fl1", "Fl2", "Fl3", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "5": [["Fl1", "Fl2", "Fl3", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "6": [["Fl1", "Fl2", "Fl3", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "7": [["Fl1", "Fl2", "Fl3", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "8": [["Fl1", "Fl2", "Fl3", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "9": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "10": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "11": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "12": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "13": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Trp", "Pos1", "Pos3", "Pk", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+         ["Fl1", "Kl", "Fg", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "14": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Pos3", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+         ["Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "15": [["Ob", "Kl", "Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+         ["Ob", "Kl", "Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"]],
+  "16": [["Fl1", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"],
+         ["Fl1", "Fl2", "Ob", "Kl", "Fg", "Hr1", "Hr3", "Vl1", "Vl2", "Vla", "Vc", "Kb"]]
+ }
+}

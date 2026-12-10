@@ -1,0 +1,20 @@
+{
+ "name": "R1 - real engraved orchestral score pages (system / staff layout truth)",
+ "source": "Rachmaninoff, Piano Concerto No. 2 Op. 18, full score, A. Gutheil 1901 (public domain), archive.org item rachmaninoff-1901-piano-concerto-no.-2-op.-18-full-score, rasterised at 200 dpi by scripts/pdf_to_pages.py",
+ "pages_dir": "data/scores/rach2/pages",
+ "file_pattern": "p{page:03d}.png",
+ "labelled_by": "hand, from the page images, 2026-11-02 (number of staves per system in reading order)",
+ "pages": {
+  "1": {"systems": [17], "note": "the full roster: 2 Fl, 2 Ob, 2 Cl (B), 2 Fag, 4 Cor (2 staves), 2 Tr (B), 3 Tbn+Tuba (2 staves), Timp, Piano (2), Vn I, Vn II, Vla, Vc, Cb; piano solo bars, orchestra resting",
+        "instruments": ["Flute", "Oboe", "Clarinet", "Bassoon", "Horn", "Horn", "Trumpet", "Trombone", "Trombone", "Timpani", "Piano", "Piano", "Violin", "Violin", "Viola", "Cello", "Contrabass"],
+        "instruments_note": "top to bottom, the instrument table's canonical names; the second trombone staff carries Trombone III and Tuba (either name counts as right only if the evaluator says so: it counts Trombone); horns are in F (transpose -7), clarinets and trumpets in B-flat (-2)"},
+  "2": {"systems": [8, 9], "note": "Cl, Pno x2, Archi x5 / Cl, Fag, Pno x2, Archi x5"},
+  "3": {"systems": [9, 10], "note": "Cl, Fag, Pno x2, Archi x5 / Cl, Fag, Cor, Pno x2, Archi x5"},
+  "4": {"systems": [10, 7], "note": "Cl, Fag, Cor, Pno x2, Archi x5 / Pno x2, Archi x5"},
+  "5": {"systems": [9, 11], "note": "Cl, Fag, Pno x2, Archi x5 / Cl, Fag, Cor x2, Pno x2, Archi x5"},
+  "6": {"systems": [11, 11], "note": "Cl, Fag, Cor x2, Pno x2, Archi x5 twice"},
+  "7": {"systems": [11, 9], "note": "Cl, Fag, Cor x2, Pno x2, Archi x5 / Cl, Fag, Pno x2, Archi x5"},
+  "8": {"systems": [9, 10], "note": "Fl, Cl, Pno x2, Archi x5 / Fl, Cl, Cor, Pno x2, Archi x5"}
+ },
+ "design_note": "pages 1-4 were inspected while diagnosing the page analysis (development); pages 5-8 were labelled before any change was run on them and are the held-out half of the D33 rule"
+}

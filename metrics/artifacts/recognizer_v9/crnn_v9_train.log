@@ -1,0 +1,112 @@
+omr\train\train_recognizer.py:371: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+vocab: semantic=2521 agnostic=759
+  extra train data from data/camera_primus_index_graceorder.json: 17535 samples
+  extra (all) train data from data/synth_incipits_v3/index.json: 13280 samples
+  extra (all) train data from data/synth_incipits_v4/index.json: 4954 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3037 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3037 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3037 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4290 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4290 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4290 samples
+  extra (all) train data from data/page_crops_chords_v9/index.json: 6656 samples
+  extra (all) train data from data/page_crops_chords_v9/index.json: 6656 samples
+  extra (all) train data from data/page_crops_chords_v9/index.json: 6656 samples
+  extra (all) train data from data/page_crops_chords_v9_corpus/index.json: 702 samples
+  extra (all) train data from data/page_crops_chords_v9_corpus/index.json: 702 samples
+  extra (all) train data from data/page_crops_chords_v9_corpus/index.json: 702 samples
+train=149966 val=8768 batches/epoch=6248 device=cuda
+model params: 7.05M
+  head_sem.weight: transferred 2287/2521 rows
+  head_sem.bias: transferred 2287/2521 rows (new rows start at logit -44.6)
+init from runs/crnn_v8/best.pt: missing=0 unexpected=0
+  ep 0 [200/6248] loss=7.4544 gn=1.72 lr=1.00e-04 606ms/it
+  ep 0 [400/6248] loss=4.1227 gn=0.62 lr=1.00e-04 584ms/it
+  ep 0 [600/6248] loss=2.9507 gn=0.86 lr=9.99e-05 665ms/it
+  ep 0 [800/6248] loss=2.3496 gn=0.95 lr=9.97e-05 718ms/it
+  ep 0 [1000/6248] loss=1.9724 gn=0.42 lr=9.96e-05 737ms/it
+  ep 0 [1200/6248] loss=1.7224 gn=0.46 lr=9.93e-05 760ms/it
+  ep 0 [1400/6248] loss=1.5409 gn=1.41 lr=9.90e-05 764ms/it
+  ep 0 [1600/6248] loss=1.4020 gn=0.34 lr=9.86e-05 776ms/it
+  ep 0 [1800/6248] loss=1.2902 gn=0.30 lr=9.82e-05 784ms/it
+  ep 0 [2000/6248] loss=1.2015 gn=0.48 lr=9.77e-05 794ms/it
+  ep 0 [2200/6248] loss=1.1268 gn=0.58 lr=9.72e-05 793ms/it
+  ep 0 [2400/6248] loss=1.0637 gn=0.25 lr=9.66e-05 801ms/it
+  ep 0 [2600/6248] loss=1.0079 gn=0.51 lr=9.60e-05 809ms/it
+  ep 0 [2800/6248] loss=0.9639 gn=0.52 lr=9.53e-05 815ms/it
+  ep 0 [3000/6248] loss=0.9219 gn=0.43 lr=9.46e-05 823ms/it
+  ep 0 [3200/6248] loss=0.8863 gn=0.50 lr=9.38e-05 829ms/it
+  ep 0 [3400/6248] loss=0.8531 gn=0.31 lr=9.30e-05 840ms/it
+  ep 0 [3600/6248] loss=0.8232 gn=0.48 lr=9.21e-05 854ms/it
+  ep 0 [3800/6248] loss=0.7947 gn=0.71 lr=9.12e-05 863ms/it
+  ep 0 [4000/6248] loss=0.7688 gn=0.53 lr=9.02e-05 868ms/it
+  ep 0 [4200/6248] loss=0.7458 gn=0.59 lr=8.92e-05 870ms/it
+  ep 0 [4400/6248] loss=0.7237 gn=0.53 lr=8.81e-05 875ms/it
+  ep 0 [4600/6248] loss=0.7034 gn=0.24 lr=8.70e-05 956ms/it
+  ep 0 [4800/6248] loss=0.6866 gn=1.26 lr=8.59e-05 973ms/it
+  ep 0 [5000/6248] loss=0.6708 gn=0.40 lr=8.47e-05 969ms/it
+  ep 0 [5200/6248] loss=0.6543 gn=0.25 lr=8.34e-05 970ms/it
+  ep 0 [5400/6248] loss=0.6400 gn=0.33 lr=8.22e-05 968ms/it
+  ep 0 [5600/6248] loss=0.6285 gn=0.94 lr=8.09e-05 966ms/it
+  ep 0 [5800/6248] loss=0.6160 gn=0.69 lr=7.96e-05 970ms/it
+  ep 0 [6000/6248] loss=0.6046 gn=0.27 lr=7.82e-05 968ms/it
+  ep 0 [6200/6248] loss=0.5926 gn=0.98 lr=7.68e-05 969ms/it
+EPOCH 0 train_loss=0.5903 val SER=0.478% SeqER=7.68% PA=99.71% RA=99.87% NLA=99.61%  (6060s)
+  saved best.pt (SER 0.478%)
+  saved epoch_0.pt (SER 0.478%)
+  ep 1 [200/6248] loss=0.2471 gn=1.62 lr=7.50e-05 659ms/it
+  ep 1 [400/6248] loss=0.2469 gn=0.47 lr=7.36e-05 618ms/it
+  ep 1 [600/6248] loss=0.2532 gn=0.51 lr=7.21e-05 650ms/it
+  ep 1 [800/6248] loss=0.2520 gn=0.34 lr=7.06e-05 645ms/it
+  ep 1 [1000/6248] loss=0.2486 gn=0.34 lr=6.90e-05 655ms/it
+  ep 1 [1200/6248] loss=0.2539 gn=0.27 lr=6.75e-05 633ms/it
+  ep 1 [1400/6248] loss=0.2506 gn=0.25 lr=6.59e-05 623ms/it
+  ep 1 [1600/6248] loss=0.2487 gn=1.92 lr=6.43e-05 623ms/it
+  ep 1 [1800/6248] loss=0.2468 gn=0.83 lr=6.27e-05 624ms/it
+  ep 1 [2000/6248] loss=0.2458 gn=0.97 lr=6.11e-05 629ms/it
+  ep 1 [2200/6248] loss=0.2449 gn=0.31 lr=5.95e-05 629ms/it
+  ep 1 [2400/6248] loss=0.2450 gn=1.30 lr=5.78e-05 629ms/it
+  ep 1 [2600/6248] loss=0.2432 gn=0.31 lr=5.62e-05 628ms/it
+  ep 1 [2800/6248] loss=0.2447 gn=1.19 lr=5.45e-05 623ms/it
+  ep 1 [3000/6248] loss=0.2428 gn=0.21 lr=5.29e-05 621ms/it
+  ep 1 [3200/6248] loss=0.2420 gn=0.52 lr=5.12e-05 618ms/it
+  ep 1 [3400/6248] loss=0.2422 gn=0.57 lr=4.95e-05 616ms/it
+  ep 1 [3600/6248] loss=0.2414 gn=0.51 lr=4.79e-05 625ms/it
+  ep 1 [3800/6248] loss=0.2407 gn=0.32 lr=4.62e-05 624ms/it
+  ep 1 [4000/6248] loss=0.2398 gn=1.07 lr=4.46e-05 624ms/it
+  ep 1 [4200/6248] loss=0.2383 gn=2.12 lr=4.29e-05 625ms/it
+  ep 1 [4400/6248] loss=0.2371 gn=0.46 lr=4.13e-05 621ms/it
+  ep 1 [4600/6248] loss=0.2368 gn=0.12 lr=3.97e-05 620ms/it
+Traceback (most recent call last):
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\utils\data\dataloader.py", line 1310, in _try_get_data
+    data = self._data_queue.get(timeout=timeout)
+  File "C:\Python314\Lib\queue.py", line 209, in get
+    raise Empty
+_queue.Empty
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "omr\train\train_recognizer.py", line 425, in <module>
+    main()
+    ~~~~^^
+  File "omr\train\train_recognizer.py", line 351, in main
+    for bi, batch in enumerate(train_loader):
+                     ~~~~~~~~~^^^^^^^^^^^^^^
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\utils\data\dataloader.py", line 741, in __next__
+    data = self._next_data()
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\utils\data\dataloader.py", line 1524, in _next_data
+    idx, data = self._get_data()
+                ~~~~~~~~~~~~~~^^
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\utils\data\dataloader.py", line 1473, in _get_data
+    success, data = self._try_get_data()
+                    ~~~~~~~~~~~~~~~~~~^^
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\utils\data\dataloader.py", line 1323, in _try_get_data
+    raise RuntimeError(
+        f"DataLoader worker (pid(s) {pids_str}) exited unexpectedly"
+    ) from e
+RuntimeError: DataLoader worker (pid(s) 16596) exited unexpectedly
+TRAIN_EXIT=0

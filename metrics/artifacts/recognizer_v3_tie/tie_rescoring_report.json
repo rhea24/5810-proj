@@ -1,0 +1,148 @@
+{
+ "tune": "output/postproc/v3_primus_val_ties.json",
+ "validation_before": {
+  "SER": 0.005131635529647857,
+  "NLA": 0.9957882512054569,
+  "tie_errors": 144,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 2,
+   "del": 62,
+   "ins": 80
+  },
+  "n": 8768
+ },
+ "validation_after": {
+  "SER": 0.005069520760667017,
+  "NLA": 0.9957882512054569,
+  "tie_errors": 130,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 3,
+   "del": 7,
+   "ins": 120
+  },
+  "n": 8768
+ },
+ "params": {
+  "t_ins": 0.05,
+  "t_del": 0.7,
+  "t_del_same": null
+ },
+ "applied": {
+  "v3_primus_test_ties.json": {
+   "before": {
+    "SER": 0.005426449162865127,
+    "NLA": 0.9952878041608468,
+    "tie_errors": 140,
+    "tie_total": 1254,
+    "tie": {
+     "total": 1254,
+     "sub": 2,
+     "del": 66,
+     "ins": 72
+    },
+    "n": 8768
+   },
+   "after": {
+    "SER": 0.005335689889894671,
+    "NLA": 0.9952878041608468,
+    "tie_errors": 120,
+    "tie_total": 1254,
+    "tie": {
+     "total": 1254,
+     "sub": 3,
+     "del": 16,
+     "ins": 101
+    },
+    "n": 8768
+   }
+  },
+  "v3_camera_test_ties.json": {
+   "before": {
+    "SER": 0.012061429697389476,
+    "NLA": 0.9870083108599645,
+    "tie_errors": 177,
+    "tie_total": 1254,
+    "tie": {
+     "total": 1254,
+     "sub": 11,
+     "del": 97,
+     "ins": 69
+    },
+    "n": 8768
+   },
+   "after": {
+    "SER": 0.011999331247462323,
+    "NLA": 0.9870083108599645,
+    "tie_errors": 161,
+    "tie_total": 1254,
+    "tie": {
+     "total": 1254,
+     "sub": 10,
+     "del": 39,
+     "ins": 112
+    },
+    "n": 8768
+   }
+  },
+  "v3_synth_incipits_ties.json": {
+   "before": {
+    "SER": 0.034846273255948655,
+    "NLA": 0.9474874229834379,
+    "tie_errors": 159,
+    "tie_total": 2697,
+    "tie": {
+     "total": 2697,
+     "sub": 5,
+     "del": 69,
+     "ins": 85
+    },
+    "n": 2941
+   },
+   "after": {
+    "SER": 0.03479993512661894,
+    "NLA": 0.9474874229834379,
+    "tie_errors": 153,
+    "tie_total": 2697,
+    "tie": {
+     "total": 2697,
+     "sub": 9,
+     "del": 49,
+     "ins": 95
+    },
+    "n": 2941
+   }
+  },
+  "v3_synth_incipits_cont_ties.json": {
+   "before": {
+    "SER": 0.03779604008460765,
+    "NLA": 0.9453210010881393,
+    "tie_errors": 59,
+    "tie_total": 943,
+    "tie": {
+     "total": 943,
+     "sub": 3,
+     "del": 26,
+     "ins": 30
+    },
+    "n": 1000
+   },
+   "after": {
+    "SER": 0.03793474114913832,
+    "NLA": 0.9453210010881393,
+    "tie_errors": 64,
+    "tie_total": 943,
+    "tie": {
+     "total": 943,
+     "sub": 6,
+     "del": 20,
+     "ins": 38
+    },
+    "n": 1000
+   }
+  }
+ }
+}

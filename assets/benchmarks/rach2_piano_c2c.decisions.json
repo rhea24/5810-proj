@@ -1,0 +1,134 @@
+{
+ "about": "Reconciliation of the two independent C2 typings of the held-out test truth (the piano staves of pages 20, 55 and 74 of the Gutheil 1901 full score; typings 1 and 2 under protocol T2, converted to C2 onsets). The diff (output/d44/c2c_disagreements.json) agreed on 401 of 435 onsets; 34 onsets in 16 of 60 staff-bars disagreed. Each disputed onset was decided by the reconciler from the printed page only - 4-14x zoomed crops and pixel-darkness renderings of the 200-dpi scans (data/scores/rach2/pages), plus the per-bar crops in output/piano_test/crops - using the ledger lines through or under each head, hollow vs filled heads, the shape of each accidental (flat vs natural) and the rule that an accidental carries to later heads on the same line or space within the bar; no reader output and no remembered knowledge of the piece were used. Every one of the 16 bars is decided as one typing's whole bar (no bar needed an explicit onset list): typing 1 in 3 bars (6 disputed onsets: p055 s0 upper 2, p055 s0 lower 1, p055 s1 upper 3), typing 2 in 13 bars (28 disputed onsets), neither in 0. Typing 1's errors were mostly dropped accidental carries and dense chord tones read a step off (A5 / C6 for G5 / Bb5, D4 / F4 for E4 / G4 on ledgers, G4 for F4); typing 2's were a flat read as a natural, a dropped flat carry (Eb3) and two missing or misplaced hollow inner heads (B5, A5).",
+ "reconciled_by": "reconciler (AI agent), 2026-11-03",
+ "decisions": [
+  {
+   "page": "p020",
+   "system": 0,
+   "role": "upper",
+   "bar": 1,
+   "onsets": "typing2",
+   "note": "Typing 2 (F#5 at beats 1.667, 2.667, 3.333). The sharp printed before the beat-1 head on the top line (F5) carries through the bar: the later heads on the top line (after G5, after C6, after the natural-E5) carry no accidental of their own (4x crop of p020 x150-560 y520-660), so they read F#5; typing 1 dropped the carry."
+  },
+  {
+   "page": "p055",
+   "system": 0,
+   "role": "upper",
+   "bar": 2,
+   "onsets": "typing1",
+   "note": "Typing 1 (Eb4 at 0.5 and 1.25). The accidental before the beat-0.5 head on the bottom line (E4) is a flat, not a natural: one tall stroke (raw page x690-692, rows 503-524) with a closed bowl on its lower right (rows 513-523) that tapers back into the stroke, and nothing below row 524 - a natural centred on E4 would have a second stroke running down to about row 532, as the bar's own naturals before C4, D4 and B4 do. The beat-1.25 E4 head has no accidental (only the A4 head and its stem to its left), so the flat carries: Eb4."
+  },
+  {
+   "page": "p055",
+   "system": 0,
+   "role": "upper",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "Typing 2 (half). The lower-voice C5 head at beat 2 (stem down, natural before it) is hollow: a white diagonal slit inside the head at raw x1154-1157 rows 497-500 (14x crop), unlike the solid Ab4 head beside it; a half also fills the lower voice to the barline (dotted quarter B4 from 0.5 to 2, then two beats)."
+  },
+  {
+   "page": "p055",
+   "system": 0,
+   "role": "lower",
+   "bar": 1,
+   "onsets": "typing1",
+   "note": "Typing 1 (Eb3 at 2.5 and 3.5). The flat printed before the beat-1 head in the E3 space carries: the heads at 2.5 and 3.5 sit in the same E3 space (5x crop x330-640) with only an eighth rest and the B3 between, no natural printed; typing 2 dropped the carry."
+  },
+  {
+   "page": "p055",
+   "system": 1,
+   "role": "upper",
+   "bar": 2,
+   "onsets": "typing2",
+   "note": "Typing 2 (Bb4). The lowest of the three accidentals before the beat-0 half-note chord is a flat on the B4 line: one stroke (raw x583-585, rows 1701-1722) with its bowl at rows 1712-1722 narrowing back into the stroke and nothing below row 1722 (a natural would run on to about 1730); the 10x crop shows the same 'b' shape as the flats on B5 and E5."
+  },
+  {
+   "page": "p055",
+   "system": 1,
+   "role": "upper",
+   "bar": 3,
+   "onsets": "typing1",
+   "note": "Typing 1 (beat 0 D6 B5 G5 D5; beat 2 E6 A5 E5). Beat 0: between the filled D6 and D5 octave heads there are TWO hollow heads on the left down-stem, one between the C6 and A5 ledgers (B5, white interior rows 1688-1692) and one between the A5 ledger and the top line (G5, white interior rows 1696-1700). Beat 2: ONE hollow head straddling the A5 ledger (ink above the ledger at rows 1690-1693 and below it at 1696-1700; rows 1688-1689 empty, so not B5) - A5, not G5 (14x crops of both chords)."
+  },
+  {
+   "page": "p055",
+   "system": 1,
+   "role": "lower",
+   "bar": 1,
+   "onsets": "typing2",
+   "note": "Typing 2 (Eb4, Gb4). The beat-1.333 head has a ledger through its middle (second ledger, E4: head rows 1764-1773, centre 1768.5 on the E4 ledger at ~1769, a clear gap above the C4 ledger) and the beat-1.667 head sits on a third ledger (G4: head rows 1756-1766, the ledger poking out on both sides at rows 1759-1761, not touching the E4 ledger below). The flats' bowls sit at E4 and G4 too. Typing 1 read each a step lower."
+  },
+  {
+   "page": "p055",
+   "system": 1,
+   "role": "lower",
+   "bar": 2,
+   "onsets": "typing2",
+   "note": "Typing 2 (Eb4 at 1.333, 2.667, 3.333; G4 at 1.667 and 2.333). Same figure as bar 1: the heads at 1.333 / 2.667 / 3.333 are centred on the second ledger above the bass staff (E4, ledger through the head, gap above the C4 ledger); the heads at 1.667 and 2.333 sit on a third ledger (G4) with two ledgers visible beneath them (6x crop x640-850). The natural before beat 1.667 therefore applies to G4 and carries to 2.333."
+  },
+  {
+   "page": "p074",
+   "system": 0,
+   "role": "upper",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "Typing 2 (Gb6 Eb6 Bb5 Gb5 at beats 1 and 3). The third head of both chords lies BETWEEN the C6 and A5 ledgers (rows 541-549) with nothing above the C6 ledger (rows 536-537 empty but the stem) - Bb5, the same place as the agreed Bb5 at beat 2; the beat-0 C6 head, by contrast, straddles its ledger. Beat 3 has no accidental (x800-825 empty), so the flats printed on G6 and G5 at beat 1 carry: Gb6, Gb5."
+  },
+  {
+   "page": "p074",
+   "system": 0,
+   "role": "lower",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "Typing 2 (Gb4 Eb4 Bb3 Gb3 at beats 1 and 3). The third head of each chord lies between the C4 ledger and the top line (rows 641-649; rows 636-638 empty but the stem) - Bb3, not C4 (the beat-0 C4 head straddles its ledger); no accidental before beat 3, so the beat-1 flats on G4 and G3 carry."
+  },
+  {
+   "page": "p074",
+   "system": 0,
+   "role": "lower",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "Typing 2 (Gb3 at 1, 1.5, 2). A flat is printed before the beat-1 chord with its bowl in the G3 space (raw x942-950, bowl rows 650-657); the beat-1.5 and beat-2 bottom heads sit in the same space with no accidental, so Gb3 throughout."
+  },
+  {
+   "page": "p074",
+   "system": 1,
+   "role": "upper",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "Typing 2 (beat 0 D6 A5 F5 D5; beat 2 C6 G5 Eb5 C5). Beat 0: below the hollow D6 there are three stacked hollow heads a third apart on the down-stem, their interiors crossed by the A5 ledger, the F5 line and the D5 line - so F5 is present (ink between the A5 and D5 heads at x840-847). Beat 2: the head under C6 lies below the A5 ledger (rows 1621-1628; rows 1616-1617 show only the stem), i.e. G5, not A5."
+  },
+  {
+   "page": "p074",
+   "system": 1,
+   "role": "upper",
+   "bar": 5,
+   "onsets": "typing2",
+   "note": "Typing 2 (G5 at beats 0 and 1). In both chords the head under C6 / D6 lies between the A5 ledger and the top line (rows 1620-1627) with nothing above the ledger but the stem (rows 1613-1617) - G5, the same place as the agreed G5 at beats 2 and 3; an A5 head would straddle the ledger."
+  },
+  {
+   "page": "p074",
+   "system": 1,
+   "role": "upper",
+   "bar": 6,
+   "onsets": "typing2",
+   "note": "Typing 2 (C6 G5 Eb5 C5 at beats 0 and 3). Beat 0's hollow heads have their white interiors in the spaces: under the C6 ledger head, one between the A5 ledger and the F5 line (G5), one between F5 and D5 (E5), one between D5 and B4 (C5) - none crossed by the A5 ledger or the F5 line as A5 / F5 heads would be. Beat 3 likewise: the second head lies below the A5 ledger (rows 1620-1628), nothing above it but the stem."
+  },
+  {
+   "page": "p074",
+   "system": 1,
+   "role": "lower",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "Typing 2 (quarter). The beat-3 G4 head (on its own third ledger) carries, besides the down-stem of the beamed eighths, a short unflagged up-stem rising through the slur (raw x777-780, rows 1677-1694) - an upper-voice quarter, exactly as at bar 4 beat 0, where both typists read it as a quarter."
+  },
+  {
+   "page": "p074",
+   "system": 1,
+   "role": "lower",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "Typing 2 (F4 at beats 0 and 1.5). These heads have only TWO ledgers (C4 at ~1717 and E4 at ~1706-1708) and sit on the upper one with no gap; no third (G4) ledger appears beside either head (column profiles left and right of the heads show ledger ink at E4 and C4 only, nothing at rows 1690-1703). The agreed G4 at bar 3 beat 3 shows the contrast: a G4 ledger poking out at rows 1697-1698 and a gap above the E4 ledger. So F4."
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "design_iteration": "D36",
+ "created": "2026-11-02",
+ "rule": "Adopt D36 only if, on the Rachmaninoff pages 1-8 re-read with the SAME reader, tie thresholds, page\nanalysis and flags as the baseline run (output/rach2/final_p1_8: runs/crnn_v7/best.pt, tie_rescoring_v7.json,\n--tempo 66 --condensed on), scored by scripts/playback_smoothness.py:\n  (a) tempo changes 25 -> at most 3, and the share of playing time below 0.8 x the base tempo 17.7 % -> at most 2 %\n      (these eight pages print no fermata);\n  (b) stretches of at least 0.5 s with no part sounding 10 -> at most 4 and their total 26.2 s -> at most 8 s; gaps\n      of at least 1 s inside parts 122 -> at most 61;\n  (c) the exported part_tokens equal the baseline's token for token (the change is confined to timing and rendering);\n  (d) guard on E1 with the same reader and page analysis (base output/eval_d34/symphony.json): 48 of 48 parts end on\n      time, mean onset F1 and mean bar-level pitch F1 each fall by at most 0.01;\n  (e) guard on P1 and P2 clean (base output/eval_d34): staff-level SER identical, part-level SER rises by at most\n      0.1 points.",
+ "adopted": false,
+ "adopted_as_preregistered_clause_b": false,
+ "decision_carried_by": "neither",
+ "clauses": {
+  "a_tempo": {
+   "tempo_changes": {
+    "before": 25,
+    "after": 3,
+    "need_at_most": 3
+   },
+   "share_below_0_8x": {
+    "before": 0.1769,
+    "after": 0.0,
+    "need_at_most": 0.02
+   },
+   "fermata_tokens_read": {
+    "before": 19,
+    "after": 19
+   },
+   "ok": true
+  },
+  "b_continuity": {
+   "global_silences": {
+    "before": 10,
+    "after": 9,
+    "need_at_most": 4
+   },
+   "global_silence_seconds": {
+    "before": 26.2,
+    "after": 25.9,
+    "need_at_most": 8.0
+   },
+   "part_gaps_ge_1s": {
+    "before": 122,
+    "after": 122,
+    "need_at_most": 61
+   },
+   "system_repairs_reported": {
+    "before": 293,
+    "after": 293
+   },
+   "ok": false
+  },
+  "b_prime_continuity_after_entry": {
+   "first_non_piano_onset_s": {
+    "before": 36.55,
+    "after": 37.01
+   },
+   "global_silences_after_entry": {
+    "before": 0,
+    "after": 0,
+    "need_at_most": 0
+   },
+   "piano_part_gaps_after_entry": {
+    "before": 16,
+    "after": 14,
+    "need_at_most": 8
+   },
+   "all_part_gaps_after_entry_reported": {
+    "before": 109,
+    "after": 109
+   },
+   "ok": false
+  },
+  "c_tokens_untouched": {
+   "part_tokens_identical": true,
+   "parts": [
+    17,
+    17
+   ],
+   "ok": true
+  },
+  "d_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "mean_onset_f1": {
+    "base": 0.8906,
+    "after": 0.8728,
+    "need_at_least": 0.8805999999999999
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9538,
+    "after": 0.9577,
+    "need_at_least": 0.9438
+   },
+   "ok": false
+  },
+  "e_page_guards": {
+   "P1": {
+    "staff_SER": {
+     "base": 0.03307607497243661,
+     "after": 0.03307607497243661
+    },
+    "part_SER": {
+     "base": 0.03441962651043574,
+     "after": 0.03441962651043574,
+     "need_at_most": 0.03541962651043574
+    },
+    "ok": true
+   },
+   "P2": {
+    "staff_SER": {
+     "base": 0.05427030787963124,
+     "after": 0.05427030787963124
+    },
+    "part_SER": {
+     "base": 0.06562938169976028,
+     "after": 0.06562938169976028,
+     "need_at_most": 0.06662938169976028
+    },
+    "ok": true
+   },
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "performance_profile": {
+   "before": "literal",
+   "after": "natural"
+  },
+  "articulation_short_share": {
+   "before": 0.1397,
+   "after": 0.1347
+  }
+ },
+ "inputs": {
+  "before": "output/rach2/final_p1_8/smoothness_before.json",
+  "after": "output/eval_d36/rach2/smoothness_after.json",
+  "before_json": "output/rach2/final_p1_8/score.json",
+  "after_json": "output/eval_d36/rach2/score.json",
+  "base_e1": "output/eval_d34/symphony.json",
+  "after_e1": "output/eval_d36/symphony.json",
+  "base_P1": "output/eval_d34/pages_clean.json",
+  "after_P1": "output/eval_d36/pages_clean.json",
+  "base_P2": "output/eval_d34/corpus_clean.json",
+  "after_P2": "output/eval_d36/corpus_clean.json"
+ }
+}

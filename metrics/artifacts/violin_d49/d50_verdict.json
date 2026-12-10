@@ -1,0 +1,99 @@
+{
+ "design_iteration": "D50",
+ "created": "2026-11-04",
+ "rule": "Adopt OMR_PAGE_TILT=1 with OMR_PAGE_TRACK_EXTENT=1 for single-staff parts (the --part layout) only if, on the\nD49 test pages (Tchaikovsky Op. 35, 52 / 61 / 70, frozen truth), with reader v8:\n  (a) note recall (typed notes paired with a read note) at least the default analysis's + 0.03, and strict note F1 at\n      least the default's + 0.02;\n  (b) no test page's strict note F1 lower than with the default analysis;\n  (c) guards, analysis only: P1 and P2 (80 pages, seed 0) clean and photo 0.8 staff recall and precision at least the\n      default's; R1 (the concerto's pages 1-8) layout exact 8 of 8.",
+ "adopted": false,
+ "clauses": {
+  "a_recall_f1": {
+   "recall": [
+    0.9372,
+    0.9949
+   ],
+   "note_f1": [
+    0.5932,
+    0.7504
+   ],
+   "ok": true
+  },
+  "b_every_page": {
+   "pages": {
+    "p052": [
+     0.7007,
+     0.7612
+    ],
+    "p061": [
+     0.3904,
+     0.6237
+    ],
+    "p070": [
+     0.643,
+     0.8421
+    ]
+   },
+   "ok": true
+  },
+  "c_guards": {
+   "P": {
+    "p1_clean": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "ok": true
+    },
+    "p1_photo": {
+     "recall": [
+      0.9910313901345291,
+      0.9910313901345291
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "ok": true
+    },
+    "p2_clean": {
+     "recall": [
+      0.9912376779846659,
+      0.9912376779846659
+     ],
+     "precision": [
+      0.984766050054407,
+      0.984766050054407
+     ],
+     "ok": true
+    },
+    "p2_photo": {
+     "recall": [
+      0.9507119386637459,
+      0.9507119386637459
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "ok": true
+    }
+   },
+   "R1_layout_exact": 7,
+   "ok": false
+  }
+ },
+ "inputs": {
+  "base": "output/violin_eval/test_v8.json",
+  "new": "output/violin_eval/test_v8_d50.json",
+  "r1": "output/violin_eval/r1_d50.json",
+  "p1_clean_base": "output/violin_eval/d50_p1_clean_base.json",
+  "p1_clean_new": "output/violin_eval/d50_p1_clean_switches.json",
+  "p1_photo_base": "output/violin_eval/d50_p1_photo_base.json",
+  "p1_photo_new": "output/violin_eval/d50_p1_photo_switches.json",
+  "p2_clean_base": "output/violin_eval/d50_p2_clean_base.json",
+  "p2_clean_new": "output/violin_eval/d50_p2_clean_switches.json",
+  "p2_photo_base": "output/violin_eval/d50_p2_photo_base.json",
+  "p2_photo_new": "output/violin_eval/d50_p2_photo_switches.json"
+ }
+}

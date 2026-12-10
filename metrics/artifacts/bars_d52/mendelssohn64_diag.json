@@ -1,0 +1,812 @@
+{
+ "score": "output/mendelssohn64/score.json",
+ "summary": {
+  "bars": 846,
+  "checked": 841,
+  "failing": 688,
+  "pass_rate": 0.1819,
+  "status": {
+   "ok": 139,
+   "short": 252,
+   "long": 436,
+   "closing": 5,
+   "pickup": 9,
+   "multirest": 5
+  }
+ },
+ "typed_pages": [
+  "p001",
+  "p002",
+  "p004",
+  "p006",
+  "p007",
+  "p009",
+  "p011",
+  "p012",
+  "p013"
+ ],
+ "read_bars_on_typed_staves": {
+  "ok": 52,
+  "short": 169,
+  "long": 303,
+  "closing": 4,
+  "pickup": 7,
+  "multirest": 2
+ },
+ "typed_bars_fill_metre": {
+  "fills": 188,
+  "does_not_fill": 389
+ },
+ "failing_bar_causes": {
+  "truth_irregular": 242,
+  "unmatched": 216,
+  "barlines": 133,
+  "value_some": 59,
+  "tuplet": 23,
+  "value_uniform": 7,
+  "notes_missing": 6,
+  "notes_extra": 2
+ },
+ "examples": {
+  "notes_extra": [
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 1,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-B4_sixteenth",
+     "note-E4_eighth",
+     "note-B3_sixteenth",
+     "note-E4_eighth",
+     "slur-end",
+     "dynamic-p",
+     "slur-start",
+     "note-B5_eighth.",
+     "artic-staccato",
+     "note-B5_sixteenth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 2,
+    "system": 2,
+    "bar": 23,
+    "length": "25/4",
+    "expected": "4",
+    "read": [
+     "note-E6_quarter",
+     "note-B5_quarter.",
+     "dynamic-f",
+     "slur-start",
+     "artic-accent",
+     "artic-accent",
+     "note-B5_quarter_fermata",
+     "note-B5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-F#5_eighth",
+     "note-G5_eighth",
+     "note-A5_eighth",
+     "note-G5_sixteenth",
+     "note-F#5_eighth"
+    ]
+   }
+  ],
+  "value_some": [
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 2,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-B5_half",
+     "note-G5_eighth",
+     "slur-end",
+     "note-E6_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 5,
+    "length": "7/2",
+    "expected": "4",
+    "read": [
+     "note-B5_half.",
+     "note-B5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 6,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "cresc-start",
+     "note-C6_eighth",
+     "note-B5_eighth",
+     "note-A5_eighth",
+     "slur-end",
+     "artic-tenuto",
+     "note-A5_eighth",
+     "artic-tenuto",
+     "note-A5_quarter",
+     "cresc-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 7,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "dim-start",
+     "note-E6_quarter",
+     "note-B5_quarter",
+     "dim-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 1,
+    "system": 1,
+    "bar": 8,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "cresc-start",
+     "note-C6_eighth",
+     "note-B5_eighth",
+     "note-A5_eighth",
+     "slur-end",
+     "artic-tenuto",
+     "note-A5_eighth",
+     "note-A5_quarter",
+     "cresc-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 1,
+    "system": 1,
+    "bar": 9,
+    "length": "13/4",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "dim-start",
+     "note-B5_half",
+     "note-B5_eighth.",
+     "dim-end",
+     "dynamic-p",
+     "artic-staccato",
+     "note-B5_eighth",
+     "slur-end"
+    ]
+   }
+  ],
+  "value_uniform": [
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 3,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "cresc-start",
+     "slur-start",
+     "note-E6_quarter",
+     "note-B5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-E6_eighth",
+     "slur-end",
+     "cresc-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 4,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "dim-start",
+     "note-F6_eighth",
+     "note-E6_eighth",
+     "note-C6_eighth",
+     "note-E6_eighth",
+     "slur-end",
+     "dim-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 2,
+    "system": 2,
+    "bar": 16,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-F#5_eighth",
+     "note-G5_eighth",
+     "note-A5_eighth",
+     "note-B5_eighth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 2,
+    "system": 2,
+    "bar": 21,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-E6_quarter",
+     "note-A5_eighth",
+     "slur-end",
+     "artic-tenuto",
+     "note-A5_eighth"
+    ]
+   },
+   {
+    "page": 2,
+    "staff": 0,
+    "system": 0,
+    "bar": 78,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "note-A#4_eighth",
+     "note-F#3_eighth",
+     "slur-end",
+     "dynamic-pp",
+     "slur-start",
+     "artic-staccatissimo",
+     "note-F#3_eighth",
+     "cresc-start",
+     "note-D#4_eighth",
+     "slur-end",
+     "cresc-end"
+    ]
+   },
+   {
+    "page": 9,
+    "staff": 5,
+    "system": 5,
+    "bar": 592,
+    "length": "2",
+    "expected": "3",
+    "read": [
+     "slur-start",
+     "cresc-start",
+     "note-C6_half",
+     "tie"
+    ]
+   }
+  ],
+  "notes_missing": [
+   {
+    "page": 1,
+    "staff": 1,
+    "system": 1,
+    "bar": 15,
+    "length": "3/2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-E6_sixteenth",
+     "note-C6_sixteenth",
+     "slur-end",
+     "note-B5_eighth",
+     "note-A5_eighth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 2,
+    "staff": 0,
+    "system": 0,
+    "bar": 73,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "dim-start",
+     "note-E6_quarter",
+     "dim-end",
+     "slur-start",
+     "note-A#5_eighth",
+     "note-Bb5_quarter"
+    ]
+   },
+   {
+    "page": 2,
+    "staff": 2,
+    "system": 2,
+    "bar": 90,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "pedal-up",
+     "artic-accent",
+     "note-E5_sixteenth",
+     "slur-end",
+     "artic-tenuto",
+     "note-C5_sixteenth",
+     "artic-tenuto",
+     "note-A4_eighth",
+     "slur-start",
+     "note-G#5_eighth",
+     "note-A5_eighth",
+     "slur-end",
+     "artic-tenuto",
+     "note-E5_eighth",
+     "artic-tenuto",
+     "note-C5_eighth"
+    ]
+   },
+   {
+    "page": 2,
+    "staff": 3,
+    "system": 3,
+    "bar": 91,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "note-Db4_eighth",
+     "note-Bb3_eighth",
+     "note-G3_eighth",
+     "note-C#5_eighth",
+     "note-Bb4_eighth",
+     "note-G#4_eighth_fermata"
+    ]
+   },
+   {
+    "page": 9,
+    "staff": 4,
+    "system": 4,
+    "bar": 587,
+    "length": "11/4",
+    "expected": "3",
+    "read": [
+     "slur-start",
+     "note-G5_eighth",
+     "note-C6_eighth",
+     "note-E6_eighth",
+     "slur-end",
+     "slur-start",
+     "note-D6_quarter",
+     "note-B5_sixteenth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 9,
+    "staff": 9,
+    "system": 9,
+    "bar": 621,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-G5_quarter",
+     "gracenote-A5_sixteenth",
+     "note-F#5_eighth",
+     "note-G5_eighth",
+     "slur-end",
+     "dynamic-p",
+     "note-A5_quarter"
+    ]
+   }
+  ],
+  "barlines": [
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 24,
+    "length": "11/2",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-G5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-D#5_sixteenth",
+     "note-E5_eighth",
+     "note-F#5_eighth",
+     "note-E5_eighth",
+     "note-D#5_eighth",
+     "artic-accent",
+     "note-E5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-A#4_eighth",
+     "note-B4_eighth",
+     "note-C#5_eighth",
+     "note-B4_sixteenth",
+     "note-A4_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 25,
+    "length": "17/4",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-B4_sixteenth",
+     "slur-end",
+     "slur-start",
+     "note-F#4_eighth",
+     "note-G4_eighth",
+     "note-A4_sixteenth",
+     "note-G4_sixteenth",
+     "note-F#4_eighth",
+     "slur-start",
+     "artic-accent",
+     "note-G4_eighth",
+     "slur-end",
+     "slur-start",
+     "cresc-start",
+     "artic-staccato",
+     "note-E4_eighth",
+     "slur-end",
+     "note-G4_eighth",
+     "slur-end",
+     "note-B4_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 26,
+    "length": "11/4",
+    "expected": "4",
+    "read": [
+     "note-E5_eighth",
+     "tuplet-start-3",
+     "note-E5_eighth",
+     "artic-tenuto",
+     "note-G5_eighth",
+     "note-B5_eighth",
+     "cresc-end",
+     "tuplet-end",
+     "dynamic-sf",
+     "note-E6_eighth.",
+     "artic-staccato",
+     "note-E6_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 27,
+    "length": "13/4",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "slur-start",
+     "dim-start",
+     "note-E6_half",
+     "note-C6_sixteenth",
+     "slur-end",
+     "dim-end",
+     "slur-start",
+     "note-B5_sixteenth",
+     "note-C6_eighth",
+     "note-D6_sixteenth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 45,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "note-E6_quarter",
+     "dynamic-f",
+     "note-B5_eighth",
+     "artic-staccato",
+     "note-B5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 46,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-B5_half",
+     "note-G5_eighth",
+     "slur-end",
+     "note-E6_eighth"
+    ]
+   }
+  ],
+  "tuplet": [
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 28,
+    "length": "19/4",
+    "expected": "4",
+    "read": [
+     "note-C6_eighth",
+     "slur-start",
+     "note-G#5_sixteenth",
+     "note-A5_eighth",
+     "note-B5_eighth",
+     "note-A5_sixteenth",
+     "note-G#5_eighth",
+     "artic-accent",
+     "note-A5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-D#5_sixteenth",
+     "note-E5_eighth",
+     "note-F5_sixteenth",
+     "note-E5_sixteenth",
+     "note-D#5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 29,
+    "length": "17/4",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-E5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-B4_sixteenth",
+     "note-C5_eighth",
+     "note-D5_sixteenth",
+     "note-C5_sixteenth",
+     "note-B4_eighth",
+     "artic-accent",
+     "note-C5_eighth",
+     "slur-end",
+     "slur-start",
+     "cresc-start",
+     "note-A4_eighth",
+     "tie",
+     "note-C5_eighth",
+     "slur-end",
+     "note-E5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 31,
+    "length": "19/4",
+    "expected": "4",
+    "read": [
+     "note-E6_quarter",
+     "slur-start",
+     "note-C6_eighth",
+     "note-B5_eighth",
+     "note-A5_eighth",
+     "artic-accent",
+     "note-G5_sixteenth",
+     "slur-end",
+     "note-E5_eighth",
+     "slur-start",
+     "note-F#5_eighth",
+     "note-G5_sixteenth",
+     "note-F#5_sixteenth",
+     "note-E5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 32,
+    "length": "17/4",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-C5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-A4_sixteenth",
+     "note-B4_eighth",
+     "note-C5_eighth",
+     "note-B4_sixteenth",
+     "note-A4_eighth",
+     "artic-accent",
+     "note-G4_quarter",
+     "slur-end",
+     "slur-start",
+     "note-G5_sixteenth",
+     "note-F#5_sixteenth",
+     "note-E5_sixteenth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 5,
+    "system": 5,
+    "bar": 33,
+    "length": "21/4",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "artic-accent",
+     "note-C5_sixteenth",
+     "note-A4_eighth",
+     "note-B4_eighth",
+     "note-C5_sixteenth",
+     "note-B4_sixteenth",
+     "note-A4_eighth",
+     "artic-accent",
+     "note-G4_eighth",
+     "slur-end",
+     "slur-start",
+     "note-E4_eighth",
+     "note-F#4_eighth",
+     "note-G4_eighth",
+     "note-F#4_eighth",
+     "note-E4_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 5,
+    "system": 5,
+    "bar": 34,
+    "length": "11/2",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-C4_eighth",
+     "slur-end",
+     "slur-start",
+     "note-A3_eighth",
+     "note-B3_eighth",
+     "note-C4_eighth",
+     "note-B3_eighth",
+     "note-A3_eighth",
+     "slur-end",
+     "artic-accent",
+     "note-G3_quarter",
+     "dynamic-p",
+     "slur-start",
+     "note-D4_eighth",
+     "note-C4_eighth",
+     "slur-end",
+     "note-B3_eighth"
+    ]
+   }
+  ],
+  "truth_irregular": [
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 54,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-A3_eighth",
+     "note-B3_sixteenth",
+     "note-A3_sixteenth",
+     "slur-end",
+     "note-A3_eighth",
+     "note-A3_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 55,
+    "length": "5/4",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "note-B3_eighth.",
+     "slur-start",
+     "note-B3_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 56,
+    "length": "7/4",
+    "expected": "4",
+    "read": [
+     "note-C4_eighth",
+     "note-B3_sixteenth",
+     "note-A3_sixteenth",
+     "slur-end",
+     "note-A3_sixteenth",
+     "note-A3_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 57,
+    "length": "5/4",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "note-B3_eighth.",
+     "note-B3_eighth",
+     "tie"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 58,
+    "length": "3/4",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "note-C4_eighth.",
+     "gracenote-C4_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 59,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "dynamic-mf",
+     "note-D4_half.",
+     "gracenote-B3_eighth"
+    ]
+   }
+  ]
+ }
+}

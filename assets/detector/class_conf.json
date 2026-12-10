@@ -1,0 +1,17 @@
+{
+ "default": 0.3,
+ "thresholds": {
+  "fermata": 0.45,
+  "slur": 0.45,
+  "tie": 0.6
+ },
+ "tuned_on": [
+  "dev_v2_corpus_clean.json",
+  "dev_v2_corpus_photo08.json",
+  "dev_v2_synth_clean.json",
+  "dev_v2_synth_photo04.json",
+  "dev_v2_synth_photo08.json"
+ ],
+ "min_instances": 20,
+ "dev_pages": 134
+}

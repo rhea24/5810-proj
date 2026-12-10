@@ -1,0 +1,135 @@
+{
+ "pages": 40,
+ "photo": 0.8,
+ "normalize": true,
+ "meta": "data/synth_pages_test/meta.json",
+ "weights": "runs/detect/runs/yolo_dyn_v2/weights/best.pt",
+ "tp": 1977,
+ "fp": 57,
+ "fn": 37,
+ "precision": 0.971976401179941,
+ "recall": 0.9816285998013903,
+ "sec_per_page": 1.3244506120681763,
+ "per_class": {
+  "dyn_rfz": {
+   "tp": 32,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_pp": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_fz": {
+   "tp": 32,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_f": {
+   "tp": 37,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_ff": {
+   "tp": 45,
+   "fp": 0,
+   "fn": 0
+  },
+  "fermata": {
+   "tp": 178,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_mp": {
+   "tp": 37,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_fff": {
+   "tp": 40,
+   "fp": 0,
+   "fn": 0
+  },
+  "crescendoHairpin": {
+   "tp": 102,
+   "fp": 2,
+   "fn": 7
+  },
+  "diminuendoHairpin": {
+   "tp": 85,
+   "fp": 1,
+   "fn": 11
+  },
+  "accent": {
+   "tp": 141,
+   "fp": 3,
+   "fn": 0
+  },
+  "marcato": {
+   "tp": 144,
+   "fp": 1,
+   "fn": 1
+  },
+  "tie": {
+   "tp": 293,
+   "fp": 6,
+   "fn": 11
+  },
+  "staccatissimo": {
+   "tp": 149,
+   "fp": 0,
+   "fn": 1
+  },
+  "staccato": {
+   "tp": 154,
+   "fp": 0,
+   "fn": 0
+  },
+  "tenuto": {
+   "tp": 137,
+   "fp": 9,
+   "fn": 2
+  },
+  "dyn_ppp": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_sf": {
+   "tp": 35,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_fp": {
+   "tp": 31,
+   "fp": 0,
+   "fn": 0
+  },
+  "slur": {
+   "tp": 135,
+   "fp": 1,
+   "fn": 4
+  },
+  "dyn_p": {
+   "tp": 37,
+   "fp": 0,
+   "fn": 0
+  },
+  "repeatDot": {
+   "tp": 0,
+   "fp": 34,
+   "fn": 0
+  },
+  "dyn_sfz": {
+   "tp": 30,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_mf": {
+   "tp": 35,
+   "fp": 0,
+   "fn": 0
+  }
+ }
+}

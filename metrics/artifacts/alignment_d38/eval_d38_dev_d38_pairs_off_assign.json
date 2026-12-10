@@ -1,0 +1,252 @@
+{
+ "benchmark": "R1-A - staff -> instrument assignment truth on the real engraved score pages of R1 (condensed systems)",
+ "score": "output/eval_d38/dev/d38_pairs_off.json",
+ "pages": [
+  2,
+  3,
+  4
+ ],
+ "totals": {
+  "staves": 53,
+  "correct": 23,
+  "systems": 6,
+  "systems_exact": 0,
+  "piano_systems": 6,
+  "piano_pairs_right": 0,
+  "layout_mismatch_pages": 0,
+  "accuracy": 0.434
+ },
+ "splits": {
+  "development": {
+   "pages": [
+    2,
+    3,
+    4
+   ],
+   "staves": 53,
+   "correct": 23,
+   "systems": 6,
+   "systems_exact": 0,
+   "piano_systems": 6,
+   "piano_pairs_right": 0,
+   "layout_mismatch_pages": 0,
+   "accuracy": 0.434
+  }
+ },
+ "rows": [
+  {
+   "page": 2,
+   "truth_systems": [
+    8,
+    9
+   ],
+   "found_systems": [
+    8,
+    9
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      16
+     ],
+     "correct": 3,
+     "staves": 8,
+     "piano_pair_right": false
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      16
+     ],
+     "correct": 4,
+     "staves": 9,
+     "piano_pair_right": false
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "truth_systems": [
+    9,
+    10
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      16
+     ],
+     "correct": 4,
+     "staves": 9,
+     "piano_pair_right": false
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      [
+       4,
+       5
+      ],
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      16
+     ],
+     "correct": 5,
+     "staves": 10,
+     "piano_pair_right": false
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "truth_systems": [
+    10,
+    7
+   ],
+   "found_systems": [
+    10,
+    7
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      16
+     ],
+     "correct": 5,
+     "staves": 10,
+     "piano_pair_right": false
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      16
+     ],
+     "correct": 2,
+     "staves": 7,
+     "piano_pair_right": false
+    }
+   ]
+  }
+ ]
+}

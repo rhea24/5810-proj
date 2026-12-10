@@ -1,0 +1,68 @@
+{
+ "tag": "d52_stack_tchaik",
+ "repair": false,
+ "tau": 4.0,
+ "max_changes": 3,
+ "steps": "barlines,tuplets,values",
+ "all": {
+  "truth_notes": 988,
+  "read_notes": 978,
+  "paired": 973,
+  "pitch_acc": 0.8839,
+  "dur_acc": 0.926,
+  "onset_acc": 0.4943,
+  "note_f1": 0.8067
+ },
+ "pages": {
+  "p052": {
+   "truth_notes": 366,
+   "read_notes": 365,
+   "paired": 362,
+   "pitch_acc": 0.884,
+   "dur_acc": 0.9945,
+   "onset_acc": 0.4199,
+   "note_f1": 0.87
+  },
+  "p061": {
+   "truth_notes": 279,
+   "read_notes": 273,
+   "paired": 273,
+   "pitch_acc": 0.8168,
+   "dur_acc": 0.7729,
+   "onset_acc": 0.0549,
+   "note_f1": 0.5978
+  },
+  "p070": {
+   "truth_notes": 343,
+   "read_notes": 340,
+   "paired": 338,
+   "pitch_acc": 0.9379,
+   "dur_acc": 0.9763,
+   "onset_acc": 0.929,
+   "note_f1": 0.9078
+  }
+ },
+ "bar_check": {
+  "before": {
+   "checked": 103,
+   "failing": 41
+  },
+  "after": {},
+  "pass_before": 0.6019,
+  "pass_after": null
+ },
+ "repairs": {
+  "p052": {
+   "counts": null,
+   "actions": null
+  },
+  "p061": {
+   "counts": null,
+   "actions": null
+  },
+  "p070": {
+   "counts": null,
+   "actions": null
+  }
+ }
+}

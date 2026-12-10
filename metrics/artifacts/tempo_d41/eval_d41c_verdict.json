@@ -1,0 +1,452 @@
+{
+ "design_iteration": "D41c",
+ "created": "2026-11-03",
+ "rule": "Adopt D41c only if, with T1 (assets/benchmarks/rach2_tempo_marks.json) run by scripts/eval_tempo_marks.py on\npages 1-80 once with OMR_TEMPO_D41C=0 (the base: the earlier reading) and once with the default:\n  (a) the defect: the score's heading (page 1, system 0) reads 132;\n  (b) held-out pages 61-80 (typed after D41b's verdict, read by no code before this run; page 66 opens the third movement\n      with a HALF-note mark after the second movement's quarter-note marks): D41c's marks hit at least the base's plus\n      every held-out half mark the base reads at its place with the printed figure taken as a quarter; D41c's wrong-bpm\n      readings and false absolute events not more than the base's;\n  (c) guard: the synthetic tempo headings (scripts/check_tempo_ocr.py, seed 21, 40 pages, with --glyph-unit and without):\n      correct clean and photo each at most 2 pages below the run without.\nReported: pages 1-60 (development), the glyph evidence, the words.",
+ "adopted": true,
+ "clauses": {
+  "a_heading": {
+   "heading_bpm": {
+    "base": [
+     66
+    ],
+    "d41c": [
+     132
+    ],
+    "need": 132
+   },
+   "ok": true
+  },
+  "b_T1_held_out_61_80": {
+   "marks": 4,
+   "hit": {
+    "base": 0,
+    "d41c": 1,
+    "need_at_least": 1
+   },
+   "base_unit_lost_readings": 1,
+   "wrong_bpm": {
+    "base": 1,
+    "d41c": 0
+   },
+   "false_absolute": {
+    "base": 3,
+    "d41c": 3
+   },
+   "rows_d41b": [
+    {
+     "page": 66,
+     "system": 0,
+     "text": "Allegro scherzando (half = 116)",
+     "truth_quarter_bpm": 232,
+     "read": [
+      [
+       232,
+       "system-start",
+       "DA eroseerzan0O =116"
+      ],
+      [
+       232,
+       "system-start",
+       "pAllegroscherzando d=116"
+      ]
+     ],
+     "hit": true
+    },
+    {
+     "page": 75,
+     "system": 0,
+     "text": "Moderato (half = 72)",
+     "truth_quarter_bpm": 144,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 78,
+     "system": 0,
+     "text": "[32] Meno mosso (half = 48)",
+     "truth_quarter_bpm": 96,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 80,
+     "system": 0,
+     "text": "Allegro scherzando (Moto primo) (half = 116)",
+     "truth_quarter_bpm": 232,
+     "read": [],
+     "hit": false
+    }
+   ],
+   "rows_base": [
+    {
+     "page": 66,
+     "system": 0,
+     "text": "Allegro scherzando (half = 116)",
+     "truth_quarter_bpm": 232,
+     "read": [
+      [
+       116,
+       "system-start",
+       "DA eroseerzan0O =116"
+      ],
+      [
+       116,
+       "system-start",
+       "pAllegroscherzando d=116"
+      ]
+     ],
+     "hit": false
+    },
+    {
+     "page": 75,
+     "system": 0,
+     "text": "Moderato (half = 72)",
+     "truth_quarter_bpm": 144,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 78,
+     "system": 0,
+     "text": "[32] Meno mosso (half = 48)",
+     "truth_quarter_bpm": 96,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 80,
+     "system": 0,
+     "text": "Allegro scherzando (Moto primo) (half = 116)",
+     "truth_quarter_bpm": 232,
+     "read": [],
+     "hit": false
+    }
+   ],
+   "false_d41b": [
+    {
+     "page": 62,
+     "system": 2,
+     "bpm": 66,
+     "path": "system-start",
+     "ocr": "4. ad. Ria cn Adagio sostenuto. Tempe"
+    },
+    {
+     "page": 69,
+     "system": 3,
+     "bpm": 71,
+     "path": "system-start",
+     "ocr": ".lCOMeRElett71e8tt1."
+    },
+    {
+     "page": 80,
+     "system": 0,
+     "bpm": 132,
+     "path": "system-start",
+     "ocr": "ca. a ritard. i. Allegro sehe"
+    }
+   ],
+   "false_base": [
+    {
+     "page": 62,
+     "system": 2,
+     "bpm": 66,
+     "path": "system-start",
+     "ocr": "4. ad. Ria cn Adagio sostenuto. Tempe"
+    },
+    {
+     "page": 69,
+     "system": 3,
+     "bpm": 71,
+     "path": "system-start",
+     "ocr": ".lCOMeRElett71e8tt1."
+    },
+    {
+     "page": 80,
+     "system": 0,
+     "bpm": 132,
+     "path": "system-start",
+     "ocr": "ca. a ritard. i. Allegro sehe"
+    }
+   ],
+   "ok": true
+  },
+  "c_synthetic_headings_guard": {
+   "clean_correct": {
+    "base": 37,
+    "d41c": 37,
+    "need_at_least": 35
+   },
+   "photo_correct": {
+    "base": 37,
+    "d41c": 37,
+    "need_at_least": 35
+   },
+   "n": 40,
+   "changed_rows": [],
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "development_1_60": {
+   "base": {
+    "marks": 10,
+    "marks_hit": 0,
+    "marks_read_wrong_bpm": 4,
+    "false_absolute": 3,
+    "words_hit": 19,
+    "words": 35
+   },
+   "d41c": {
+    "marks": 10,
+    "marks_hit": 2,
+    "marks_read_wrong_bpm": 2,
+    "false_absolute": 3,
+    "words_hit": 19,
+    "words": 35
+   },
+   "rows_d41b": [
+    {
+     "page": 1,
+     "system": 0,
+     "text": "Moderato (half = 66)",
+     "truth_quarter_bpm": 132,
+     "read": [
+      [
+       132,
+       "heading",
+       "JA . WeUUTAALYV19=66"
+      ]
+     ],
+     "hit": true
+    },
+    {
+     "page": 14,
+     "system": 1,
+     "text": "Un poco più mosso (half = 72)",
+     "truth_quarter_bpm": 144,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 17,
+     "system": 0,
+     "text": "Moto precedente (half = 72)",
+     "truth_quarter_bpm": 144,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 19,
+     "system": 0,
+     "text": "[8] Più vivo (half = 76)",
+     "truth_quarter_bpm": 152,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 21,
+     "system": 1,
+     "text": "Più vivo (half = 80)",
+     "truth_quarter_bpm": 160,
+     "read": [
+      [
+       120,
+       "system-start",
+       "i Vivods60 = ="
+      ]
+     ],
+     "hit": false
+    },
+    {
+     "page": 28,
+     "system": 0,
+     "text": "Allegro (half = 96)",
+     "truth_quarter_bpm": 192,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 34,
+     "system": 0,
+     "text": "[11] Meno mosso (half = 76)",
+     "truth_quarter_bpm": 152,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 38,
+     "system": 0,
+     "text": "[13] Moderato (half = 69)",
+     "truth_quarter_bpm": 138,
+     "read": [
+      [
+       138,
+       "system-start",
+       "wes Uera069 ll I"
+      ]
+     ],
+     "hit": true
+    },
+    {
+     "page": 42,
+     "system": 1,
+     "text": "[16] Meno mosso (half = 63)",
+     "truth_quarter_bpm": 126,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 46,
+     "system": 0,
+     "text": "Adagio sostenuto (quarter = 52)",
+     "truth_quarter_bpm": 52,
+     "read": [
+      [
+       66,
+       "system-start",
+       "aa4Adagiosostenntodsz"
+      ]
+     ],
+     "hit": false
+    }
+   ],
+   "false_d41b": [
+    {
+     "page": 13,
+     "system": 0,
+     "bpm": 82,
+     "path": "system-start",
+     "ocr": "41"
+    },
+    {
+     "page": 50,
+     "system": 0,
+     "bpm": 50,
+     "path": "system-start",
+     "ocr": "50 dim.\ndaa Te vi Ze"
+    },
+    {
+     "page": 52,
+     "system": 0,
+     "bpm": 52,
+     "path": "system-start",
+     "ocr": "52 4 rit. aten"
+    }
+   ]
+  },
+  "glyphs": {
+   "convention": null,
+   "evidence": [
+    {
+     "page": 14,
+     "system": 1,
+     "value": 2.0,
+     "x": 1052
+    },
+    {
+     "page": 17,
+     "system": 0,
+     "value": 2.0,
+     "x": 1145
+    },
+    {
+     "page": 19,
+     "system": 0,
+     "value": 2.0,
+     "x": 915
+    },
+    {
+     "page": 21,
+     "system": 1,
+     "value": 2.0,
+     "x": 412
+    },
+    {
+     "page": 28,
+     "system": 0,
+     "value": 2.0,
+     "x": 378
+    },
+    {
+     "page": 38,
+     "system": 0,
+     "value": 2.0,
+     "x": 401
+    },
+    {
+     "page": 42,
+     "system": 1,
+     "value": 2.0,
+     "x": 1094
+    },
+    {
+     "page": 46,
+     "system": 0,
+     "value": 1.0,
+     "x": 692
+    },
+    {
+     "page": 48,
+     "system": 0,
+     "value": 1.0,
+     "x": 1324
+    },
+    {
+     "page": 57,
+     "system": 1,
+     "value": 1.0,
+     "x": 400
+    },
+    {
+     "page": 65,
+     "system": 0,
+     "value": 1.0,
+     "x": 1016
+    },
+    {
+     "page": 66,
+     "system": 0,
+     "value": 2.0,
+     "x": 681
+    },
+    {
+     "page": 66,
+     "system": 1,
+     "value": 2.0,
+     "x": 680
+    },
+    {
+     "page": 68,
+     "system": 0,
+     "value": 1.0,
+     "x": 770
+    },
+    {
+     "page": 75,
+     "system": 0,
+     "value": 2.0,
+     "x": 916
+    },
+    {
+     "page": 80,
+     "system": 0,
+     "value": 2.0,
+     "x": 1317
+    },
+    {
+     "page": 80,
+     "system": 1,
+     "value": 2.0,
+     "x": 1323
+    }
+   ]
+  }
+ },
+ "inputs": {
+  "t1_base": "output/eval_d41c/t1_base.json",
+  "t1_d41b": "output/eval_d41c/t1_d41c.json",
+  "guard_base": "output/eval_d41c/tempo_ocr_base.json",
+  "guard_d41b": "output/eval_d41c/tempo_ocr_d41c.json",
+  "truth": "assets/benchmarks/rach2_tempo_marks.json"
+ }
+}

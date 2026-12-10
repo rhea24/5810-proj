@@ -1,0 +1,92 @@
+{
+ "design_iteration": "D48",
+ "created": "2026-11-04",
+ "rule": "Adopt OMR_ACCIDENTAL_CARRY=1 as the default only if:\n  (a) D48's test pages (the fourteen D45 training pages, 29 32 35 42 44 48 51 65 71 72 73 88 95 97, one T2 typing each,\n      assets/benchmarks/rach2_piano_c2t2.json frozen by its .sha256; reader v10p, which never trained on them, with D43's\n      snap): mean bar pitch F1 with the carry at least the default's + 0.005, and no page lower by more than 0.01;\n  (b) the same pages: the share of carried heads read right up by at least 0.05, the share of printed heads not down by\n      more than 0.01;\n  (c) guards (reader v8, its tie rescoring): P1 and P2 clean pages (80 each, seed 0, keySignature-CM ignored) staff SER\n      at most and bar pitch F1 at least the default's; E1 (16 measures) 48 of 48 parts on time and mean onset F1 at least\n      the default's - 0.005.",
+ "adopted": false,
+ "clauses": {
+  "a_test_bar_f1": {
+   "mean_bar_pitch_f1": [
+    0.6665642857142856,
+    0.6744571428571428
+   ],
+   "per_page_delta": {
+    "29": 0.0155,
+    "32": 0.0,
+    "35": 0.0228,
+    "42": 0.0128,
+    "44": 0.0,
+    "48": 0.0,
+    "51": 0.024,
+    "65": 0.0102,
+    "71": 0.0142,
+    "72": -0.0149,
+    "73": 0.0,
+    "88": 0.0111,
+    "95": 0.0,
+    "97": 0.0148
+   },
+   "ok": false
+  },
+  "b_head_classes": {
+   "carried": [
+    0.2023,
+    0.3621,
+    173
+   ],
+   "printed": [
+    0.5645,
+    0.5603,
+    349
+   ],
+   "ok": true
+  },
+  "c_guards": {
+   "P": {
+    "p1": {
+     "SER": [
+      0.03278593396390646,
+      0.028898044449602506
+     ],
+     "bar_pitch_f1": [
+      0.9698241674090708,
+      0.9754644741306442
+     ],
+     "ok": true
+    },
+    "p2": {
+     "SER": [
+      0.026787267350843625,
+      0.023830231344581666
+     ],
+     "bar_pitch_f1": [
+      0.9729931227638619,
+      0.9767891922892221
+     ],
+     "ok": true
+    }
+   },
+   "E1": {
+    "on_time": [
+     48,
+     48
+    ],
+    "onset_f1": [
+     0.9215,
+     0.9313
+    ],
+    "ok": true
+   },
+   "ok": true
+  }
+ },
+ "inputs": {
+  "t_base": "output/d48/test_base.json",
+  "t_carry": "output/d48/test_carry.json",
+  "e1_base": "output/d48/e1_base.json",
+  "e1_carry": "output/d48/e1_carry.json",
+  "p1_base": "output/d48/p1_base.json",
+  "p1_carry": "output/d48/p1_carry.json",
+  "p2_base": "output/d48/p2_base.json",
+  "p2_carry": "output/d48/p2_carry.json"
+ }
+}

@@ -1,0 +1,776 @@
+{
+ "name": "T1 - the printed tempo indications of the Rachmaninoff concerto, pages 1-114 (Op. 18, Gutheil 1901: the whole score)",
+ "pages_dir": "data/scores/rach2/pages",
+ "labelled_by": "hand, from the page images, 2026-11-03: the band above every system (output/t1/sheets, scripts/tempo_mark_sheets.py) and taller crops / half-size pages where a mark sits mid-system or below the first staff; no reader output consulted for pages 25-40 (no code had read them); pages 41-60 typed 2026-11-03 after D41's verdict, from 10-spacing bands (output/t1/sheets_41_60), read by no code before D41b's run; pages 61-80 typed 2026-11-03 after D41b's verdict from 10-spacing bands (output/t1/sheets_61_80), read by no code before D41c's run; pages 81-100 typed 2026-11-03 after D41c's verdict (output/t1/sheets_81_100), read by no code before D42's run; pages 101-114 typed 2026-11-03 after D42's verdict (output/t1/sheets_101_114), read by no code before D42b's run",
+ "systems": "systems are numbered in reading order on each page (0 = top), as the page analysis numbers them (output/t1/systems.json)",
+ "x": "page x in pixels of the 200-dpi raster where the indication starts (approximate, +-40 px); a match tolerance of 15 % of the system's width is applied by the scorer",
+ "metre": "timeSignature-C/",
+ "metre_note": "cut time throughout pages 1-45 (every metronome figure printed with a half-note glyph: quarter_bpm = 2 x figure); the second movement (page 46 on) is marked with a quarter-note glyph; the third movement (page 66 on) is in cut time with half-note marks again",
+ "split": {
+  "development": [
+   1,
+   24
+  ],
+  "held_out": [
+   25,
+   40
+  ],
+  "d41b_development": [
+   1,
+   40
+  ],
+  "d41b_held_out": [
+   41,
+   60
+  ],
+  "d41c_development": [
+   1,
+   60
+  ],
+  "d41c_held_out": [
+   61,
+   80
+  ],
+  "d42_development": [
+   1,
+   80
+  ],
+  "d42_held_out": [
+   81,
+   100
+  ],
+  "d42b_development": [
+   1,
+   100
+  ],
+  "d42b_held_out": [
+   101,
+   114
+  ]
+ },
+ "split_note": "D41: development 1-24, held out 25-40 (read once at D41's verdict). D41b: pages 1-40 are development (all seen), pages 41-60 held out (typed after D41's verdict, read by no code before D41b's run). Page 46 opens the second movement with a QUARTER-note mark. D41c: pages 1-60 are development (all seen), pages 61-80 held out (typed after D41b's verdict). Page 66 opens the third movement with a HALF-note mark after the second movement's quarter-note marks. D42: pages 1-80 development (all seen), pages 81-100 held out (typed after D41c's verdict). D42b: pages 1-100 development (all seen), pages 101-114 held out (typed after D42's verdict; the score's last pages).",
+ "marks": [
+  {
+   "page": 1,
+   "system": 0,
+   "x": 455,
+   "text": "Moderato (half = 66)",
+   "figure": 66,
+   "note_value": "half",
+   "quarter_bpm": 132,
+   "at_system_start": true
+  },
+  {
+   "page": 14,
+   "system": 1,
+   "x": 780,
+   "text": "Un poco più mosso (half = 72)",
+   "figure": 72,
+   "note_value": "half",
+   "quarter_bpm": 144,
+   "at_system_start": false
+  },
+  {
+   "page": 17,
+   "system": 0,
+   "x": 900,
+   "text": "Moto precedente (half = 72)",
+   "figure": 72,
+   "note_value": "half",
+   "quarter_bpm": 144,
+   "at_system_start": false
+  },
+  {
+   "page": 19,
+   "system": 0,
+   "x": 785,
+   "text": "[8] Più vivo (half = 76)",
+   "figure": 76,
+   "note_value": "half",
+   "quarter_bpm": 152,
+   "at_system_start": false
+  },
+  {
+   "page": 21,
+   "system": 1,
+   "x": 275,
+   "text": "Più vivo (half = 80)",
+   "figure": 80,
+   "note_value": "half",
+   "quarter_bpm": 160,
+   "at_system_start": true
+  },
+  {
+   "page": 28,
+   "system": 0,
+   "x": 240,
+   "text": "Allegro (half = 96)",
+   "figure": 96,
+   "note_value": "half",
+   "quarter_bpm": 192,
+   "at_system_start": true
+  },
+  {
+   "page": 34,
+   "system": 0,
+   "x": 1080,
+   "text": "[11] Meno mosso (half = 76)",
+   "figure": 76,
+   "note_value": "half",
+   "quarter_bpm": 152,
+   "at_system_start": false,
+   "note": "the second digit is small and could be read 5; 76 typed, the 5 % tolerance covers 75"
+  },
+  {
+   "page": 38,
+   "system": 0,
+   "x": 230,
+   "text": "[13] Moderato (half = 69)",
+   "figure": 69,
+   "note_value": "half",
+   "quarter_bpm": 138,
+   "at_system_start": true
+  },
+  {
+   "page": 42,
+   "system": 1,
+   "x": 900,
+   "text": "[16] Meno mosso (half = 63)",
+   "figure": 63,
+   "note_value": "half",
+   "quarter_bpm": 126,
+   "at_system_start": false
+  },
+  {
+   "page": 46,
+   "system": 0,
+   "x": 405,
+   "text": "Adagio sostenuto (quarter = 52)",
+   "figure": 52,
+   "note_value": "quarter",
+   "quarter_bpm": 52,
+   "at_system_start": true,
+   "note": "the second movement's heading; a filled head - the score's half-note convention must not override it"
+  },
+  {
+   "page": 66,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 355,
+   "text": "Allegro scherzando (half = 116)",
+   "figure": 116,
+   "note_value": "half",
+   "quarter_bpm": 232,
+   "at_system_start": true,
+   "note": "the third movement's heading"
+  },
+  {
+   "page": 75,
+   "system": 0,
+   "x": 760,
+   "text": "Moderato (half = 72)",
+   "figure": 72,
+   "note_value": "half",
+   "quarter_bpm": 144,
+   "at_system_start": false
+  },
+  {
+   "page": 78,
+   "system": 0,
+   "x": 250,
+   "text": "[32] Meno mosso (half = 48)",
+   "figure": 48,
+   "note_value": "half",
+   "quarter_bpm": 96,
+   "at_system_start": true
+  },
+  {
+   "page": 80,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 810,
+   "text": "Allegro scherzando (Moto primo) (half = 116)",
+   "figure": 116,
+   "note_value": "half",
+   "quarter_bpm": 232,
+   "at_system_start": false
+  },
+  {
+   "page": 83,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 670,
+   "text": "[33] Più mosso (half = 120)",
+   "figure": 120,
+   "note_value": "half",
+   "quarter_bpm": 240,
+   "at_system_start": false
+  },
+  {
+   "page": 85,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 250,
+   "text": "Presto (half = 126)",
+   "figure": 126,
+   "note_value": "half",
+   "quarter_bpm": 252,
+   "at_system_start": true
+  },
+  {
+   "page": 93,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 1390,
+   "text": "Più vivo (half = 132)",
+   "figure": 132,
+   "note_value": "half",
+   "quarter_bpm": 264,
+   "at_system_start": false
+  },
+  {
+   "page": 95,
+   "system": 1,
+   "x": 710,
+   "text": "Moderato (half = 72)",
+   "figure": 72,
+   "note_value": "half",
+   "quarter_bpm": 144,
+   "at_system_start": false
+  },
+  {
+   "page": 98,
+   "system": 1,
+   "x": 250,
+   "text": "Meno mosso (half = 48)",
+   "figure": 48,
+   "note_value": "half",
+   "quarter_bpm": 96,
+   "at_system_start": true
+  },
+  {
+   "page": 100,
+   "system": 0,
+   "x": 930,
+   "text": "[38] Allegro scherzando (Moto primo) (half = dotted quarter) (half = 116)",
+   "figure": 116,
+   "note_value": "half",
+   "quarter_bpm": 232,
+   "at_system_start": false
+  },
+  {
+   "page": 103,
+   "system": 0,
+   "x": 235,
+   "text": "[39] Alla breve. Agitato (half = 76)",
+   "figure": 76,
+   "note_value": "half",
+   "quarter_bpm": 152,
+   "at_system_start": true
+  },
+  {
+   "page": 106,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 230,
+   "text": "Presto (half = 132)",
+   "figure": 132,
+   "note_value": "half",
+   "quarter_bpm": 264,
+   "at_system_start": true
+  },
+  {
+   "page": 107,
+   "system": 1,
+   "x": 255,
+   "text": "Maestoso (half = 60)",
+   "figure": 60,
+   "note_value": "half",
+   "quarter_bpm": 120,
+   "at_system_start": true
+  },
+  {
+   "page": 110,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 745,
+   "text": "Più vivo (half = 80)",
+   "figure": 80,
+   "note_value": "half",
+   "quarter_bpm": 160,
+   "at_system_start": false
+  },
+  {
+   "page": 111,
+   "system": 0,
+   "alt_systems": [
+    1
+   ],
+   "x": 405,
+   "text": "Risoluto (half = 100)",
+   "figure": 100,
+   "note_value": "half",
+   "quarter_bpm": 200,
+   "at_system_start": true
+  }
+ ],
+ "words": [
+  {
+   "page": 1,
+   "system": 0,
+   "x": 1145,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 1,
+   "system": 0,
+   "x": 1275,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 8,
+   "system": 1,
+   "x": 265,
+   "text": "Un poco più mosso",
+   "kind": "relative"
+  },
+  {
+   "page": 9,
+   "system": 1,
+   "x": 290,
+   "text": "accel.",
+   "kind": "gradual"
+  },
+  {
+   "page": 10,
+   "system": 0,
+   "x": 730,
+   "text": "Tempo I",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 10,
+   "system": 0,
+   "x": 1065,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 10,
+   "system": 0,
+   "x": 1205,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 11,
+   "system": 0,
+   "x": 540,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 11,
+   "system": 0,
+   "x": 725,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 11,
+   "system": 1,
+   "x": 1410,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 11,
+   "system": 2,
+   "x": 290,
+   "text": "[5] a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 25,
+   "system": 0,
+   "x": 285,
+   "text": "[9] poco a poco acceler.",
+   "kind": "gradual"
+  },
+  {
+   "page": 26,
+   "system": 0,
+   "x": 1120,
+   "text": "acceler.",
+   "kind": "gradual"
+  },
+  {
+   "page": 29,
+   "system": 0,
+   "x": 740,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 30,
+   "system": 0,
+   "x": 240,
+   "text": "[10] a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 31,
+   "system": 0,
+   "x": 955,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 32,
+   "system": 0,
+   "x": 230,
+   "text": "Maestoso (Alla marcia)",
+   "kind": "absolute"
+  },
+  {
+   "page": 34,
+   "system": 0,
+   "x": 225,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 36,
+   "system": 0,
+   "x": 700,
+   "text": "[12] poco a poco calando",
+   "kind": "gradual"
+  },
+  {
+   "page": 37,
+   "system": 1,
+   "x": 300,
+   "text": "ritard.",
+   "kind": "rit"
+  },
+  {
+   "page": 41,
+   "system": 0,
+   "x": 665,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 41,
+   "system": 1,
+   "x": 285,
+   "text": "Un poco meno mosso",
+   "kind": "relative"
+  },
+  {
+   "page": 44,
+   "system": 0,
+   "x": 255,
+   "text": "poco a poco acceler.",
+   "kind": "gradual"
+  },
+  {
+   "page": 47,
+   "system": 1,
+   "x": 750,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 47,
+   "system": 1,
+   "x": 855,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 48,
+   "system": 1,
+   "x": 445,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 48,
+   "system": 1,
+   "x": 585,
+   "text": "[18] a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 50,
+   "system": 2,
+   "x": 480,
+   "text": "Un poco più mosso",
+   "kind": "relative"
+  },
+  {
+   "page": 51,
+   "system": 1,
+   "x": 960,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 51,
+   "system": 1,
+   "x": 1080,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 52,
+   "system": 0,
+   "x": 685,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 52,
+   "system": 0,
+   "x": 865,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 52,
+   "system": 1,
+   "x": 895,
+   "text": "allargando",
+   "kind": "gradual"
+  },
+  {
+   "page": 53,
+   "system": 0,
+   "x": 320,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 54,
+   "system": 1,
+   "x": 500,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 54,
+   "system": 1,
+   "x": 670,
+   "text": "a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 55,
+   "system": 0,
+   "x": 880,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 55,
+   "system": 0,
+   "x": 1025,
+   "text": "[22] a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 55,
+   "system": 1,
+   "x": 895,
+   "text": "allargando",
+   "kind": "gradual"
+  },
+  {
+   "page": 56,
+   "system": 0,
+   "x": 250,
+   "text": "Più animato",
+   "kind": "relative"
+  },
+  {
+   "page": 56,
+   "system": 2,
+   "x": 1375,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 57,
+   "system": 1,
+   "x": 265,
+   "text": "Più mosso",
+   "kind": "relative"
+  },
+  {
+   "page": 60,
+   "system": 0,
+   "x": 1320,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 62,
+   "system": 2,
+   "x": 470,
+   "text": "Adagio sostenuto. (Tempo I)",
+   "kind": "absolute"
+  },
+  {
+   "page": 63,
+   "system": 1,
+   "x": 1460,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 64,
+   "system": 0,
+   "x": 240,
+   "text": "[27] a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 74,
+   "system": 1,
+   "x": 630,
+   "text": "Meno mosso",
+   "kind": "relative"
+  },
+  {
+   "page": 75,
+   "system": 0,
+   "x": 620,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 75,
+   "system": 1,
+   "x": 1390,
+   "text": "dim. e rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 77,
+   "system": 1,
+   "x": 1420,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 80,
+   "system": 0,
+   "x": 385,
+   "text": "ritard.",
+   "kind": "rit"
+  },
+  {
+   "page": 80,
+   "system": 1,
+   "x": 385,
+   "text": "ritard.",
+   "kind": "rit"
+  },
+  {
+   "page": 84,
+   "system": 0,
+   "x": 1050,
+   "text": "acceler.",
+   "kind": "gradual"
+  },
+  {
+   "page": 93,
+   "system": 0,
+   "x": 660,
+   "text": "[36] acceler.",
+   "kind": "gradual"
+  },
+  {
+   "page": 93,
+   "system": 1,
+   "x": 680,
+   "text": "acceler.",
+   "kind": "gradual"
+  },
+  {
+   "page": 95,
+   "system": 0,
+   "x": 280,
+   "text": "Meno mosso (Come prima)",
+   "kind": "relative"
+  },
+  {
+   "page": 95,
+   "system": 1,
+   "x": 635,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 95,
+   "system": 2,
+   "x": 1410,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 96,
+   "system": 0,
+   "x": 240,
+   "text": "[37] a tempo",
+   "kind": "a_tempo"
+  },
+  {
+   "page": 98,
+   "system": 0,
+   "x": 1365,
+   "text": "rit.",
+   "kind": "rit"
+  },
+  {
+   "page": 100,
+   "system": 0,
+   "x": 400,
+   "text": "ritard.",
+   "kind": "rit"
+  },
+  {
+   "page": 101,
+   "system": 1,
+   "x": 835,
+   "text": "poco a poco acceler.",
+   "kind": "gradual"
+  },
+  {
+   "page": 104,
+   "system": 0,
+   "x": 250,
+   "text": "acceler.",
+   "kind": "gradual"
+  }
+ ],
+ "page_60_note": "the page analysis splits page 60 (a two-bar full-score page) into 11 'systems'; its truth uses the analysis's numbering (s0 = the flutes' staff)",
+ "alt_systems_note": "a mark with 'alt_systems' counts at any of those systems: the page analysis splits pages 66 and 80 into several 'systems' and the mark is printed above (or reaches into the band of) more than one of them"
+}

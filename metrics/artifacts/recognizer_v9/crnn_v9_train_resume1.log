@@ -1,0 +1,90 @@
+vocab: semantic=2521 agnostic=759
+  extra train data from data/camera_primus_index_graceorder.json: 17535 samples
+  extra (all) train data from data/synth_incipits_v3/index.json: 13280 samples
+  extra (all) train data from data/synth_incipits_v4/index.json: 4954 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3037 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3037 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3037 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4290 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4290 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4290 samples
+  extra (all) train data from data/page_crops_chords_v9/index.json: 6656 samples
+  extra (all) train data from data/page_crops_chords_v9/index.json: 6656 samples
+  extra (all) train data from data/page_crops_chords_v9/index.json: 6656 samples
+  extra (all) train data from data/page_crops_chords_v9_corpus/index.json: 702 samples
+  extra (all) train data from data/page_crops_chords_v9_corpus/index.json: 702 samples
+  extra (all) train data from data/page_crops_chords_v9_corpus/index.json: 702 samples
+train=149966 val=8768 batches/epoch=6248 device=cuda
+model params: 7.05M
+  head_sem.weight: transferred 2287/2521 rows
+  head_sem.bias: transferred 2287/2521 rows (new rows start at logit -44.6)
+init from runs/crnn_v8/best.pt: missing=0 unexpected=0
+resumed from runs/crnn_v9/last.pt at epoch 1
+  ep 1 [200/6248] loss=0.2148 gn=0.91 lr=3.69e-05 507ms/it
+  ep 1 [400/6248] loss=0.2138 gn=0.53 lr=3.53e-05 463ms/it
+  ep 1 [600/6248] loss=0.2203 gn=0.55 lr=3.37e-05 461ms/it
+  ep 1 [800/6248] loss=0.2197 gn=0.13 lr=3.22e-05 454ms/it
+  ep 1 [1000/6248] loss=0.2166 gn=0.31 lr=3.07e-05 451ms/it
+  ep 1 [1200/6248] loss=0.2213 gn=0.26 lr=2.92e-05 440ms/it
+  ep 1 [1400/6248] loss=0.2195 gn=0.31 lr=2.77e-05 434ms/it
+  ep 1 [1600/6248] loss=0.2184 gn=0.65 lr=2.62e-05 432ms/it
+  ep 1 [1800/6248] loss=0.2180 gn=0.44 lr=2.48e-05 430ms/it
+  ep 1 [2000/6248] loss=0.2181 gn=2.43 lr=2.34e-05 430ms/it
+  ep 1 [2200/6248] loss=0.2177 gn=0.24 lr=2.21e-05 431ms/it
+  ep 1 [2400/6248] loss=0.2176 gn=0.50 lr=2.07e-05 429ms/it
+  ep 1 [2600/6248] loss=0.2163 gn=0.34 lr=1.95e-05 430ms/it
+  ep 1 [2800/6248] loss=0.2183 gn=0.50 lr=1.82e-05 429ms/it
+  ep 1 [3000/6248] loss=0.2171 gn=0.31 lr=1.70e-05 426ms/it
+  ep 1 [3200/6248] loss=0.2168 gn=0.24 lr=1.58e-05 424ms/it
+  ep 1 [3400/6248] loss=0.2174 gn=0.47 lr=1.47e-05 422ms/it
+  ep 1 [3600/6248] loss=0.2173 gn=0.30 lr=1.36e-05 425ms/it
+  ep 1 [3800/6248] loss=0.2170 gn=0.44 lr=1.25e-05 425ms/it
+  ep 1 [4000/6248] loss=0.2167 gn=0.70 lr=1.15e-05 425ms/it
+  ep 1 [4200/6248] loss=0.2157 gn=0.30 lr=1.06e-05 426ms/it
+  ep 1 [4400/6248] loss=0.2149 gn=0.65 lr=9.65e-06 425ms/it
+  ep 1 [4600/6248] loss=0.2150 gn=0.20 lr=8.79e-06 425ms/it
+  ep 1 [4800/6248] loss=0.2148 gn=0.15 lr=7.97e-06 426ms/it
+  ep 1 [5000/6248] loss=0.2143 gn=0.63 lr=7.20e-06 426ms/it
+  ep 1 [5200/6248] loss=0.2139 gn=0.63 lr=6.48e-06 429ms/it
+  ep 1 [5400/6248] loss=0.2143 gn=0.13 lr=5.81e-06 432ms/it
+  ep 1 [5600/6248] loss=0.2140 gn=0.31 lr=5.20e-06 433ms/it
+  ep 1 [5800/6248] loss=0.2140 gn=0.83 lr=4.63e-06 434ms/it
+  ep 1 [6000/6248] loss=0.2147 gn=0.63 lr=4.12e-06 435ms/it
+  ep 1 [6200/6248] loss=0.2154 gn=0.28 lr=3.67e-06 436ms/it
+EPOCH 1 train_loss=0.2151 val SER=0.461% SeqER=7.52% PA=99.71% RA=99.88% NLA=99.63%  (2729s)
+  saved best.pt (SER 0.461%)
+  saved epoch_1.pt (SER 0.461%)
+  ep 2 [200/6248] loss=0.2109 gn=0.44 lr=3.18e-06 460ms/it
+  ep 2 [400/6248] loss=0.2138 gn=0.30 lr=2.84e-06 464ms/it
+  ep 2 [600/6248] loss=0.2146 gn=0.34 lr=2.56e-06 459ms/it
+  ep 2 [800/6248] loss=0.2108 gn=0.24 lr=2.34e-06 471ms/it
+  ep 2 [1000/6248] loss=0.2162 gn=0.47 lr=2.17e-06 464ms/it
+  ep 2 [1200/6248] loss=0.2140 gn=0.11 lr=2.06e-06 463ms/it
+  ep 2 [1400/6248] loss=0.2142 gn=0.11 lr=2.01e-06 464ms/it
+  ep 2 [1600/6248] loss=0.2126 gn=0.30 lr=2.00e-06 461ms/it
+  ep 2 [1800/6248] loss=0.2132 gn=0.22 lr=2.00e-06 458ms/it
+  ep 2 [2000/6248] loss=0.2130 gn=0.79 lr=2.00e-06 459ms/it
+  ep 2 [2200/6248] loss=0.2120 gn=2.01 lr=2.00e-06 462ms/it
+  ep 2 [2400/6248] loss=0.2133 gn=0.35 lr=2.00e-06 463ms/it
+  ep 2 [2600/6248] loss=0.2141 gn=0.55 lr=2.00e-06 466ms/it
+  ep 2 [2800/6248] loss=0.2133 gn=0.58 lr=2.00e-06 469ms/it
+  ep 2 [3000/6248] loss=0.2128 gn=0.48 lr=2.00e-06 468ms/it
+  ep 2 [3200/6248] loss=0.2108 gn=1.10 lr=2.00e-06 466ms/it
+  ep 2 [3400/6248] loss=0.2109 gn=0.48 lr=2.00e-06 467ms/it
+  ep 2 [3600/6248] loss=0.2107 gn=0.95 lr=2.00e-06 467ms/it
+  ep 2 [3800/6248] loss=0.2098 gn=0.56 lr=2.00e-06 467ms/it
+  ep 2 [4000/6248] loss=0.2098 gn=0.29 lr=2.00e-06 467ms/it
+  ep 2 [4200/6248] loss=0.2099 gn=0.31 lr=2.00e-06 465ms/it
+  ep 2 [4400/6248] loss=0.2094 gn=0.26 lr=2.00e-06 464ms/it
+  ep 2 [4600/6248] loss=0.2096 gn=0.25 lr=2.00e-06 464ms/it
+  ep 2 [4800/6248] loss=0.2089 gn=0.57 lr=2.00e-06 465ms/it
+  ep 2 [5000/6248] loss=0.2094 gn=0.71 lr=2.00e-06 467ms/it
+  ep 2 [5200/6248] loss=0.2095 gn=3.37 lr=2.00e-06 468ms/it
+  ep 2 [5400/6248] loss=0.2095 gn=1.91 lr=2.00e-06 469ms/it
+  ep 2 [5600/6248] loss=0.2096 gn=0.23 lr=2.00e-06 470ms/it
+  ep 2 [5800/6248] loss=0.2103 gn=1.35 lr=2.00e-06 471ms/it
+  ep 2 [6000/6248] loss=0.2107 gn=0.24 lr=2.00e-06 471ms/it
+  ep 2 [6200/6248] loss=0.2107 gn=0.71 lr=2.00e-06 471ms/it
+EPOCH 2 train_loss=0.2107 val SER=0.463% SeqER=7.54% PA=99.71% RA=99.88% NLA=99.63%  (2938s)
+  saved epoch_2.pt (SER 0.463%)
+done. best val SER = 0.461%

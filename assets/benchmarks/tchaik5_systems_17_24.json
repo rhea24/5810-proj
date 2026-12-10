@@ -1,0 +1,220 @@
+{
+ "name": "T5-S2 - the systems of Tchaikovsky's Symphony No. 5 (Breitkopf & Haertel c. 1930, IMSLP #791971), PDF pages 17-24: every system's staves top-down as instrument slots (same conventions as T5-S)",
+ "labelled_by": "AI assistant, 2026-11-04, from the printed labels of the page images (output/tchaik5_labels_17_20.png, output/tchaik5_labels_21_24.png, cut from the rasterised pages by a plain crop); typed before any code read pages 17-24; checked against a second, independent typing",
+ "split": {
+  "held_out": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ]
+ },
+ "slots": {
+  "Fl1": "Flute I (also a staff labelled Fl. / Fl. I II / Fl. I II III)",
+  "Fl2": "Flute II on its own staff (or II III)",
+  "Fl3": "Flute III (Piccolo) on its own staff",
+  "Ob": "Oboe I II",
+  "Kl": "Clarinet in A I II",
+  "Fg": "Bassoon I II",
+  "Hr1": "Horn in F (I II, or all four on one staff)",
+  "Hr3": "Horn III IV (or III)",
+  "Trp": "Trumpet in A I II",
+  "Pos1": "Trombone I II",
+  "Pos3": "Trombone III (with Tuba)",
+  "Pk": "Timpani",
+  "Vl1": "Violin I",
+  "Vl2": "Violin II",
+  "Vla": "Viola",
+  "Vc": "Violoncello",
+  "Kb": "Contrabass",
+  "Tuba": "Tuba on its own staff (labelled Tuba alone)",
+  "Vc/Kb": "one staff labelled Vcll. Kb. (cello and contrabass together): either slot is right"
+ },
+ "pages": {
+  "17": [
+   [
+    "Fl1",
+    "Fl2",
+    "Fl3",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ],
+  "18": [
+   [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ],
+  "19": [
+   [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ],
+  "20": [
+   [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ],
+  "21": [
+   [
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc/Kb"
+   ],
+   [
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ],
+  "22": [
+   [
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Tuba",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ],
+  "23": [
+   [
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Tuba",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ],
+  "24": [
+   [
+    "Fl1",
+    "Fl3",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ]
+  ]
+ }
+}

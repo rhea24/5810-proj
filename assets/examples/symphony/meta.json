@@ -1,0 +1,72 @@
+{
+ "seed": 61,
+ "note": "held-out synthetic condensed full scores (generator seed 61, pieces 3 and 2 of scripts/eval_symphony.py); used as movement I and movement II of a two-movement symphony example",
+ "movements": [
+  {
+   "movement": "I",
+   "piece_index": 3,
+   "pages": [
+    "assets/examples/symphony/mvtI_p1.png",
+    "assets/examples/symphony/mvtI_p2.png",
+    "assets/examples/symphony/mvtI_p3.png",
+    "assets/examples/symphony/mvtI_p4.png",
+    "assets/examples/symphony/mvtI_p5.png",
+    "assets/examples/symphony/mvtI_p6.png"
+   ],
+   "tempo": null,
+   "meter": [
+    2,
+    2,
+    "cut"
+   ],
+   "instruments": [
+    "Flute",
+    "Oboe",
+    "Clarinet in Bb",
+    "Bassoon",
+    "Horn in F",
+    "Trumpet in Bb",
+    "Timpani",
+    "Violin I",
+    "Violin II",
+    "Viola",
+    "Violoncello",
+    "Contrabass"
+   ],
+   "hidden_staves": 13
+  },
+  {
+   "movement": "II",
+   "piece_index": 2,
+   "pages": [
+    "assets/examples/symphony/mvtII_p1.png",
+    "assets/examples/symphony/mvtII_p2.png",
+    "assets/examples/symphony/mvtII_p3.png",
+    "assets/examples/symphony/mvtII_p4.png",
+    "assets/examples/symphony/mvtII_p5.png",
+    "assets/examples/symphony/mvtII_p6.png"
+   ],
+   "tempo": null,
+   "meter": [
+    3,
+    4,
+    null
+   ],
+   "instruments": [
+    "Flute",
+    "Oboe",
+    "Clarinet in Bb",
+    "Bassoon",
+    "Horn in F",
+    "Trumpet in Bb",
+    "Timpani",
+    "Violin I",
+    "Violin II",
+    "Viola",
+    "Violoncello",
+    "Contrabass"
+   ],
+   "hidden_staves": 11
+  }
+ ]
+}

@@ -1,0 +1,6268 @@
+{
+ "name": "D44 - the concerto's piano staves typed under protocol T2, as C2 onsets (test)",
+ "pages_dir": "data/scores/rach2/pages",
+ "role": "test",
+ "protocol": "Per page / system / staff ('upper' = the piano's treble staff, 'lower' = its bass staff), fill 'key' (the key signature printed at this system's start on this staff: +n sharps or -n flats, 0 for none) and 'time' (the time signature printed at this system's start, e.g. 'C', 'C/', '3/4', '6/8', or null when none is printed there; a change printed inside the system goes on the entry after it as 'time'). Per bar, 'onsets' lists in time order one ENTRY per time at which at least one notehead of this staff starts (two voices unioned) and one entry per FULL-STAFF REST (a time at which no note of this staff sounds - a rest in one voice while another voice sounds is NOT entered). Entry fields: 'beat' = position in the bar in QUARTER notes from the barline (0, 0.5, 1, ...; triplet eighths 0, 0.333, 0.667; quintuplets 0, 0.4, 0.8 ...); 'heads' = every head that starts at this beat on this staff, TOP-DOWN, each {'p': the pitch as written with the accidental in force (key signature + an earlier accidental of the same line or space in the bar; e.g. 'Eb4', 'F#3', 'C5'), 'd': the WRITTEN value of that head ('whole', 'half', 'quarter', 'eighth', 'sixteenth', 'thirty_second', 'sixty_fourth'; a dot as 'quarter.', two as 'quarter..'), 'tie': true when this head is tied to the next head of the same pitch, 'tuplet': 3 / 5 / 6 / 7 when the head belongs to a tuplet (its written value stays the drawn one: a triplet eighth is 'eighth' with tuplet 3)}; 'rest' = the written value of a full-staff rest (an entry with 'rest' has no 'heads'); 'grace': true on an entry of grace notes (small notes, give them the beat of the note they precede and put them BEFORE that note's entry); 'clef': 'G2' / 'F4' on the first entry after a clef change; 'ottava': '8va' / '8vb' on entries under an ottava line (the WRITTEN pitch, the line not applied); 'note': free text for anything unsure (say which reading you chose). A TIED CONTINUATION IS ENTERED: the continuation head appears at its own beat and the head it continues carries 'tie': true. A note drawn on this staff belongs to it even if its beam crosses to the other staff. Arpeggio signs, fingerings, dynamics, slurs and articulations are not entered.",
+ "typing": {
+  "typist_1": "test typist 1 (AI agent)",
+  "typed_at_1": "2026-11-03T20:45:17-05:00",
+  "typist_2": "test typist 2 (AI agent)",
+  "typed_at_2": "2026-11-03T20:49:03-05:00",
+  "reconciled_by": "reconciler (AI agent), 2026-11-03, against the page; decisions in rach2_piano_c2c2.decisions.json",
+  "reconciled_at": "2026-11-03T21:16:06",
+  "decisions_file": "assets/benchmarks/rach2_piano_c2c2.decisions.json",
+  "bars_decided": 24,
+  "note": "typing 1 is the base; every bar where the typings disagreed was decided against the crops (decisions_file)",
+  "geometry_fix": "p077 system 1: piano staves 11 / 12, reported by both typists"
+ },
+ "geometry_source": "output/piano_test2/geometry.json",
+ "pages": {
+  "p037": {
+   "file": "p037.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      2,
+      3
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        385,
+        395,
+        405,
+        415,
+        425
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        192,
+        351,
+        1592,
+        465
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 198,
+         "x1": 567,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half.",
+           "spelled": [
+            "B4",
+            "G4",
+            "B3"
+           ],
+           "midi": [
+            71,
+            67,
+            59
+           ],
+           "note": "two voices: B3+B4 dotted half (stem up) over eighths G4-D4 (stems down); the eighths are read as plain eighths on 0 and 0.5 (G4 drawn displaced right of the chord), not as triplet eighths on .333/.667; B4 and B3 carry printed naturals"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "half",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "G4",
+            "F4",
+            "G3"
+           ],
+           "midi": [
+            67,
+            65,
+            55
+           ],
+           "note": "G3+G4 quarter (upper voice) with lower-voice eighths F4-D4 read on 3 and 3.5 (F4 displaced right, a second below G4)"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b1-1.png",
+          "output/piano_test2/crops/p037_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 567,
+         "x1": 831,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "Bb4",
+            "E4",
+            "Bb3"
+           ],
+           "midi": [
+            70,
+            64,
+            58
+           ],
+           "note": "E4 carries a printed natural; Bb4 and Bb3 printed flats (courtesy)"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "G4",
+            "E4"
+           ],
+           "midi": [
+            67,
+            64
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "Ab4",
+            "F4",
+            "F4"
+           ],
+           "midi": [
+            68,
+            65,
+            65
+           ],
+           "note": "upper voice Ab4+F4 half (hollow, tied into bar 3); lower voice F4 eighth drawn beside it - both F4 heads entered"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b2-2.png",
+          "output/piano_test2/crops/p037_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 831,
+         "x1": 1070,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "F4",
+            "Eb4",
+            "Ab3"
+           ],
+           "midi": [
+            65,
+            63,
+            56
+           ],
+           "note": "Ab3+F4 quarter stem up; Eb4 (printed flat) eighth stem down beamed to C4"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "F4",
+            "Eb4"
+           ],
+           "midi": [
+            65,
+            63
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b3-3.png",
+          "output/piano_test2/crops/p037_s0_b3-3_upper_guided.png"
+         ],
+         "reconciliation": "Beat 3: the Eb4 under G4 (stem down, beamed to the Ab3 eighth) is the end of a short arc from the beat-2 Eb4 on the same space - a tie, so it is a tied continuation and starts nothing; only G4 starts on beat 3 (typing 1). The long slur below is separate."
+        },
+        {
+         "bar": 4,
+         "x0": 1070,
+         "x1": 1345,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "Ab4",
+            "D4"
+           ],
+           "midi": [
+            68,
+            62
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ],
+           "note": "head on the A3 ledger (centre 440 px) - Ab3; compare the G3 on beat 2.5"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "F4",
+            "D4"
+           ],
+           "midi": [
+            65,
+            62
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "G4",
+            "D4"
+           ],
+           "midi": [
+            67,
+            62
+           ],
+           "note": "the arc from the G4 half to the next bar's G4 is read as a tie (could be a slur)"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "head hangs below the A3 ledger - G3"
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b4-4.png",
+          "output/piano_test2/crops/p037_s0_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1345,
+         "x1": 1585,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "G4 tied from bar 4"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "Eb4",
+            "G3"
+           ],
+           "midi": [
+            63,
+            55
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "F4",
+            "D4"
+           ],
+           "midi": [
+            65,
+            62
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b5-5.png",
+          "output/piano_test2/crops/p037_s0_b5-5_upper_guided.png"
+         ],
+         "reconciliation": "Beat 0: the G4 is the end of a short, flat arc that leaves the hollow G4 half of bar 4 beat 2 and ends just above-left of this G4 (same space) - a tie; the long phrase slur from bar 3 ends separately above it. So the G4 is a tied continuation and only D4 (hollow half, stem down) starts on beat 0 (typing 1)."
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        542,
+        552,
+        562,
+        572,
+        582
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        192,
+        502,
+        1592,
+        622
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 198,
+         "x1": 567,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "G1"
+           ],
+           "midi": [
+            31
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ],
+           "note": "F3 has a printed (courtesy) natural"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ],
+           "note": "B3 printed natural"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b1-1.png",
+          "output/piano_test2/crops/p037_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 567,
+         "x1": 831,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "C2"
+           ],
+           "midi": [
+            36
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b2-2.png",
+          "output/piano_test2/crops/p037_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 831,
+         "x1": 1070,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C2"
+           ],
+           "midi": [
+            36
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b3-3.png",
+          "output/piano_test2/crops/p037_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1070,
+         "x1": 1345,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "B1"
+           ],
+           "midi": [
+            35
+           ],
+           "note": "B1 and B2 printed naturals"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B2"
+           ],
+           "midi": [
+            47
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Bb1"
+           ],
+           "midi": [
+            34
+           ],
+           "note": "Bb1 and Bb2 printed flats"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ],
+           "note": "printed sharp"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b4-4.png",
+          "output/piano_test2/crops/p037_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1345,
+         "x1": 1585,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb1"
+           ],
+           "midi": [
+            34
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Bb1"
+           ],
+           "midi": [
+            34
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s0_b5-5.png",
+          "output/piano_test2/crops/p037_s0_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      9,
+      10
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        1401,
+        1411,
+        1421,
+        1431,
+        1441
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        191,
+        1361,
+        1584,
+        1481
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 198,
+         "x1": 600,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "G4",
+            "C#4"
+           ],
+           "midi": [
+            67,
+            61
+           ],
+           "note": "C#4 hollow head (stem down) with printed sharp"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F4",
+            "C4"
+           ],
+           "midi": [
+            65,
+            60
+           ],
+           "note": "C4 printed natural; F4 arc to bar 2's F4 read as a tie"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b1-1.png",
+          "output/piano_test2/crops/p037_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 600,
+         "x1": 908,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ],
+           "note": "F4 tied from bar 1; B3 printed natural, hollow"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "Eb4",
+            "Cb4"
+           ],
+           "midi": [
+            63,
+            59
+           ],
+           "note": "the printed flat sits on the C4 ledger -> Cb4 (filled, stem down); Eb4 hollow stem up, arc to bar 3 read as a tie"
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "printed flat"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b2-2.png",
+          "output/piano_test2/crops/p037_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 908,
+         "x1": 1238,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ],
+           "note": "Eb4 tied from bar 2; A3 printed natural, hollow"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "Db4",
+            "Ab3"
+           ],
+           "midi": [
+            61,
+            56
+           ],
+           "note": "both with printed flats, both tied into bar 4"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b3-3.png",
+          "output/piano_test2/crops/p037_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1238,
+         "x1": 1578,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "B3",
+            "F3",
+            "D3"
+           ],
+           "midi": [
+            59,
+            53,
+            50
+           ],
+           "clef": "F4",
+           "note": "bass clef printed in the upper staff before this chord; naturals printed before B3 and D3 (D3 natural is a courtesy)"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b4-4.png",
+          "output/piano_test2/crops/p037_s1_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1537,
+        1547,
+        1557,
+        1567,
+        1577
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        191,
+        1497,
+        1584,
+        1617
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 198,
+         "x1": 600,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "A1"
+           ],
+           "midi": [
+            33
+           ],
+           "note": "A1 and A2 printed naturals"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "A2"
+           ],
+           "midi": [
+            45
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "A2"
+           ],
+           "midi": [
+            45
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "A2"
+           ],
+           "midi": [
+            45
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Ab2"
+           ],
+           "midi": [
+            44
+           ],
+           "note": "Ab2 printed flat"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Ab1"
+           ],
+           "midi": [
+            32
+           ],
+           "note": "printed flat; head read on the A1 ledger (Ab1), could be Gb1 - it sits about 1 px lower than beat 0 A1"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "Ab2"
+           ],
+           "midi": [
+            44
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b1-1.png",
+          "output/piano_test2/crops/p037_s1_b1-1_lower_guided.png"
+         ],
+         "reconciliation": "Beat 3.333 (second head of the last triplet, after the Eb3): the head spans y 1549-1561 on the raw scan, centred on the middle line (1554-55) - D3; the following head spans 1553-1563, centred in the space below (C3). So D3 then C3 (typing 1), not C3 C3."
+        },
+        {
+         "bar": 2,
+         "x0": 600,
+         "x1": 908,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "Ab2"
+           ],
+           "midi": [
+            44
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "G1"
+           ],
+           "midi": [
+            31
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Gb1"
+           ],
+           "midi": [
+            30
+           ],
+           "note": "Gb1 printed flat, head below the A1 ledger"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Gb2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "Gb2"
+           ],
+           "midi": [
+            42
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Db3"
+           ],
+           "midi": [
+            49
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ],
+           "note": "printed (courtesy) natural"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b2-2.png",
+          "output/piano_test2/crops/p037_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 908,
+         "x1": 1238,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "Gb2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ],
+           "note": "four ledger lines, F1 on the fourth"
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "E1"
+           ],
+           "midi": [
+            28
+           ],
+           "note": "printed natural, E1 below the F1 ledger"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "E2"
+           ],
+           "midi": [
+            40
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "E2"
+           ],
+           "midi": [
+            40
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Db3"
+           ],
+           "midi": [
+            49
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "Eb2"
+           ],
+           "midi": [
+            39
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "E2"
+           ],
+           "midi": [
+            40
+           ],
+           "note": "printed natural"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b3-3.png",
+          "output/piano_test2/crops/p037_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1238,
+         "x1": 1578,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Db3"
+           ],
+           "midi": [
+            49
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "printed sharp"
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "G1"
+           ],
+           "midi": [
+            31
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B2"
+           ],
+           "midi": [
+            47
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "no accidental printed - the sharp of beat 1.667 carries"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p037_s1_b4-4.png",
+          "output/piano_test2/crops/p037_s1_b4-4_lower_guided.png"
+         ],
+         "reconciliation": "Beat 3.333: the head hangs in the space below the bottom line (F2) with no accidental printed before it (8x zoom: clean staff between the B2 natural head and it); the sharp printed before the F2 at beat 1.667 on the same space carries within the bar - F#2 (typing 1)."
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "p063": {
+   "file": "p063.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      2,
+      3
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        365,
+        374,
+        384,
+        394,
+        404
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        181,
+        328,
+        1569,
+        443
+       ],
+       "key": 4,
+       "time": "C",
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 180,
+         "x1": 537,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "G#3",
+            "G#3"
+           ],
+           "midi": [
+            56,
+            56
+           ],
+           "note": "separate black (triplet, stem up) and hollow (half, stem down) heads"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ],
+           "note": "head hangs below the C4 ledger (no A3 ledger) - read B3"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "B#3",
+            "G#3"
+           ],
+           "midi": [
+            60,
+            56
+           ],
+           "note": "sharps printed before the pair (read B#3)"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B#4"
+           ],
+           "midi": [
+            72
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b1-1.png",
+          "output/piano_test2/crops/p063_s0_b1-1_upper_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). Each of the four three-note groups is joined by ONE beam (pixel runs: 5-7 px thick, e.g. x 338 rows 376-379, x 412-422 rows 357-359, x 502-522 rows 347-353; the rows inside the primary beam toward the heads are clear apart from staff lines) - no secondary beam on any pair; the apparent extra thickness at low zoom is the beam merging with a staff line. Three eighths under one beam per quarter = triplet eighths on 0/.333/.667 (typing 2), 4 groups filling the C bar."
+        },
+        {
+         "bar": 2,
+         "x0": 537,
+         "x1": 724,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "B3",
+            "G#3"
+           ],
+           "midi": [
+            59,
+            56
+           ],
+           "note": "courtesy natural printed before B3"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "D5"
+           ],
+           "midi": [
+            74
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "E5"
+           ],
+           "midi": [
+            76
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D5"
+           ],
+           "midi": [
+            74
+           ],
+           "note": "natural carried"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b2-2.png",
+          "output/piano_test2/crops/p063_s0_b2-2_upper_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). Both three-note groups (B3/G#3-E4-G#4 and B4-E4-G#4) carry a single beam (5-7 px: x 572 rows 362-366, x 606-622 rows 347-353, the rows inside it clear apart from staff lines) - no secondary beam on any pair; three eighths per quarter under one beam = triplet eighths (typing 2); then the eighth rest and D5-E5-D5 eighths both typings agree on."
+        },
+        {
+         "bar": 3,
+         "x0": 724,
+         "x1": 1040,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "D5"
+           ],
+           "midi": [
+            74
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "E5"
+           ],
+           "midi": [
+            76
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "C#4",
+            "C#4"
+           ],
+           "midi": [
+            61,
+            61
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 4,
+           "dur": "half",
+           "spelled": [
+            "D4",
+            "D4"
+           ],
+           "midi": [
+            62,
+            62
+           ]
+          },
+          {
+           "beat": 4.333,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          },
+          {
+           "beat": 4.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 5,
+           "dur": "eighth",
+           "spelled": [
+            "D5"
+           ],
+           "midi": [
+            74
+           ]
+          },
+          {
+           "beat": 5.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 5.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b3-3.png",
+          "output/piano_test2/crops/p063_s0_b3-3_upper_guided.png"
+         ],
+         "reconciliation": "Typing 2's rhythm with typing 1's pitch at one onset. Rhythm: all four three-note groups of the 3/2 bar carry ONE beam (5-7 px, e.g. x 872-878 rows 351-357, x 898-920 rows 349-354, x 984-992 rows 348-355, x 1012-1028 rows 340-348; rows inside the beam toward the heads clear) - triplet eighths. Pitch: the third head of the D4-F4 group (x 986-996) spans rows 386-396, centred on the G4 line (raw 391-392), not in the A4 space - G#4 by the key signature, as in the next group's last head on the same line."
+        },
+        {
+         "bar": 4,
+         "x0": 1040,
+         "x1": 1274,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "C#4",
+            "C#4"
+           ],
+           "midi": [
+            61,
+            61
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "A3",
+            "A3"
+           ],
+           "midi": [
+            57,
+            57
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ],
+           "note": "natural carried"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b4-4.png",
+          "output/piano_test2/crops/p063_s0_b4-4_upper_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). All four three-note groups carry ONE beam (5-7 px: x 1108-1114 rows 350-358, x 1141-1153 rows 346-353, x 1195-1213 rows 355-366, x 1240-1258 rows 346-353; nothing inside the beam toward the heads but staff lines) - triplet eighths (typing 2)."
+        },
+        {
+         "bar": 5,
+         "x0": 1274,
+         "x1": 1522,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "G#3",
+            "G#3"
+           ],
+           "midi": [
+            56,
+            56
+           ],
+           "note": "courtesy sharp printed"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ],
+           "note": "flagged eighth, courtesy sharp printed"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "B#4"
+           ],
+           "midi": [
+            72
+           ],
+           "note": "flagged eighth, sharp printed"
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C5"
+           ],
+           "midi": [
+            72
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "A#4"
+           ],
+           "midi": [
+            70
+           ],
+           "note": "sharp printed; slur continues to the next system"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b5-5.png",
+          "output/piano_test2/crops/p063_s0_b5-5_upper_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). The opening G#3-C#4-E4 group carries ONE beam (x 1307-1341: a 5-6 px band from rows 368-375 rising to 364-370, no second band) - triplet eighths on 0/.333/.667 (typing 2); the rest of the bar (flagged eighths and four beamed eighths) both typings agree on."
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        511,
+        521,
+        531,
+        540,
+        550
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        181,
+        472,
+        1569,
+        581
+       ],
+       "key": 4,
+       "time": "C",
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 180,
+         "x1": 537,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "B2",
+            "E2"
+           ],
+           "midi": [
+            47,
+            40
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "B#2",
+            "E2"
+           ],
+           "midi": [
+            48,
+            40
+           ],
+           "note": "printed sharp on B2"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b1-1.png",
+          "output/piano_test2/crops/p063_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 537,
+         "x1": 724,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "B2",
+            "E2"
+           ],
+           "midi": [
+            47,
+            40
+           ],
+           "note": "courtesy natural printed before B2"
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ],
+           "note": "unprinted triplets: eighths beamed in threes (no 3 printed); the bar fill requires triplets"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural carried; head sits a little high"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b2-2.png",
+          "output/piano_test2/crops/p063_s0_b2-2_lower_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree: B3, G#4 on the third ledger, D4 natural, B3, D4, E3). Both three-note groups hang from ONE beam below (x 654-670 rows 531-538 incl. the staff line, x 700-706 rows 546-556; the rows just inside the beam toward the heads are clear) - no secondary beam; three eighths per quarter = triplet eighths on 2/2.333/2.667 and 3/3.333/3.667 (typing 2), matching the RH triplets above."
+        },
+        {
+         "bar": 3,
+         "x0": 724,
+         "x1": 1040,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ],
+           "note": "unprinted triplets: eighths beamed in threes (no 3 printed); the bar fill requires triplets"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "whole",
+           "spelled": [
+            "E2"
+           ],
+           "midi": [
+            40
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b3-3.png",
+          "output/piano_test2/crops/p063_s0_b3-3_lower_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). Both three-note groups (A3-A4-E4, C#4-E4-A3) hang from ONE beam below the staff (x 762-771 rows 541-545 above the bottom line, x 798-807 rows 537-543; the rows just inside the beam are clear apart from staff lines) - triplet eighths on 0/.333/.667 and 1/1.333/1.667 (typing 2), then the E2 whole note both typings agree on."
+        },
+        {
+         "bar": 4,
+         "x0": 1040,
+         "x1": 1274,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "E3",
+            "E2"
+           ],
+           "midi": [
+            52,
+            40
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "C#3"
+           ],
+           "midi": [
+            49
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b4-4.png",
+          "output/piano_test2/crops/p063_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1274,
+         "x1": 1522,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "C#3",
+            "E2"
+           ],
+           "midi": [
+            49,
+            40
+           ],
+           "note": "a quarter rest (upper voice) printed above the staff at beat 0 and an eighth rest at beat 1 (start of a triplet) - not full-staff rests"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ],
+           "note": "triplet = eighth rest + two eighths (unprinted 3)"
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "C#4",
+            "C#4"
+           ],
+           "midi": [
+            61,
+            61
+           ],
+           "note": "one head with two stems: quarter stem up (slur starts at its top) and triplet eighth stem down; entered once per voice"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "C4",
+            "C4"
+           ],
+           "midi": [
+            60,
+            60
+           ],
+           "note": "natural printed; one head with two stems (quarter up, triplet eighth down)"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s0_b5-5.png",
+          "output/piano_test2/crops/p063_s0_b5-5_lower_guided.png"
+         ],
+         "reconciliation": "Rhythm: the eighth rest + E4-G#4 at beat 1 and both following three-note groups hang from ONE beam (x 1390-1402 rows 529-536, x 1422-1450 rows 525-537, x 1476-1506 rows 525-535, incl. the staff line; nothing inside it) - eighths, so with the rest each beat is a triplet (the upper voice: quarter rest + three triplet groups fills the C bar) - typing 2. Beat 2 C#4 and beat 3 C4 (natural) are each ONE head carrying two stems: an up-stem quarter (no beam, no flag) and the down-stem triplet eighth of the beamed group - entered once per voice with the quarter as the longest value, as both typists do for the same case on p077 s1 lower bar 5 (typing 2)."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      11,
+      12
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        1388,
+        1398,
+        1408,
+        1418,
+        1427
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        184,
+        1355,
+        1436,
+        1466
+       ],
+       "key": 4,
+       "time": "3/2",
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 186,
+         "x1": 604,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "B4",
+            "G#3",
+            "G#3"
+           ],
+           "midi": [
+            71,
+            56,
+            56
+           ],
+           "note": "arpeggiated chord: B4 normal eighth with flag (slur/tie arc from the previous system ends on it), G#3 whole (hollow, no stem); the triplet run starts on a separate G#3 head"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G#3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 4,
+           "dur": "half",
+           "spelled": [
+            "C#4",
+            "A3"
+           ],
+           "midi": [
+            61,
+            57
+           ],
+           "note": "A3 half (stem down) is a thin, smudged hollow head on the A3 ledger"
+          },
+          {
+           "beat": 4.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 4.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 5,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 5.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 5.667,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b1-1.png",
+          "output/piano_test2/crops/p063_s1_b1-1_upper_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). All six three-note groups of the 3/2 bar carry ONE beam (5-8 px incl. a staff line where crossed: x 382-391 rows 1388-1397, x 421-430 rows 1381-1387, x 445-466 rows 1387-1398, x 484-508 rows 1372-1379, x 529-547 rows 1372-1385, x 568-589 rows 1366-1374; no second band inside any of them) - triplet eighths (typing 2)."
+        },
+        {
+         "bar": 2,
+         "x0": 604,
+         "x1": 875,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "B3",
+            "G#3"
+           ],
+           "midi": [
+            59,
+            56
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "B3",
+            "G#3"
+           ],
+           "midi": [
+            59,
+            56
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 4,
+           "dur": "half",
+           "spelled": [
+            "G#3",
+            "G#3"
+           ],
+           "midi": [
+            56,
+            56
+           ],
+           "note": "separate black (triplet, stem up) and hollow (half, stem down) heads"
+          },
+          {
+           "beat": 4.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 4.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 5,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 5.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 5.667,
+           "dur": "eighth",
+           "spelled": [
+            "E#4"
+           ],
+           "midi": [
+            65
+           ],
+           "note": "sharp printed"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b2-2.png",
+          "output/piano_test2/crops/p063_s1_b2-2_upper_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). All six three-note groups carry ONE beam (5-7 px with staff lines removed: x 621-645 rows 1379-1394, x 666-687 rows 1371-1377, x 702-723 rows 1373-1385, x 747-765 rows 1374-1381, x 780-810 rows 1380-1395, x 834-861 rows 1370-1378; no second band inside) - triplet eighths (typing 2)."
+        },
+        {
+         "bar": 3,
+         "x0": 875,
+         "x1": 1111,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "A3",
+            "A3"
+           ],
+           "midi": [
+            57,
+            57
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "C4",
+            "C4"
+           ],
+           "midi": [
+            60,
+            60
+           ],
+           "note": "natural printed (applies to both C4 heads)"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C5"
+           ],
+           "midi": [
+            72
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b3-3.png",
+          "output/piano_test2/crops/p063_s1_b3-3_upper_guided.png"
+         ],
+         "reconciliation": "Pitches and rhythm. The third head of each of the four groups (x 937-950, 980-993, 1041-1050, 1089-1101) fills rows ~1417-1425, the space between the G4 line (1415-17) and the E4 line (1425-27) - F#4 by the key signature; the A4 space above them (rows 1407-1413) holds only their stems. So F#4, not A4 (typing 2). Rhythm: each group carries ONE beam (x 909-930 rows ~1389-1403, x 966-987 rows 1371-1380, x 1014-1044 rows 1376-1389, x 1077-1095 rows 1368-1378) - triplet eighths (typing 2)."
+        },
+        {
+         "bar": 4,
+         "x0": 1111,
+         "x1": 1315,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "B3",
+            "B3"
+           ],
+           "midi": [
+            59,
+            59
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "B3",
+            "B3"
+           ],
+           "midi": [
+            59,
+            59
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "E#4"
+           ],
+           "midi": [
+            65
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ],
+           "note": "head sits low on the C4 ledger - read C#4"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "E#4"
+           ],
+           "midi": [
+            65
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b4-4.png",
+          "output/piano_test2/crops/p063_s1_b4-4_upper_guided.png"
+         ],
+         "reconciliation": "Rhythm only (pitches agree). All four three-note groups carry ONE beam (5-7 px: x 1139-1157 rows 1382-1393, x 1178-1196 rows 1378-1384, x 1211-1256 rows 1385-1399, x 1277-1298 rows 1375-1385, incl. a staff line where crossed; no second band inside) - triplet eighths (typing 2)."
+        },
+        {
+         "bar": "x0",
+         "x0": 1312,
+         "x1": 1562,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "A#3",
+            "A#3"
+           ],
+           "midi": [
+            58,
+            58
+           ],
+           "note": "one printed head carries two stems (triplet eighth stem up, longer note stem down); entered once per voice; sharp printed"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ],
+           "note": "courtesy natural printed"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "A#4"
+           ],
+           "midi": [
+            70
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "A3",
+            "A3"
+           ],
+           "midi": [
+            57,
+            57
+           ],
+           "note": "one printed head carries two stems (triplet eighth stem up, longer note stem down); entered once per voice; natural printed"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "A3",
+            "A3"
+           ],
+           "midi": [
+            57,
+            57
+           ],
+           "note": "black triplet head (stem up) and hollow half (stem down) share one stem line"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#5"
+           ],
+           "midi": [
+            75
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "B5"
+           ],
+           "midi": [
+            83
+           ]
+          }
+         ],
+         "reconciliation": "Rhythm only (pitches agree; checked the last head: above the short A5 ledger at raw 1383 with the top line at 1393 - B5, after D#5 on the D5 line). All four three-note groups carry ONE beam (x 1358-1397 rows ~1383-1398, x 1424-1457 rows 1378-1393, x 1478-1502 rows 1384-1400, x 1523-1550 rows 1350-1372; 5-7 px, no second band) - triplet eighths (typing 2), as throughout the page."
+        }
+       ],
+       "note": "skeleton has 4 bars; the system prints a 5th bar (x 1312-1562, last bar of the page) - typed in printed_bars_outside_skeleton"
+      },
+      "lower": {
+       "lines": [
+        1515,
+        1525,
+        1535,
+        1545,
+        1554
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        184,
+        1476,
+        1436,
+        1593
+       ],
+       "key": 4,
+       "time": "3/2",
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 186,
+         "x1": 604,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "B2",
+            "E2"
+           ],
+           "midi": [
+            47,
+            40
+           ]
+          },
+          {
+           "beat": 4,
+           "dur": "half",
+           "spelled": [
+            "B2",
+            "E2"
+           ],
+           "midi": [
+            47,
+            40
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b1-1.png",
+          "output/piano_test2/crops/p063_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 604,
+         "x1": 875,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "B2",
+            "E2"
+           ],
+           "midi": [
+            47,
+            40
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "D3",
+            "D2"
+           ],
+           "midi": [
+            50,
+            38
+           ],
+           "note": "printed naturals on both"
+          },
+          {
+           "beat": 4,
+           "dur": "half",
+           "spelled": [
+            "C#3",
+            "C#2"
+           ],
+           "midi": [
+            49,
+            37
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b2-2.png",
+          "output/piano_test2/crops/p063_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 875,
+         "x1": 1111,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "C#3",
+            "F#2"
+           ],
+           "midi": [
+            49,
+            42
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "E3",
+            "A2"
+           ],
+           "midi": [
+            52,
+            45
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b3-3.png",
+          "output/piano_test2/crops/p063_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1111,
+         "x1": 1315,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "E3",
+            "G#2"
+           ],
+           "midi": [
+            52,
+            44
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "E#3",
+            "C#2"
+           ],
+           "midi": [
+            53,
+            37
+           ],
+           "note": "printed sharp on E3"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p063_s1_b4-4.png",
+          "output/piano_test2/crops/p063_s1_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": "x0",
+         "x0": 1312,
+         "x1": 1562,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "C#3",
+            "F#2"
+           ],
+           "midi": [
+            49,
+            42
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "B2",
+            "B1"
+           ],
+           "midi": [
+            47,
+            35
+           ],
+           "note": "B1 below the C2 ledger"
+          }
+         ]
+        }
+       ],
+       "note": "skeleton has 4 bars; the system prints a 5th bar (x 1312-1562) - typed in printed_bars_outside_skeleton"
+      }
+     }
+    }
+   ]
+  },
+  "p077": {
+   "file": "p077.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      2,
+      3
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        488,
+        497,
+        507,
+        517,
+        527
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        300,
+        449,
+        1536,
+        563
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 295,
+         "x1": 440,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "Bb5",
+            "Bb4"
+           ],
+           "midi": [
+            82,
+            70
+           ],
+           "note": "a short tie end from the previous page arrives at Bb4 (tied continuation)"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "A5",
+            "A4"
+           ],
+           "midi": [
+            81,
+            69
+           ],
+           "note": "printed naturals"
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "G5",
+            "G4"
+           ],
+           "midi": [
+            79,
+            67
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "Bb5",
+            "Bb4"
+           ],
+           "midi": [
+            82,
+            70
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b1-1.png",
+          "output/piano_test2/crops/p077_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 440,
+         "x1": 606,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "F5",
+            "Bb4",
+            "F4"
+           ],
+           "midi": [
+            77,
+            70,
+            65
+           ],
+           "note": "hollow Bb4 with its own down-stem (inner voice) inside the F octave"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "Bb5",
+            "Bb4"
+           ],
+           "midi": [
+            82,
+            70
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "D6",
+            "Bb5",
+            "D5"
+           ],
+           "midi": [
+            86,
+            82,
+            74
+           ],
+           "note": "hollow Bb5 (inner voice, down-stem) inside the D octave"
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "F6",
+            "F5"
+           ],
+           "midi": [
+            89,
+            77
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b2-2.png",
+          "output/piano_test2/crops/p077_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 606,
+         "x1": 836,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "F#6",
+            "E6",
+            "A#5",
+            "F#5"
+           ],
+           "midi": [
+            90,
+            88,
+            82,
+            78
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "half",
+           "spelled": [
+            "G6",
+            "A#5",
+            "G5"
+           ],
+           "midi": [
+            91,
+            82,
+            79
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "F#6",
+            "F#5"
+           ],
+           "midi": [
+            90,
+            78
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b3-3.png",
+          "output/piano_test2/crops/p077_s0_b3-3_upper_guided.png"
+         ],
+         "reconciliation": "Neither typing whole. Beat 1 (10x zoom): the up-stem (x 719-722) carries THREE hollow heads - G6 on its ledger (rows 439-450), a head LEFT of the stem in the G5 space (x 710-721, rows 475-484, own hollow interior at x 715-718) and a head displaced RIGHT of the stem as the upper note of a second (x 722-735, rows 467-478, centred on the A5 ledger at 472-474, own hollow interior) - so G6 + A5 + G5; the sharp printed before A5 on beat 0 carries on the A5 ledger: A#5 (typing 1 saw only the A#5, typing 2 only the G5). The arc leaving the A#5 head ends at the upper-left of beat 3 A#5 (same ledger) - a tie, so beat 3 starts only F#6 + F#5 (as typing 1)."
+        },
+        {
+         "bar": 4,
+         "x0": 836,
+         "x1": 1039,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "Gb6",
+            "Eb6",
+            "Bb5",
+            "Gb5"
+           ],
+           "midi": [
+            90,
+            87,
+            82,
+            78
+           ],
+           "note": "dense chord: Gb6+Gb5 stem up, Eb6+Bb5 stem down (Eb6 with courtesy flat)"
+          },
+          {
+           "beat": 1,
+           "dur": "half.",
+           "spelled": [
+            "C6",
+            "Bb5",
+            "C5"
+           ],
+           "midi": [
+            84,
+            82,
+            72
+           ],
+           "note": "Bb5 hollow dotted half, stem down"
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "D6",
+            "D5"
+           ],
+           "midi": [
+            86,
+            74
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "Eb6",
+            "Eb5"
+           ],
+           "midi": [
+            87,
+            75
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b4-4.png",
+          "output/piano_test2/crops/p077_s0_b4-4_upper_guided.png"
+         ],
+         "reconciliation": "Beat 0, third head of the chord: between the two stems (x 867-879) row 461 is blank and the head fills rows ~462-472, widest at 466-471, i.e. the space between the C6 ledger (462-465) and the A5 ledger (473-476) - B5, Bb by the key signature; a C6 head would cover rows ~458-469, but 459-461 hold only the bottom of the Eb6 head and blank. So Gb6 Eb6 Bb5 Gb5 (typing 2); the lowest head and its flat belly sit in the G5 space below the A5 ledger (Gb5, both typings)."
+        },
+        {
+         "bar": 5,
+         "x0": 1039,
+         "x1": 1243,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "F6",
+            "Eb6",
+            "A5",
+            "F5"
+           ],
+           "midi": [
+            89,
+            87,
+            81,
+            77
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "half",
+           "spelled": [
+            "G6",
+            "A5",
+            "G5"
+           ],
+           "midi": [
+            91,
+            81,
+            79
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "F6",
+            "Ab5",
+            "F5"
+           ],
+           "midi": [
+            89,
+            80,
+            77
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b5-5.png",
+          "output/piano_test2/crops/p077_s0_b5-5_upper_guided.png"
+         ],
+         "reconciliation": "Neither typing whole - the same layout as bar 3 beat 1. Beat 1 (9x zoom + pixel map): the up-stem (x 1124-1125) carries G6 on its ledger (hollow, rows 440-451), a hollow head LEFT of the stem in the G5 space (x 1114-1124, rows ~474-485, own interior) and a hollow head displaced RIGHT of the stem as the upper note of a second (x 1124-1137, rows 470-481, centred on the A5 ledger 474-477, own interior); the A5 ledger is drawn 25 px long (x 1116-1140) against 17-18 px for the G6/E6/C6 ledgers, extended for the right-hand head. The two printed naturals have their boxes on G6 and G5 (courtesy after bar 4 Gb); the A5 natural printed on beat 0 carries: A5. So G6 + A5 + G5 (typing 1 had G6+A5, typing 2 G6+G5). No arc from beat 1 to beat 3; beat 3 F6 Ab5 F5 as both typings."
+        },
+        {
+         "bar": 6,
+         "x0": 1243,
+         "x1": 1414,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "F6",
+            "G5",
+            "F5"
+           ],
+           "midi": [
+            89,
+            79,
+            77
+           ],
+           "note": "hollow G5 without a stem, drawn left of the F octave (whole)"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "B5",
+            "B4"
+           ],
+           "midi": [
+            83,
+            71
+           ],
+           "note": "printed naturals"
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "C6",
+            "C5"
+           ],
+           "midi": [
+            84,
+            72
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "D6",
+            "D5"
+           ],
+           "midi": [
+            86,
+            74
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b6-6.png",
+          "output/piano_test2/crops/p077_s0_b6-6_upper_guided.png"
+         ]
+        },
+        {
+         "bar": "x0",
+         "x0": 1416,
+         "x1": 1580,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "D6",
+            "G5",
+            "D5"
+           ],
+           "midi": [
+            86,
+            79,
+            74
+           ],
+           "note": "hollow G5 without a stem (whole)"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "Eb6",
+            "Eb5"
+           ],
+           "midi": [
+            87,
+            75
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "Eb6",
+            "Eb5"
+           ],
+           "midi": [
+            87,
+            75
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "D6",
+            "D5"
+           ],
+           "midi": [
+            86,
+            74
+           ]
+          }
+         ]
+        }
+       ],
+       "note": "skeleton has 6 bars; the system prints a 7th bar (x 1416-1580) - typed in printed_bars_outside_skeleton"
+      },
+      "lower": {
+       "lines": [
+        599,
+        609,
+        618,
+        628,
+        637
+       ],
+       "spacing": 9.5,
+       "crop_box": [
+        300,
+        563,
+        1536,
+        675
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 295,
+         "x1": 440,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "E2"
+           ],
+           "midi": [
+            40
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b1-1.png",
+          "output/piano_test2/crops/p077_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 440,
+         "x1": 606,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b2-2.png",
+          "output/piano_test2/crops/p077_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 606,
+         "x1": 836,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F#1"
+           ],
+           "midi": [
+            30
+           ],
+           "note": "printed sharp, four ledger lines (F1 on the fourth)"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "F#2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "printed sharp"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "printed sharp"
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ],
+           "note": "printed natural, head on the second ledger above"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b3-3.png",
+          "output/piano_test2/crops/p077_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 836,
+         "x1": 1039,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "C2"
+           ],
+           "midi": [
+            36
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Gb3"
+           ],
+           "midi": [
+            54
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Gb3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b4-4.png",
+          "output/piano_test2/crops/p077_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1039,
+         "x1": 1243,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ],
+           "note": "printed (courtesy) natural"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ],
+           "note": "printed (courtesy) natural"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b5-5.png",
+          "output/piano_test2/crops/p077_s0_b5-5_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1243,
+         "x1": 1414,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "G1"
+           ],
+           "midi": [
+            31
+           ],
+           "note": "head below the A1 ledger (no ledger through it)"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s0_b6-6.png",
+          "output/piano_test2/crops/p077_s0_b6-6_lower_guided.png"
+         ]
+        },
+        {
+         "bar": "x0",
+         "x0": 1416,
+         "x1": 1580,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "C2"
+           ],
+           "midi": [
+            36
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ],
+           "note": "three ledger lines above the staff, head on the third (G4)"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          }
+         ]
+        }
+       ],
+       "note": "skeleton has 6 bars; the system prints a 7th bar (x 1416-1580) - typed in printed_bars_outside_skeleton"
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      11,
+      12
+     ],
+     "pair_method": "the pipeline's brace (D38) with the most staves below",
+     "staves": {
+      "upper": {
+       "lines": [
+        1491,
+        1500,
+        1511,
+        1519,
+        1529
+       ],
+       "spacing": 9.5,
+       "crop_box": [
+        170,
+        1732,
+        1534,
+        1818
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 165,
+         "x1": 456,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "D6",
+            "F#5",
+            "D5"
+           ],
+           "midi": [
+            86,
+            78,
+            74
+           ],
+           "note": "hollow F#5 (printed sharp) with its own down-stem inside the D octave"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "C6",
+            "C5"
+           ],
+           "midi": [
+            84,
+            72
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "C6",
+            "F#5",
+            "C5"
+           ],
+           "midi": [
+            84,
+            78,
+            72
+           ],
+           "note": "hollow F#5 again (sharp carries)"
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "D6",
+            "D5"
+           ],
+           "midi": [
+            86,
+            74
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b1-1.png",
+          "output/piano_test2/crops/p077_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 456,
+         "x1": 621,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "D6",
+            "G5",
+            "D5"
+           ],
+           "midi": [
+            86,
+            79,
+            74
+           ],
+           "note": "three hollow heads on one up-stem"
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "C6",
+            "C5"
+           ],
+           "midi": [
+            84,
+            72
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "Bb5",
+            "Bb4"
+           ],
+           "midi": [
+            82,
+            70
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b2-2.png",
+          "output/piano_test2/crops/p077_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 621,
+         "x1": 783,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "Bb5",
+            "C5",
+            "Bb4"
+           ],
+           "midi": [
+            82,
+            72,
+            70
+           ],
+           "note": "Bb4/Bb5 on an up-stem, C5 on a down-stem"
+          },
+          {
+           "beat": 1,
+           "dur": "half.",
+           "spelled": [
+            "D5",
+            "Bb4",
+            "D4"
+           ],
+           "midi": [
+            74,
+            70,
+            62
+           ],
+           "note": "hollow D4/D5 on an up-stem; hollow Bb4 with a dot on a down-stem"
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "C5",
+            "C4"
+           ],
+           "midi": [
+            72,
+            60
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b3-3.png",
+          "output/piano_test2/crops/p077_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 783,
+         "x1": 945,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "F5",
+            "Bb4",
+            "F4"
+           ],
+           "midi": [
+            77,
+            70,
+            65
+           ],
+           "note": "F4/F5 hollow on an up-stem; Bb4 hollow head without a stem drawn left (whole note), long tie into bar 5"
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "Eb5",
+            "Eb4"
+           ],
+           "midi": [
+            75,
+            63
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "D5",
+            "D4"
+           ],
+           "midi": [
+            74,
+            62
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b4-4.png",
+          "output/piano_test2/crops/p077_s1_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 945,
+         "x1": 1153,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "D5",
+            "D4"
+           ],
+           "midi": [
+            74,
+            62
+           ],
+           "note": "Bb4 (down-stem) is the tied continuation from bar 4; D4/D5 on an up-stem"
+          },
+          {
+           "beat": 1,
+           "dur": "half.",
+           "spelled": [
+            "F5",
+            "Bb4",
+            "F4"
+           ],
+           "midi": [
+            77,
+            70,
+            65
+           ],
+           "note": "hollow F5 on an up-stem; hollow Bb4 and F4 on a down-stem with one dot (read on Bb4); long tie from Bb4 into bar 6"
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "Eb5",
+            "Eb4"
+           ],
+           "midi": [
+            75,
+            63
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b5-5.png",
+          "output/piano_test2/crops/p077_s1_b5-5_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1153,
+         "x1": 1360,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "D5",
+            "D4"
+           ],
+           "midi": [
+            74,
+            62
+           ],
+           "note": "Bb4 (down-stem) is the tied continuation; D4/D5 hollow on an up-stem"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "Gb5",
+            "C5",
+            "Bb4",
+            "Gb4"
+           ],
+           "midi": [
+            78,
+            72,
+            70,
+            66
+           ],
+           "note": "printed flats before G5 and G4; C5 drawn right of Bb4 (a second); three tie arcs run to the same chord in bar 7 - all four heads read as tied (rit.)"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b6-6.png",
+          "output/piano_test2/crops/p077_s1_b6-6_upper_guided.png"
+         ]
+        },
+        {
+         "bar": "x0",
+         "x0": 1351,
+         "x1": 1562,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F5",
+            "A4"
+           ],
+           "midi": [
+            77,
+            69
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "C5"
+           ],
+           "midi": [
+            72
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Eb5"
+           ],
+           "midi": [
+            75
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "F5"
+           ],
+           "midi": [
+            77
+           ]
+          }
+         ],
+         "reconciliation": "Printed bar 7 of the system, on the real piano treble staff (raw lines F5 1493.5, D5 1502.5, B4 1512.5, G4 1522). Beat 0: all four heads of the Gb5-C5-Bb4-Gb4 chord are tied from bar 6, so nothing starts (as typing 1). Four arcs run from bar 6 beat 2 to this chord: two below end under bar 7 Bb4 (x 1368, y 1522) and Gb4 (x 1379, y 1531); the inner upper arc leaves the TOP of bar 6 C5 (a 3-px diagonal 1265,1498 -> 1279,1492 through the up-stem), peaks at y 1480 midway and ends on the upper-left tip of bar 7 C5 (1380,1499), symmetric C5-to-C5 - the C5 tie; the outer arc runs stem-tip to stem-tip (1286,1458 -> 1388,1462) above it - the Gb5 tie, confirmed by bar 7 printing NO flat before G5/G4 (bar 6 printed both; a re-struck G5 would need it). Eighths (typing 2): beat 2.5 head rows 1505-1511 centred 1508, the C5 space; beat 3 head rows 1496-1500 centred 1498, the E5 space (Eb5 by key); beat 3.5 head rows 1489-1500 on the F5 line - C5, Eb5, F5, not Bb4, D5, Eb5. Beat 2: hollow F5 (up-stem) + A4 with printed natural, both typings."
+        }
+       ],
+       "note": "PAIRING: the skeleton's staves for this system (lines ~1753-1790 / ~1846-1884) are the violin I / violin II pair of the string section, not the piano. The real piano staves (upper lines ~1489-1528, lower ~1615-1654 at x 200-450) are typed into these entries; the skeleton's lines/crop_box were left unchanged. The skeleton bar x-ranges match printed bars 1-6 (shared barlines); the system prints a 7th bar (x 1351-1562) - typed in printed_bars_outside_skeleton"
+      },
+      "lower": {
+       "lines": [
+        1616,
+        1626,
+        1635,
+        1645,
+        1655
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        170,
+        1818,
+        1534,
+        1916
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 165,
+         "x1": 456,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "D2"
+           ],
+           "midi": [
+            38
+           ],
+           "note": "below the E2 ledger"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ],
+           "note": "printed sharp"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "printed sharp, head on top of the E4 ledger"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b1-1.png",
+          "output/piano_test2/crops/p077_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 456,
+         "x1": 621,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "Eb2",
+            "Eb1"
+           ],
+           "midi": [
+            39,
+            27
+           ],
+           "note": "Eb1 hangs below the F1 ledger (no D1 ledger) - read Eb1"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b2-2.png",
+          "output/piano_test2/crops/p077_s1_b2-2_lower_guided.png"
+         ],
+         "reconciliation": "Beat 0 (real bass staff, raw lines 1615-1653): the down-stem at x ~470 carries TWO filled heads - one centred on the first ledger below the staff (rows ~1658-1669, ledger at 1663: E2 -> Eb2 by key) and one hanging below the fourth ledger (rows ~1693-1706, F1 ledger at 1692: Eb1). An octave Eb2+Eb1 (typing 2); typing 1 has only the Eb1."
+        },
+        {
+         "bar": 3,
+         "x0": 621,
+         "x1": 783,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "E2"
+           ],
+           "midi": [
+            40
+           ],
+           "note": "printed natural"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "E2"
+           ],
+           "midi": [
+            40
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b3-3.png",
+          "output/piano_test2/crops/p077_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 783,
+         "x1": 945,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "Gb4",
+            "Gb3",
+            "Gb3"
+           ],
+           "midi": [
+            66,
+            54,
+            54
+           ],
+           "note": "one printed head carries two stems (quarter stem up, eighth stem down, two voices); entered once per voice"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "F4",
+            "F3",
+            "F3"
+           ],
+           "midi": [
+            65,
+            53,
+            53
+           ],
+           "note": "one printed head carries two stems (quarter stem up, eighth stem down, two voices); entered once per voice"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b4-4.png",
+          "output/piano_test2/crops/p077_s1_b4-4_lower_guided.png"
+         ],
+         "reconciliation": "Beats 2 and 3 (real bass staff): each lower head carries TWO stems - the up-stem through the upper octave (beat 2 x 883: solid from Gb4 down through rows 1595-1598 and 1605-1611 to the Gb3 head at 1615-1621, one blank pixel row at 1599 beside the C4 ledger; beat 3 x 916-918 unbroken from F4 to the F3 head) and the down-stem to the beam (x 872-874 / 906-908). So Gb4+Gb3 and F4+F3 are quarter-note octaves whose lower head is also the beamed eighth - entered once per voice (Gb3 twice, F3 twice), exactly as both typists enter the identical drawing at bar 5 beats 0 and 3 (typing 2)."
+        },
+        {
+         "bar": 5,
+         "x0": 945,
+         "x1": 1153,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "F4",
+            "F3",
+            "F3"
+           ],
+           "midi": [
+            65,
+            53,
+            53
+           ],
+           "note": "F3/F4 on an up-stem (quarter); the F3 head also carries the down-stem of the beamed eighths - entered once per voice"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "half",
+           "spelled": [
+            "Ab4",
+            "Ab4",
+            "Ab3",
+            "Ab3"
+           ],
+           "midi": [
+            68,
+            68,
+            56,
+            56
+           ],
+           "note": "hollow Ab4/Ab3 (up-stem, half) drawn beside filled Ab4/Ab3 (beamed eighths)"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "Gb4",
+            "Gb3",
+            "Gb3"
+           ],
+           "midi": [
+            66,
+            54,
+            54
+           ],
+           "note": "printed flats; the up-stem quarter shares the Gb3 head with the beamed eighth"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b5-5.png",
+          "output/piano_test2/crops/p077_s1_b5-5_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1153,
+         "x1": 1360,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "F4",
+            "F4",
+            "F3",
+            "F3"
+           ],
+           "midi": [
+            65,
+            65,
+            53,
+            53
+           ],
+           "note": "separate hollow (half, stem up) and black (eighth, stem down) heads side by side for both F"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "F2"
+           ],
+           "midi": [
+            41
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "G3 with a (courtesy) natural"
+          }
+         ],
+         "crops": [
+          "output/piano_test2/crops/p077_s1_b6-6.png",
+          "output/piano_test2/crops/p077_s1_b6-6_lower_guided.png"
+         ],
+         "reconciliation": "Beat 3.5 (real bass staff, raw lines A3 1615-1617, F3 1625-1627): the head fills rows ~1618-1624, wholly between the A3 line and the F3 line, centred ~1621 in the G3 space; rows 1610-1614 above the A3 line hold only its stem (an A3 head would cover ~1611-1621). The natural printed before it has its box centred ~1620.5 (G3 space) - a courtesy natural after the Gb3 of bar 5: G3 (typing 2), not A3."
+        },
+        {
+         "bar": "x0",
+         "x0": 1351,
+         "x1": 1562,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Gb4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "printed flat"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F4",
+            "Eb4",
+            "C4",
+            "A3"
+           ],
+           "midi": [
+            65,
+            63,
+            60,
+            57
+           ],
+           "note": "hollow chord on a down-stem, printed natural on A3"
+          }
+         ]
+        }
+       ],
+       "note": "PAIRING: the skeleton's staves for this system are the violin I / violin II pair, not the piano. The real piano bass staff (lines ~1615-1654) is typed into these entries; skeleton lines/crop_box left unchanged. Printed bar 7 (x 1351-1562) typed in printed_bars_outside_skeleton"
+      }
+     },
+     "geometry_note": "corrected before freezing: the skeleton named page staves 13 / 14 (violins I and II - the pipeline's brace detector joined them); the piano is 11 / 12 (lines from PagePipeline.analyze of p077), as both typists typed; bar x-ranges unchanged"
+    }
+   ]
+  }
+ },
+ "protocol_c2_from_t2": "per onset the heads that START there (a tied continuation and grace notes left out), top-down, 'dur' the longest written value among them, 'midi' their MIDI numbers"
+}

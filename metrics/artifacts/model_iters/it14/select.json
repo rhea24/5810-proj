@@ -1,0 +1,220 @@
+{
+ "v8": {
+  "mixture": {
+   "v8": 1.0
+  },
+  "S1_validation": {
+   "SER_pct": 0.4563,
+   "staves_exact_pct": 92.52,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.8197,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.5353,
+   "staves_exact_pct": 70.68,
+   "staves": 573
+  }
+ },
+ "v8c": {
+  "mixture": {
+   "v8c": 1.0
+  },
+  "S1_validation": {
+   "SER_pct": 0.4616,
+   "staves_exact_pct": 92.45,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.6631,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.4189,
+   "staves_exact_pct": 72.25,
+   "staves": 573
+  }
+ },
+ "v8f": {
+  "mixture": {
+   "v8f": 1.0
+  },
+  "S1_validation": {
+   "SER_pct": 0.4568,
+   "staves_exact_pct": 92.55,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.6967,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.1933,
+   "staves_exact_pct": 76.96,
+   "staves": 573
+  }
+ },
+ "v8+v8c": {
+  "mixture": {
+   "v8": 0.5,
+   "v8c": 0.5
+  },
+  "S1_validation": {
+   "SER_pct": 0.4596,
+   "staves_exact_pct": 92.47,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.7638,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.4626,
+   "staves_exact_pct": 71.38,
+   "staves": 573
+  }
+ },
+ "v8+v8f": {
+  "mixture": {
+   "v8": 0.5,
+   "v8f": 0.5
+  },
+  "S1_validation": {
+   "SER_pct": 0.4568,
+   "staves_exact_pct": 92.53,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.7974,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.3389,
+   "staves_exact_pct": 74.35,
+   "staves": 573
+  }
+ },
+ "v8c+v8f": {
+  "mixture": {
+   "v8c": 0.5,
+   "v8f": 0.5
+  },
+  "S1_validation": {
+   "SER_pct": 0.4568,
+   "staves_exact_pct": 92.55,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.6855,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.3243,
+   "staves_exact_pct": 74.35,
+   "staves": 573
+  }
+ },
+ "v8+v8c+v8f": {
+  "mixture": {
+   "v8": 0.3333333333333333,
+   "v8c": 0.3333333333333333,
+   "v8f": 0.3333333333333333
+  },
+  "S1_validation": {
+   "SER_pct": 0.4577,
+   "staves_exact_pct": 92.52,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.7414,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.3752,
+   "staves_exact_pct": 73.3,
+   "staves": 573
+  }
+ },
+ "v8-v8f_0.25": {
+  "mixture": {
+   "v8": 0.75,
+   "v8f": 0.25
+  },
+  "S1_validation": {
+   "SER_pct": 0.4582,
+   "staves_exact_pct": 92.5,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.7526,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.4262,
+   "staves_exact_pct": 72.6,
+   "staves": 573
+  }
+ },
+ "v8-v8f_0.75": {
+  "mixture": {
+   "v8": 0.25,
+   "v8f": 0.75
+  },
+  "S1_validation": {
+   "SER_pct": 0.4573,
+   "staves_exact_pct": 92.54,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.7638,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.2661,
+   "staves_exact_pct": 75.92,
+   "staves": 573
+  }
+ },
+ "v8-v8c_0.25": {
+  "mixture": {
+   "v8": 0.75,
+   "v8c": 0.25
+  },
+  "S1_validation": {
+   "SER_pct": 0.4568,
+   "staves_exact_pct": 92.5,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.719,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.4844,
+   "staves_exact_pct": 71.2,
+   "staves": 573
+  }
+ },
+ "v8-v8c_0.75": {
+  "mixture": {
+   "v8": 0.25,
+   "v8c": 0.75
+  },
+  "S1_validation": {
+   "SER_pct": 0.4601,
+   "staves_exact_pct": 92.47,
+   "staves": 8768
+  },
+  "synthetic_dev_pages": {
+   "SER_pct": 2.7078,
+   "staff_recall": 1.0
+  },
+  "dev_crops_(pieces_v8f_saw_in_other_fonts)": {
+   "SER_pct": 1.4335,
+   "staves_exact_pct": 72.08,
+   "staves": 573
+  }
+ }
+}

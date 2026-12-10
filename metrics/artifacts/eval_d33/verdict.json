@@ -1,0 +1,250 @@
+{
+ "design_iteration": "D33",
+ "created": "2026-11-02",
+ "rule": "Adopt D33 only if:\n  (a) on R1 pages 5-8 (labelled before the change ran on them; assets/benchmarks/real_score_pages.json) the number of\n      pages with the exact system count and the number with the exact layout do not fall against the baseline\n      (output/real_score_pages/rach2_before.json), and on all eight R1 pages the exact-layout count rises from 4 to at\n      least 7 with zero spurious and zero missing staves;\n  (b) guards on the page benchmarks, seed 0, the same reader (v7): on P1 and P2, clean and photo, staff recall falls\n      by at most 0.002, the system-count accuracy does not fall, and the staff-level SER rises by at most 0.1 points;\n  (c) guard on E1: 48 of 48 parts end on time, mean onset F1 and mean bar-level pitch F1 each fall by at most 0.01.",
+ "adopted": true,
+ "clauses": {
+  "a_R1": {
+   "held_out_pages": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "held_out_systems_exact": {
+    "before": 3,
+    "after": 3
+   },
+   "held_out_layout_exact": {
+    "before": 3,
+    "after": 3
+   },
+   "all_layout_exact": {
+    "before": 4,
+    "after": 7,
+    "need_at_least": 7
+   },
+   "all_spurious_staves": {
+    "before": 2,
+    "after": 0
+   },
+   "all_missing_staves": {
+    "before": 0,
+    "after": 0
+   },
+   "per_page": {
+    "1": {
+     "truth": [
+      17
+     ],
+     "before": [
+      10,
+      2,
+      5
+     ],
+     "after": [
+      17
+     ]
+    },
+    "2": {
+     "truth": [
+      8,
+      9
+     ],
+     "before": [
+      8,
+      9
+     ],
+     "after": [
+      8,
+      9
+     ]
+    },
+    "3": {
+     "truth": [
+      9,
+      10
+     ],
+     "before": [
+      9,
+      11
+     ],
+     "after": [
+      9,
+      10
+     ]
+    },
+    "4": {
+     "truth": [
+      10,
+      7
+     ],
+     "before": [
+      11,
+      7
+     ],
+     "after": [
+      10,
+      7
+     ]
+    },
+    "5": {
+     "truth": [
+      9,
+      11
+     ],
+     "before": [
+      9,
+      11
+     ],
+     "after": [
+      9,
+      11
+     ]
+    },
+    "6": {
+     "truth": [
+      11,
+      11
+     ],
+     "before": [
+      11,
+      11
+     ],
+     "after": [
+      11,
+      11
+     ]
+    },
+    "7": {
+     "truth": [
+      11,
+      9
+     ],
+     "before": [
+      4,
+      7,
+      9
+     ],
+     "after": [
+      4,
+      7,
+      9
+     ]
+    },
+    "8": {
+     "truth": [
+      9,
+      10
+     ],
+     "before": [
+      9,
+      10
+     ],
+     "after": [
+      9,
+      10
+     ]
+    }
+   },
+   "ok": true
+  },
+  "b_page_guards": {
+   "P1_clean": {
+    "staff_recall": {
+     "base": 1.0,
+     "after": 1.0,
+     "need_at_least": 0.998
+    },
+    "system_count_acc": {
+     "base": 1.0,
+     "after": 1.0
+    },
+    "staff_SER": {
+     "base": 0.03307607497243661,
+     "after": 0.03307607497243661,
+     "need_at_most": 0.03407607497243661
+    },
+    "ok": true
+   },
+   "P1_photo": {
+    "staff_recall": {
+     "base": 0.9910313901345291,
+     "after": 0.9910313901345291,
+     "need_at_least": 0.9890313901345291
+    },
+    "system_count_acc": {
+     "base": 0.9875,
+     "after": 0.9875
+    },
+    "staff_SER": {
+     "base": 0.04200940070505288,
+     "after": 0.04200940070505288,
+     "need_at_most": 0.04300940070505288
+    },
+    "ok": true
+   },
+   "P2_clean": {
+    "staff_recall": {
+     "base": 0.9879518072289156,
+     "after": 0.9912376779846659,
+     "need_at_least": 0.9859518072289156
+    },
+    "system_count_acc": {
+     "base": 0.9875,
+     "after": 0.9875
+    },
+    "staff_SER": {
+     "base": 0.0541413788586648,
+     "after": 0.05427030787963124,
+     "need_at_most": 0.055141378858664804
+    },
+    "ok": true
+   },
+   "P2_photo": {
+    "staff_recall": {
+     "base": 0.9507119386637459,
+     "after": 0.9507119386637459,
+     "need_at_least": 0.9487119386637459
+    },
+    "system_count_acc": {
+     "base": 0.9625,
+     "after": 0.9625
+    },
+    "staff_SER": {
+     "base": 0.05421142908729801,
+     "after": 0.05421142908729801,
+     "need_at_most": 0.05521142908729801
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "c_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "mean_onset_f1": {
+    "base": 0.8921,
+    "after": 0.8906,
+    "need_at_least": 0.8821
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9542,
+    "after": 0.9538,
+    "need_at_least": 0.9442
+   },
+   "ok": true
+  }
+ },
+ "inputs": {
+  "before": "output/real_score_pages/rach2_before.json",
+  "after": "output/real_score_pages/rach2_after.json",
+  "base_eval": "output/eval_v7",
+  "after_eval": "output/eval_d33",
+  "base_e1": "output/addons/symphony_final_versions/v7.json",
+  "after_e1": "output/eval_d33/symphony.json"
+ }
+}

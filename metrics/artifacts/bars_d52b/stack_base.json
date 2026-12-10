@@ -1,0 +1,121 @@
+{
+ "tag": "d52btest_stack",
+ "repair": false,
+ "tau": 5.0,
+ "max_changes": 3,
+ "steps": "metre,joint",
+ "all": {
+  "truth_notes": 1107,
+  "read_notes": 1154,
+  "paired": 1093,
+  "pitch_acc": 0.7603,
+  "dur_acc": 0.9616,
+  "onset_acc": 0.473,
+  "values_fixed_broken": [
+   0,
+   0
+  ],
+  "onsets_fixed_broken": [
+   0,
+   0
+  ],
+  "note_f1": 0.7112
+ },
+ "pages": {
+  "p054": {
+   "truth_notes": 280,
+   "read_notes": 313,
+   "paired": 274,
+   "pitch_acc": 0.5328,
+   "dur_acc": 0.9489,
+   "onset_acc": 0.0803,
+   "values_fixed_broken": [
+    0,
+    0
+   ],
+   "onsets_fixed_broken": [
+    0,
+    0
+   ],
+   "note_f1": 0.4654
+  },
+  "p062": {
+   "truth_notes": 272,
+   "read_notes": 266,
+   "paired": 266,
+   "pitch_acc": 0.6203,
+   "dur_acc": 0.9624,
+   "onset_acc": 0.0338,
+   "values_fixed_broken": [
+    0,
+    0
+   ],
+   "onsets_fixed_broken": [
+    0,
+    0
+   ],
+   "note_f1": 0.5985
+  },
+  "p065": {
+   "truth_notes": 188,
+   "read_notes": 208,
+   "paired": 186,
+   "pitch_acc": 0.9301,
+   "dur_acc": 1.0,
+   "onset_acc": 0.8817,
+   "values_fixed_broken": [
+    0,
+    0
+   ],
+   "onsets_fixed_broken": [
+    0,
+    0
+   ],
+   "note_f1": 0.8737
+  },
+  "p074": {
+   "truth_notes": 367,
+   "read_notes": 367,
+   "paired": 367,
+   "pitch_acc": 0.9455,
+   "dur_acc": 0.951,
+   "onset_acc": 0.8774,
+   "values_fixed_broken": [
+    0,
+    0
+   ],
+   "onsets_fixed_broken": [
+    0,
+    0
+   ],
+   "note_f1": 0.9046
+  }
+ },
+ "bar_check": {
+  "before": {
+   "checked": 141,
+   "failing": 51
+  },
+  "after": {},
+  "pass_before": 0.6383,
+  "pass_after": null
+ },
+ "repairs": {
+  "p054": {
+   "counts": null,
+   "actions": null
+  },
+  "p062": {
+   "counts": null,
+   "actions": null
+  },
+  "p065": {
+   "counts": null,
+   "actions": null
+  },
+  "p074": {
+   "counts": null,
+   "actions": null
+  }
+ }
+}

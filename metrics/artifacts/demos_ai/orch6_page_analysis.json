@@ -1,0 +1,295 @@
+{
+ "key": "Eb minor",
+ "key_confidence": 0.904,
+ "modulations": [
+  {
+   "bar": 1,
+   "key": "Eb minor"
+  },
+  {
+   "bar": 7,
+   "key": "Eb major"
+  }
+ ],
+ "chords": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "bar": 1,
+   "beat": 0.0,
+   "symbol": "A#7/F",
+   "roman": "V43",
+   "function": "D",
+   "key": "eb",
+   "confidence": 0.841
+  },
+  {
+   "start": 2.0,
+   "end": 3.0,
+   "bar": 1,
+   "beat": 2.0,
+   "symbol": "Fm",
+   "roman": "ii",
+   "function": "S",
+   "key": "eb",
+   "confidence": 0.868
+  },
+  {
+   "start": 3.0,
+   "end": 4.0,
+   "bar": 2,
+   "beat": 0.0,
+   "symbol": "D#m7/C#",
+   "roman": "i42",
+   "function": "T",
+   "key": "eb",
+   "confidence": 0.793
+  },
+  {
+   "start": 4.0,
+   "end": 5.0,
+   "bar": 2,
+   "beat": 1.0,
+   "symbol": "Cm7b5/A#",
+   "roman": "#vi\u00f842",
+   "function": "T",
+   "key": "eb",
+   "confidence": 1.09
+  },
+  {
+   "start": 5.0,
+   "end": 6.0,
+   "bar": 2,
+   "beat": 2.0,
+   "symbol": "Fm/C",
+   "roman": "ii64",
+   "function": "S",
+   "key": "eb",
+   "confidence": 0.628
+  },
+  {
+   "start": 6.0,
+   "end": 7.0,
+   "bar": 3,
+   "beat": 0.0,
+   "symbol": "A#m7",
+   "roman": "v7",
+   "function": "D",
+   "key": "eb",
+   "confidence": 0.547
+  },
+  {
+   "start": 7.0,
+   "end": 8.0,
+   "bar": 3,
+   "beat": 1.0,
+   "symbol": "Cm7b5/A#",
+   "roman": "#vi\u00f842",
+   "function": "T",
+   "key": "eb",
+   "confidence": 0.622
+  },
+  {
+   "start": 8.0,
+   "end": 9.0,
+   "bar": 3,
+   "beat": 2.0,
+   "symbol": "G#m",
+   "roman": "iv",
+   "function": "S",
+   "key": "eb",
+   "confidence": 0.396
+  },
+  {
+   "start": 9.0,
+   "end": 10.0,
+   "bar": 4,
+   "beat": 0.0,
+   "symbol": "C#7",
+   "roman": "V7/III",
+   "function": "D",
+   "key": "eb",
+   "confidence": 0.532
+  },
+  {
+   "start": 10.0,
+   "end": 12.0,
+   "bar": 4,
+   "beat": 1.0,
+   "symbol": "F#/C#",
+   "roman": "III64",
+   "function": "T",
+   "key": "eb",
+   "confidence": 0.657
+  },
+  {
+   "start": 12.0,
+   "end": 14.0,
+   "bar": 5,
+   "beat": 0.0,
+   "symbol": "D#m7/C#",
+   "roman": "i42",
+   "function": "T",
+   "key": "eb",
+   "confidence": 1.016
+  },
+  {
+   "start": 14.0,
+   "end": 15.0,
+   "bar": 5,
+   "beat": 2.0,
+   "symbol": "Bmaj7/F",
+   "roman": "VIM7",
+   "function": "T",
+   "key": "eb",
+   "confidence": 0.391
+  },
+  {
+   "start": 15.0,
+   "end": 16.0,
+   "bar": 6,
+   "beat": 0.0,
+   "symbol": "A",
+   "roman": "V/vii",
+   "function": "D",
+   "key": "eb",
+   "confidence": -0.016
+  },
+  {
+   "start": 16.0,
+   "end": 17.0,
+   "bar": 6,
+   "beat": 1.0,
+   "symbol": "D#m/A#",
+   "roman": "i64",
+   "function": "T",
+   "key": "eb",
+   "confidence": 0.731
+  },
+  {
+   "start": 17.0,
+   "end": 18.0,
+   "bar": 6,
+   "beat": 2.0,
+   "symbol": "Fm7",
+   "roman": "ii7",
+   "function": "S",
+   "key": "eb",
+   "confidence": 0.921
+  },
+  {
+   "start": 18.0,
+   "end": 19.0,
+   "bar": 7,
+   "beat": 0.0,
+   "symbol": "Ebmaj7",
+   "roman": "IM7",
+   "function": "T",
+   "key": "Eb",
+   "confidence": 0.51
+  },
+  {
+   "start": 19.0,
+   "end": 20.0,
+   "bar": 7,
+   "beat": 1.0,
+   "symbol": "Dm7b5/F",
+   "roman": "vii\u00f865",
+   "function": "D",
+   "key": "Eb",
+   "confidence": 0.572
+  },
+  {
+   "start": 20.0,
+   "end": 21.0,
+   "bar": 7,
+   "beat": 2.0,
+   "symbol": "Gdim/Db",
+   "roman": "vii\u00b064/IV",
+   "function": "D",
+   "key": "Eb",
+   "confidence": 0.521
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 9.5,
+   "bars": [
+    1,
+    4
+   ],
+   "peak": 9.0,
+   "peak_pitch": 82,
+   "cadence": null
+  },
+  {
+   "start": 9.5,
+   "end": 15.0,
+   "bars": [
+    4,
+    5
+   ],
+   "peak": 14.0,
+   "peak_pitch": 82,
+   "cadence": null
+  },
+  {
+   "start": 15.0,
+   "end": 21.0,
+   "bars": [
+    6,
+    7
+   ],
+   "peak": 20.0,
+   "peak_pitch": 82,
+   "cadence": null
+  }
+ ],
+ "cadences": [],
+ "melody_share": [
+  {
+   "instrument": "Flute",
+   "share": 0.667
+  },
+  {
+   "instrument": "Violin",
+   "share": 0.143
+  },
+  {
+   "instrument": "Horn",
+   "share": 0.095
+  },
+  {
+   "instrument": "Oboe",
+   "share": 0.095
+  }
+ ],
+ "tension": [
+  0.331,
+  0.337,
+  0.452,
+  0.583,
+  0.628,
+  0.584,
+  0.582,
+  0.625,
+  0.635,
+  0.598,
+  0.512,
+  0.518,
+  0.536,
+  0.541,
+  0.617,
+  0.573,
+  0.454,
+  0.444,
+  0.542,
+  0.715,
+  0.834
+ ],
+ "tension_peak_bar": 7,
+ "motifs": [],
+ "warnings": [],
+ "parallels": []
+}

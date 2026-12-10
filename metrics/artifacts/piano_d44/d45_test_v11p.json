@@ -1,0 +1,28 @@
+{
+ "tag": "d45test_v11p",
+ "snap": true,
+ "pages": {
+  "37": {
+   "bar_pitch_f1": 0.7898,
+   "top_note_acc": 0.8425,
+   "chord_recall": 0.4783,
+   "chord_precision": 0.3333,
+   "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+  },
+  "63": {
+   "bar_pitch_f1": 0.7689,
+   "top_note_acc": 0.7692,
+   "chord_recall": 0.4872,
+   "chord_precision": 0.3878,
+   "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+  },
+  "77": {
+   "bar_pitch_f1": 0.4725,
+   "top_note_acc": 0.4286,
+   "chord_recall": 0.5233,
+   "chord_precision": 0.4369,
+   "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+  }
+ },
+ "mean_bar_pitch_f1": 0.6770666666666667
+}

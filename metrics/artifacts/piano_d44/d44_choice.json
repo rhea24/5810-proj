@@ -1,0 +1,58 @@
+{
+ "rule": "the epoch and the snap with the highest mean bar pitch F1 on the development pages 1, 5, 41, 47, 50",
+ "epoch": "epoch_2",
+ "snap": true,
+ "dev_mean_bar_pitch_f1": 0.7622199999999999,
+ "all": [
+  [
+   0.7622,
+   "dev_v10p_epoch_2_snap.json"
+  ],
+  [
+   0.7611,
+   "dev_v10p_epoch_4_snap.json"
+  ],
+  [
+   0.7611,
+   "dev_v10p_epoch_3_snap.json"
+  ],
+  [
+   0.7519,
+   "dev_v10p_epoch_5_snap.json"
+  ],
+  [
+   0.7454,
+   "dev_v10p_epoch_1_snap.json"
+  ],
+  [
+   0.733,
+   "dev_v10p_epoch_0_snap.json"
+  ],
+  [
+   0.7165,
+   "dev_v10p_epoch_2.json"
+  ],
+  [
+   0.7121,
+   "dev_v10p_epoch_4.json"
+  ],
+  [
+   0.7116,
+   "dev_v10p_epoch_3.json"
+  ],
+  [
+   0.7106,
+   "dev_v10p_epoch_1.json"
+  ],
+  [
+   0.7087,
+   "dev_v10p_epoch_5.json"
+  ],
+  [
+   0.7019,
+   "dev_v10p_epoch_0.json"
+  ]
+ ],
+ "v9": 0.6761,
+ "v9_snap": 0.694
+}

@@ -1,0 +1,251 @@
+{
+ "design_iteration": "D52b",
+ "created": "2026-11-04",
+ "rule": "Adopt the bar repair (these settings) as the default for part sheets (the --part layout; the score layout keeps it\nopt-in until the synchroniser counts tuplets at their ratio) only if, on the D52b test pages (Tchaikovsky Op. 35, solo violin\npart, pages 54, 62, 65, 74 - two independent T2-V typings adjudicated against the page, frozen by\nassets/benchmarks/tchaik35_t2_test3.sha256 before any recognizer read the pages), each read page by page from the metre in\nforce at its top (assets/benchmarks/violin_metres.json, tchaik35_test3), with BOTH readers (v8 with the default crop; the\nviolin stack: v12v, OMR_CROP_TALL, OMR_PAGE_TILT, OMR_PAGE_TRACK_EXTENT, OMR_KEY_SMOOTH, OMR_ACCIDENTAL_CARRY):\n  (a) onsets right with the repair at least the share without it + 0.05;\n  (b) written values right (paired notes) at least without it, and strict note F1 at least without it - 0.002;\n  (c) the written values the repair changes: fixed at least twice broken;\n  (d) no test page's onsets right lower than without the repair by more than 0.01;\n  (e) guards, v8: P1 clean and P2 clean (80 pages, seed 0; keySignature-CM, tuplet-start-3, tuplet-end ignored in both\n      arms) staff-level SER with the repair at most without it + 0.1 points.\nReported, not judged: E1 (16 measures, seed 61) with and without the repair (the score layout stays opt-in either way), the\nbar check's pass rates, the repairs by kind.",
+ "adopted": true,
+ "clauses": {
+  "a_onsets_v8": {
+   "onsets": [
+    0.411,
+    0.536
+   ],
+   "ok": true
+  },
+  "b_values_f1_v8": {
+   "values": [
+    0.9432,
+    0.9498
+   ],
+   "note_f1": [
+    0.5778,
+    0.5814
+   ],
+   "ok": true
+  },
+  "c_precision_v8": {
+   "values_fixed_broken": [
+    9,
+    2
+   ],
+   "ok": true
+  },
+  "d_pages_v8": {
+   "pages": {
+    "p054": [
+     0.0755,
+     0.5
+    ],
+    "p062": [
+     0.0425,
+     0.0425
+    ],
+    "p065": [
+     0.5333,
+     0.5879
+    ],
+    "p074": [
+     0.887,
+     0.9011
+    ]
+   },
+   "ok": true
+  },
+  "a_onsets_stack": {
+   "onsets": [
+    0.473,
+    0.6285
+   ],
+   "ok": true
+  },
+  "b_values_f1_stack": {
+   "values": [
+    0.9616,
+    0.9661
+   ],
+   "note_f1": [
+    0.7112,
+    0.7165
+   ],
+   "ok": true
+  },
+  "c_precision_stack": {
+   "values_fixed_broken": [
+    9,
+    4
+   ],
+   "ok": true
+  },
+  "d_pages_stack": {
+   "pages": {
+    "p054": [
+     0.0803,
+     0.3431
+    ],
+    "p062": [
+     0.0338,
+     0.2857
+    ],
+    "p065": [
+     0.8817,
+     0.9677
+    ],
+    "p074": [
+     0.8774,
+     0.9183
+    ]
+   },
+   "ok": true
+  },
+  "e_guards": {
+   "P": {
+    "p1": {
+     "SER": [
+      0.032786,
+      0.030059
+     ],
+     "ok": true
+    },
+    "p2": {
+     "SER": [
+      0.026787,
+      0.02657
+     ],
+     "ok": true
+    }
+   },
+   "ok": true
+  }
+ },
+ "reported": {
+  "v8": {
+   "bar_check": {
+    "before": {
+     "checked": 131,
+     "failing": 91
+    },
+    "after": {
+     "checked": 131,
+     "failing": 32
+    },
+    "pass_before": 0.3053,
+    "pass_after": 0.7557
+   },
+   "repairs": {
+    "p054": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 9,
+     "none": 7,
+     "time_signatures_dropped": 0
+    },
+    "p062": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 1,
+     "none": 11,
+     "time_signatures_dropped": 0
+    },
+    "p065": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 6,
+     "none": 6,
+     "time_signatures_dropped": 1
+    },
+    "p074": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 5,
+     "none": 8,
+     "time_signatures_dropped": 1
+    }
+   }
+  },
+  "stack": {
+   "bar_check": {
+    "before": {
+     "checked": 141,
+     "failing": 51
+    },
+    "after": {
+     "checked": 141,
+     "failing": 23
+    },
+    "pass_before": 0.6383,
+    "pass_after": 0.8369
+   },
+   "repairs": {
+    "p054": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 6,
+     "none": 12,
+     "time_signatures_dropped": 0
+    },
+    "p062": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 5,
+     "none": 8,
+     "time_signatures_dropped": 0
+    },
+    "p065": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 6,
+     "none": 1,
+     "time_signatures_dropped": 0
+    },
+    "p074": {
+     "split": 0,
+     "merge": 0,
+     "triplets": 0,
+     "values": 0,
+     "joint": 11,
+     "none": 2,
+     "time_signatures_dropped": 0
+    }
+   }
+  },
+  "E1": {
+   "base": {
+    "on_time": [
+     48,
+     48
+    ],
+    "onset_f1": 0.9215
+   },
+   "repair": {
+    "on_time": [
+     47,
+     48
+    ],
+    "onset_f1": 0.9276
+   }
+  }
+ },
+ "inputs": {
+  "v8_base": "output/bar_check/test52b/v8_base.json",
+  "v8_repair": "output/bar_check/test52b/v8_repair.json",
+  "stack_base": "output/bar_check/test52b/stack_base.json",
+  "stack_repair": "output/bar_check/test52b/stack_repair.json",
+  "p1_base": "output/bar_check/test52b/p1_base.json",
+  "p1_repair": "output/bar_check/test52b/p1_repair.json",
+  "p2_base": "output/bar_check/test52b/p2_base.json",
+  "p2_repair": "output/bar_check/test52b/p2_repair.json"
+ }
+}

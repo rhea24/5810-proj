@@ -1,0 +1,122 @@
+{
+ "pages_photo": {
+  "baseline": {
+   "errors": 669,
+   "SER_pct": 3.9307,
+   "note_pitch": 344,
+   "exact": 379,
+   "staves": 663
+  },
+  "early": {
+   "errors": 411,
+   "SER_pct": 2.4148,
+   "note_pitch": 163,
+   "exact": 390
+  },
+  "late": {
+   "errors": 411,
+   "SER_pct": 2.4148,
+   "note_pitch": 164,
+   "exact": 390
+  },
+  "late_plus_fermata_fusion": {
+   "errors": 373,
+   "SER_pct": 2.1915,
+   "note_pitch": 165,
+   "exact": 416,
+   "fermata_missed": 1,
+   "fermata_invented": 0
+  },
+  "staves_read_differently_early_vs_late": 1,
+  "recall_late": 0.991,
+  "SER_change_points_late_vs_baseline": {
+   "pages": 79,
+   "diff": -1.5159,
+   "ci95": [
+    -3.8719,
+    -0.0566
+   ],
+   "share_not_better": 0.0019
+  }
+ },
+ "corpus_clean": {
+  "baseline": {
+   "errors": 548,
+   "SER_pct": 2.383,
+   "note_pitch": 188,
+   "exact": 687,
+   "staves": 905
+  },
+  "early": {
+   "errors": 462,
+   "SER_pct": 2.009,
+   "note_pitch": 129,
+   "exact": 695
+  },
+  "late": {
+   "errors": 461,
+   "SER_pct": 2.0047,
+   "note_pitch": 128,
+   "exact": 696
+  },
+  "late_plus_fermata_fusion": {
+   "errors": 392,
+   "SER_pct": 1.7046,
+   "note_pitch": 129,
+   "exact": 738,
+   "fermata_missed": 0,
+   "fermata_invented": 0
+  },
+  "staves_read_differently_early_vs_late": 1,
+  "recall_late": 0.9912,
+  "SER_change_points_late_vs_baseline": {
+   "pages": 80,
+   "diff": -0.3783,
+   "ci95": [
+    -1.2445,
+    0.0637
+   ],
+   "share_not_better": 0.3309
+  }
+ },
+ "corpus_photo": {
+  "baseline": {
+   "errors": 563,
+   "SER_pct": 2.5413,
+   "note_pitch": 274,
+   "exact": 664,
+   "staves": 868
+  },
+  "early": {
+   "errors": 324,
+   "SER_pct": 1.4625,
+   "note_pitch": 115,
+   "exact": 678
+  },
+  "late": {
+   "errors": 324,
+   "SER_pct": 1.4625,
+   "note_pitch": 115,
+   "exact": 678
+  },
+  "late_plus_fermata_fusion": {
+   "errors": 261,
+   "SER_pct": 1.1781,
+   "note_pitch": 115,
+   "exact": 718,
+   "fermata_missed": 0,
+   "fermata_invented": 0
+  },
+  "staves_read_differently_early_vs_late": 0,
+  "recall_late": 0.9507,
+  "SER_change_points_late_vs_baseline": {
+   "pages": 76,
+   "diff": -1.0788,
+   "ci95": [
+    -2.7272,
+    0.0134
+   ],
+   "share_not_better": 0.0723
+  }
+ }
+}

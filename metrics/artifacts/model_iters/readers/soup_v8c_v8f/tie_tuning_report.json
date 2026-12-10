@@ -1,0 +1,35 @@
+{
+ "tune": "output/model_iters/readers/soup_v8c_v8f/val_ties.json",
+ "validation_before": {
+  "SER": 0.004567824549667925,
+  "NLA": 0.9964203810419852,
+  "tie_errors": 122,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 3,
+   "del": 55,
+   "ins": 64
+  },
+  "n": 8768
+ },
+ "validation_after": {
+  "SER": 0.004553490372210808,
+  "NLA": 0.9964203810419852,
+  "tie_errors": 118,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 4,
+   "del": 56,
+   "ins": 58
+  },
+  "n": 8768
+ },
+ "params": {
+  "t_ins": null,
+  "t_del": 0.9,
+  "t_del_same": null
+ },
+ "applied": {}
+}

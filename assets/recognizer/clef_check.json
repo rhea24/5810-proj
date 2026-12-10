@@ -1,0 +1,14 @@
+{
+ "tau": 0.9,
+ "tau_heads": 0.0,
+ "min_heads": 3,
+ "ratio": 3.0,
+ "shift_notes": true,
+ "tuned_on": [
+  "m1dev_clean",
+  "m1dev_photo",
+  "p1dev_clean",
+  "p1dev_photo"
+ ],
+ "classifier": "runs/clef_v1/best.pt"
+}

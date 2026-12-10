@@ -1,0 +1,182 @@
+{
+ "Mendelssohn op. 64, development (pp. 1, 6, 12)": {
+  "0": {
+   "truth_notes": 1083,
+   "note_f1": 0.5814,
+   "pitch_acc": 0.877,
+   "dur_acc": 0.6994,
+   "key_right": 1.0
+  },
+  "0.25": {
+   "truth_notes": 1083,
+   "note_f1": 0.5738,
+   "pitch_acc": 0.8787,
+   "dur_acc": 0.6944,
+   "key_right": 1.0
+  },
+  "0.5": {
+   "truth_notes": 1083,
+   "note_f1": 0.5602,
+   "pitch_acc": 0.8767,
+   "dur_acc": 0.6821,
+   "key_right": 1.0
+  },
+  "1.0": {
+   "truth_notes": 1083,
+   "note_f1": 0.538,
+   "pitch_acc": 0.8684,
+   "dur_acc": 0.6654,
+   "key_right": 1.0
+  }
+ },
+ "Mendelssohn op. 64, test (p. 3)": {
+  "0": {
+   "truth_notes": 467,
+   "note_f1": 0.4675,
+   "pitch_acc": 0.8683,
+   "dur_acc": 0.5551,
+   "key_right": 1.0
+  },
+  "0.25": {
+   "truth_notes": 467,
+   "note_f1": 0.4567,
+   "pitch_acc": 0.879,
+   "dur_acc": 0.5227,
+   "key_right": 1.0
+  },
+  "0.5": {
+   "truth_notes": 467,
+   "note_f1": 0.4328,
+   "pitch_acc": 0.8683,
+   "dur_acc": 0.5076,
+   "key_right": 0.9167
+  },
+  "1.0": {
+   "truth_notes": 467,
+   "note_f1": 0.3761,
+   "pitch_acc": 0.8593,
+   "dur_acc": 0.4481,
+   "key_right": 0.9167
+  }
+ },
+ "Tchaikovsky op. 35, test (pp. 52, 61, 70)": {
+  "0": {
+   "truth_notes": 988,
+   "note_f1": 0.7737,
+   "pitch_acc": 0.8464,
+   "dur_acc": 0.9074,
+   "key_right": 1.0
+  },
+  "0.25": {
+   "truth_notes": 988,
+   "note_f1": 0.8048,
+   "pitch_acc": 0.8708,
+   "dur_acc": 0.9217,
+   "key_right": 1.0
+  },
+  "0.5": {
+   "truth_notes": 988,
+   "note_f1": 0.7957,
+   "pitch_acc": 0.8637,
+   "dur_acc": 0.9186,
+   "key_right": 1.0
+  },
+  "1.0": {
+   "truth_notes": 988,
+   "note_f1": 0.7562,
+   "pitch_acc": 0.8413,
+   "dur_acc": 0.9003,
+   "key_right": 1.0
+  }
+ },
+ "Tchaikovsky op. 35, test 2 (pp. 55, 59, 66, 73)": {
+  "0": {
+   "truth_notes": 1155,
+   "note_f1": 0.7556,
+   "pitch_acc": 0.8187,
+   "dur_acc": 0.9423,
+   "key_right": 0.9737
+  },
+  "0.25": {
+   "truth_notes": 1155,
+   "note_f1": 0.7425,
+   "pitch_acc": 0.8199,
+   "dur_acc": 0.925,
+   "key_right": 0.9737
+  },
+  "0.5": {
+   "truth_notes": 1155,
+   "note_f1": 0.7132,
+   "pitch_acc": 0.8134,
+   "dur_acc": 0.9003,
+   "key_right": 0.9737
+  },
+  "1.0": {
+   "truth_notes": 1155,
+   "note_f1": 0.647,
+   "pitch_acc": 0.7936,
+   "dur_acc": 0.8284,
+   "key_right": 0.9474
+  }
+ },
+ "Tchaikovsky op. 35, test 3 (pp. 54, 62, 65, 74)": {
+  "0": {
+   "truth_notes": 1107,
+   "note_f1": 0.7245,
+   "pitch_acc": 0.7582,
+   "dur_acc": 0.9565,
+   "key_right": 1.0
+  },
+  "0.25": {
+   "truth_notes": 1107,
+   "note_f1": 0.7257,
+   "pitch_acc": 0.7582,
+   "dur_acc": 0.9665,
+   "key_right": 1.0
+  },
+  "0.5": {
+   "truth_notes": 1107,
+   "note_f1": 0.7189,
+   "pitch_acc": 0.757,
+   "dur_acc": 0.9637,
+   "key_right": 1.0
+  },
+  "1.0": {
+   "truth_notes": 1107,
+   "note_f1": 0.7049,
+   "pitch_acc": 0.7516,
+   "dur_acc": 0.9519,
+   "key_right": 1.0
+  }
+ },
+ "Tchaikovsky op. 35, test 4 (pp. 53, 64, 67, 72)": {
+  "0": {
+   "truth_notes": 1128,
+   "note_f1": 0.6348,
+   "pitch_acc": 0.6948,
+   "dur_acc": 0.8728,
+   "key_right": 0.975
+  },
+  "0.25": {
+   "truth_notes": 1128,
+   "note_f1": 0.6573,
+   "pitch_acc": 0.7143,
+   "dur_acc": 0.8964,
+   "key_right": 0.95
+  },
+  "0.5": {
+   "truth_notes": 1128,
+   "note_f1": 0.6432,
+   "pitch_acc": 0.7069,
+   "dur_acc": 0.8703,
+   "key_right": 0.975
+  },
+  "1.0": {
+   "truth_notes": 1128,
+   "note_f1": 0.6284,
+   "pitch_acc": 0.7084,
+   "dur_acc": 0.84,
+   "key_right": 1.0
+  }
+ }
+}

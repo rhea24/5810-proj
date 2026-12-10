@@ -1,0 +1,350 @@
+{
+ "setting": {
+  "assign": "side",
+  "mode": "arbiter",
+  "t_add": 0.3,
+  "t_rm": 0.05,
+  "reach": 1.0
+ },
+ "sets": {
+  "P2 clean": {
+   "reader_alone": {
+    "fermata_errors": 67,
+    "missed": 57,
+    "invented": 10,
+    "errors": 548,
+    "SER_pct": 2.383,
+    "fermatas": 1035,
+    "staves": 905,
+    "exact": 687
+   },
+   "fused": {
+    "fermata_errors": 0,
+    "missed": 0,
+    "invented": 0,
+    "errors": 480,
+    "SER_pct": 2.0873,
+    "fermatas": 1035,
+    "staves": 905,
+    "exact": 730
+   },
+   "legacy_rule_of_the_full_pipeline": {
+    "fermata_errors": 72,
+    "missed": 55,
+    "invented": 17,
+    "errors": 553,
+    "SER_pct": 2.4048,
+    "fermatas": 1035,
+    "staves": 905,
+    "exact": 683
+   },
+   "diagnosis": {
+    "missed": {
+     "n": 57,
+     "seen_on_page": 57,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 57,
+     "median_height_above_top_line_sp": 2.95,
+     "nearest_rule_gives_it_here": 2,
+     "side_rule_gives_it_here": 57
+    },
+    "right": {
+     "n": 930,
+     "seen_on_page": 930,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 32,
+     "median_height_above_top_line_sp": 0.88,
+     "nearest_rule_gives_it_here": 898,
+     "side_rule_gives_it_here": 930
+    },
+    "page_boxes": {
+     "n": 1038,
+     "upright": 1038
+    }
+   },
+   "fermata_errors_change": {
+    "pages": 80,
+    "diff": -67,
+    "ci95": [
+     -86,
+     -49
+    ],
+    "share_not_better": 0.0
+   },
+   "SER_change_points": {
+    "pages": 80,
+    "diff": -0.2957,
+    "ci95": [
+     -0.375,
+     -0.2195
+    ],
+    "share_not_better": 0.0
+   },
+   "legacy_SER_change_points": {
+    "pages": 80,
+    "diff": 0.0217,
+    "ci95": [
+     -0.0043,
+     0.0504
+    ],
+    "share_not_better": 0.9652
+   }
+  },
+  "P2 photo": {
+   "reader_alone": {
+    "fermata_errors": 61,
+    "missed": 47,
+    "invented": 14,
+    "errors": 565,
+    "SER_pct": 2.5503,
+    "fermatas": 995,
+    "staves": 868,
+    "exact": 664
+   },
+   "fused": {
+    "fermata_errors": 0,
+    "missed": 0,
+    "invented": 0,
+    "errors": 503,
+    "SER_pct": 2.2705,
+    "fermatas": 995,
+    "staves": 868,
+    "exact": 701
+   },
+   "legacy_rule_of_the_full_pipeline": {
+    "fermata_errors": 67,
+    "missed": 45,
+    "invented": 22,
+    "errors": 571,
+    "SER_pct": 2.5774,
+    "fermatas": 995,
+    "staves": 868,
+    "exact": 662
+   },
+   "diagnosis": {
+    "missed": {
+     "n": 47,
+     "seen_on_page": 47,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 47,
+     "median_height_above_top_line_sp": 2.94,
+     "nearest_rule_gives_it_here": 2,
+     "side_rule_gives_it_here": 47
+    },
+    "right": {
+     "n": 891,
+     "seen_on_page": 891,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 39,
+     "median_height_above_top_line_sp": 0.9,
+     "nearest_rule_gives_it_here": 850,
+     "side_rule_gives_it_here": 891
+    },
+    "page_boxes": {
+     "n": 995,
+     "upright": 995
+    }
+   },
+   "fermata_errors_change": {
+    "pages": 76,
+    "diff": -61,
+    "ci95": [
+     -81,
+     -42
+    ],
+    "share_not_better": 0.0
+   },
+   "SER_change_points": {
+    "pages": 76,
+    "diff": -0.2799,
+    "ci95": [
+     -0.3653,
+     -0.1976
+    ],
+    "share_not_better": 0.0
+   },
+   "legacy_SER_change_points": {
+    "pages": 76,
+    "diff": 0.0271,
+    "ci95": [
+     0.0,
+     0.0596
+    ],
+    "share_not_better": 0.981
+   }
+  },
+  "P1 clean": {
+   "reader_alone": {
+    "fermata_errors": 31,
+    "missed": 25,
+    "invented": 6,
+    "errors": 498,
+    "SER_pct": 2.8898,
+    "fermatas": 364,
+    "staves": 669,
+    "exact": 392
+   },
+   "fused": {
+    "fermata_errors": 1,
+    "missed": 1,
+    "invented": 0,
+    "errors": 468,
+    "SER_pct": 2.7157,
+    "fermatas": 364,
+    "staves": 669,
+    "exact": 412
+   },
+   "legacy_rule_of_the_full_pipeline": {
+    "fermata_errors": 50,
+    "missed": 19,
+    "invented": 31,
+    "errors": 520,
+    "SER_pct": 3.0175,
+    "fermatas": 364,
+    "staves": 669,
+    "exact": 379
+   },
+   "diagnosis": {
+    "missed": {
+     "n": 25,
+     "seen_on_page": 25,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 21,
+     "median_height_above_top_line_sp": 3.74,
+     "nearest_rule_gives_it_here": 6,
+     "side_rule_gives_it_here": 24
+    },
+    "right": {
+     "n": 273,
+     "seen_on_page": 273,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 9,
+     "median_height_above_top_line_sp": 0.88,
+     "nearest_rule_gives_it_here": 267,
+     "side_rule_gives_it_here": 273
+    },
+    "page_boxes": {
+     "n": 368,
+     "upright": 366
+    }
+   },
+   "fermata_errors_change": {
+    "pages": 80,
+    "diff": -30,
+    "ci95": [
+     -42,
+     -19
+    ],
+    "share_not_better": 0.0
+   },
+   "SER_change_points": {
+    "pages": 80,
+    "diff": -0.1741,
+    "ci95": [
+     -0.2388,
+     -0.1124
+    ],
+    "share_not_better": 0.0
+   },
+   "legacy_SER_change_points": {
+    "pages": 80,
+    "diff": 0.1277,
+    "ci95": [
+     0.0549,
+     0.2053
+    ],
+    "share_not_better": 0.9998
+   }
+  },
+  "P1 photo": {
+   "reader_alone": {
+    "fermata_errors": 37,
+    "missed": 28,
+    "invented": 9,
+    "errors": 657,
+    "SER_pct": 3.8602,
+    "fermatas": 360,
+    "staves": 663,
+    "exact": 387
+   },
+   "fused": {
+    "fermata_errors": 1,
+    "missed": 1,
+    "invented": 0,
+    "errors": 621,
+    "SER_pct": 3.6486,
+    "fermatas": 360,
+    "staves": 663,
+    "exact": 409
+   },
+   "legacy_rule_of_the_full_pipeline": {
+    "fermata_errors": 54,
+    "missed": 20,
+    "invented": 34,
+    "errors": 676,
+    "SER_pct": 3.9718,
+    "fermatas": 360,
+    "staves": 663,
+    "exact": 374
+   },
+   "diagnosis": {
+    "missed": {
+     "n": 28,
+     "seen_on_page": 28,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 24,
+     "median_height_above_top_line_sp": 3.75,
+     "nearest_rule_gives_it_here": 8,
+     "side_rule_gives_it_here": 27
+    },
+    "right": {
+     "n": 264,
+     "seen_on_page": 264,
+     "share_seen": 1.0,
+     "box_outside_the_reader_crop": 8,
+     "median_height_above_top_line_sp": 0.9,
+     "nearest_rule_gives_it_here": 258,
+     "side_rule_gives_it_here": 264
+    },
+    "page_boxes": {
+     "n": 364,
+     "upright": 360
+    }
+   },
+   "fermata_errors_change": {
+    "pages": 79,
+    "diff": -36,
+    "ci95": [
+     -49,
+     -24
+    ],
+    "share_not_better": 0.0
+   },
+   "SER_change_points": {
+    "pages": 79,
+    "diff": -0.2115,
+    "ci95": [
+     -0.2807,
+     -0.145
+    ],
+    "share_not_better": 0.0
+   },
+   "legacy_SER_change_points": {
+    "pages": 79,
+    "diff": 0.1116,
+    "ci95": [
+     0.0473,
+     0.1839
+    ],
+    "share_not_better": 1.0
+   }
+  }
+ },
+ "clauses": {
+  "P2 clean fermata errors fall >= 30 %": true,
+  "P2 photo fermata errors do not rise": true,
+  "P2 clean SER does not rise": true,
+  "P2 photo SER does not rise": true
+ },
+ "verdict": "ADOPT"
+}

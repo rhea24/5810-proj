@@ -1,0 +1,35 @@
+{
+ "tune": "output/postproc/v6_primus_val_ties.json",
+ "validation_before": {
+  "SER": 0.0049022886903339865,
+  "NLA": 0.995891216464535,
+  "tie_errors": 120,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 2,
+   "del": 59,
+   "ins": 59
+  },
+  "n": 8768
+ },
+ "validation_after": {
+  "SER": 0.004887954512876869,
+  "NLA": 0.995891216464535,
+  "tie_errors": 117,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 2,
+   "del": 40,
+   "ins": 75
+  },
+  "n": 8768
+ },
+ "params": {
+  "t_ins": 0.4,
+  "t_del": 0.7,
+  "t_del_same": null
+ },
+ "applied": {}
+}

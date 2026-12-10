@@ -1,0 +1,956 @@
+{
+ "key": "F minor",
+ "key_confidence": 1.012,
+ "modulations": [
+  {
+   "bar": 1,
+   "key": "F minor"
+  },
+  {
+   "bar": 4,
+   "key": "Ab major"
+  },
+  {
+   "bar": 5,
+   "key": "F minor"
+  },
+  {
+   "bar": 8,
+   "key": "Bb minor"
+  },
+  {
+   "bar": 11,
+   "key": "F minor"
+  },
+  {
+   "bar": 14,
+   "key": "C minor"
+  },
+  {
+   "bar": 16,
+   "key": "Ab major"
+  },
+  {
+   "bar": 18,
+   "key": "F minor"
+  }
+ ],
+ "chords": [
+  {
+   "start": 0.0,
+   "end": 1.0,
+   "bar": 1,
+   "beat": 0.0,
+   "symbol": "Fm",
+   "roman": "i",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 1.0,
+   "end": 2.0,
+   "bar": 1,
+   "beat": 1.0,
+   "symbol": "F7/Eb",
+   "roman": "I42",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.06
+  },
+  {
+   "start": 2.0,
+   "end": 3.0,
+   "bar": 1,
+   "beat": 2.0,
+   "symbol": "Bbm/Db",
+   "roman": "iv6",
+   "function": "S",
+   "key": "f",
+   "confidence": 0.937
+  },
+  {
+   "start": 3.0,
+   "end": 4.0,
+   "bar": 1,
+   "beat": 3.0,
+   "symbol": "Fm/C",
+   "roman": "i64",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.15
+  },
+  {
+   "start": 4.0,
+   "end": 5.0,
+   "bar": 2,
+   "beat": 0.0,
+   "symbol": "Bbdim7",
+   "roman": "iv\u00b07",
+   "function": "S",
+   "key": "f",
+   "confidence": 0.977
+  },
+  {
+   "start": 5.0,
+   "end": 6.0,
+   "bar": 2,
+   "beat": 1.0,
+   "symbol": "C",
+   "roman": "V",
+   "function": "D",
+   "key": "f",
+   "confidence": 0.803
+  },
+  {
+   "start": 6.0,
+   "end": 9.0,
+   "bar": 2,
+   "beat": 2.0,
+   "symbol": "Fm",
+   "roman": "i",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 9.0,
+   "end": 10.0,
+   "bar": 3,
+   "beat": 1.0,
+   "symbol": "Eb7/Db",
+   "roman": "V42/III",
+   "function": "D",
+   "key": "f",
+   "confidence": 0.597
+  },
+  {
+   "start": 10.0,
+   "end": 12.0,
+   "bar": 3,
+   "beat": 2.0,
+   "symbol": "Ab/Bb",
+   "roman": "III",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 12.0,
+   "end": 13.0,
+   "bar": 4,
+   "beat": 0.0,
+   "symbol": "Bbm/Db",
+   "roman": "ii6",
+   "function": "S",
+   "key": "Ab",
+   "confidence": 0.937
+  },
+  {
+   "start": 13.0,
+   "end": 14.0,
+   "bar": 4,
+   "beat": 1.0,
+   "symbol": "Eb",
+   "roman": "V",
+   "function": "D",
+   "key": "Ab",
+   "confidence": 0.803
+  },
+  {
+   "start": 14.0,
+   "end": 16.0,
+   "bar": 4,
+   "beat": 2.0,
+   "symbol": "Ab",
+   "roman": "I",
+   "function": "T",
+   "key": "Ab",
+   "confidence": 1.24
+  },
+  {
+   "start": 16.0,
+   "end": 17.0,
+   "bar": 5,
+   "beat": 0.0,
+   "symbol": "Db",
+   "roman": "VI",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 17.0,
+   "end": 18.0,
+   "bar": 5,
+   "beat": 1.0,
+   "symbol": "Gdim/Bb",
+   "roman": "ii\u00b06",
+   "function": "S",
+   "key": "f",
+   "confidence": 0.877
+  },
+  {
+   "start": 18.0,
+   "end": 19.0,
+   "bar": 5,
+   "beat": 2.0,
+   "symbol": "C7",
+   "roman": "V7",
+   "function": "D",
+   "key": "f",
+   "confidence": 1.22
+  },
+  {
+   "start": 19.0,
+   "end": 20.0,
+   "bar": 5,
+   "beat": 3.0,
+   "symbol": "Db",
+   "roman": "VI",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 20.0,
+   "end": 21.0,
+   "bar": 6,
+   "beat": 0.0,
+   "symbol": "Gm7b5/Bb",
+   "roman": "ii\u00f865",
+   "function": "S",
+   "key": "f",
+   "confidence": 1.09
+  },
+  {
+   "start": 21.0,
+   "end": 22.0,
+   "bar": 6,
+   "beat": 1.0,
+   "symbol": "C",
+   "roman": "V",
+   "function": "D",
+   "key": "f",
+   "confidence": 0.803
+  },
+  {
+   "start": 22.0,
+   "end": 24.0,
+   "bar": 6,
+   "beat": 2.0,
+   "symbol": "Fm",
+   "roman": "i",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 24.0,
+   "end": 26.0,
+   "bar": 7,
+   "beat": 0.0,
+   "symbol": "F",
+   "roman": "I",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.17
+  },
+  {
+   "start": 26.0,
+   "end": 28.0,
+   "bar": 7,
+   "beat": 2.0,
+   "symbol": "Bbm",
+   "roman": "iv",
+   "function": "S",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 28.0,
+   "end": 30.0,
+   "bar": 8,
+   "beat": 0.0,
+   "symbol": "Eb",
+   "roman": "V/VII",
+   "function": "D",
+   "key": "bb",
+   "confidence": 1.24
+  },
+  {
+   "start": 30.0,
+   "end": 32.0,
+   "bar": 8,
+   "beat": 2.0,
+   "symbol": "Ab",
+   "roman": "V/III",
+   "function": "D",
+   "key": "bb",
+   "confidence": 1.24
+  },
+  {
+   "start": 32.0,
+   "end": 34.0,
+   "bar": 9,
+   "beat": 0.0,
+   "symbol": "Db",
+   "roman": "III",
+   "function": "T",
+   "key": "bb",
+   "confidence": 1.24
+  },
+  {
+   "start": 34.0,
+   "end": 36.0,
+   "bar": 9,
+   "beat": 2.0,
+   "symbol": "Bbm",
+   "roman": "i",
+   "function": "T",
+   "key": "bb",
+   "confidence": 1.24
+  },
+  {
+   "start": 36.0,
+   "end": 37.0,
+   "bar": 10,
+   "beat": 0.0,
+   "symbol": "Cm7b5",
+   "roman": "ii\u00f87",
+   "function": "S",
+   "key": "bb",
+   "confidence": 0.98
+  },
+  {
+   "start": 37.0,
+   "end": 38.0,
+   "bar": 10,
+   "beat": 1.0,
+   "symbol": "F",
+   "roman": "V",
+   "function": "D",
+   "key": "bb",
+   "confidence": 1.027
+  },
+  {
+   "start": 38.0,
+   "end": 40.0,
+   "bar": 10,
+   "beat": 2.0,
+   "symbol": "Bbm",
+   "roman": "i",
+   "function": "T",
+   "key": "bb",
+   "confidence": 1.24
+  },
+  {
+   "start": 40.0,
+   "end": 41.0,
+   "bar": 11,
+   "beat": 0.0,
+   "symbol": "C7/Bb",
+   "roman": "V42",
+   "function": "D",
+   "key": "f",
+   "confidence": 1.13
+  },
+  {
+   "start": 41.0,
+   "end": 42.0,
+   "bar": 11,
+   "beat": 1.0,
+   "symbol": "Fm/Ab",
+   "roman": "i6",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.15
+  },
+  {
+   "start": 42.0,
+   "end": 43.0,
+   "bar": 11,
+   "beat": 2.0,
+   "symbol": "Edim/G",
+   "roman": "vii\u00b06",
+   "function": "D",
+   "key": "f",
+   "confidence": 0.877
+  },
+  {
+   "start": 43.0,
+   "end": 44.0,
+   "bar": 11,
+   "beat": 3.0,
+   "symbol": "Fm",
+   "roman": "i",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 44.0,
+   "end": 45.0,
+   "bar": 12,
+   "beat": 0.0,
+   "symbol": "Gm7b5/Bb",
+   "roman": "ii\u00f865",
+   "function": "S",
+   "key": "f",
+   "confidence": 1.09
+  },
+  {
+   "start": 45.0,
+   "end": 46.0,
+   "bar": 12,
+   "beat": 1.0,
+   "symbol": "C",
+   "roman": "V",
+   "function": "D",
+   "key": "f",
+   "confidence": 1.027
+  },
+  {
+   "start": 46.0,
+   "end": 50.0,
+   "bar": 12,
+   "beat": 2.0,
+   "symbol": "Fm",
+   "roman": "i",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 50.0,
+   "end": 52.0,
+   "bar": 13,
+   "beat": 2.0,
+   "symbol": "Cm",
+   "roman": "v",
+   "function": "D",
+   "key": "f",
+   "confidence": 0.947
+  },
+  {
+   "start": 52.0,
+   "end": 54.0,
+   "bar": 14,
+   "beat": 0.0,
+   "symbol": "G",
+   "roman": "V",
+   "function": "D",
+   "key": "c",
+   "confidence": 1.027
+  },
+  {
+   "start": 54.0,
+   "end": 56.0,
+   "bar": 14,
+   "beat": 2.0,
+   "symbol": "C",
+   "roman": "I",
+   "function": "T",
+   "key": "c",
+   "confidence": 1.17
+  },
+  {
+   "start": 56.0,
+   "end": 57.0,
+   "bar": 15,
+   "beat": 0.0,
+   "symbol": "F7/Eb",
+   "roman": "IV42",
+   "function": "S",
+   "key": "c",
+   "confidence": 1.13
+  },
+  {
+   "start": 57.0,
+   "end": 58.0,
+   "bar": 15,
+   "beat": 1.0,
+   "symbol": "F/C",
+   "roman": "V64/VII",
+   "function": "D",
+   "key": "c",
+   "confidence": 0.937
+  },
+  {
+   "start": 58.0,
+   "end": 59.0,
+   "bar": 15,
+   "beat": 2.0,
+   "symbol": "Bbm",
+   "roman": "vii",
+   "function": "S",
+   "key": "c",
+   "confidence": 0.907
+  },
+  {
+   "start": 59.0,
+   "end": 60.0,
+   "bar": 15,
+   "beat": 3.0,
+   "symbol": "Ab/C",
+   "roman": "VI6",
+   "function": "T",
+   "key": "c",
+   "confidence": 0.937
+  },
+  {
+   "start": 60.0,
+   "end": 62.0,
+   "bar": 16,
+   "beat": 0.0,
+   "symbol": "Eb",
+   "roman": "V",
+   "function": "D",
+   "key": "Ab",
+   "confidence": 0.791
+  },
+  {
+   "start": 62.0,
+   "end": 64.0,
+   "bar": 16,
+   "beat": 2.0,
+   "symbol": "Ab",
+   "roman": "I",
+   "function": "T",
+   "key": "Ab",
+   "confidence": 1.24
+  },
+  {
+   "start": 64.0,
+   "end": 65.0,
+   "bar": 17,
+   "beat": 0.0,
+   "symbol": "Db",
+   "roman": "IV",
+   "function": "S",
+   "key": "Ab",
+   "confidence": 0.601
+  },
+  {
+   "start": 65.0,
+   "end": 66.0,
+   "bar": 17,
+   "beat": 1.0,
+   "symbol": "Dbmaj7/C",
+   "roman": "IVM42",
+   "function": "S",
+   "key": "Ab",
+   "confidence": 1.07
+  },
+  {
+   "start": 66.0,
+   "end": 68.0,
+   "bar": 17,
+   "beat": 2.0,
+   "symbol": "Bbm",
+   "roman": "ii",
+   "function": "S",
+   "key": "Ab",
+   "confidence": 1.24
+  },
+  {
+   "start": 68.0,
+   "end": 69.0,
+   "bar": 18,
+   "beat": 0.0,
+   "symbol": "Eb",
+   "roman": "VII",
+   "function": "S",
+   "key": "f",
+   "confidence": 1.027
+  },
+  {
+   "start": 69.0,
+   "end": 70.0,
+   "bar": 18,
+   "beat": 1.0,
+   "symbol": "Eb7/Db",
+   "roman": "VII42",
+   "function": "D",
+   "key": "f",
+   "confidence": 1.13
+  },
+  {
+   "start": 70.0,
+   "end": 72.0,
+   "bar": 18,
+   "beat": 2.0,
+   "symbol": "Cm",
+   "roman": "v",
+   "function": "D",
+   "key": "f",
+   "confidence": 1.16
+  },
+  {
+   "start": 72.0,
+   "end": 76.0,
+   "bar": 19,
+   "beat": 0.0,
+   "symbol": "Fm/E",
+   "roman": "i",
+   "function": "T",
+   "key": "f",
+   "confidence": 0.814
+  },
+  {
+   "start": 76.0,
+   "end": 78.0,
+   "bar": 20,
+   "beat": 0.0,
+   "symbol": "C",
+   "roman": "V",
+   "function": "D",
+   "key": "f",
+   "confidence": 1.24
+  },
+  {
+   "start": 78.0,
+   "end": 80.0,
+   "bar": 20,
+   "beat": 2.0,
+   "symbol": "F",
+   "roman": "I",
+   "function": "T",
+   "key": "f",
+   "confidence": 1.17
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 8.0,
+   "bars": [
+    1,
+    2
+   ],
+   "peak": 1.0,
+   "peak_pitch": 72,
+   "cadence": "PAC"
+  },
+  {
+   "start": 8.0,
+   "end": 16.0,
+   "bars": [
+    3,
+    4
+   ],
+   "peak": 11.0,
+   "peak_pitch": 72,
+   "cadence": "PAC"
+  },
+  {
+   "start": 16.0,
+   "end": 24.0,
+   "bars": [
+    5,
+    6
+   ],
+   "peak": 18.0,
+   "peak_pitch": 70,
+   "cadence": "PAC"
+  },
+  {
+   "start": 24.0,
+   "end": 32.0,
+   "bars": [
+    7,
+    8
+   ],
+   "peak": 27.0,
+   "peak_pitch": 73,
+   "cadence": null
+  },
+  {
+   "start": 32.0,
+   "end": 40.0,
+   "bars": [
+    9,
+    10
+   ],
+   "peak": 35.0,
+   "peak_pitch": 73,
+   "cadence": "PAC"
+  },
+  {
+   "start": 40.0,
+   "end": 48.0,
+   "bars": [
+    11,
+    12
+   ],
+   "peak": 42.0,
+   "peak_pitch": 70,
+   "cadence": "PAC"
+  },
+  {
+   "start": 48.0,
+   "end": 56.0,
+   "bars": [
+    13,
+    14
+   ],
+   "peak": 49.0,
+   "peak_pitch": 77,
+   "cadence": "PAC"
+  },
+  {
+   "start": 56.0,
+   "end": 64.0,
+   "bars": [
+    15,
+    16
+   ],
+   "peak": 58.0,
+   "peak_pitch": 73,
+   "cadence": "PAC"
+  },
+  {
+   "start": 64.0,
+   "end": 72.0,
+   "bars": [
+    17,
+    18
+   ],
+   "peak": 71.0,
+   "peak_pitch": 75,
+   "cadence": "HC"
+  },
+  {
+   "start": 72.0,
+   "end": 80.0,
+   "bars": [
+    19,
+    20
+   ],
+   "peak": 79.0,
+   "peak_pitch": 77,
+   "cadence": "PAC"
+  }
+ ],
+ "cadences": [
+  {
+   "bar": 2,
+   "time": 6.0,
+   "kind": "PAC",
+   "key": "F minor",
+   "chords": [
+    "V",
+    "i"
+   ]
+  },
+  {
+   "bar": 4,
+   "time": 14.0,
+   "kind": "PAC",
+   "key": "Ab major",
+   "chords": [
+    "V",
+    "I"
+   ]
+  },
+  {
+   "bar": 6,
+   "time": 22.0,
+   "kind": "PAC",
+   "key": "F minor",
+   "chords": [
+    "V",
+    "i"
+   ]
+  },
+  {
+   "bar": 10,
+   "time": 38.0,
+   "kind": "PAC",
+   "key": "Bb minor",
+   "chords": [
+    "V",
+    "i"
+   ]
+  },
+  {
+   "bar": 12,
+   "time": 46.0,
+   "kind": "PAC",
+   "key": "F minor",
+   "chords": [
+    "V",
+    "i"
+   ]
+  },
+  {
+   "bar": 14,
+   "time": 54.0,
+   "kind": "PAC",
+   "key": "C minor",
+   "chords": [
+    "V",
+    "I"
+   ]
+  },
+  {
+   "bar": 16,
+   "time": 62.0,
+   "kind": "PAC",
+   "key": "Ab major",
+   "chords": [
+    "V",
+    "I"
+   ]
+  },
+  {
+   "bar": 18,
+   "time": 70.0,
+   "kind": "HC",
+   "key": "F minor",
+   "chords": [
+    "VII42",
+    "v"
+   ]
+  },
+  {
+   "bar": 20,
+   "time": 78.0,
+   "kind": "PAC",
+   "key": "F minor",
+   "chords": [
+    "V",
+    "I"
+   ]
+  }
+ ],
+ "melody_share": [
+  {
+   "instrument": "Soprano",
+   "share": 1.0
+  }
+ ],
+ "tension": [
+  0.4,
+  0.42,
+  0.388,
+  0.362,
+  0.378,
+  0.331,
+  0.256,
+  0.25,
+  0.338,
+  0.46,
+  0.5,
+  0.473,
+  0.435,
+  0.373,
+  0.263,
+  0.23,
+  0.371,
+  0.477,
+  0.464,
+  0.446,
+  0.413,
+  0.329,
+  0.212,
+  0.193,
+  0.327,
+  0.429,
+  0.455,
+  0.468,
+  0.469,
+  0.477,
+  0.492,
+  0.479,
+  0.436,
+  0.419,
+  0.427,
+  0.466,
+  0.501,
+  0.442,
+  0.32,
+  0.264,
+  0.305,
+  0.401,
+  0.465,
+  0.417,
+  0.375,
+  0.329,
+  0.212,
+  0.218,
+  0.402,
+  0.515,
+  0.512,
+  0.5,
+  0.481,
+  0.445,
+  0.392,
+  0.402,
+  0.468,
+  0.497,
+  0.508,
+  0.491,
+  0.417,
+  0.346,
+  0.3,
+  0.269,
+  0.287,
+  0.383,
+  0.477,
+  0.483,
+  0.462,
+  0.484,
+  0.508,
+  0.491,
+  0.453,
+  0.455,
+  0.502,
+  0.522,
+  0.502,
+  0.485,
+  0.477,
+  0.473
+ ],
+ "tension_peak_bar": 19,
+ "motifs": [],
+ "warnings": [],
+ "parallels": [
+  {
+   "parts": [
+    0,
+    2
+   ],
+   "measure": 2,
+   "kind": "fifths",
+   "time": 5.5
+  },
+  {
+   "parts": [
+    0,
+    2
+   ],
+   "measure": 4,
+   "kind": "fifths",
+   "time": 13.5
+  },
+  {
+   "parts": [
+    0,
+    2
+   ],
+   "measure": 6,
+   "kind": "fifths",
+   "time": 21.5
+  },
+  {
+   "parts": [
+    0,
+    2
+   ],
+   "measure": 16,
+   "kind": "fifths",
+   "time": 61.5
+  }
+ ]
+}

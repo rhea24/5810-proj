@@ -1,0 +1,1757 @@
+{
+ "hybrid_kd": {
+  "weights": 6029824,
+  "final": {
+   "val": {
+    "SER_pct": 0.5705,
+    "errors": 1194,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8007,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      55,
+      143
+     ],
+     "10-99": [
+      26,
+      825
+     ],
+     "100-999": [
+      40,
+      5591
+     ],
+     "1,000-9,999": [
+      125,
+      46934
+     ],
+     "10,000+": [
+      89,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     105,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     254,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.553,
+    "errors": 76,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 510,
+    "wrong_notes": {
+     "never": [
+      0,
+      2
+     ],
+     "1-9": [
+      12,
+      80
+     ],
+     "10-99": [
+      13,
+      289
+     ],
+     "100-999": [
+      25,
+      733
+     ],
+     "1,000-9,999": [
+      11,
+      4352
+     ],
+     "10,000+": [
+      8,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     25,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     44,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.5713,
+    "errors": 1196,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 7988,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      55,
+      168
+     ],
+     "10-99": [
+      41,
+      931
+     ],
+     "100-999": [
+      28,
+      5858
+     ],
+     "1,000-9,999": [
+      124,
+      47638
+     ],
+     "10,000+": [
+      78,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     120,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     230,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     2,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.0827,
+    "errors": 196,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 631,
+    "wrong_notes": {
+     "never": [
+      2,
+      3
+     ],
+     "1-9": [
+      9,
+      60
+     ],
+     "10-99": [
+      9,
+      325
+     ],
+     "100-999": [
+      41,
+      1131
+     ],
+     "1,000-9,999": [
+      47,
+      5749
+     ],
+     "10,000+": [
+      11,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     20,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     99,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 101.6,
+  "val_SER_by_epoch": {
+   "1": 1.422,
+   "3": 0.8519,
+   "5": 0.5944,
+   "7": 0.5705
+  },
+  "kd": 1.0,
+  "epochs": 8,
+  "gates": null
+ },
+ "lstm": {
+  "weights": 3153920,
+  "final": {
+   "val": {
+    "SER_pct": 0.9618,
+    "errors": 2013,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 7664,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      63,
+      143
+     ],
+     "10-99": [
+      59,
+      825
+     ],
+     "100-999": [
+      155,
+      5591
+     ],
+     "1,000-9,999": [
+      475,
+      46934
+     ],
+     "10,000+": [
+      258,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     146,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     888,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.7058,
+    "errors": 97,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 494,
+    "wrong_notes": {
+     "never": [
+      0,
+      2
+     ],
+     "1-9": [
+      12,
+      80
+     ],
+     "10-99": [
+      14,
+      289
+     ],
+     "100-999": [
+      27,
+      733
+     ],
+     "1,000-9,999": [
+      23,
+      4352
+     ],
+     "10,000+": [
+      12,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     26,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     62,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.9382,
+    "errors": 1964,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 7675,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      68,
+      168
+     ],
+     "10-99": [
+      73,
+      931
+     ],
+     "100-999": [
+      141,
+      5858
+     ],
+     "1,000-9,999": [
+      416,
+      47638
+     ],
+     "10,000+": [
+      264,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     165,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     821,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.3865,
+    "errors": 251,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 610,
+    "wrong_notes": {
+     "never": [
+      2,
+      3
+     ],
+     "1-9": [
+      10,
+      60
+     ],
+     "10-99": [
+      9,
+      325
+     ],
+     "100-999": [
+      43,
+      1131
+     ],
+     "1,000-9,999": [
+      79,
+      5749
+     ],
+     "10,000+": [
+      17,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     21,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     139,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 79.3,
+  "val_SER_by_epoch": {
+   "1": 9.2131,
+   "3": 2.1415,
+   "5": 1.1133,
+   "7": 0.9618
+  },
+  "kd": 0.0,
+  "epochs": 8,
+  "gates": null
+ },
+ "lstm_kd": {
+  "weights": 3153920,
+  "final": {
+   "val": {
+    "SER_pct": 0.7038,
+    "errors": 1473,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 7850,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      58,
+      143
+     ],
+     "10-99": [
+      39,
+      825
+     ],
+     "100-999": [
+      83,
+      5591
+     ],
+     "1,000-9,999": [
+      199,
+      46934
+     ],
+     "10,000+": [
+      137,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     121,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     419,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.684,
+    "errors": 94,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 491,
+    "wrong_notes": {
+     "never": [
+      0,
+      2
+     ],
+     "1-9": [
+      10,
+      80
+     ],
+     "10-99": [
+      17,
+      289
+     ],
+     "100-999": [
+      22,
+      733
+     ],
+     "1,000-9,999": [
+      26,
+      4352
+     ],
+     "10,000+": [
+      11,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     27,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     59,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     1,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.7519,
+    "errors": 1574,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 7813,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      68,
+      168
+     ],
+     "10-99": [
+      70,
+      931
+     ],
+     "100-999": [
+      84,
+      5858
+     ],
+     "1,000-9,999": [
+      237,
+      47638
+     ],
+     "10,000+": [
+      144,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     162,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     465,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.2429,
+    "errors": 225,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 615,
+    "wrong_notes": {
+     "never": [
+      2,
+      3
+     ],
+     "1-9": [
+      11,
+      60
+     ],
+     "10-99": [
+      10,
+      325
+     ],
+     "100-999": [
+      40,
+      1131
+     ],
+     "1,000-9,999": [
+      70,
+      5749
+     ],
+     "10,000+": [
+      18,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     23,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     128,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 84.3,
+  "val_SER_by_epoch": {
+   "1": 7.3458,
+   "3": 1.3589,
+   "5": 0.7755,
+   "7": 0.7038
+  },
+  "kd": 1.0,
+  "epochs": 8,
+  "gates": null
+ },
+ "tf2_kd": {
+  "weights": 4452864,
+  "final": {
+   "val": {
+    "SER_pct": 0.8022,
+    "errors": 1679,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 7748,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      75,
+      143
+     ],
+     "10-99": [
+      67,
+      825
+     ],
+     "100-999": [
+      117,
+      5591
+     ],
+     "1,000-9,999": [
+      279,
+      46934
+     ],
+     "10,000+": [
+      161,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     166,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     557,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.7786,
+    "errors": 107,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 490,
+    "wrong_notes": {
+     "never": [
+      0,
+      2
+     ],
+     "1-9": [
+      15,
+      80
+     ],
+     "10-99": [
+      18,
+      289
+     ],
+     "100-999": [
+      22,
+      733
+     ],
+     "1,000-9,999": [
+      23,
+      4352
+     ],
+     "10,000+": [
+      16,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     33,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     61,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     1,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.8517,
+    "errors": 1783,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 7704,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      93,
+      168
+     ],
+     "10-99": [
+      83,
+      931
+     ],
+     "100-999": [
+      111,
+      5858
+     ],
+     "1,000-9,999": [
+      302,
+      47638
+     ],
+     "10,000+": [
+      178,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     200,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     591,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     2,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.2595,
+    "errors": 228,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 614,
+    "wrong_notes": {
+     "never": [
+      2,
+      3
+     ],
+     "1-9": [
+      14,
+      60
+     ],
+     "10-99": [
+      9,
+      325
+     ],
+     "100-999": [
+      41,
+      1131
+     ],
+     "1,000-9,999": [
+      59,
+      5749
+     ],
+     "10,000+": [
+      16,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     25,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     116,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     6,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 52.5,
+  "val_SER_by_epoch": {
+   "1": 2.9294,
+   "3": 1.2662,
+   "5": 0.8964,
+   "7": 0.8022
+  },
+  "kd": 1.0,
+  "epochs": 8,
+  "gates": null
+ },
+ "tf4": {
+  "weights": 8658432,
+  "final": {
+   "val": {
+    "SER_pct": 0.6474,
+    "errors": 1355,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 7895,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      59,
+      143
+     ],
+     "10-99": [
+      35,
+      825
+     ],
+     "100-999": [
+      66,
+      5591
+     ],
+     "1,000-9,999": [
+      163,
+      46934
+     ],
+     "10,000+": [
+      113,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     118,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     342,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.5748,
+    "errors": 79,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 514,
+    "wrong_notes": {
+     "never": [
+      0,
+      2
+     ],
+     "1-9": [
+      8,
+      80
+     ],
+     "10-99": [
+      7,
+      289
+     ],
+     "100-999": [
+      22,
+      733
+     ],
+     "1,000-9,999": [
+      19,
+      4352
+     ],
+     "10,000+": [
+      10,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     15,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     51,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.6659,
+    "errors": 1394,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 7864,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      68,
+      168
+     ],
+     "10-99": [
+      30,
+      931
+     ],
+     "100-999": [
+      47,
+      5858
+     ],
+     "1,000-9,999": [
+      166,
+      47638
+     ],
+     "10,000+": [
+      105,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     122,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     318,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     2,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.2042,
+    "errors": 218,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 634,
+    "wrong_notes": {
+     "never": [
+      2,
+      3
+     ],
+     "1-9": [
+      9,
+      60
+     ],
+     "10-99": [
+      7,
+      325
+     ],
+     "100-999": [
+      34,
+      1131
+     ],
+     "1,000-9,999": [
+      46,
+      5749
+     ],
+     "10,000+": [
+      13,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     18,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     93,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     3,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 127.1,
+  "val_SER_by_epoch": {
+   "1": 2.7847,
+   "3": 1.1678,
+   "5": 0.7229,
+   "7": 0.6474
+  },
+  "kd": 0.0,
+  "epochs": 8,
+  "gates": null
+ },
+ "tf4_kd": {
+  "weights": 8658432,
+  "final": {
+   "val": {
+    "SER_pct": 0.6751,
+    "errors": 1413,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 7871,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      61,
+      143
+     ],
+     "10-99": [
+      35,
+      825
+     ],
+     "100-999": [
+      67,
+      5591
+     ],
+     "1,000-9,999": [
+      186,
+      46934
+     ],
+     "10,000+": [
+      133,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     120,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     386,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.633,
+    "errors": 87,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 505,
+    "wrong_notes": {
+     "never": [
+      0,
+      2
+     ],
+     "1-9": [
+      10,
+      80
+     ],
+     "10-99": [
+      10,
+      289
+     ],
+     "100-999": [
+      24,
+      733
+     ],
+     "1,000-9,999": [
+      20,
+      4352
+     ],
+     "10,000+": [
+      12,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     20,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     56,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     2,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.6807,
+    "errors": 1425,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 7865,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      73,
+      168
+     ],
+     "10-99": [
+      47,
+      931
+     ],
+     "100-999": [
+      46,
+      5858
+     ],
+     "1,000-9,999": [
+      193,
+      47638
+     ],
+     "10,000+": [
+      121,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     144,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     360,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     2,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.1656,
+    "errors": 211,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 628,
+    "wrong_notes": {
+     "never": [
+      2,
+      3
+     ],
+     "1-9": [
+      9,
+      60
+     ],
+     "10-99": [
+      7,
+      325
+     ],
+     "100-999": [
+      29,
+      1131
+     ],
+     "1,000-9,999": [
+      51,
+      5749
+     ],
+     "10,000+": [
+      19,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     18,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     99,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     4,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 157.9,
+  "val_SER_by_epoch": {
+   "1": 2.6361,
+   "3": 1.0569,
+   "5": 0.7201,
+   "7": 0.6751
+  },
+  "kd": 1.0,
+  "epochs": 8,
+  "gates": null
+ },
+ "v8_attn": {
+  "weights": 7605762,
+  "final": {
+   "val": {
+    "SER_pct": 0.4109,
+    "errors": 860,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8174,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      57,
+      143
+     ],
+     "10-99": [
+      29,
+      825
+     ],
+     "100-999": [
+      21,
+      5591
+     ],
+     "1,000-9,999": [
+      30,
+      46934
+     ],
+     "10,000+": [
+      13,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     110,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     64,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.7131,
+    "errors": 98,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 493,
+    "wrong_notes": {
+     "never": [
+      2,
+      2
+     ],
+     "1-9": [
+      21,
+      80
+     ],
+     "10-99": [
+      16,
+      289
+     ],
+     "100-999": [
+      28,
+      733
+     ],
+     "1,000-9,999": [
+      14,
+      4352
+     ],
+     "10,000+": [
+      11,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     39,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     53,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.428,
+    "errors": 896,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 8167,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      68,
+      168
+     ],
+     "10-99": [
+      44,
+      931
+     ],
+     "100-999": [
+      18,
+      5858
+     ],
+     "1,000-9,999": [
+      44,
+      47638
+     ],
+     "10,000+": [
+      21,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     136,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     83,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.2595,
+    "errors": 228,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 622,
+    "wrong_notes": {
+     "never": [
+      3,
+      3
+     ],
+     "1-9": [
+      17,
+      60
+     ],
+     "10-99": [
+      11,
+      325
+     ],
+     "100-999": [
+      36,
+      1131
+     ],
+     "1,000-9,999": [
+      60,
+      5749
+     ],
+     "10,000+": [
+      16,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     31,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     112,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     1,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 152.5,
+  "val_SER_by_epoch": {
+   "1": 0.4171,
+   "3": 0.4109
+  },
+  "kd": 0.0,
+  "epochs": 4,
+  "gates": [
+   0.0171,
+   -0.0314
+  ]
+ },
+ "v8_ft": {
+  "weights": 3153920,
+  "final": {
+   "val": {
+    "SER_pct": 0.4381,
+    "errors": 917,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8138,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      105,
+      143
+     ],
+     "10-99": [
+      41,
+      825
+     ],
+     "100-999": [
+      24,
+      5591
+     ],
+     "1,000-9,999": [
+      25,
+      46934
+     ],
+     "10,000+": [
+      9,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     170,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     58,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     1,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 1.0987,
+    "errors": 151,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 453,
+    "wrong_notes": {
+     "never": [
+      2,
+      2
+     ],
+     "1-9": [
+      60,
+      80
+     ],
+     "10-99": [
+      23,
+      289
+     ],
+     "100-999": [
+      27,
+      733
+     ],
+     "1,000-9,999": [
+      19,
+      4352
+     ],
+     "10,000+": [
+      11,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     85,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     57,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     36,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.4633,
+    "errors": 970,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 8120,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      129,
+      168
+     ],
+     "10-99": [
+      52,
+      931
+     ],
+     "100-999": [
+      13,
+      5858
+     ],
+     "1,000-9,999": [
+      34,
+      47638
+     ],
+     "10,000+": [
+      17,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     205,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     64,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.5412,
+    "errors": 279,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 587,
+    "wrong_notes": {
+     "never": [
+      3,
+      3
+     ],
+     "1-9": [
+      50,
+      60
+     ],
+     "10-99": [
+      13,
+      325
+     ],
+     "100-999": [
+      36,
+      1131
+     ],
+     "1,000-9,999": [
+      66,
+      5749
+     ],
+     "10,000+": [
+      20,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     66,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     122,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     31,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 76.8,
+  "val_SER_by_epoch": {
+   "1": 0.4405,
+   "3": 0.4381
+  },
+  "kd": 0.0,
+  "epochs": 4,
+  "gates": null
+ },
+ "v8_rnn": {
+  "weights": 6307842,
+  "final": {
+   "val": {
+    "SER_pct": 0.4257,
+    "errors": 891,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8147,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      77,
+      143
+     ],
+     "10-99": [
+      35,
+      825
+     ],
+     "100-999": [
+      26,
+      5591
+     ],
+     "1,000-9,999": [
+      30,
+      46934
+     ],
+     "10,000+": [
+      8,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     136,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     64,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     2,
+     19
+    ]
+   },
+   "dev": {
+    "SER_pct": 0.9168,
+    "errors": 126,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 470,
+    "wrong_notes": {
+     "never": [
+      2,
+      2
+     ],
+     "1-9": [
+      43,
+      80
+     ],
+     "10-99": [
+      19,
+      289
+     ],
+     "100-999": [
+      27,
+      733
+     ],
+     "1,000-9,999": [
+      17,
+      4352
+     ],
+     "10,000+": [
+      11,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     64,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     55,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     17,
+     165
+    ]
+   },
+   "test": {
+    "SER_pct": 0.4485,
+    "errors": 939,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 8133,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      90,
+      168
+     ],
+     "10-99": [
+      41,
+      931
+     ],
+     "100-999": [
+      15,
+      5858
+     ],
+     "1,000-9,999": [
+      45,
+      47638
+     ],
+     "10,000+": [
+      22,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     155,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     82,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     1,
+     14
+    ]
+   },
+   "p2c": {
+    "SER_pct": 1.4638,
+    "errors": 265,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 600,
+    "wrong_notes": {
+     "never": [
+      3,
+      3
+     ],
+     "1-9": [
+      36,
+      60
+     ],
+     "10-99": [
+      12,
+      325
+     ],
+     "100-999": [
+      37,
+      1131
+     ],
+     "1,000-9,999": [
+      69,
+      5749
+     ],
+     "10,000+": [
+      18,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     51,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     124,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     16,
+     110
+    ]
+   }
+  },
+  "cpu_ms_per_staff": 150.3,
+  "val_SER_by_epoch": {
+   "1": 0.431,
+   "3": 0.4257
+  },
+  "kd": 0.0,
+  "epochs": 4,
+  "gates": [
+   0.184,
+   0.1865
+  ]
+ }
+}

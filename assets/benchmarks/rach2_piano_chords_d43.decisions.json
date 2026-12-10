@@ -1,0 +1,111 @@
+{
+ "about": "Reconciliation of the two independent C2b typings (typing 1 and typing 2, AI agents working from the same skeleton and crops, neither opening the other's file nor any reader output). scripts/d37_c2_reconcile.py diff (output/d43/c2b_disagreements.json): 370 of 383 onsets agreed exactly; 13 onsets in 10 of 48 staff-bars disagreed, all on page 47 systems 0-1: the written value of stem-down stacks (quarter / half), whether the bass's beat-3 head is tied, and one accidental. Each was decided by the reconciler against 5-8x crops of the page (output/d43/c2_crops_fix). Typing 1 is the base. GEOMETRY: both typists reported independently that the skeleton's page 47 system 2 pointed at the flute and clarinet staves (page staves 12 / 13: D37's census brace rule picked the wrong pair) while the piano is page staves 14 / 15 (the pipeline's own brace detector finds (14, 15)); both typed the real piano staves. The reconciled truth carries the corrected geometry (lines from the page analysis: upper 1654-1694, lower 1758-1798, spacing 10); the bar x-ranges are unchanged.",
+ "reconciled_by": "AI assistant, 2026-11-03",
+ "decisions": [
+  {
+   "page": "p047",
+   "system": 0,
+   "role": "upper",
+   "bar": 1,
+   "onsets": "typing2",
+   "note": "half (typing 2): the stack's lower head, stem down, is hollow (its ledger line runs through a white interior - output/d43/c2_crops_fix/p047_stacks_zoom.png, p047_s0_b1_beat0_zoom.png); the upper head is the arpeggio's eighth. C2 scores pitches only, so the written value is recorded, not scored; beat 2.667's written value (eighth or quarter) unsure, typing 2's kept"
+  },
+  {
+   "page": "p047",
+   "system": 0,
+   "role": "upper",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "half (typing 2): the stack's lower head, stem down, is hollow (its ledger line runs through a white interior - output/d43/c2_crops_fix/p047_stacks_zoom.png, p047_s0_b1_beat0_zoom.png); the upper head is the arpeggio's eighth. C2 scores pitches only, so the written value is recorded, not scored"
+  },
+  {
+   "page": "p047",
+   "system": 0,
+   "role": "upper",
+   "bar": 5,
+   "onsets": "typing2",
+   "note": "half (typing 2): the stack's lower head, stem down, is hollow (its ledger line runs through a white interior - output/d43/c2_crops_fix/p047_stacks_zoom.png, p047_s0_b1_beat0_zoom.png); the upper head is the arpeggio's eighth. C2 scores pitches only, so the written value is recorded, not scored; beat 2.667's written value (eighth or quarter) unsure, typing 2's kept"
+  },
+  {
+   "page": "p047",
+   "system": 1,
+   "role": "upper",
+   "bar": 2,
+   "onsets": "typing2",
+   "note": "half (typing 2): the stack's lower head, stem down, is hollow (its ledger line runs through a white interior - output/d43/c2_crops_fix/p047_stacks_zoom.png, p047_s0_b1_beat0_zoom.png); the upper head is the arpeggio's eighth. C2 scores pitches only, so the written value is recorded, not scored"
+  },
+  {
+   "page": "p047",
+   "system": 1,
+   "role": "upper",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "half (typing 2): the stack's lower head, stem down, is hollow (its ledger line runs through a white interior - output/d43/c2_crops_fix/p047_stacks_zoom.png, p047_s0_b1_beat0_zoom.png); the upper head is the arpeggio's eighth. C2 scores pitches only, so the written value is recorded, not scored"
+  },
+  {
+   "page": "p047",
+   "system": 0,
+   "role": "lower",
+   "bar": 1,
+   "onsets": "typing1",
+   "note": "no onset at beat 3 (typing 1): the short arc joins the triplet eighth and the next head on the same line - a tie (output/d43/c2_crops_fix/p047_s0_b1_lower_zoom.png, p047_s0_b2_lower_zoom.png)"
+  },
+  {
+   "page": "p047",
+   "system": 0,
+   "role": "lower",
+   "bar": 3,
+   "onsets": "typing1",
+   "note": "no onset at beat 3 (typing 1): the short arc joins the triplet eighth and the next head on the same line - a tie (output/d43/c2_crops_fix/p047_s0_b1_lower_zoom.png, p047_s0_b2_lower_zoom.png)"
+  },
+  {
+   "page": "p047",
+   "system": 0,
+   "role": "lower",
+   "bar": 5,
+   "onsets": "typing1",
+   "note": "no onset at beat 3 (typing 1): the short arc joins the triplet eighth and the next head on the same line - a tie (output/d43/c2_crops_fix/p047_s0_b1_lower_zoom.png, p047_s0_b2_lower_zoom.png)"
+  },
+  {
+   "page": "p047",
+   "system": 1,
+   "role": "lower",
+   "bar": 1,
+   "onsets": "typing1",
+   "note": "no onset at beat 3 (typing 1): the short arc joins the triplet eighth and the next head on the same line - a tie (output/d43/c2_crops_fix/p047_s0_b1_lower_zoom.png, p047_s0_b2_lower_zoom.png)"
+  },
+  {
+   "page": "p047",
+   "system": 0,
+   "role": "lower",
+   "bar": 2,
+   "onsets": [
+    {
+     "beat": 0.0,
+     "dur": "whole",
+     "spelled": [
+      "B2",
+      "E2"
+     ],
+     "midi": [
+      47,
+      40
+     ],
+     "note": "B2 half tied into beat 2 + E2 whole"
+    },
+    {
+     "beat": 2.667,
+     "dur": "eighth",
+     "spelled": [
+      "D3"
+     ],
+     "midi": [
+      50
+     ],
+     "note": "D natural (typing 2): a natural is printed before the head on the middle line; reconciled against output/d43/c2_crops_fix/p047_s0_b2_lower_zoom.png"
+    }
+   ],
+   "note": "no onset at beat 3 (typing 1): the short arc joins the triplet eighth and the next head on the same line - a tie (output/d43/c2_crops_fix/p047_s0_b1_lower_zoom.png, p047_s0_b2_lower_zoom.png); beat 2.667 D3 from typing 2 (the printed natural)"
+  }
+ ]
+}

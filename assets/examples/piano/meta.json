@@ -1,0 +1,28 @@
+{
+ "parts": [
+  {
+   "name": "Piano",
+   "program": 0,
+   "clef": [
+    "G",
+    2
+   ]
+  },
+  {
+   "name": "Piano",
+   "program": 0,
+   "clef": [
+    "F",
+    4
+   ]
+  }
+ ],
+ "measures": 10,
+ "tempo": null,
+ "braces": [
+  [
+   0,
+   1
+  ]
+ ]
+}

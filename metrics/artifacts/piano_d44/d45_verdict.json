@@ -1,0 +1,188 @@
+{
+ "design_iteration": "D45",
+ "created": "2026-11-03",
+ "rule": "Adopt v11p as the piano reader only if, on the held-out test pages 37, 63 and 77 (the highest-ranked unused page\nof each movement after D44's; typed twice independently under T2, reconciled, frozen by hash before any score of them is\nread; scored as C2 onsets by scripts/eval_chords.py c2 against assets/benchmarks/rach2_piano_c2c2.json), each read once\nby the page pipeline at 200 dpi:\n  (a) the mean bar pitch F1 over the three pages is at least the base's + 0.04, the base being v10p (epoch 2) with the snap;\n  (b) no test page's bar pitch F1 falls more than 0.02 below that page's base;\n  (c) the mean top-note accuracy is not below the base's.",
+ "adopted": false,
+ "clauses": {
+  "a_mean_bar_pitch_f1": {
+   "base": "v10p",
+   "base_mean_f1": 0.6554666666666668,
+   "v11p_mean_f1": 0.6770666666666667,
+   "need_at_least": 0.6954666666666668,
+   "v8_mean_f1": 0.5612,
+   "v9_snap_mean_f1": 0.5849,
+   "ok": false
+  },
+  "b_every_page": {
+   "37": {
+    "base": 0.7868,
+    "v11p": 0.7898
+   },
+   "63": {
+    "base": 0.7361,
+    "v11p": 0.7689
+   },
+   "77": {
+    "base": 0.4435,
+    "v11p": 0.4725
+   },
+   "ok": true
+  },
+  "c_top_note": {
+   "base": 0.6607666666666666,
+   "v11p": 0.6801,
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "v8": {
+   "37": {
+    "bar_pitch_f1": 0.6962,
+    "top_note_acc": 0.7192,
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "63": {
+    "bar_pitch_f1": 0.7017,
+    "top_note_acc": 0.7101,
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "77": {
+    "bar_pitch_f1": 0.2857,
+    "top_note_acc": 0.2208,
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   }
+  },
+  "v9_snap": {
+   "37": {
+    "bar_pitch_f1": 0.7771,
+    "top_note_acc": 0.774,
+    "chord_recall": 0.4348,
+    "chord_precision": 0.4762,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "63": {
+    "bar_pitch_f1": 0.6736,
+    "top_note_acc": 0.6864,
+    "chord_recall": 0.2821,
+    "chord_precision": 0.5,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "77": {
+    "bar_pitch_f1": 0.304,
+    "top_note_acc": 0.2857,
+    "chord_recall": 0.0814,
+    "chord_precision": 0.2121,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   }
+  },
+  "v10p": {
+   "37": {
+    "bar_pitch_f1": 0.7868,
+    "top_note_acc": 0.8288,
+    "chord_recall": 0.1739,
+    "chord_precision": 0.2667,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "63": {
+    "bar_pitch_f1": 0.7361,
+    "top_note_acc": 0.7574,
+    "chord_recall": 0.4872,
+    "chord_precision": 0.3654,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "77": {
+    "bar_pitch_f1": 0.4435,
+    "top_note_acc": 0.3961,
+    "chord_recall": 0.4186,
+    "chord_precision": 0.4138,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   }
+  },
+  "v11p": {
+   "37": {
+    "bar_pitch_f1": 0.7898,
+    "top_note_acc": 0.8425,
+    "chord_recall": 0.4783,
+    "chord_precision": 0.3333,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "63": {
+    "bar_pitch_f1": 0.7689,
+    "top_note_acc": 0.7692,
+    "chord_recall": 0.4872,
+    "chord_precision": 0.3878,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   },
+   "77": {
+    "bar_pitch_f1": 0.4725,
+    "top_note_acc": 0.4286,
+    "chord_recall": 0.5233,
+    "chord_precision": 0.4369,
+    "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+   }
+  }
+ },
+ "choice": {
+  "rule": "the epoch and the snap with the highest mean bar pitch F1 on the development pages 1, 5, 41, 47, 50, 20, 55, 74",
+  "epoch": "epoch_5",
+  "snap": true,
+  "dev_mean_bar_pitch_f1": 0.7397125,
+  "all": [
+   [
+    0.7397,
+    "dev_v11p_epoch_5_snap.json"
+   ],
+   [
+    0.7392,
+    "dev_v11p_epoch_4_snap.json"
+   ],
+   [
+    0.7315,
+    "dev_v11p_epoch_3_snap.json"
+   ],
+   [
+    0.7215,
+    "dev_v11p_epoch_1_snap.json"
+   ],
+   [
+    0.7072,
+    "dev_v11p_epoch_0_snap.json"
+   ],
+   [
+    0.7069,
+    "dev_v11p_epoch_4.json"
+   ],
+   [
+    0.7036,
+    "dev_v11p_epoch_5.json"
+   ],
+   [
+    0.7015,
+    "dev_v11p_epoch_1.json"
+   ],
+   [
+    0.6967,
+    "dev_v11p_epoch_3.json"
+   ],
+   [
+    0.6731,
+    "dev_v11p_epoch_0.json"
+   ]
+  ],
+  "v10p_snap": 0.7224375
+ },
+ "inputs": {
+  "v8": "output/d45/test_v8.json",
+  "v9_snap": "output/d45/test_v9_snap.json",
+  "v10p": "output/d45/test_v10p.json",
+  "v11p": "output/d45/test_v11p.json",
+  "choice": "output/d45/choice.json"
+ },
+ "truth_sha256": "a51b8aa68663ca8534c3177d2dc275bba1bfe8253c2f59c34af50abf7af95d50"
+}

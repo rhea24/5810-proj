@@ -1,0 +1,145 @@
+vocab: semantic=2287 agnostic=759
+  extra train data from data/camera_primus_index_graceorder.json: 17535 samples
+  extra (all) train data from data/synth_incipits_v3/index.json: 13243 samples
+  extra (all) train data from data/synth_incipits_v4/index.json: 4942 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3036 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3036 samples
+  extra (all) train data from data/page_crops_v5/index.json: 3036 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4270 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4270 samples
+  extra (all) train data from data/page_crops_corpus/index.json: 4270 samples
+train=127780 val=8768 batches/epoch=5324 device=cuda
+model params: 6.93M
+init from runs/crnn_v7/best.pt: missing=0 unexpected=0
+  ep 0 [200/5324] loss=0.1824 gn=0.83 lr=1.00e-04 523ms/it
+  ep 0 [400/5324] loss=0.1488 gn=0.67 lr=9.99e-05 471ms/it
+  ep 0 [600/5324] loss=0.1358 gn=0.09 lr=9.96e-05 443ms/it
+  ep 0 [800/5324] loss=0.1268 gn=0.49 lr=9.92e-05 453ms/it
+  ep 0 [1000/5324] loss=0.1240 gn=0.34 lr=9.86e-05 432ms/it
+  ep 0 [1200/5324] loss=0.1209 gn=0.35 lr=9.78e-05 421ms/it
+  ep 0 [1400/5324] loss=0.1204 gn=0.12 lr=9.68e-05 425ms/it
+  ep 0 [1600/5324] loss=0.1168 gn=0.88 lr=9.57e-05 436ms/it
+  ep 0 [1800/5324] loss=0.1169 gn=0.87 lr=9.44e-05 432ms/it
+  ep 0 [2000/5324] loss=0.1146 gn=0.33 lr=9.30e-05 428ms/it
+  ep 0 [2200/5324] loss=0.1134 gn=0.39 lr=9.14e-05 427ms/it
+  ep 0 [2400/5324] loss=0.1126 gn=0.45 lr=8.97e-05 430ms/it
+  ep 0 [2600/5324] loss=0.1115 gn=0.16 lr=8.78e-05 427ms/it
+  ep 0 [2800/5324] loss=0.1100 gn=0.69 lr=8.58e-05 426ms/it
+  ep 0 [3000/5324] loss=0.1086 gn=0.32 lr=8.36e-05 425ms/it
+  ep 0 [3200/5324] loss=0.1073 gn=0.38 lr=8.14e-05 425ms/it
+  ep 0 [3400/5324] loss=0.1062 gn=0.29 lr=7.90e-05 427ms/it
+  ep 0 [3600/5324] loss=0.1053 gn=0.36 lr=7.65e-05 425ms/it
+  ep 0 [3800/5324] loss=0.1046 gn=0.18 lr=7.40e-05 426ms/it
+  ep 0 [4000/5324] loss=0.1037 gn=0.22 lr=7.13e-05 423ms/it
+  ep 0 [4200/5324] loss=0.1028 gn=0.22 lr=6.86e-05 423ms/it
+  ep 0 [4400/5324] loss=0.1022 gn=0.27 lr=6.59e-05 423ms/it
+  ep 0 [4600/5324] loss=0.1017 gn=0.41 lr=6.30e-05 423ms/it
+  ep 0 [4800/5324] loss=0.1013 gn=0.25 lr=6.01e-05 422ms/it
+  ep 0 [5000/5324] loss=0.1007 gn=0.15 lr=5.72e-05 423ms/it
+  ep 0 [5200/5324] loss=0.1003 gn=0.27 lr=5.43e-05 424ms/it
+EPOCH 0 train_loss=0.0998 val SER=0.462% SeqER=7.52% PA=99.69% RA=99.89% NLA=99.63%  (2261s)
+  saved best.pt (SER 0.462%)
+  ep 1 [200/5324] loss=0.0854 gn=0.23 lr=4.95e-05 754ms/it
+  ep 1 [400/5324] loss=0.0872 gn=0.18 lr=4.66e-05 710ms/it
+  ep 1 [600/5324] loss=0.0863 gn=0.24 lr=4.37e-05 700ms/it
+  ep 1 [800/5324] loss=0.0854 gn=0.25 lr=4.08e-05 700ms/it
+  ep 1 [1000/5324] loss=0.0850 gn=0.21 lr=3.79e-05 707ms/it
+  ep 1 [1200/5324] loss=0.0837 gn=0.26 lr=3.51e-05 703ms/it
+  ep 1 [1400/5324] loss=0.0827 gn=4.08 lr=3.23e-05 697ms/it
+  ep 1 [1600/5324] loss=0.0826 gn=0.54 lr=2.96e-05 707ms/it
+  ep 1 [1800/5324] loss=0.0816 gn=0.18 lr=2.70e-05 708ms/it
+  ep 1 [2000/5324] loss=0.0815 gn=0.37 lr=2.45e-05 714ms/it
+  ep 1 [2200/5324] loss=0.0818 gn=0.26 lr=2.21e-05 709ms/it
+  ep 1 [2400/5324] loss=0.0816 gn=0.20 lr=1.97e-05 710ms/it
+  ep 1 [2600/5324] loss=0.0813 gn=0.35 lr=1.75e-05 710ms/it
+  ep 1 [2800/5324] loss=0.0808 gn=0.29 lr=1.54e-05 713ms/it
+  ep 1 [3000/5324] loss=0.0810 gn=0.13 lr=1.35e-05 731ms/it
+  ep 1 [3200/5324] loss=0.0809 gn=0.23 lr=1.17e-05 788ms/it
+  ep 1 [3400/5324] loss=0.0810 gn=0.19 lr=9.97e-06 822ms/it
+  ep 1 [3600/5324] loss=0.0804 gn=0.22 lr=8.44e-06 965ms/it
+  ep 1 [3800/5324] loss=0.0802 gn=0.37 lr=7.06e-06 949ms/it
+  ep 1 [4000/5324] loss=0.0801 gn=0.21 lr=5.83e-06 940ms/it
+  ep 1 [4200/5324] loss=0.0803 gn=0.07 lr=4.77e-06 936ms/it
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "omr\train\train_recognizer.py", line 418, in <module>
+    main()
+    ~~~~^^
+  File "omr\train\train_recognizer.py", line 363, in main
+    scaler.scale(loss).backward()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\_tensor.py", line 631, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\autograd\__init__.py", line 381, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "~\AppData\Roaming\Python\Python314\site-packages\torch\autograd\graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+RuntimeError: cuDNN error: CUDNN_STATUS_INTERNAL_ERROR
+Unhandled exception caught in c10/util/AbortHandler.h
+00007FFA6F6F04F600007FFA6F6E6350 torch_python.dll!torch::autograd::THPCppFunction_requires_grad [<unknown file> @ <unknown line number>]
+00007FFBD021218700007FFBD0212170 ucrtbase.dll!terminate [<unknown file> @ <unknown line number>]
+00007FFBCC2A186B <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFBCC2A21A5 <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFBCC2A21F6 <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFBCC2A43F500007FFBCC2A4350 VCRUNTIME140_1.dll!_CxxFrameHandler4 [<unknown file> @ <unknown line number>]
+00007FFBD2E864AF00007FFBD2E86410 ntdll.dll!_chkstk [<unknown file> @ <unknown line number>]
+00007FFBD2DE406500007FFBD2DE3A10 ntdll.dll!RtlWow64GetCurrentMachine [<unknown file> @ <unknown line number>]
+00007FFBD2D39F3D00007FFBD2D39DB0 ntdll.dll!RtlRaiseException [<unknown file> @ <unknown line number>]
+00007FFBD043408A00007FFBD0434000 KERNELBASE.dll!RaiseException [<unknown file> @ <unknown line number>]
+00007FFB8B5255A900007FFB8B525510 VCRUNTIME140.dll!CxxThrowException [<unknown file> @ <unknown line number>]
+00007FFB79CB5D5B00007FFB79CB5BE0 c10_cuda.dll!c10::cuda::c10_cuda_check_implementation [<unknown file> @ <unknown line number>]
+00007FF8EB5C7D3000007FF8EB5C1DD0 torch_cuda.dll!torch::cuda::CUDAPluggableAllocator::CUDAPluggableAllocator::enable [<unknown file> @ <unknown line number>]
+00007FF8EB5C835500007FF8EB5C1DD0 torch_cuda.dll!torch::cuda::CUDAPluggableAllocator::CUDAPluggableAllocator::enable [<unknown file> @ <unknown line number>]
+00007FF8EB5C4E3900007FF8EB5C1DD0 torch_cuda.dll!torch::cuda::CUDAPluggableAllocator::CUDAPluggableAllocator::enable [<unknown file> @ <unknown line number>]
+00007FFB6962B5CD00007FFB6962B550 c10.dll!c10::StorageImpl::~StorageImpl [<unknown file> @ <unknown line number>]
+00007FFB6962BC1700007FFB6962B9B0 c10.dll!c10::VariableVersion::operator= [<unknown file> @ <unknown line number>]
+00007FFB6964D5E600007FFB6964D570 c10.dll!c10::TensorImpl::~TensorImpl [<unknown file> @ <unknown line number>]
+00007FF920A7412500007FF920A72B20 torch_cpu.dll!at::DynamicLibrary::sym [<unknown file> @ <unknown line number>]
+00007FF920A0A55800007FF920A0A510 torch_cpu.dll!at::Tensor::operator= [<unknown file> @ <unknown line number>]
+00007FFA6F7AF52D00007FFA6F783E30 torch_python.dll!torch::autograd::registerFunctionPreHook [<unknown file> @ <unknown line number>]
+00007FFAB77F8BC800007FFAB77F7F10 python314.dll!PyType_GenericAlloc [<unknown file> @ <unknown line number>]
+00007FFAB77C051F00007FFAB77C0470 python314.dll!Py_Dealloc [<unknown file> @ <unknown line number>]
+00007FFAB77FA31100007FFAB77F9C2C python314.dll!PyObject_SelfIter [<unknown file> @ <unknown line number>]
+00007FFAB77C051F00007FFAB77C0470 python314.dll!Py_Dealloc [<unknown file> @ <unknown line number>]
+00007FFAB78C3EBC00007FFAB78C3A10 python314.dll!PyTrash_thread_destroy_chain [<unknown file> @ <unknown line number>]
+00007FFAB77C051F00007FFAB77C0470 python314.dll!Py_Dealloc [<unknown file> @ <unknown line number>]
+00007FFAB77BF49D00007FFAB77BF050 python314.dll!PyTraceBack_Here [<unknown file> @ <unknown line number>]
+00007FFAB77C051F00007FFAB77C0470 python314.dll!Py_Dealloc [<unknown file> @ <unknown line number>]
+00007FFAB77BF4BC00007FFAB77BF050 python314.dll!PyTraceBack_Here [<unknown file> @ <unknown line number>]
+00007FFAB77C051F00007FFAB77C0470 python314.dll!Py_Dealloc [<unknown file> @ <unknown line number>]
+00007FFAB77BF4BC00007FFAB77BF050 python314.dll!PyTraceBack_Here [<unknown file> @ <unknown line number>]
+00007FFAB77C051F00007FFAB77C0470 python314.dll!Py_Dealloc [<unknown file> @ <unknown line number>]
+00007FFAB77BF4BC00007FFAB77BF050 python314.dll!PyTraceBack_Here [<unknown file> @ <unknown line number>]
+00007FFAB77C051F00007FFAB77C0470 python314.dll!Py_Dealloc [<unknown file> @ <unknown line number>]
+00007FFAB77AC5A000007FFAB77AB9A0 python314.dll!PyDict_GetItemRef [<unknown file> @ <unknown line number>]
+00007FFAB78381DB00007FFAB783817C python314.dll!PyDict_SetItemString [<unknown file> @ <unknown line number>]
+00007FFAB781FF6A00007FFAB781F63C python314.dll!PyThread_GetInfo [<unknown file> @ <unknown line number>]
+00007FFAB781FE9300007FFAB781F63C python314.dll!PyThread_GetInfo [<unknown file> @ <unknown line number>]
+00007FFAB789355600007FFAB7893310 python314.dll!PyErr_NewException [<unknown file> @ <unknown line number>]
+00007FFAB78692B700007FFAB7869000 python314.dll!PyMem_GetAllocator [<unknown file> @ <unknown line number>]
+00007FFAB7869DE700007FFAB7869DC0 python314.dll!Py_RunMain [<unknown file> @ <unknown line number>]
+00007FFAB7869E3F00007FFAB7869E14 python314.dll!Py_Main [<unknown file> @ <unknown line number>]
+00007FF7CA8D1230 <unknown symbol address> python.exe!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFBD2BCDDA700007FFBD2BCDD90 KERNEL32.DLL!BaseThreadInitThunk [<unknown file> @ <unknown line number>]
+00007FFBD2D9EE4C00007FFBD2D9EE20 ntdll.dll!RtlUserThreadStart [<unknown file> @ <unknown line number>]
+
+TRAIN_EXIT=0

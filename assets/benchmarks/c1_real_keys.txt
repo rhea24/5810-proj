@@ -1,0 +1,11 @@
+# C1-real: the chordal / keyboard works of the local music21 corpus held out from every chord training render (D37).
+# Qualified piece keys (folders / stem, any encoding) as omr.data.corpus.qualified_key spells them; used by
+# scripts/render_corpus.py --exclude-keys.  bwv846 is P2's and is excluded through P2's meta.
+joplin/maple_leaf_rag
+schumann_clara/polonaise_op1n2
+schoenberg/opus19/movement2
+mozart/k545/movement1_exposition
+verdi/laDonnaEMobile
+chopin/mazurka06-2
+handel/rinaldo/Lascia_chio_pianga
+beethoven/opus18no4

@@ -1,0 +1,143 @@
+{
+ "benchmark": "C1",
+ "set": "synth-test",
+ "meta": "data/synth_chords_test/meta.json",
+ "meta_sha256": "051d771396e330809a7f3ea7676518ccbf8ae87ec507e8f98ae37919dd3d53f8",
+ "ckpt": "runs/crnn_v9/best.pt",
+ "tie_rescoring": "assets/recognizer/tie_rescoring_v9.json",
+ "device": null,
+ "photo": 0.0,
+ "seed": 0,
+ "pages": 40,
+ "staves_matched": 293,
+ "staff_recall": 1.0,
+ "official": {
+  "SER": 0.2626501279779484,
+  "PA": 0.890087660148348,
+  "RA": 0.9694313328837941,
+  "NLA": 0.871656552034165,
+  "n_notes": 4449,
+  "chord_recall": 0.38582413908391844,
+  "chord_precision": 0.41978901418697706,
+  "n_chord_gt": 2991,
+  "n_chord_pred": 2749,
+  "SER_orderfree": 0.2627485725536523,
+  "chord_errors": 2021,
+  "chord_errors_orderfree": 2022,
+  "chord_order_errors": -1,
+  "bar_pitch_f1": 0.7187057894596305,
+  "bars_realigned": 1
+ },
+ "staff_kinds": {
+  "n": 293,
+  "symbols_per_staff": 34.66894197952218,
+  "exact": 3,
+  "wrong": 290,
+  "pitch": 290,
+  "rhythm": 125,
+  "audible": 290,
+  "tie_only": 0,
+  "notation_only": 0,
+  "tie_notation": 0,
+  "frac_exact": 0.010238907849829351,
+  "frac_wrong": 0.9897610921501706,
+  "frac_pitch": 0.9897610921501706,
+  "frac_rhythm": 0.42662116040955633,
+  "frac_audible": 0.9897610921501706,
+  "frac_tie_only": 0.0,
+  "frac_notation_only": 0.0,
+  "frac_tie_notation": 0.0
+ },
+ "staff_categories_chord": {
+  "total": 2991,
+  "sub": 1568,
+  "del": 321,
+  "ins": 132
+ },
+ "cells": {
+  "2x16th": {
+   "n_gt": 178,
+   "recall": 0.2809,
+   "n_pred": 185,
+   "precision": 0.3514
+  },
+  "2x8th": {
+   "n_gt": 134,
+   "recall": 0.2612,
+   "n_pred": 142,
+   "precision": 0.3028
+  },
+  "2xhalf+": {
+   "n_gt": 221,
+   "recall": 0.2941,
+   "n_pred": 200,
+   "precision": 0.37
+  },
+  "2xquarter": {
+   "n_gt": 85,
+   "recall": 0.4,
+   "n_pred": 89,
+   "precision": 0.5169
+  },
+  "3x16th": {
+   "n_gt": 320,
+   "recall": 0.3656,
+   "n_pred": 216,
+   "precision": 0.3843
+  },
+  "3x8th": {
+   "n_gt": 308,
+   "recall": 0.3701,
+   "n_pred": 274,
+   "precision": 0.4234
+  },
+  "3xhalf+": {
+   "n_gt": 414,
+   "recall": 0.3913,
+   "n_pred": 384,
+   "precision": 0.4089
+  },
+  "3xquarter": {
+   "n_gt": 172,
+   "recall": 0.4709,
+   "n_pred": 160,
+   "precision": 0.4437
+  },
+  "4+x16th": {
+   "n_gt": 0,
+   "recall": null,
+   "n_pred": 57,
+   "precision": 0.2982
+  },
+  "4+x8th": {
+   "n_gt": 302,
+   "recall": 0.4272,
+   "n_pred": 282,
+   "precision": 0.4504
+  },
+  "4+xhalf+": {
+   "n_gt": 565,
+   "recall": 0.4319,
+   "n_pred": 506,
+   "precision": 0.4822
+  },
+  "4+xquarter": {
+   "n_gt": 292,
+   "recall": 0.4212,
+   "n_pred": 250,
+   "precision": 0.444
+  }
+ },
+ "cell_4plus_hollow": {
+  "n_gt": 565,
+  "recall": 0.4319,
+  "n_pred": 506,
+  "precision": 0.4822
+ },
+ "chordal_staves": {
+  "n": 291,
+  "mean_bar_pitch_f1": 0.7171
+ },
+ "sec_per_page": 0.8335526645183563,
+ "created": "2026-11-03T05:12:12"
+}

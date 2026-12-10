@@ -1,0 +1,12 @@
+{
+ "params": {
+  "t_ins": 0.3,
+  "t_del": 0.9,
+  "t_del_same": null
+ },
+ "tuned_on": "output/postproc/v5c_primus_val_ties.json",
+ "validation_tie_errors": [
+  126,
+  118
+ ]
+}

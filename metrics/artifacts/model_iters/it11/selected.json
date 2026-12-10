@@ -1,0 +1,85 @@
+{
+ "arms": {
+  "reader v8 as it is": {
+   "errors_val": 955,
+   "errors_dev": 211,
+   "rare_wrong_val": 194,
+   "rare_wrong_dev": 148,
+   "frequent_wrong_val": 57,
+   "frequent_wrong_dev": 57,
+   "dotted_half_under_a_fermata_dev": [
+    91,
+    165
+   ]
+  },
+  "plain layer, trained on": {
+   "errors_val": 912,
+   "errors_dev": 133,
+   "rare_wrong_val": 166,
+   "rare_wrong_dev": 73,
+   "frequent_wrong_val": 64,
+   "frequent_wrong_dev": 54,
+   "dotted_half_under_a_fermata_dev": [
+    26,
+    165
+   ]
+  },
+  "parts layer, no decay": {
+   "errors_val": 864,
+   "errors_dev": 92,
+   "rare_wrong_val": 124,
+   "rare_wrong_dev": 34,
+   "frequent_wrong_val": 64,
+   "frequent_wrong_dev": 52,
+   "dotted_half_under_a_fermata_dev": [
+    0,
+    165
+   ]
+  },
+  "parts layer, keep 0.5": {
+   "errors_val": 819,
+   "errors_dev": 83,
+   "rare_wrong_val": 77,
+   "rare_wrong_dev": 23,
+   "frequent_wrong_val": 68,
+   "frequent_wrong_dev": 53,
+   "dotted_half_under_a_fermata_dev": [
+    0,
+    165
+   ]
+  },
+  "parts layer, keep 0.1": {
+   "errors_val": 809,
+   "errors_dev": 85,
+   "rare_wrong_val": 63,
+   "rare_wrong_dev": 21,
+   "frequent_wrong_val": 73,
+   "frequent_wrong_dev": 57,
+   "dotted_half_under_a_fermata_dev": [
+    0,
+    165
+   ]
+  },
+  "parts layer, keep 0.01": {
+   "errors_val": 813,
+   "errors_dev": 82,
+   "rare_wrong_val": 63,
+   "rare_wrong_dev": 18,
+   "frequent_wrong_val": 74,
+   "frequent_wrong_dev": 57,
+   "dotted_half_under_a_fermata_dev": [
+    0,
+    165
+   ]
+  }
+ },
+ "arms_with_no_more_errors_than_v8": [
+  "plain layer, trained on",
+  "parts layer, no decay",
+  "parts layer, keep 0.5",
+  "parts layer, keep 0.1",
+  "parts layer, keep 0.01"
+ ],
+ "selected": "parts layer, keep 0.01",
+ "best_parts_arm": "parts layer, keep 0.01"
+}

@@ -1,0 +1,957 @@
+{
+ "name": "D49 - Tchaikovsky Violin Concerto Op. 35, solo violin part (Cantorion public-domain edition), pages 52, 61, 70: test",
+ "pages_dir": "data/scores/tchaik_vc35/pages",
+ "role": "test",
+ "protocol": "Protocol T2-V (single-staff violin parts). Per page and system (one staff per system), fill 'key' (the key signature printed at the system's start: +n sharps or -n flats, 0 for none) and 'time' (the time signature printed at the system's start, e.g. 'C', 'C/', '3/4', '6/8', or null when none is printed there). Then 'bars': the system's bars IN ORDER, one object per printed bar (count the printed barlines; the crop pieces overlap slightly - a bar seen in two pieces is entered once; a bar that runs on into the next system is entered in both, each with the notes printed on that system). Each bar: {'onsets': [...], 'time': a time signature printed inside the system at this bar's start, else absent}. 'onsets' lists in time order one ENTRY per time at which at least one notehead starts, and one entry per rest. Entry fields: 'beat' = position in the bar in QUARTER notes from the barline (0, 0.5, 1, ...; triplet eighths 0, 0.333, 0.667; sixteenth sextuplets 0, 0.167, ...); 'heads' = every head that starts at this beat, TOP-DOWN (double stops and chords: every head of the stack), each {'p': the pitch as written with the accidental in force (key signature + an earlier accidental of the same line or space in the bar), e.g. 'E6', 'F#5', 'Bb3', 'd': the WRITTEN value of that head ('whole', 'half', 'quarter', 'eighth', 'sixteenth', 'thirty_second', 'sixty_fourth'; a dot as 'quarter.', two as 'quarter..'), 'tie': true when tied to the next head of the same pitch, 'tuplet': 3 / 5 / 6 / 7 when the head belongs to a tuplet (its written value stays the drawn one)}; 'rest' = the written value of a rest (an entry with 'rest' has no 'heads'; a whole-bar rest is 'whole'; a multi-bar rest of n bars is {'multirest': n} and counts as ONE bar entry); 'grace': true on an entry of grace notes (small notes before a main note: give them the main note's beat and put them BEFORE it); 'ottava': '8va' on entries under an 8va line (the WRITTEN pitch, the line not applied); 'note': free text for anything unsure. A TIED CONTINUATION IS ENTERED at its own beat. Small cue notes (the orchestra's notes printed small inside a rest) are NOT entered - the rest under them is. Red dashed lines in a crop mark halfway to the neighbouring systems: ink beyond them belongs to the system above or below. Harmonics (diamond or small-circle heads): enter the written head. Pitches far above the staff: read the ruled names in the crop's left margin (they name every line and space up to eight spacings above the staff). Fingerings, bowings, dynamics, slurs and articulations are not entered.",
+ "typing": {},
+ "pages": {
+  "p052": {
+   "file": "p052.png",
+   "angle": 0.0,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      171,
+      182,
+      196,
+      208,
+      220
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      221,
+      1504
+     ],
+     "crop_box": [
+      228,
+      122,
+      1505,
+      269
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s0_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s0_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      340,
+      353,
+      365,
+      377,
+      389
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      400,
+      1503
+     ],
+     "crop_box": [
+      407,
+      291,
+      1504,
+      438
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s1_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s1_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      499,
+      511,
+      523,
+      536,
+      548
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      189,
+      1503
+     ],
+     "crop_box": [
+      196,
+      450,
+      1504,
+      597
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s2_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s2_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      662,
+      674,
+      687,
+      699,
+      712
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      160,
+      1503
+     ],
+     "crop_box": [
+      167,
+      612,
+      1504,
+      762
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s3_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s3_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      838,
+      850,
+      861,
+      875,
+      887
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      105,
+      1502
+     ],
+     "crop_box": [
+      112,
+      789,
+      1503,
+      936
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s4_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s4_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1003,
+      1015,
+      1027,
+      1040,
+      1053
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      97,
+      1503
+     ],
+     "crop_box": [
+      104,
+      958,
+      1504,
+      1103
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s5_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s5_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1169,
+      1181,
+      1193,
+      1205,
+      1217
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      99,
+      1502
+     ],
+     "crop_box": [
+      106,
+      1121,
+      1503,
+      1265
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s6_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s6_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1343,
+      1355,
+      1366,
+      1380,
+      1392
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      95,
+      1503
+     ],
+     "crop_box": [
+      102,
+      1294,
+      1504,
+      1441
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s7_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s7_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1517,
+      1530,
+      1540,
+      1554,
+      1566
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      100,
+      1502
+     ],
+     "crop_box": [
+      107,
+      1468,
+      1503,
+      1615
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s8_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s8_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 9,
+     "page_staff_index": 9,
+     "lines": [
+      1669,
+      1682,
+      1694,
+      1706,
+      1718
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      96,
+      1503
+     ],
+     "crop_box": [
+      103,
+      1620,
+      1504,
+      1767
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s9_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s9_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s9_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 10,
+     "page_staff_index": 10,
+     "lines": [
+      1836,
+      1847,
+      1859,
+      1872,
+      1884
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      100,
+      1502
+     ],
+     "crop_box": [
+      107,
+      1788,
+      1503,
+      1932
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p052_s10_piece1.png",
+      "output/violin_t2/tchaik_test/p052_s10_piece2.png",
+      "output/violin_t2/tchaik_test/p052_s10_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  },
+  "p061": {
+   "file": "p061.png",
+   "angle": 0.0,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      220,
+      232,
+      245,
+      258,
+      270
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      79,
+      1346
+     ],
+     "crop_box": [
+      86,
+      170,
+      1347,
+      320
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s0_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s0_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      453,
+      465,
+      477,
+      491,
+      503
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      80,
+      1468
+     ],
+     "crop_box": [
+      87,
+      403,
+      1469,
+      552
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s1_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s1_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      679,
+      691,
+      704,
+      716,
+      729
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      78,
+      1476
+     ],
+     "crop_box": [
+      85,
+      629,
+      1477,
+      779
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s2_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s2_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      890,
+      903,
+      915,
+      928,
+      941
+     ],
+     "spacing": 12.75,
+     "x_range": [
+      76,
+      1411
+     ],
+     "crop_box": [
+      83,
+      839,
+      1412,
+      992
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s3_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s3_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      1082,
+      1095,
+      1107,
+      1120,
+      1133
+     ],
+     "spacing": 12.75,
+     "x_range": [
+      79,
+      1515
+     ],
+     "crop_box": [
+      86,
+      1031,
+      1516,
+      1184
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s4_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s4_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1286,
+      1299,
+      1311,
+      1324,
+      1336
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      79,
+      1516
+     ],
+     "crop_box": [
+      86,
+      1236,
+      1517,
+      1386
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s5_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s5_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1509,
+      1521,
+      1536,
+      1547,
+      1557
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      104,
+      1514
+     ],
+     "crop_box": [
+      111,
+      1461,
+      1515,
+      1595
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s6_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s6_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1701,
+      1713,
+      1726,
+      1738,
+      1749
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      212,
+      1515
+     ],
+     "crop_box": [
+      219,
+      1653,
+      1516,
+      1768
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s7_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s7_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1885,
+      1898,
+      1911,
+      1922,
+      1934
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      315,
+      1515
+     ],
+     "crop_box": [
+      322,
+      1836,
+      1516,
+      1954
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p061_s8_piece1.png",
+      "output/violin_t2/tchaik_test/p061_s8_piece2.png",
+      "output/violin_t2/tchaik_test/p061_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  },
+  "p070": {
+   "file": "p070.png",
+   "angle": 0.0,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      139,
+      153,
+      165,
+      177,
+      189
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      428,
+      1512
+     ],
+     "crop_box": [
+      435,
+      93,
+      1513,
+      239
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s0_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s0_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      306,
+      317,
+      330,
+      341,
+      355
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      422,
+      1510
+     ],
+     "crop_box": [
+      429,
+      266,
+      1511,
+      404
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s1_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s1_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      481,
+      494,
+      507,
+      519,
+      531
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      226,
+      1510
+     ],
+     "crop_box": [
+      233,
+      431,
+      1511,
+      581
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s2_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s2_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      650,
+      662,
+      674,
+      686,
+      698
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      570,
+      1510
+     ],
+     "crop_box": [
+      577,
+      608,
+      1511,
+      746
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s3_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s3_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      834,
+      845,
+      858,
+      872,
+      884
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      228,
+      1511
+     ],
+     "crop_box": [
+      235,
+      784,
+      1512,
+      934
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s4_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s4_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1006,
+      1018,
+      1030,
+      1043,
+      1055
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      110,
+      1512
+     ],
+     "crop_box": [
+      117,
+      967,
+      1513,
+      1104
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s5_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s5_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1177,
+      1189,
+      1202,
+      1215,
+      1227
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      92,
+      1486
+     ],
+     "crop_box": [
+      99,
+      1137,
+      1487,
+      1277
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s6_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s6_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1348,
+      1361,
+      1374,
+      1386,
+      1399
+     ],
+     "spacing": 12.75,
+     "x_range": [
+      185,
+      1387
+     ],
+     "crop_box": [
+      192,
+      1309,
+      1388,
+      1450
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s7_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s7_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1517,
+      1529,
+      1543,
+      1555,
+      1567
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      91,
+      1334
+     ],
+     "crop_box": [
+      98,
+      1467,
+      1335,
+      1617
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s8_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s8_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 9,
+     "page_staff_index": 9,
+     "lines": [
+      1691,
+      1705,
+      1717,
+      1729,
+      1743
+     ],
+     "spacing": 13.0,
+     "x_range": [
+      89,
+      1307
+     ],
+     "crop_box": [
+      96,
+      1639,
+      1308,
+      1793
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s9_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s9_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s9_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 10,
+     "page_staff_index": 10,
+     "lines": [
+      1869,
+      1881,
+      1893,
+      1906,
+      1919
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      89,
+      1119
+     ],
+     "crop_box": [
+      96,
+      1819,
+      1120,
+      1953
+     ],
+     "crops": [
+      "output/violin_t2/tchaik_test/p070_s10_piece1.png",
+      "output/violin_t2/tchaik_test/p070_s10_piece2.png",
+      "output/violin_t2/tchaik_test/p070_s10_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  }
+ }
+}

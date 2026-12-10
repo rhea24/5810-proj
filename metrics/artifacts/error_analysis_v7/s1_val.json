@@ -1,0 +1,1995 @@
+{
+ "benchmark": "s1_val",
+ "record": "D32",
+ "totals": {
+  "staves": 8768,
+  "tokens": 209290,
+  "errors": 964,
+  "audible_errors": 555,
+  "SER": 0.004606049022886903,
+  "SER_pct": 0.4606,
+  "SeqER": 0.07584397810218978,
+  "SER_final_barline_set_aside": 0.003323428213950579,
+  "PA": 0.9969349278568751,
+  "RA": 0.9989562584068975,
+  "NLA": 0.9963689553028688,
+  "staves_exact": 8103,
+  "staves_audible": 300
+ },
+ "categories": {
+  "barline": {
+   "total": 32586,
+   "sub": 4,
+   "del": 85,
+   "ins": 196,
+   "errors": 285,
+   "rate": 0.00875
+  },
+  "note": {
+   "total": 133778,
+   "sub": 251,
+   "del": 11,
+   "ins": 1,
+   "errors": 263,
+   "rate": 0.00197
+  },
+  "gracenote": {
+   "total": 2270,
+   "sub": 207,
+   "del": 26,
+   "ins": 24,
+   "errors": 257,
+   "rate": 0.11322
+  },
+  "tie": {
+   "total": 1259,
+   "sub": 3,
+   "del": 42,
+   "ins": 75,
+   "errors": 120,
+   "rate": 0.09531
+  },
+  "multirest": {
+   "total": 2188,
+   "sub": 11,
+   "del": 1,
+   "ins": 0,
+   "errors": 12,
+   "rate": 0.00548
+  },
+  "timeSignature": {
+   "total": 8798,
+   "sub": 11,
+   "del": 0,
+   "ins": 0,
+   "errors": 11,
+   "rate": 0.00125
+  },
+  "clef": {
+   "total": 8856,
+   "sub": 4,
+   "del": 0,
+   "ins": 4,
+   "errors": 8,
+   "rate": 0.0009
+  },
+  "rest": {
+   "total": 12732,
+   "sub": 4,
+   "del": 1,
+   "ins": 0,
+   "errors": 5,
+   "rate": 0.00039
+  },
+  "keySignature": {
+   "total": 6823,
+   "sub": 2,
+   "del": 1,
+   "ins": 0,
+   "errors": 3,
+   "rate": 0.00044
+  }
+ },
+ "ranked_classes": [
+  {
+   "class": "grace: order only (label order vs drawn order; official - order-free)",
+   "count": 221,
+   "share_of_all_errors": 0.2293,
+   "audible_count": 221
+  },
+  {
+   "class": "barline insertion: final position",
+   "count": 196,
+   "share_of_all_errors": 0.2033,
+   "audible_count": 0
+  },
+  {
+   "class": "note substitution: pitch only",
+   "count": 150,
+   "share_of_all_errors": 0.1556,
+   "audible_count": 150
+  },
+  {
+   "class": "barline deletion: final position",
+   "count": 85,
+   "share_of_all_errors": 0.0882,
+   "audible_count": 0
+  },
+  {
+   "class": "note substitution: duration only",
+   "count": 72,
+   "share_of_all_errors": 0.0747,
+   "audible_count": 72
+  },
+  {
+   "class": "tie insertion: same pitch across one barline (set-aside class)",
+   "count": 54,
+   "share_of_all_errors": 0.056,
+   "audible_count": 0
+  },
+  {
+   "class": "tie deletion",
+   "count": 42,
+   "share_of_all_errors": 0.0436,
+   "audible_count": 0
+  },
+  {
+   "class": "grace residual substitution (order-free)",
+   "count": 35,
+   "share_of_all_errors": 0.0363,
+   "audible_count": 35
+  },
+  {
+   "class": "tie insertion: other",
+   "count": 21,
+   "share_of_all_errors": 0.0218,
+   "audible_count": 0
+  },
+  {
+   "class": "note substitution: pitch+duration",
+   "count": 20,
+   "share_of_all_errors": 0.0207,
+   "audible_count": 20
+  },
+  {
+   "class": "timeSignature substitution",
+   "count": 11,
+   "share_of_all_errors": 0.0114,
+   "audible_count": 0
+  },
+  {
+   "class": "multirest substitution",
+   "count": 11,
+   "share_of_all_errors": 0.0114,
+   "audible_count": 11
+  },
+  {
+   "class": "note deletion",
+   "count": 11,
+   "share_of_all_errors": 0.0114,
+   "audible_count": 11
+  },
+  {
+   "class": "note read as barline",
+   "count": 5,
+   "share_of_all_errors": 0.0052,
+   "audible_count": 5
+  },
+  {
+   "class": "clef substitution",
+   "count": 4,
+   "share_of_all_errors": 0.0041,
+   "audible_count": 4
+  },
+  {
+   "class": "clef insertion",
+   "count": 4,
+   "share_of_all_errors": 0.0041,
+   "audible_count": 4
+  },
+  {
+   "class": "barline substitution",
+   "count": 4,
+   "share_of_all_errors": 0.0041,
+   "audible_count": 4
+  },
+  {
+   "class": "tie substitution",
+   "count": 3,
+   "share_of_all_errors": 0.0031,
+   "audible_count": 3
+  },
+  {
+   "class": "rest substitution",
+   "count": 3,
+   "share_of_all_errors": 0.0031,
+   "audible_count": 3
+  },
+  {
+   "class": "keySignature substitution",
+   "count": 2,
+   "share_of_all_errors": 0.0021,
+   "audible_count": 2
+  },
+  {
+   "class": "note read as tie",
+   "count": 2,
+   "share_of_all_errors": 0.0021,
+   "audible_count": 2
+  },
+  {
+   "class": "multirest deletion",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  },
+  {
+   "class": "note insertion",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  },
+  {
+   "class": "note read as keySignature",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  },
+  {
+   "class": "keySignature deletion",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  },
+  {
+   "class": "rest deletion",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  },
+  {
+   "class": "rest read as note",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  },
+  {
+   "class": "note read as gracenote",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  },
+  {
+   "class": "grace residual deletion (order-free)",
+   "count": 1,
+   "share_of_all_errors": 0.001,
+   "audible_count": 1
+  }
+ ],
+ "audible_classes": [
+  {
+   "class": "grace: order only (label order vs drawn order; official - order-free)",
+   "count": 221,
+   "share_of_all_errors": 0.3982
+  },
+  {
+   "class": "note substitution: pitch only",
+   "count": 150,
+   "share_of_all_errors": 0.2703
+  },
+  {
+   "class": "note substitution: duration only",
+   "count": 72,
+   "share_of_all_errors": 0.1297
+  },
+  {
+   "class": "grace residual substitution (order-free)",
+   "count": 35,
+   "share_of_all_errors": 0.0631
+  },
+  {
+   "class": "note substitution: pitch+duration",
+   "count": 20,
+   "share_of_all_errors": 0.036
+  },
+  {
+   "class": "multirest substitution",
+   "count": 11,
+   "share_of_all_errors": 0.0198
+  },
+  {
+   "class": "note deletion",
+   "count": 11,
+   "share_of_all_errors": 0.0198
+  },
+  {
+   "class": "note read as barline",
+   "count": 5,
+   "share_of_all_errors": 0.009
+  },
+  {
+   "class": "clef substitution",
+   "count": 4,
+   "share_of_all_errors": 0.0072
+  },
+  {
+   "class": "clef insertion",
+   "count": 4,
+   "share_of_all_errors": 0.0072
+  },
+  {
+   "class": "barline substitution",
+   "count": 4,
+   "share_of_all_errors": 0.0072
+  },
+  {
+   "class": "tie substitution",
+   "count": 3,
+   "share_of_all_errors": 0.0054
+  },
+  {
+   "class": "rest substitution",
+   "count": 3,
+   "share_of_all_errors": 0.0054
+  },
+  {
+   "class": "keySignature substitution",
+   "count": 2,
+   "share_of_all_errors": 0.0036
+  },
+  {
+   "class": "note read as tie",
+   "count": 2,
+   "share_of_all_errors": 0.0036
+  },
+  {
+   "class": "multirest deletion",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  },
+  {
+   "class": "note insertion",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  },
+  {
+   "class": "note read as keySignature",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  },
+  {
+   "class": "keySignature deletion",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  },
+  {
+   "class": "rest deletion",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  },
+  {
+   "class": "rest read as note",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  },
+  {
+   "class": "note read as gracenote",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  },
+  {
+   "class": "grace residual deletion (order-free)",
+   "count": 1,
+   "share_of_all_errors": 0.0018
+  }
+ ],
+ "notes": {
+  "substitutions": {
+   "total": 251,
+   "pitch_only": 150,
+   "duration_only": 72,
+   "pitch_and_duration": 20,
+   "class_change": {
+    "note->barline": 5,
+    "note->keySignature": 1,
+    "note->gracenote": 1,
+    "note->tie": 2
+   }
+  },
+  "pitch_errors": {
+   "n": 170,
+   "diatonic_distance_signed": {
+    "-10": 2,
+    "-8": 1,
+    "-7": 1,
+    "-6": 5,
+    "-4": 5,
+    "-2": 21,
+    "-1": 5,
+    "0": 74,
+    "1": 1,
+    "2": 27,
+    "4": 7,
+    "6": 6,
+    "7": 1,
+    "8": 4,
+    "10": 4,
+    "11": 2,
+    "12": 4
+   },
+   "semitone_distance_signed": {
+    "-17": 2,
+    "-14": 1,
+    "-12": 1,
+    "-11": 1,
+    "-10": 4,
+    "-7": 5,
+    "-4": 10,
+    "-3": 11,
+    "-2": 5,
+    "-1": 28,
+    "1": 46,
+    "2": 1,
+    "3": 20,
+    "4": 7,
+    "7": 7,
+    "10": 4,
+    "11": 2,
+    "12": 1,
+    "14": 4,
+    "17": 2,
+    "18": 2,
+    "19": 2,
+    "20": 2,
+    "21": 2
+   },
+   "shape": {
+    "third": 48,
+    "other": 40,
+    "accidental_only": 74,
+    "one_step": 6,
+    "octave": 2
+   },
+   "accidental_involved": 119,
+   "accidental_true": 104,
+   "accidental_pred": 30,
+   "accidental_only_same_position": 74,
+   "by_clef": {
+    "clef-G2": 63,
+    "clef-C1": 37,
+    "clef-F4": 30,
+    "clef-C4": 25,
+    "clef-C3": 9,
+    "clef-C2": 6
+   },
+   "true_position_band": {
+    "ledger2_above": 6,
+    "beyond_below": 8,
+    "ledger2_below": 7,
+    "ledger1_below": 11,
+    "beyond_above": 6,
+    "inside": 118,
+    "edge_space": 9,
+    "ledger1_above": 5
+   },
+   "pred_position_band": {
+    "ledger1_above": 13,
+    "ledger1_below": 16,
+    "ledger2_below": 6,
+    "beyond_above": 8,
+    "edge_space": 20,
+    "inside": 95,
+    "ledger2_above": 10,
+    "beyond_below": 2
+   },
+   "true_outside_staff": 52,
+   "ledger_miscount": 32,
+   "ledger_miscount_share_of_outside": 0.4808,
+   "accidental_change": {
+    "none": 51,
+    "changed": 15,
+    "dropped": 89,
+    "added": 15
+   },
+   "rare_spelling_true": 26,
+   "true_at_or_beyond_second_ledger_line": 27,
+   "true_at_or_beyond_second_ledger_line_third_off": 17,
+   "population": {
+    "notes": 133778,
+    "with_accidental": 27903,
+    "rare_spelling": 98,
+    "at_or_beyond_second_ledger_line": 2336,
+    "outside_staff": 24548
+   },
+   "wrong_share_of_population": {
+    "all_notes": 0.00127,
+    "with_accidental": 0.00373,
+    "rare_spelling": 0.26531,
+    "at_or_beyond_second_ledger_line": 0.01156,
+    "outside_staff": 0.00212
+   },
+   "shape_by_band": {
+    "beyond_above": {
+     "accidental_only": 1,
+     "third": 4,
+     "other": 1
+    },
+    "beyond_below": {
+     "other": 3,
+     "third": 5
+    },
+    "edge_space": {
+     "third": 1,
+     "accidental_only": 5,
+     "other": 2,
+     "one_step": 1
+    },
+    "inside": {
+     "accidental_only": 55,
+     "third": 26,
+     "other": 30,
+     "one_step": 5,
+     "octave": 2
+    },
+    "ledger1_above": {
+     "third": 2,
+     "accidental_only": 3
+    },
+    "ledger1_below": {
+     "third": 2,
+     "other": 4,
+     "accidental_only": 5
+    },
+    "ledger2_above": {
+     "third": 2,
+     "accidental_only": 4
+    },
+    "ledger2_below": {
+     "third": 6,
+     "accidental_only": 1
+    }
+   },
+   "top_pairs": [
+    [
+     "Cb5->C5",
+     10
+    ],
+    [
+     "Ab4->A4",
+     6
+    ],
+    [
+     "Db4->D4",
+     5
+    ],
+    [
+     "Db3->D3",
+     5
+    ],
+    [
+     "E#4->E4",
+     5
+    ],
+    [
+     "G#4->G4",
+     5
+    ],
+    [
+     "E3->G3",
+     4
+    ],
+    [
+     "C#5->C5",
+     4
+    ],
+    [
+     "E#3->E3",
+     4
+    ],
+    [
+     "Gb3->G3",
+     4
+    ],
+    [
+     "Gb4->G4",
+     3
+    ],
+    [
+     "Db6->D6",
+     3
+    ],
+    [
+     "Ab4->Bb3",
+     3
+    ],
+    [
+     "C6->A5",
+     2
+    ],
+    [
+     "C3->G3",
+     2
+    ]
+   ],
+   "accidental_mechanism": {
+    "definition": "for a pitch error whose TRUE note carries an accidental: 'drawn' = an accidental glyph stands right before the note in the agnostic label; 'key_signature' = no glyph, the alteration is the key signature's; 'carried_in_bar' = no glyph and not in the key",
+    "staves_with_agnostic": 8768,
+    "staves": 8768,
+    "true_accidental_by_mechanism": {
+     "drawn": 29,
+     "key_signature": 75
+    },
+    "dropped_by_mechanism": {
+     "key_signature": 68,
+     "drawn": 21
+    },
+    "changed_by_mechanism": {
+     "drawn": 8,
+     "key_signature": 7
+    },
+    "added_by_glyph": {
+     "natural_drawn": 1,
+     "no_glyph": 14
+    },
+    "dropped_key_signature_by_key": {
+     "keySignature-AbM": 13,
+     "keySignature-EbM": 10,
+     "keySignature-AM": 10,
+     "keySignature-DbM": 9,
+     "keySignature-DM": 6,
+     "keySignature-GbM": 6,
+     "keySignature-C#M": 4,
+     "keySignature-BbM": 3,
+     "keySignature-F#M": 3,
+     "keySignature-EM": 2,
+     "keySignature-FM": 2
+    },
+    "dropped_top_pairs_by_mechanism": {
+     "key_signature": [
+      [
+       "Ab4->A4",
+       6
+      ],
+      [
+       "Cb5->C5",
+       6
+      ],
+      [
+       "Db3->D3",
+       5
+      ],
+      [
+       "C#5->C5",
+       4
+      ],
+      [
+       "G#4->G4",
+       4
+      ],
+      [
+       "Gb3->G3",
+       4
+      ],
+      [
+       "Db4->D4",
+       3
+      ],
+      [
+       "E#3->E3",
+       3
+      ]
+     ],
+     "drawn": [
+      [
+       "Cb5->C5",
+       4
+      ],
+      [
+       "E#4->E4",
+       2
+      ],
+      [
+       "Db4->D4",
+       2
+      ],
+      [
+       "Gb4->G4",
+       1
+      ],
+      [
+       "Fb4->F4",
+       1
+      ],
+      [
+       "E#3->E3",
+       1
+      ],
+      [
+       "C#2->E2",
+       1
+      ],
+      [
+       "Db6->D6",
+       1
+      ]
+     ]
+    },
+    "rare_spelling_errors_by_mechanism": {
+     "drawn": 13,
+     "key_signature": 13
+    },
+    "population_by_mechanism": {
+     "drawn": 2875,
+     "key_signature": 25028
+    },
+    "population_rare_spelling_by_mechanism": {
+     "drawn": 82,
+     "key_signature": 16
+    },
+    "population_plain_notes_with_natural_glyph": 1341,
+    "wrong_share_by_mechanism": {
+     "drawn": 0.01009,
+     "key_signature": 0.003
+    }
+   }
+  },
+  "duration_errors": {
+   "n": 92,
+   "subkind": {
+    "dot_only": 30,
+    "fermata_only": 8,
+    "one_flag_or_beam_level": 36,
+    "level_and_dot": 10,
+    "dot_and_fermata": 2,
+    "two_or_more_levels": 5,
+    "other": 1
+   },
+   "direction": {
+    "none": 40,
+    "pred_coarser": 35,
+    "pred_finer": 17
+   },
+   "level_delta": {
+    "-3": 3,
+    "-2": 2,
+    "-1": 30,
+    "0": 40,
+    "1": 7,
+    "2": 2,
+    "3": 6,
+    "4": 1,
+    "5": 1
+   },
+   "dot_delta": {
+    "-1": 35,
+    "0": 50,
+    "-2": 6,
+    "1": 1
+   },
+   "fermata_delta": {
+    "0": 80,
+    "-1": 12
+   },
+   "top_pairs": [
+    [
+     "sixty_fourth->thirty_second",
+     16
+    ],
+    [
+     "quarter..->quarter.",
+     7
+    ],
+    [
+     "eighth..->eighth.",
+     6
+    ],
+    [
+     "thirty_second.->sixteenth.",
+     6
+    ],
+    [
+     "sixteenth.->sixteenth",
+     4
+    ],
+    [
+     "eighth..->quarter..",
+     4
+    ],
+    [
+     "double_whole.->double_whole",
+     4
+    ],
+    [
+     "eighth..->eighth",
+     3
+    ],
+    [
+     "quarter._fermata->quarter.",
+     3
+    ],
+    [
+     "eighth..->half.",
+     2
+    ],
+    [
+     "eighth..->whole",
+     2
+    ],
+    [
+     "half.->half",
+     2
+    ],
+    [
+     "half._fermata->half.",
+     2
+    ],
+    [
+     "double_whole_fermata->double_whole",
+     2
+    ],
+    [
+     "quarter->eighth",
+     2
+    ],
+    [
+     "quadruple_whole.->half.",
+     2
+    ],
+    [
+     "whole._fermata->whole_fermata",
+     2
+    ],
+    [
+     "sixteenth._fermata->sixteenth.",
+     1
+    ],
+    [
+     "thirty_second->sixteenth",
+     1
+    ],
+    [
+     "thirty_second.->thirty_second",
+     1
+    ]
+   ]
+  },
+  "deletions": {
+   "n": 11,
+   "position": {
+    "internal": 9,
+    "after_barline": 1,
+    "before_barline": 2
+   },
+   "duration": {
+    "eighth": 1,
+    "whole_fermata": 1,
+    "eighth.": 1,
+    "eighth..": 2,
+    "whole._fermata": 1,
+    "double_whole": 3,
+    "whole": 2
+   }
+  },
+  "insertions": {
+   "n": 1,
+   "position": {
+    "before_barline": 1
+   },
+   "duration": {
+    "sixty_fourth": 1
+   }
+  }
+ },
+ "grace": {
+  "official_errors": 257,
+  "order_free_errors": 36,
+  "order_only": 221,
+  "official_sub_kind": {
+   "pitch": 194,
+   "duration": 4,
+   "class": 7,
+   "both": 2
+  },
+  "official_in_run": {
+   "run/del": 25,
+   "run/ins": 24,
+   "run/sub": 186,
+   "single/sub": 21,
+   "single/del": 1
+  },
+  "official_pitch_shape": {
+   "one_step": 108,
+   "other": 10,
+   "third": 64,
+   "octave": 2,
+   "accidental_only": 12
+  },
+  "official_pitch_diatonic": {
+   "-7": 1,
+   "-5": 1,
+   "-4": 1,
+   "-3": 2,
+   "-2": 32,
+   "-1": 52,
+   "0": 12,
+   "1": 56,
+   "2": 32,
+   "3": 3,
+   "4": 1,
+   "5": 1,
+   "7": 1,
+   "12": 1
+  },
+  "official_duration_pairs": [
+   [
+    "eighth->sixteenth",
+    1
+   ],
+   [
+    "eighth.->eighth",
+    1
+   ],
+   [
+    "thirty_second->sixteenth",
+    1
+   ],
+   [
+    "sixteenth.->thirty_second",
+    1
+   ],
+   [
+    "quarter->eighth",
+    1
+   ],
+   [
+    "sixteenth->thirty_second",
+    1
+   ]
+  ],
+  "class_change": {
+   "gracenote->note": 4,
+   "gracenote->timeSignature": 1,
+   "gracenote->barline": 1,
+   "gracenote->keySignature": 1
+  },
+  "score": {
+   "n_staves": 8768,
+   "official": {
+    "total": 2270,
+    "sub": 207,
+    "del": 26,
+    "ins": 24,
+    "errors": 257,
+    "error_pct": 11.322
+   },
+   "order_free": {
+    "total": 2270,
+    "sub": 35,
+    "del": 1,
+    "ins": 0,
+    "errors": 36,
+    "error_pct": 1.586
+   },
+   "errors_removed_by_order": 221,
+   "share_of_errors_that_are_order": 0.8599,
+   "official_breakdown": {
+    "tokens": {
+     "single": {
+      "tokens": 1786,
+      "sub": 21,
+      "del": 1,
+      "ins": 0,
+      "wrong": 22,
+      "wrong_pct": 1.23
+     },
+     "run": {
+      "tokens": 484,
+      "sub": 186,
+      "del": 25,
+      "ins": 24,
+      "wrong": 235,
+      "wrong_pct": 48.55
+     }
+    },
+    "insertions_away_from_grace": 0,
+    "by_label_direction": {
+     "asc": {
+      "runs": 73,
+      "runs_wrong": 14,
+      "tokens": 156,
+      "tokens_wrong": 26,
+      "exactly_reversed": 12,
+      "runs_wrong_pct": 19.2,
+      "tokens_wrong_pct": 16.7
+     },
+     "desc": {
+      "runs": 77,
+      "runs_wrong": 58,
+      "tokens": 169,
+      "tokens_wrong": 113,
+      "exactly_reversed": 52,
+      "runs_wrong_pct": 75.3,
+      "tokens_wrong_pct": 66.9
+     },
+     "mixed": {
+      "runs": 46,
+      "runs_wrong": 45,
+      "tokens": 159,
+      "tokens_wrong": 96,
+      "exactly_reversed": 0,
+      "runs_wrong_pct": 97.8,
+      "tokens_wrong_pct": 60.4
+     }
+    }
+   },
+   "order_free_breakdown": {
+    "tokens": {
+     "single": {
+      "tokens": 1786,
+      "sub": 21,
+      "del": 1,
+      "ins": 0,
+      "wrong": 22,
+      "wrong_pct": 1.23
+     },
+     "run": {
+      "tokens": 484,
+      "sub": 14,
+      "del": 0,
+      "ins": 0,
+      "wrong": 14,
+      "wrong_pct": 2.89
+     }
+    },
+    "insertions_away_from_grace": 0,
+    "by_label_direction": {
+     "asc": {
+      "runs": 73,
+      "runs_wrong": 2,
+      "tokens": 156,
+      "tokens_wrong": 2,
+      "exactly_reversed": 0,
+      "runs_wrong_pct": 2.7,
+      "tokens_wrong_pct": 1.3
+     },
+     "desc": {
+      "runs": 77,
+      "runs_wrong": 3,
+      "tokens": 169,
+      "tokens_wrong": 4,
+      "exactly_reversed": 0,
+      "runs_wrong_pct": 3.9,
+      "tokens_wrong_pct": 2.4
+     },
+     "mixed": {
+      "runs": 46,
+      "runs_wrong": 5,
+      "tokens": 159,
+      "tokens_wrong": 8,
+      "exactly_reversed": 0,
+      "runs_wrong_pct": 10.9,
+      "tokens_wrong_pct": 5.0
+     }
+    }
+   }
+  }
+ },
+ "ties": {
+  "errors": 120,
+  "by_type": {
+   "sub": 3,
+   "ins": 75,
+   "del": 42
+  },
+  "by_type_and_context": {
+   "sub/adjacent-same": 1,
+   "ins/barline-same": 54,
+   "ins/adjacent-same": 17,
+   "del/barline-same": 25,
+   "ins/adjacent-diff": 2,
+   "del/adjacent-diff": 5,
+   "del/adjacent-same": 12,
+   "sub/adjacent-diff": 2,
+   "ins/barline-diff": 2
+  },
+  "set_aside_class": {
+   "ins/set-aside": 54,
+   "del/set-aside": 25
+  },
+  "official_row": {
+   "total": 1259,
+   "sub": 3,
+   "del": 42,
+   "ins": 75,
+   "errors": 120,
+   "error_pct": 9.531
+  },
+  "set_aside_row": {
+   "total": 644,
+   "sub": 1,
+   "del": 19,
+   "ins": 22,
+   "errors": 42,
+   "error_pct": 6.522
+  },
+  "set_aside_detail": {
+   "removed_pred": 643,
+   "removed_gt": 615,
+   "pred_right": 587,
+   "pred_wrong": 56,
+   "gt_found": 590,
+   "gt_missed": 25
+  }
+ },
+ "barlines": {
+  "errors": 285,
+  "by_type": {
+   "ins": 196,
+   "del": 85,
+   "sub": 4
+  },
+  "by_type_and_where": {
+   "ins/final": 196,
+   "del/final": 85,
+   "sub/internal": 2,
+   "sub/final": 2
+  },
+  "doubled_barline": {},
+  "after_multirest": {},
+  "next_to_special_barline": {},
+  "variant": {
+   "barline": 285
+  },
+  "neighbour_classes": [
+   [
+    "ins: note|None",
+    162
+   ],
+   [
+    "del: note|None",
+    70
+   ],
+   [
+    "ins: rest|None",
+    34
+   ],
+   [
+    "del: rest|None",
+    14
+   ],
+   [
+    "sub: note|None",
+    2
+   ],
+   [
+    "del: gracenote|None",
+    1
+   ],
+   [
+    "sub: note|gracenote",
+    1
+   ],
+   [
+    "sub: rest|gracenote",
+    1
+   ]
+  ],
+  "substitution_pairs": [
+   [
+    "barline->gracenote-G4_thirty_second",
+    1
+   ],
+   [
+    "barline->note-D5_quarter.",
+    1
+   ],
+   [
+    "barline->gracenote-D4_eighth",
+    1
+   ],
+   [
+    "barline->note-Bb2_double_whole",
+    1
+   ]
+  ]
+ },
+ "rests": {
+  "errors": 5,
+  "by_type": {
+   "sub": 4,
+   "del": 1
+  },
+  "substitution_pairs": [
+   [
+    "rest-sixty_fourth->rest-thirty_second",
+    2
+   ],
+   [
+    "rest-eighth..->rest-eighth.",
+    1
+   ],
+   [
+    "rest-sixteenth->note-C5_thirty_second",
+    1
+   ]
+  ],
+  "deleted": [
+   [
+    "rest-sixteenth",
+    1
+   ]
+  ],
+  "inserted": [],
+  "duration_subkind": {
+   "one_flag_or_beam_level": 2,
+   "dot_only": 1
+  }
+ },
+ "multirests": {
+  "errors": 12,
+  "by_type": {
+   "del": 1,
+   "sub": 11
+  },
+  "substitution_pairs": [
+   [
+    "multirest-54->multirest-24",
+    2
+   ],
+   [
+    "multirest-55->multirest-35",
+    1
+   ],
+   [
+    "multirest-88->multirest-28",
+    1
+   ],
+   [
+    "multirest-68->multirest-38",
+    1
+   ],
+   [
+    "multirest-66->multirest-36",
+    1
+   ],
+   [
+    "multirest-51->multirest-21",
+    1
+   ],
+   [
+    "multirest-56->multirest-36",
+    1
+   ],
+   [
+    "multirest-58->multirest-38",
+    1
+   ],
+   [
+    "multirest-46->multirest-43",
+    1
+   ],
+   [
+    "multirest-126->multirest-1",
+    1
+   ]
+  ],
+  "deleted": [
+   [
+    "multirest-107",
+    1
+   ]
+  ],
+  "inserted": [],
+  "multirest_delta": {
+   "-20": 3,
+   "-60": 1,
+   "-30": 5,
+   "-3": 1,
+   "-125": 1
+  },
+  "multirest_digits": {
+   "2->2": 10,
+   "3->1": 1
+  }
+ },
+ "clefs": {
+  "errors": 8,
+  "by_type": {
+   "sub": 4,
+   "ins": 4
+  },
+  "substitution_pairs": [
+   [
+    "clef-G2->clef-F4",
+    2
+   ],
+   [
+    "clef-F4->clef-G2",
+    1
+   ],
+   [
+    "clef-F4->clef-C1",
+    1
+   ]
+  ],
+  "deleted": [],
+  "inserted": [
+   [
+    "clef-C1",
+    2
+   ],
+   [
+    "clef-G2",
+    1
+   ],
+   [
+    "clef-F4",
+    1
+   ]
+  ]
+ },
+ "keySignatures": {
+  "errors": 3,
+  "by_type": {
+   "sub": 2,
+   "del": 1
+  },
+  "substitution_pairs": [
+   [
+    "keySignature-C#M->keySignature-BM",
+    1
+   ],
+   [
+    "keySignature-GbM->keySignature-DbM",
+    1
+   ]
+  ],
+  "deleted": [
+   [
+    "keySignature-CM",
+    1
+   ]
+  ],
+  "inserted": []
+ },
+ "timeSignatures": {
+  "errors": 11,
+  "by_type": {
+   "sub": 11
+  },
+  "substitution_pairs": [
+   [
+    "timeSignature-24/16->timeSignature-2/4",
+    2
+   ],
+   [
+    "timeSignature-2/3->timeSignature-2/2",
+    2
+   ],
+   [
+    "timeSignature-8/2->timeSignature-3/2",
+    2
+   ],
+   [
+    "timeSignature-6/16->timeSignature-1/2",
+    1
+   ],
+   [
+    "timeSignature-12/16->timeSignature-2/2",
+    1
+   ],
+   [
+    "timeSignature-7/4->timeSignature-2/4",
+    1
+   ],
+   [
+    "timeSignature-5/4->timeSignature-3/4",
+    1
+   ],
+   [
+    "timeSignature-4/1->timeSignature-4/4",
+    1
+   ]
+  ],
+  "deleted": [],
+  "inserted": []
+ },
+ "staff_level": {
+  "staves": 8768,
+  "exact": 8103,
+  "wrong": 665,
+  "audible": 300,
+  "tie_only": 92,
+  "notation_only": 267,
+  "tie_notation": 6,
+  "errors_per_staff": {
+   "0": 8103,
+   "1": 485,
+   "2": 124,
+   "3+": 56
+  },
+  "audible_staves_with_one_error": 141,
+  "audible_staves_with_one_audible_error": 149,
+  "audible_staves_single_class_dominant": {
+   "grace order": 87,
+   "pitch": 121,
+   "duration": 48,
+   "deletion": 10,
+   "other": 26,
+   "pitch+duration": 8
+  },
+  "audible_staves_single_class_pure": {
+   "grace order": 87,
+   "pitch": 108,
+   "duration": 41,
+   "mixed": 27,
+   "deletion": 5,
+   "other": 26,
+   "pitch+duration": 6
+  },
+  "size": {
+   "exact": {
+    "n": 8103,
+    "tokens_median": 23,
+    "tokens_mean": 23.86,
+    "width_px_median": 1268,
+    "width_px_mean": 1309.8
+   },
+   "wrong": {
+    "n": 665,
+    "tokens_median": 23,
+    "tokens_mean": 23.97,
+    "width_px_median": 1333,
+    "width_px_mean": 1398.0
+   },
+   "audibly_wrong": {
+    "n": 300,
+    "tokens_median": 25.0,
+    "tokens_mean": 24.97,
+    "width_px_median": 1334.5,
+    "width_px_mean": 1402.3
+   }
+  },
+  "by_width": [
+   {
+    "width_px": "0-800",
+    "staves": 277,
+    "wrong_share": 0.065,
+    "audible_share": 0.0289,
+    "errors_per_1000_tokens": 5.89
+   },
+   {
+    "width_px": "800-1200",
+    "staves": 3260,
+    "wrong_share": 0.0623,
+    "audible_share": 0.0261,
+    "errors_per_1000_tokens": 4.03
+   },
+   {
+    "width_px": "1200-1600",
+    "staves": 3902,
+    "wrong_share": 0.072,
+    "audible_share": 0.0351,
+    "errors_per_1000_tokens": 4.3
+   },
+   {
+    "width_px": "1600-2000",
+    "staves": 191,
+    "wrong_share": 0.0995,
+    "audible_share": 0.0471,
+    "errors_per_1000_tokens": 6.69
+   },
+   {
+    "width_px": "2000-max",
+    "staves": 1138,
+    "wrong_share": 0.1265,
+    "audible_share": 0.0536,
+    "errors_per_1000_tokens": 6.23
+   }
+  ],
+  "by_length": [
+   {
+    "tokens": "0-15",
+    "staves": 419,
+    "wrong_share": 0.105,
+    "audible_share": 0.0573,
+    "errors_per_1000_tokens": 11.27
+   },
+   {
+    "tokens": "15-25",
+    "staves": 4552,
+    "wrong_share": 0.0718,
+    "audible_share": 0.025,
+    "errors_per_1000_tokens": 4.33
+   },
+   {
+    "tokens": "25-35",
+    "staves": 3407,
+    "wrong_share": 0.0734,
+    "audible_share": 0.0396,
+    "errors_per_1000_tokens": 4.33
+   },
+   {
+    "tokens": "35-50",
+    "staves": 386,
+    "wrong_share": 0.114,
+    "audible_share": 0.0699,
+    "errors_per_1000_tokens": 5.8
+   },
+   {
+    "tokens": "50-max",
+    "staves": 4,
+    "wrong_share": 0.0,
+    "audible_share": 0.0,
+    "errors_per_1000_tokens": 0.0
+   }
+  ],
+  "top20": [
+   {
+    "id": "201008313-1_1_1",
+    "errors": 9,
+    "audible_errors": 9,
+    "tokens": 25,
+    "classes": {
+     "note substitution: pitch+duration": 5,
+     "note substitution: pitch only": 2,
+     "note substitution: duration only": 2
+    },
+    "audible_class": "pitch+duration"
+   },
+   {
+    "id": "000126098-1_1_1",
+    "errors": 8,
+    "audible_errors": 8,
+    "tokens": 37,
+    "classes": {
+     "grace substitution: pitch only": 8
+    },
+    "audible_class": "grace order"
+   },
+   {
+    "id": "000121222-1_1_2",
+    "errors": 7,
+    "audible_errors": 7,
+    "tokens": 27,
+    "classes": {
+     "note substitution: pitch only": 5,
+     "grace substitution: pitch only": 2
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000101159-1_1_1",
+    "errors": 6,
+    "audible_errors": 6,
+    "tokens": 31,
+    "classes": {
+     "grace substitution: pitch only": 4,
+     "grace deletion": 1,
+     "grace insertion": 1
+    },
+    "audible_class": "grace order"
+   },
+   {
+    "id": "000122080-1_1_1",
+    "errors": 6,
+    "audible_errors": 6,
+    "tokens": 31,
+    "classes": {
+     "note substitution: pitch only": 6
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000128175-1_2_1",
+    "errors": 6,
+    "audible_errors": 6,
+    "tokens": 36,
+    "classes": {
+     "grace substitution: pitch only": 6
+    },
+    "audible_class": "grace order"
+   },
+   {
+    "id": "211002418-1_1_1",
+    "errors": 6,
+    "audible_errors": 6,
+    "tokens": 10,
+    "classes": {
+     "note deletion": 1,
+     "note substitution: duration only": 4,
+     "note substitution: pitch+duration": 1
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "000116653-1_1_1",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 29,
+    "classes": {
+     "grace insertion": 1,
+     "grace deletion": 1,
+     "grace substitution: pitch only": 3
+    },
+    "audible_class": "grace order"
+   },
+   {
+    "id": "000122164-1_2_1",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 34,
+    "classes": {
+     "rest substitution": 2,
+     "note substitution: duration only": 3
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "000125103-1_1_1",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 30,
+    "classes": {
+     "grace substitution: pitch only": 2,
+     "grace deletion": 1,
+     "note read as gracenote": 1,
+     "barline substitution": 1
+    },
+    "audible_class": "grace order"
+   },
+   {
+    "id": "230005669-1_2_1",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 21,
+    "classes": {
+     "note substitution: duration only": 3,
+     "note substitution: pitch only": 1,
+     "note substitution: pitch+duration": 1
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "000120646-5_1_1",
+    "errors": 5,
+    "audible_errors": 4,
+    "tokens": 14,
+    "classes": {
+     "timeSignature substitution": 1,
+     "note substitution: pitch only": 3,
+     "note read as barline": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000102289-4_1_1",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 18,
+    "classes": {
+     "clef substitution": 1,
+     "clef insertion": 1,
+     "note substitution: pitch only": 2
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000105465-1_1_1",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 23,
+    "classes": {
+     "note substitution: pitch only": 4
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000108186-1_1_2",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 28,
+    "classes": {
+     "note substitution: pitch only": 4
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000110660-1_1_1",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 21,
+    "classes": {
+     "note substitution: duration only": 1,
+     "note substitution: pitch only": 1,
+     "note insertion": 1,
+     "note read as barline": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000112566-1_1_2",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 33,
+    "classes": {
+     "note substitution: duration only": 4
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "000113443-1_1_1",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 28,
+    "classes": {
+     "note substitution: pitch only": 4
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "000115796-1_1_2",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 26,
+    "classes": {
+     "rest substitution": 1,
+     "note deletion": 2,
+     "note substitution: duration only": 1
+    },
+    "audible_class": "deletion"
+   },
+   {
+    "id": "000116600-7_1_1",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 33,
+    "classes": {
+     "grace substitution: pitch only": 4
+    },
+    "audible_class": "grace order"
+   }
+  ]
+ },
+ "confidence": {
+  "wrong_tokens": {
+   "n": 797,
+   "median": 0.8506,
+   "mean": 0.743,
+   "share_below_0.9": 0.5558,
+   "share_below_0.6": 0.2898
+  },
+  "tokens_around_wrong": {
+   "n": 1617,
+   "median": 0.9999,
+   "mean": 0.9578,
+   "share_below_0.9": 0.1027,
+   "share_below_0.6": 0.039
+  },
+  "tokens_around_deletions": {
+   "n": 249,
+   "median": 1.0,
+   "mean": 0.9794,
+   "share_below_0.9": 0.0482,
+   "share_below_0.6": 0.0201
+  },
+  "correct_tokens": {
+   "n": 208626,
+   "median": 1.0,
+   "mean": 0.9984,
+   "share_below_0.9": 0.0033,
+   "share_below_0.6": 0.0006
+  },
+  "wrong_token_is_staff_minimum": 446,
+  "wrong_token_in_staff_two_lowest": 580,
+  "wrong_tokens_with_confidence": 797,
+  "share_wrong_is_staff_minimum": 0.5596,
+  "audibly_wrong_staves_with_min_conf_below_0.9": 234,
+  "audibly_wrong_staves": 300,
+  "by_class": {
+   "barline insertion: final position": {
+    "n": 196,
+    "median": 0.9424,
+    "mean": 0.8568,
+    "share_below_0.9": 0.4235,
+    "share_below_0.6": 0.1071
+   },
+   "grace substitution: pitch only": {
+    "n": 194,
+    "median": 0.9835,
+    "mean": 0.8972,
+    "share_below_0.9": 0.268,
+    "share_below_0.6": 0.0928
+   },
+   "note substitution: pitch only": {
+    "n": 150,
+    "median": 0.6079,
+    "mean": 0.603,
+    "share_below_0.9": 0.82,
+    "share_below_0.6": 0.48
+   },
+   "note substitution: duration only": {
+    "n": 72,
+    "median": 0.5286,
+    "mean": 0.5242,
+    "share_below_0.9": 0.8194,
+    "share_below_0.6": 0.6111
+   },
+   "tie insertion: same pitch across one barline (set-aside class)": {
+    "n": 54,
+    "median": 0.743,
+    "mean": 0.7167,
+    "share_below_0.9": 0.7407,
+    "share_below_0.6": 0.3889
+   },
+   "grace insertion": {
+    "n": 24,
+    "median": 0.9521,
+    "mean": 0.8961,
+    "share_below_0.9": 0.2917,
+    "share_below_0.6": 0.0417
+   },
+   "tie insertion: other": {
+    "n": 21,
+    "median": 0.8093,
+    "mean": 0.7353,
+    "share_below_0.9": 0.7619,
+    "share_below_0.6": 0.3333
+   },
+   "note substitution: pitch+duration": {
+    "n": 20,
+    "median": 0.1331,
+    "mean": 0.1497,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   },
+   "timeSignature substitution": {
+    "n": 11,
+    "median": 0.9416,
+    "mean": 0.8602,
+    "share_below_0.9": 0.4545,
+    "share_below_0.6": 0.0909
+   },
+   "multirest substitution": {
+    "n": 11,
+    "median": 0.2551,
+    "mean": 0.2772,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   },
+   "note read as barline": {
+    "n": 5,
+    "median": 0.1982,
+    "mean": 0.3734,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 0.6
+   },
+   "clef substitution": {
+    "n": 4,
+    "median": 1.0,
+    "mean": 1.0,
+    "share_below_0.9": 0.0,
+    "share_below_0.6": 0.0
+   },
+   "grace substitution: duration only": {
+    "n": 4,
+    "median": 0.6325,
+    "mean": 0.6237,
+    "share_below_0.9": 0.75,
+    "share_below_0.6": 0.5
+   },
+   "clef insertion": {
+    "n": 4,
+    "median": 0.9295,
+    "mean": 0.8572,
+    "share_below_0.9": 0.5,
+    "share_below_0.6": 0.25
+   },
+   "grace read as note": {
+    "n": 4,
+    "median": 0.5971,
+    "mean": 0.6237,
+    "share_below_0.9": 0.75,
+    "share_below_0.6": 0.5
+   },
+   "barline substitution": {
+    "n": 4,
+    "median": 0.917,
+    "mean": 0.9265,
+    "share_below_0.9": 0.25,
+    "share_below_0.6": 0.0
+   },
+   "tie substitution": {
+    "n": 3,
+    "median": 0.9999,
+    "mean": 0.9485,
+    "share_below_0.9": 0.3333,
+    "share_below_0.6": 0.0
+   },
+   "rest substitution": {
+    "n": 3,
+    "median": 0.9994,
+    "mean": 0.787,
+    "share_below_0.9": 0.3333,
+    "share_below_0.6": 0.3333
+   },
+   "keySignature substitution": {
+    "n": 2,
+    "median": 0.8134,
+    "mean": 0.8134,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 0.0
+   },
+   "grace substitution: pitch+duration": {
+    "n": 2,
+    "median": 0.9092,
+    "mean": 0.9092,
+    "share_below_0.9": 0.5,
+    "share_below_0.6": 0.0
+   },
+   "note read as tie": {
+    "n": 2,
+    "median": 0.7082,
+    "mean": 0.7082,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 0.0
+   },
+   "note insertion": {
+    "n": 1,
+    "median": 0.5545,
+    "mean": 0.5545,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   },
+   "note read as keySignature": {
+    "n": 1,
+    "median": 0.0999,
+    "mean": 0.0999,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   },
+   "grace read as timeSignature": {
+    "n": 1,
+    "median": 0.0804,
+    "mean": 0.0804,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   },
+   "rest read as note": {
+    "n": 1,
+    "median": 0.3104,
+    "mean": 0.3104,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   },
+   "note read as gracenote": {
+    "n": 1,
+    "median": 0.9963,
+    "mean": 0.9963,
+    "share_below_0.9": 0.0,
+    "share_below_0.6": 0.0
+   },
+   "grace read as barline": {
+    "n": 1,
+    "median": 0.5662,
+    "mean": 0.5662,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   },
+   "grace read as keySignature": {
+    "n": 1,
+    "median": 0.1805,
+    "mean": 0.1805,
+    "share_below_0.9": 1.0,
+    "share_below_0.6": 1.0
+   }
+  }
+ },
+ "dump": "output/postproc/v7_primus_val_ties.json",
+ "ckpt": "runs/crnn_v7/best.pt",
+ "tie_params": {
+  "t_ins": 0.4,
+  "t_del": 0.7,
+  "t_del_same": null
+ }
+}

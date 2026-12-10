@@ -1,0 +1,338 @@
+{
+ "summary": {
+  "layout": "score",
+  "symphony": {
+   "systems": 1,
+   "hidden_staff_slots": 0,
+   "tempo_changes": [],
+   "roster": [
+    "Piano"
+   ],
+   "system_repairs": 0
+  },
+  "sync": null,
+  "tempo": {
+   "bpm": 100,
+   "source": "default",
+   "ocr": "A | A | A | A"
+  },
+  "notes": [],
+  "n_pages": 1,
+  "n_staves": 1,
+  "n_systems": 1,
+  "n_parts": 1,
+  "instruments": [
+   {
+    "name": "Piano",
+    "program": 0,
+    "transpose": 0,
+    "source": "default",
+    "ocr": "",
+    "group": null,
+    "staff_role": ""
+   }
+  ],
+  "instrument_groups": [],
+  "braces": [
+   []
+  ],
+  "n_markings": 0,
+  "parts": [
+   {
+    "clefs": [
+     "G2"
+    ],
+    "keys": [],
+    "times": [
+     "2/4"
+    ],
+    "n_notes": 20,
+    "n_rests": 0,
+    "n_measures": 8,
+    "key_changes": 0
+   }
+  ],
+  "skew_deg": [
+   0.0
+  ],
+  "timings": {
+   "analyze": 0.16243982315063477,
+   "recognize": 0.5350966453552246,
+   "markings": 1.894824504852295,
+   "instruments": 1.0968437194824219,
+   "total": 3.706625461578369
+  }
+ },
+ "studio": {
+  "performance": {
+   "profile": "jazz",
+   "description": "swing eighths, backbeat, laid-back phrasing",
+   "tempo_bpm": [
+    86.3,
+    100.4
+   ],
+   "duration_s": 9.67,
+   "velocity": [
+    68,
+    85
+   ],
+   "phrases": 3,
+   "cadences": 0,
+   "melody_notes": 20
+  },
+  "analysis": {
+   "key": "C major",
+   "phrases": 3,
+   "cadences": [],
+   "modulations": [
+    "C major",
+    "D minor"
+   ],
+   "warnings": 0
+  },
+  "arrangement": {
+   "embellishments": [
+    {
+     "bar": 1,
+     "kind": "passing",
+     "note": "C5",
+     "added": "D5"
+    },
+    {
+     "bar": 6,
+     "kind": "anticipation",
+     "note": "F5",
+     "added": "E5"
+    }
+   ],
+   "embellish_style": "jazz",
+   "harmony": {
+    "style": "jazz",
+    "melody_part": 0,
+    "progression": [
+     {
+      "bar": 1,
+      "roman": "V",
+      "key": "C",
+      "start": 0.0
+     },
+     {
+      "bar": 2,
+      "roman": "I",
+      "key": "C",
+      "start": 2.0
+     },
+     {
+      "bar": 3,
+      "roman": "IV",
+      "key": "C",
+      "start": 4.0
+     },
+     {
+      "bar": 4,
+      "roman": "I",
+      "key": "C",
+      "start": 6.0
+     },
+     {
+      "bar": 5,
+      "roman": "IV",
+      "key": "C",
+      "start": 8.0
+     },
+     {
+      "bar": 6,
+      "roman": "I",
+      "key": "C",
+      "start": 10.0
+     },
+     {
+      "bar": 7,
+      "roman": "V",
+      "key": "d",
+      "start": 12.0
+     },
+     {
+      "bar": 8,
+      "roman": "i",
+      "key": "d",
+      "start": 14.0
+     }
+    ],
+    "n_added_parts": 2,
+    "added_parts": [
+     "Piano",
+     "Contrabass"
+    ]
+   }
+  }
+ },
+ "part_tokens": [
+  [
+   "clef-G2",
+   "timeSignature-2/4",
+   "note-G4_quarter",
+   "note-C5_quarter",
+   "barline",
+   "note-E5_eighth.",
+   "note-F5_sixteenth",
+   "note-E5_eighth",
+   "note-D5_eighth",
+   "barline",
+   "note-C5_quarter",
+   "note-B4_quarter",
+   "barline",
+   "note-C5_quarter",
+   "note-C5_quarter",
+   "barline",
+   "note-C5_quarter",
+   "note-D5_eighth",
+   "note-E5_eighth",
+   "barline",
+   "note-F5_quarter",
+   "note-E5_quarter",
+   "barline",
+   "note-D5_eighth",
+   "note-C5_eighth",
+   "note-D5_eighth",
+   "note-E5_eighth",
+   "barline",
+   "note-D5_half",
+   "barline"
+  ]
+ ],
+ "pages": [
+  {
+   "angle": 0.0,
+   "scale": 1.0,
+   "n_staves": 1,
+   "n_systems": 1,
+   "staves": [
+    {
+     "lines": [
+      25,
+      43,
+      61,
+      79,
+      97
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      10,
+      0,
+      1535,
+      125
+     ],
+     "system": 0,
+     "tokens": [
+      "clef-G2",
+      "timeSignature-2/4",
+      "note-G4_quarter",
+      "note-C5_quarter",
+      "barline",
+      "note-E5_eighth.",
+      "note-F5_sixteenth",
+      "note-E5_eighth",
+      "note-D5_eighth",
+      "barline",
+      "note-C5_quarter",
+      "note-B4_quarter",
+      "barline",
+      "note-C5_quarter",
+      "note-C5_quarter",
+      "barline",
+      "note-C5_quarter",
+      "note-D5_eighth",
+      "note-E5_eighth",
+      "barline",
+      "note-F5_quarter",
+      "note-E5_quarter",
+      "barline",
+      "note-D5_eighth",
+      "note-C5_eighth",
+      "note-D5_eighth",
+      "note-E5_eighth",
+      "barline",
+      "note-D5_half",
+      "barline"
+     ],
+     "confidences": [
+      0.9999827146530151,
+      0.9999431371688843,
+      0.9999943971633911,
+      0.9999864101409912,
+      0.9999885559082031,
+      0.9999964237213135,
+      0.9999868869781494,
+      0.9999954700469971,
+      0.9999964237213135,
+      0.9999967813491821,
+      0.9999929666519165,
+      0.9999982118606567,
+      0.9999970197677612,
+      0.9999955892562866,
+      0.9999940395355225,
+      0.9999966621398926,
+      0.9999940395355225,
+      0.9999978542327881,
+      0.9999946355819702,
+      0.9999967813491821,
+      0.999990701675415,
+      0.9999946355819702,
+      0.9999974966049194,
+      0.9999979734420776,
+      0.9999921321868896,
+      0.9999974966049194,
+      0.9999938011169434,
+      0.999996542930603,
+      0.9999973773956299,
+      0.964396059513092
+     ]
+    }
+   ],
+   "parts": [
+    [
+     0
+    ]
+   ],
+   "part_tokens": [
+    [
+     "clef-G2",
+     "timeSignature-2/4",
+     "note-G4_quarter",
+     "note-C5_quarter",
+     "barline",
+     "note-E5_eighth.",
+     "note-F5_sixteenth",
+     "note-E5_eighth",
+     "note-D5_eighth",
+     "barline",
+     "note-C5_quarter",
+     "note-B4_quarter",
+     "barline",
+     "note-C5_quarter",
+     "note-C5_quarter",
+     "barline",
+     "note-C5_quarter",
+     "note-D5_eighth",
+     "note-E5_eighth",
+     "barline",
+     "note-F5_quarter",
+     "note-E5_quarter",
+     "barline",
+     "note-D5_eighth",
+     "note-C5_eighth",
+     "note-D5_eighth",
+     "note-E5_eighth",
+     "barline",
+     "note-D5_half",
+     "barline"
+    ]
+   ],
+   "braces": []
+  }
+ ],
+ "detections": [
+  []
+ ]
+}

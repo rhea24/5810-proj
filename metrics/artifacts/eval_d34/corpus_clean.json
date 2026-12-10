@@ -1,0 +1,106 @@
+{
+ "pages": 80,
+ "photo": 0.0,
+ "seed": 0,
+ "page_ablation": [],
+ "staff_recall": 0.9912376779846659,
+ "staff_precision": 0.984766050054407,
+ "system_count_acc": 0.9875,
+ "part_count_acc": 0.9875,
+ "staff_level": {
+  "SER": 0.05427030787963124,
+  "SeqER": 0.5138121546961326,
+  "n_seqs": 905,
+  "PA": 0.9492616433169254,
+  "RA": 0.9574024990533889,
+  "NLA": 0.9295090243594598,
+  "n_notes": 15846
+ },
+ "part_level": {
+  "SER": 0.06562938169976028,
+  "SeqER": 0.7447552447552448,
+  "n_seqs": 286,
+  "PA": 0.9424054206662902,
+  "RA": 0.9514398644833427,
+  "NLA": 0.9228307923960097,
+  "n_notes": 15939
+ },
+ "sec_per_page": 1.2743231803178787,
+ "skew_abs_err_deg": null,
+ "staff_categories": {
+  "clef": {
+   "total": 905,
+   "sub": 5,
+   "del": 4,
+   "ins": 0
+  },
+  "keySignature": {
+   "total": 723,
+   "sub": 2,
+   "del": 6,
+   "ins": 0
+  },
+  "timeSignature": {
+   "total": 256,
+   "sub": 0,
+   "del": 0,
+   "ins": 0
+  },
+  "note": {
+   "total": 15721,
+   "sub": 876,
+   "del": 120,
+   "ins": 88
+  },
+  "barline": {
+   "total": 4523,
+   "sub": 10,
+   "del": 0,
+   "ins": 0
+  },
+  "rest": {
+   "total": 497,
+   "sub": 14,
+   "del": 2,
+   "ins": 1
+  },
+  "gracenote": {
+   "total": 0,
+   "sub": 0,
+   "del": 0,
+   "ins": 20
+  },
+  "tie": {
+   "total": 371,
+   "sub": 32,
+   "del": 42,
+   "ins": 10
+  },
+  "multirest": {
+   "total": 0,
+   "sub": 0,
+   "del": 0,
+   "ins": 16
+  }
+ },
+ "staff_kinds": {
+  "n": 905,
+  "symbols_per_staff": 25.409944751381214,
+  "exact": 440,
+  "wrong": 465,
+  "pitch": 284,
+  "rhythm": 319,
+  "audible": 452,
+  "tie_only": 13,
+  "notation_only": 0,
+  "tie_notation": 0,
+  "frac_exact": 0.4861878453038674,
+  "frac_wrong": 0.5138121546961326,
+  "frac_pitch": 0.3138121546961326,
+  "frac_rhythm": 0.3524861878453039,
+  "frac_audible": 0.4994475138121547,
+  "frac_tie_only": 0.014364640883977901,
+  "frac_notation_only": 0.0,
+  "frac_tie_notation": 0.0
+ }
+}

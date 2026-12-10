@@ -1,0 +1,130 @@
+{
+ "v8": {
+  "S1": {
+   "SER_pct": 0.4901,
+   "SER_final_barline_aside_pct": 0.3621,
+   "staves": 8768
+  },
+  "E1": {
+   "parts_on_time": 48,
+   "of": 48,
+   "onset_f1": 0.9313,
+   "bar_pitch_f1": 0.9724,
+   "onset_f1_per_score": [
+    0.9731,
+    0.8827,
+    0.9664,
+    0.903
+   ]
+  },
+  "pages_clean": {
+   "staff_recall": 1.0,
+   "SER_pct": 2.391,
+   "NLA_pct": 96.971,
+   "PA_pct": 98.32,
+   "RA_pct": 98.499,
+   "exact_pct": 60.09,
+   "sec_per_page": 5.77,
+   "errors": 412,
+   "note_pitch": 160,
+   "duration": 110,
+   "exact": 402,
+   "staves": 669
+  },
+  "p2c_clean": {
+   "staff_recall": 0.9893,
+   "SER_pct": 1.904,
+   "NLA_pct": 97.586,
+   "PA_pct": 98.61,
+   "RA_pct": 98.477,
+   "exact_pct": 71.66,
+   "sec_per_page": 1.42,
+   "errors": 441,
+   "note_pitch": 138,
+   "duration": 93,
+   "exact": 660,
+   "staves": 921
+  },
+  "violin": {
+   "recall": 0.9949,
+   "pitch_acc": 0.8464,
+   "dur_acc": 0.9074,
+   "note_f1": 0.7737,
+   "key_right": 1.0
+  }
+ },
+ "m11_full_flat": {
+  "S1": {
+   "SER_pct": 0.481,
+   "SER_final_barline_aside_pct": 0.3547,
+   "staves": 8768
+  },
+  "E1": {
+   "parts_on_time": 48,
+   "of": 48,
+   "onset_f1": 0.9351,
+   "bar_pitch_f1": 0.9745,
+   "onset_f1_per_score": [
+    0.9749,
+    0.8948,
+    0.9657,
+    0.905
+   ]
+  },
+  "pages_clean": {
+   "staff_recall": 1.0,
+   "SER_pct": 2.431,
+   "NLA_pct": 96.873,
+   "PA_pct": 98.231,
+   "RA_pct": 98.463,
+   "exact_pct": 59.49,
+   "sec_per_page": 1.46,
+   "errors": 419,
+   "note_pitch": 167,
+   "duration": 109,
+   "exact": 398,
+   "staves": 669
+  },
+  "p2c_clean": {
+   "staff_recall": 0.9893,
+   "SER_pct": 1.831,
+   "NLA_pct": 97.7,
+   "PA_pct": 98.585,
+   "RA_pct": 98.591,
+   "exact_pct": 73.62,
+   "sec_per_page": 1.77,
+   "errors": 424,
+   "note_pitch": 139,
+   "duration": 73,
+   "exact": 678,
+   "staves": 921
+  },
+  "violin": {
+   "recall": 0.9949,
+   "pitch_acc": 0.8484,
+   "dur_acc": 0.9054,
+   "note_f1": 0.7714,
+   "key_right": 1.0
+  }
+ },
+ "bootstrap_SER_points": {
+  "pages_clean": {
+   "pages": 80,
+   "diff": 0.0406,
+   "ci95": [
+    -0.0416,
+    0.1272
+   ],
+   "share_not_better": 0.8402
+  },
+  "p2c_clean": {
+   "pages": 82,
+   "diff": -0.0734,
+   "ci95": [
+    -0.1259,
+    -0.0224
+   ],
+   "share_not_better": 0.002
+  }
+ }
+}

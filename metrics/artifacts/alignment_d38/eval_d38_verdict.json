@@ -1,0 +1,539 @@
+{
+ "design_iteration": "D38",
+ "created": "2026-11-02",
+ "rule": "Adopt D38 only if, on the concerto pages 1-8 re-read with reader v8, tie_rescoring_v8.json, --tempo 66\n--condensed on (the read of output/rach2/v8_d36b_p1_8 repeated with the D38 code):\n  (a) R1-A on the held-out pages 5-8 (8 systems, 81 staves, read once): per-staff assignment accuracy at least 0.95\n      and the piano pair on the piano slots in all 8 systems (the development pages 2-4 are reported: base 22 of 53,\n      piano 0 of 6);\n  (b) playback does not regress: tempo changes at most 3 and at most 2 % of the playing time below 0.8 x the base\n      tempo (D36b's numbers on the v8 read: 3 and 0.0 %); the synchroniser's repairs, the global silences and the\n      piano gaps after the orchestra's entry are reported, as are the note counts of the piano parts;\n  (c) guard on E1 (base output/addons/symphony_final_versions/v8.json): 48 of 48 parts end on time, staff -> part\n      assignment accuracy at least 0.99 (base 1.0), mean onset F1 and mean bar-level pitch F1 each fall by at most 0.01;\n  (d) guard on P1 and P2, clean and photo (base output/eval_v8): staff-level SER identical, part-level SER rises by\n      at most 0.1 pt (the brace detector decides which staves form a piano part);\n  (e) R1 layout (base output/real_score_pages/rach2_after_d34.json): every page's layout still exact.",
+ "adopted": true,
+ "post_run_note": "clause (e)'s parser read the layout file's per-page rows as the page count and reported KEEP on the first run (runs/d38_eval.log 22:49); fixed after the run with no threshold or clause changed and re-run on the same files",
+ "clauses": {
+  "a_R1A_assignment": {
+   "held_out": {
+    "base": {
+     "accuracy": 0.4198,
+     "correct": 34,
+     "staves": 81,
+     "systems_exact": 0,
+     "systems": 8,
+     "piano_pairs_right": 0,
+     "piano_systems": 8
+    },
+    "after": {
+     "accuracy": 0.9506,
+     "correct": 77,
+     "staves": 81,
+     "systems_exact": 5,
+     "systems": 8,
+     "piano_pairs_right": 8,
+     "piano_systems": 8
+    },
+    "need_accuracy_at_least": 0.95,
+    "need_piano_pairs": 8
+   },
+   "development": {
+    "base": {
+     "accuracy": 0.4151,
+     "correct": 22,
+     "staves": 53,
+     "piano_pairs_right": 0,
+     "piano_systems": 6
+    },
+    "after": {
+     "accuracy": 1.0,
+     "correct": 53,
+     "staves": 53,
+     "piano_pairs_right": 6,
+     "piano_systems": 6
+    }
+   },
+   "ok": true
+  },
+  "b_playback": {
+   "tempo_changes": {
+    "base": 3,
+    "after": 3,
+    "need_at_most": 3
+   },
+   "share_below_0_8x": {
+    "base": 0.0,
+    "after": 0.0,
+    "need_at_most": 0.02
+   },
+   "system_repairs": {
+    "base": 274,
+    "after": 274
+   },
+   "global_silences": {
+    "base": 11,
+    "after": 11
+   },
+   "piano_gaps_after_entry": {
+    "base": 6,
+    "after": 25
+   },
+   "piano_note_tokens": {
+    "v7_read": [
+     373,
+     290
+    ],
+    "base": [
+     101,
+     13
+    ],
+    "after": [
+     483,
+     406
+    ]
+   },
+   "ok": true
+  },
+  "c_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "assign_acc": {
+    "base": 1.0,
+    "after": 1.0,
+    "need_at_least": 0.99
+   },
+   "mean_onset_f1": {
+    "base": 0.9215,
+    "after": 0.9215,
+    "need_at_least": 0.9115
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9631,
+    "after": 0.9631,
+    "need_at_least": 0.9531
+   },
+   "ok": true
+  },
+  "d_page_guards": {
+   "pages_clean": {
+    "staff_SER": {
+     "base": 0.03278593396390646,
+     "after": 0.03278593396390646
+    },
+    "part_SER": {
+     "base": 0.034297571097278164,
+     "after": 0.034297571097278164
+    },
+    "ok": true
+   },
+   "pages_photo": {
+    "staff_SER": {
+     "base": 0.04259694477085781,
+     "after": 0.04259694477085781
+    },
+    "part_SER": {
+     "base": 0.04949347003539607,
+     "after": 0.04949347003539607
+    },
+    "ok": true
+   },
+   "corpus_clean": {
+    "staff_SER": {
+     "base": 0.026787267350843625,
+     "after": 0.026787267350843625
+    },
+    "part_SER": {
+     "base": 0.03749604233570039,
+     "after": 0.03749604233570039
+    },
+    "ok": true
+   },
+   "corpus_photo": {
+    "staff_SER": {
+     "base": 0.027895639613613795,
+     "after": 0.027895639613613795
+    },
+    "part_SER": {
+     "base": 0.04007417793658691,
+     "after": 0.04007417793658691
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "e_R1_layout": {
+   "layout_exact": {
+    "base": [
+     8,
+     8
+    ],
+    "after": [
+     8,
+     8
+    ]
+   },
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "assignments_after": [
+   [
+    0,
+    0,
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    1,
+    0,
+    [
+     2,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    1,
+    1,
+    [
+     2,
+     3,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    2,
+    0,
+    [
+     2,
+     3,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    2,
+    1,
+    [
+     2,
+     3,
+     4,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    3,
+    0,
+    [
+     2,
+     3,
+     4,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    3,
+    1,
+    [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    4,
+    0,
+    [
+     2,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    4,
+    1,
+    [
+     2,
+     3,
+     4,
+     5,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    5,
+    0,
+    [
+     2,
+     3,
+     4,
+     5,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    5,
+    1,
+    [
+     2,
+     3,
+     4,
+     6,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    6,
+    0,
+    [
+     2,
+     3,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    6,
+    1,
+    [
+     2,
+     3,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    7,
+    0,
+    [
+     0,
+     2,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   [
+    7,
+    1,
+    [
+     0,
+     2,
+     4,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   ]
+  ],
+  "braces_after": [
+   [
+    0,
+    [
+     [
+      10,
+      11
+     ]
+    ]
+   ],
+   [
+    1,
+    [
+     [
+      1,
+      2
+     ],
+     [
+      10,
+      11
+     ]
+    ]
+   ],
+   [
+    2,
+    [
+     [
+      2,
+      3
+     ],
+     [
+      12,
+      13
+     ]
+    ]
+   ],
+   [
+    3,
+    [
+     [
+      3,
+      4
+     ],
+     [
+      10,
+      11
+     ]
+    ]
+   ],
+   [
+    4,
+    [
+     [
+      2,
+      3
+     ],
+     [
+      13,
+      14
+     ]
+    ]
+   ],
+   [
+    5,
+    [
+     [
+      4,
+      5
+     ],
+     [
+      15,
+      16
+     ]
+    ]
+   ],
+   [
+    6,
+    [
+     [
+      4,
+      5
+     ],
+     [
+      13,
+      14
+     ]
+    ]
+   ],
+   [
+    7,
+    [
+     [
+      2,
+      3
+     ],
+     [
+      12,
+      13
+     ]
+    ]
+   ]
+  ]
+ },
+ "inputs": {
+  "after_json": "output/eval_d38/rach2/score.json",
+  "base_json": "output/rach2/v8_d36b_p1_8/score.json",
+  "assign_after": "output/eval_d38/assign_after.json",
+  "assign_base": "output/eval_d38/assign_base.json",
+  "smooth_after": "output/eval_d38/rach2/smoothness_after.json",
+  "smooth_base": "output/eval_d38/smoothness_base.json",
+  "e1_after": "output/eval_d38/symphony.json",
+  "e1_base": "output/addons/symphony_final_versions/v8.json",
+  "layout_after": "output/eval_d38/real_score_pages.json",
+  "layout_base": "output/real_score_pages/rach2_after_d34.json",
+  "after_pages_clean": "output/eval_d38/pages_clean.json",
+  "base_pages_clean": "output/eval_v8/pages_clean.json",
+  "after_pages_photo": "output/eval_d38/pages_photo.json",
+  "base_pages_photo": "output/eval_v8/pages_photo.json",
+  "after_corpus_clean": "output/eval_d38/corpus_clean.json",
+  "base_corpus_clean": "output/eval_v8/corpus_clean.json",
+  "after_corpus_photo": "output/eval_d38/corpus_photo.json",
+  "base_corpus_photo": "output/eval_v8/corpus_photo.json"
+ }
+}

@@ -1,0 +1,4646 @@
+{
+ "benchmark": "p2_pages",
+ "record": "D32",
+ "totals": {
+  "staves": 902,
+  "tokens": 22903,
+  "errors": 1240,
+  "audible_errors": 1180,
+  "SER": 0.0541413788586648,
+  "SER_pct": 5.4141,
+  "SeqER": 0.5133037694013304,
+  "SER_final_barline_set_aside": 0.05577796770275741,
+  "PA": 0.9494104222137695,
+  "RA": 0.9572080639026246,
+  "NLA": 0.9295676429567643,
+  "staves_exact": 439,
+  "staves_audible": 450
+ },
+ "categories": {
+  "note": {
+   "total": 15649,
+   "sub": 872,
+   "del": 118,
+   "ins": 88,
+   "errors": 1078,
+   "rate": 0.06889
+  },
+  "tie": {
+   "total": 371,
+   "sub": 30,
+   "del": 42,
+   "ins": 10,
+   "errors": 82,
+   "rate": 0.22102
+  },
+  "gracenote": {
+   "total": 0,
+   "sub": 0,
+   "del": 0,
+   "ins": 20,
+   "errors": 20,
+   "rate": 20.0
+  },
+  "rest": {
+   "total": 485,
+   "sub": 14,
+   "del": 2,
+   "ins": 1,
+   "errors": 17,
+   "rate": 0.03505
+  },
+  "multirest": {
+   "total": 0,
+   "sub": 0,
+   "del": 0,
+   "ins": 16,
+   "errors": 16,
+   "rate": 16.0
+  },
+  "barline": {
+   "total": 4517,
+   "sub": 10,
+   "del": 0,
+   "ins": 0,
+   "errors": 10,
+   "rate": 0.00221
+  },
+  "clef": {
+   "total": 902,
+   "sub": 5,
+   "del": 4,
+   "ins": 0,
+   "errors": 9,
+   "rate": 0.00998
+  },
+  "keySignature": {
+   "total": 723,
+   "sub": 2,
+   "del": 6,
+   "ins": 0,
+   "errors": 8,
+   "rate": 0.01107
+  },
+  "timeSignature": {
+   "total": 256,
+   "sub": 0,
+   "del": 0,
+   "ins": 0,
+   "errors": 0,
+   "rate": 0.0
+  }
+ },
+ "ranked_classes": [
+  {
+   "class": "note substitution: pitch only",
+   "count": 437,
+   "share_of_all_errors": 0.3524,
+   "audible_count": 437
+  },
+  {
+   "class": "note substitution: duration only",
+   "count": 317,
+   "share_of_all_errors": 0.2556,
+   "audible_count": 317
+  },
+  {
+   "class": "note deletion",
+   "count": 118,
+   "share_of_all_errors": 0.0952,
+   "audible_count": 118
+  },
+  {
+   "class": "note substitution: pitch+duration",
+   "count": 88,
+   "share_of_all_errors": 0.071,
+   "audible_count": 88
+  },
+  {
+   "class": "note insertion",
+   "count": 88,
+   "share_of_all_errors": 0.071,
+   "audible_count": 88
+  },
+  {
+   "class": "tie deletion",
+   "count": 42,
+   "share_of_all_errors": 0.0339,
+   "audible_count": 0
+  },
+  {
+   "class": "tie substitution",
+   "count": 30,
+   "share_of_all_errors": 0.0242,
+   "audible_count": 30
+  },
+  {
+   "class": "grace residual insertion (order-free)",
+   "count": 20,
+   "share_of_all_errors": 0.0161,
+   "audible_count": 20
+  },
+  {
+   "class": "multirest insertion",
+   "count": 16,
+   "share_of_all_errors": 0.0129,
+   "audible_count": 16
+  },
+  {
+   "class": "barline substitution",
+   "count": 10,
+   "share_of_all_errors": 0.0081,
+   "audible_count": 2
+  },
+  {
+   "class": "note read as gracenote",
+   "count": 9,
+   "share_of_all_errors": 0.0073,
+   "audible_count": 9
+  },
+  {
+   "class": "tie insertion: other",
+   "count": 9,
+   "share_of_all_errors": 0.0073,
+   "audible_count": 0
+  },
+  {
+   "class": "note read as rest",
+   "count": 8,
+   "share_of_all_errors": 0.0065,
+   "audible_count": 8
+  },
+  {
+   "class": "keySignature deletion",
+   "count": 6,
+   "share_of_all_errors": 0.0048,
+   "audible_count": 6
+  },
+  {
+   "class": "clef substitution",
+   "count": 5,
+   "share_of_all_errors": 0.004,
+   "audible_count": 5
+  },
+  {
+   "class": "note read as barline",
+   "count": 4,
+   "share_of_all_errors": 0.0032,
+   "audible_count": 4
+  },
+  {
+   "class": "clef deletion",
+   "count": 4,
+   "share_of_all_errors": 0.0032,
+   "audible_count": 4
+  },
+  {
+   "class": "rest read as keySignature",
+   "count": 4,
+   "share_of_all_errors": 0.0032,
+   "audible_count": 4
+  },
+  {
+   "class": "rest read as note",
+   "count": 4,
+   "share_of_all_errors": 0.0032,
+   "audible_count": 4
+  },
+  {
+   "class": "note read as tie",
+   "count": 3,
+   "share_of_all_errors": 0.0024,
+   "audible_count": 3
+  },
+  {
+   "class": "note read as clef",
+   "count": 2,
+   "share_of_all_errors": 0.0016,
+   "audible_count": 2
+  },
+  {
+   "class": "note read as keySignature",
+   "count": 2,
+   "share_of_all_errors": 0.0016,
+   "audible_count": 2
+  },
+  {
+   "class": "rest deletion",
+   "count": 2,
+   "share_of_all_errors": 0.0016,
+   "audible_count": 2
+  },
+  {
+   "class": "keySignature read as clef",
+   "count": 2,
+   "share_of_all_errors": 0.0016,
+   "audible_count": 2
+  },
+  {
+   "class": "rest substitution",
+   "count": 2,
+   "share_of_all_errors": 0.0016,
+   "audible_count": 2
+  },
+  {
+   "class": "note read as multirest",
+   "count": 2,
+   "share_of_all_errors": 0.0016,
+   "audible_count": 2
+  },
+  {
+   "class": "rest read as clef",
+   "count": 1,
+   "share_of_all_errors": 0.0008,
+   "audible_count": 1
+  },
+  {
+   "class": "rest insertion",
+   "count": 1,
+   "share_of_all_errors": 0.0008,
+   "audible_count": 1
+  },
+  {
+   "class": "rest read as tie",
+   "count": 1,
+   "share_of_all_errors": 0.0008,
+   "audible_count": 1
+  },
+  {
+   "class": "rest read as barline",
+   "count": 1,
+   "share_of_all_errors": 0.0008,
+   "audible_count": 1
+  },
+  {
+   "class": "rest read as multirest",
+   "count": 1,
+   "share_of_all_errors": 0.0008,
+   "audible_count": 1
+  },
+  {
+   "class": "tie insertion: same pitch across one barline (set-aside class)",
+   "count": 1,
+   "share_of_all_errors": 0.0008,
+   "audible_count": 0
+  }
+ ],
+ "audible_classes": [
+  {
+   "class": "note substitution: pitch only",
+   "count": 437,
+   "share_of_all_errors": 0.3703
+  },
+  {
+   "class": "note substitution: duration only",
+   "count": 317,
+   "share_of_all_errors": 0.2686
+  },
+  {
+   "class": "note deletion",
+   "count": 118,
+   "share_of_all_errors": 0.1
+  },
+  {
+   "class": "note substitution: pitch+duration",
+   "count": 88,
+   "share_of_all_errors": 0.0746
+  },
+  {
+   "class": "note insertion",
+   "count": 88,
+   "share_of_all_errors": 0.0746
+  },
+  {
+   "class": "tie substitution",
+   "count": 30,
+   "share_of_all_errors": 0.0254
+  },
+  {
+   "class": "grace residual insertion (order-free)",
+   "count": 20,
+   "share_of_all_errors": 0.0169
+  },
+  {
+   "class": "multirest insertion",
+   "count": 16,
+   "share_of_all_errors": 0.0136
+  },
+  {
+   "class": "note read as gracenote",
+   "count": 9,
+   "share_of_all_errors": 0.0076
+  },
+  {
+   "class": "note read as rest",
+   "count": 8,
+   "share_of_all_errors": 0.0068
+  },
+  {
+   "class": "keySignature deletion",
+   "count": 6,
+   "share_of_all_errors": 0.0051
+  },
+  {
+   "class": "clef substitution",
+   "count": 5,
+   "share_of_all_errors": 0.0042
+  },
+  {
+   "class": "note read as barline",
+   "count": 4,
+   "share_of_all_errors": 0.0034
+  },
+  {
+   "class": "clef deletion",
+   "count": 4,
+   "share_of_all_errors": 0.0034
+  },
+  {
+   "class": "rest read as keySignature",
+   "count": 4,
+   "share_of_all_errors": 0.0034
+  },
+  {
+   "class": "rest read as note",
+   "count": 4,
+   "share_of_all_errors": 0.0034
+  },
+  {
+   "class": "note read as tie",
+   "count": 3,
+   "share_of_all_errors": 0.0025
+  },
+  {
+   "class": "note read as clef",
+   "count": 2,
+   "share_of_all_errors": 0.0017
+  },
+  {
+   "class": "note read as keySignature",
+   "count": 2,
+   "share_of_all_errors": 0.0017
+  },
+  {
+   "class": "rest deletion",
+   "count": 2,
+   "share_of_all_errors": 0.0017
+  },
+  {
+   "class": "keySignature read as clef",
+   "count": 2,
+   "share_of_all_errors": 0.0017
+  },
+  {
+   "class": "rest substitution",
+   "count": 2,
+   "share_of_all_errors": 0.0017
+  },
+  {
+   "class": "note read as multirest",
+   "count": 2,
+   "share_of_all_errors": 0.0017
+  },
+  {
+   "class": "barline substitution",
+   "count": 2,
+   "share_of_all_errors": 0.0017
+  },
+  {
+   "class": "rest read as clef",
+   "count": 1,
+   "share_of_all_errors": 0.0008
+  },
+  {
+   "class": "rest insertion",
+   "count": 1,
+   "share_of_all_errors": 0.0008
+  },
+  {
+   "class": "rest read as tie",
+   "count": 1,
+   "share_of_all_errors": 0.0008
+  },
+  {
+   "class": "rest read as barline",
+   "count": 1,
+   "share_of_all_errors": 0.0008
+  },
+  {
+   "class": "rest read as multirest",
+   "count": 1,
+   "share_of_all_errors": 0.0008
+  }
+ ],
+ "notes": {
+  "substitutions": {
+   "total": 872,
+   "pitch_only": 437,
+   "duration_only": 317,
+   "pitch_and_duration": 88,
+   "class_change": {
+    "note->gracenote": 9,
+    "note->barline": 4,
+    "note->rest": 8,
+    "note->clef": 2,
+    "note->keySignature": 2,
+    "note->tie": 3,
+    "note->multirest": 2
+   }
+  },
+  "pitch_errors": {
+   "n": 525,
+   "diatonic_distance_signed": {
+    "-14": 3,
+    "-13": 1,
+    "-12": 6,
+    "-11": 2,
+    "-10": 1,
+    "-9": 4,
+    "-8": 2,
+    "-7": 2,
+    "-6": 2,
+    "-5": 3,
+    "-4": 7,
+    "-3": 15,
+    "-2": 134,
+    "-1": 4,
+    "0": 190,
+    "1": 7,
+    "2": 66,
+    "3": 10,
+    "4": 11,
+    "5": 3,
+    "6": 4,
+    "7": 4,
+    "8": 3,
+    "9": 1,
+    "10": 4,
+    "12": 33,
+    "14": 2,
+    "19": 1
+   },
+   "semitone_distance_signed": {
+    "-25": 1,
+    "-24": 2,
+    "-22": 1,
+    "-21": 5,
+    "-20": 1,
+    "-19": 2,
+    "-17": 1,
+    "-16": 2,
+    "-15": 2,
+    "-14": 1,
+    "-13": 3,
+    "-10": 2,
+    "-9": 2,
+    "-8": 1,
+    "-7": 6,
+    "-6": 4,
+    "-5": 12,
+    "-4": 59,
+    "-3": 75,
+    "-2": 2,
+    "-1": 152,
+    "1": 40,
+    "2": 7,
+    "3": 30,
+    "4": 36,
+    "5": 8,
+    "6": 4,
+    "7": 9,
+    "8": 1,
+    "9": 2,
+    "10": 1,
+    "11": 3,
+    "12": 3,
+    "13": 2,
+    "14": 2,
+    "15": 1,
+    "17": 2,
+    "18": 2,
+    "20": 25,
+    "21": 8,
+    "24": 2,
+    "33": 1
+   },
+   "shape": {
+    "accidental_only": 190,
+    "third": 200,
+    "other": 118,
+    "one_step": 11,
+    "octave": 6
+   },
+   "accidental_involved": 314,
+   "accidental_true": 220,
+   "accidental_pred": 107,
+   "accidental_only_same_position": 190,
+   "by_clef": {
+    "clef-F4": 286,
+    "clef-G2": 239
+   },
+   "true_position_band": {
+    "inside": 240,
+    "ledger2_above": 84,
+    "beyond_above": 42,
+    "edge_space": 43,
+    "ledger1_below": 17,
+    "ledger2_below": 70,
+    "ledger1_above": 9,
+    "beyond_below": 20
+   },
+   "pred_position_band": {
+    "inside": 192,
+    "ledger1_above": 95,
+    "ledger2_above": 42,
+    "edge_space": 36,
+    "ledger1_below": 105,
+    "beyond_below": 13,
+    "ledger2_below": 12,
+    "beyond_above": 30
+   },
+   "true_outside_staff": 285,
+   "ledger_miscount": 201,
+   "ledger_miscount_share_of_outside": 0.6211,
+   "accidental_change": {
+    "dropped": 207,
+    "changed": 13,
+    "none": 211,
+    "added": 94
+   },
+   "rare_spelling_true": 20,
+   "true_at_or_beyond_second_ledger_line": 216,
+   "true_at_or_beyond_second_ledger_line_third_off": 146,
+   "population": {
+    "notes": 15649,
+    "with_accidental": 3311,
+    "rare_spelling": 27,
+    "at_or_beyond_second_ledger_line": 955,
+    "outside_staff": 4547
+   },
+   "wrong_share_of_population": {
+    "all_notes": 0.03355,
+    "with_accidental": 0.06645,
+    "rare_spelling": 0.74074,
+    "at_or_beyond_second_ledger_line": 0.22618,
+    "outside_staff": 0.06268
+   },
+   "shape_by_band": {
+    "beyond_above": {
+     "third": 27,
+     "other": 15
+    },
+    "beyond_below": {
+     "one_step": 2,
+     "other": 16,
+     "third": 2
+    },
+    "edge_space": {
+     "accidental_only": 19,
+     "third": 20,
+     "one_step": 2,
+     "other": 2
+    },
+    "inside": {
+     "accidental_only": 150,
+     "third": 32,
+     "other": 53,
+     "octave": 5
+    },
+    "ledger1_above": {
+     "accidental_only": 7,
+     "other": 2
+    },
+    "ledger1_below": {
+     "accidental_only": 10,
+     "one_step": 3,
+     "third": 2,
+     "other": 2
+    },
+    "ledger2_above": {
+     "third": 59,
+     "other": 21,
+     "accidental_only": 4
+    },
+    "ledger2_below": {
+     "third": 58,
+     "one_step": 4,
+     "octave": 1,
+     "other": 7
+    }
+   },
+   "top_pairs": [
+    [
+     "G3->B3",
+     25
+    ],
+    [
+     "F#4->D4",
+     25
+    ],
+    [
+     "F4->D4",
+     21
+    ],
+    [
+     "F#3->F3",
+     21
+    ],
+    [
+     "G4->E4",
+     19
+    ],
+    [
+     "A3->C4",
+     18
+    ],
+    [
+     "F#4->F4",
+     15
+    ],
+    [
+     "C#4->C4",
+     12
+    ],
+    [
+     "Eb4->E4",
+     11
+    ],
+    [
+     "G#4->G4",
+     10
+    ],
+    [
+     "E#3->E3",
+     10
+    ],
+    [
+     "C#5->C5",
+     10
+    ],
+    [
+     "F2->D2",
+     10
+    ],
+    [
+     "A4->Ab4",
+     8
+    ],
+    [
+     "A3->F3",
+     8
+    ]
+   ],
+   "accidental_mechanism": null
+  },
+  "duration_errors": {
+   "n": 405,
+   "subkind": {
+    "one_flag_or_beam_level": 207,
+    "dot_only": 76,
+    "fermata_only": 81,
+    "other": 16,
+    "level_and_dot": 13,
+    "two_or_more_levels": 8,
+    "dot_and_fermata": 4
+   },
+   "direction": {
+    "pred_coarser": 64,
+    "none": 161,
+    "pred_finer": 180
+   },
+   "level_delta": {
+    "-2": 5,
+    "-1": 59,
+    "0": 161,
+    "1": 166,
+    "2": 6,
+    "4": 8
+   },
+   "dot_delta": {
+    "0": 312,
+    "-1": 92,
+    "1": 1
+   },
+   "fermata_delta": {
+    "0": 304,
+    "-1": 94,
+    "1": 7
+   },
+   "top_pairs": [
+    [
+     "half_fermata->quarter_fermata",
+     54
+    ],
+    [
+     "sixteenth.->sixteenth",
+     52
+    ],
+    [
+     "quarter->eighth",
+     48
+    ],
+    [
+     "quarter_fermata->quarter",
+     45
+    ],
+    [
+     "quarter->half",
+     42
+    ],
+    [
+     "quarter_fermata->eighth_fermata",
+     31
+    ],
+    [
+     "half_fermata->half",
+     25
+    ],
+    [
+     "quarter._fermata->quarter_fermata",
+     18
+    ],
+    [
+     "sixteenth.->eighth.",
+     10
+    ],
+    [
+     "half_fermata->thirty_second",
+     8
+    ],
+    [
+     "quarter._fermata->eighth_fermata",
+     7
+    ],
+    [
+     "quarter._fermata->quarter.",
+     7
+    ],
+    [
+     "half->quarter",
+     7
+    ],
+    [
+     "eighth->sixteenth",
+     5
+    ],
+    [
+     "eighth.->eighth",
+     3
+    ],
+    [
+     "quarter.->quarter",
+     3
+    ],
+    [
+     "eighth->half",
+     3
+    ],
+    [
+     "eighth->quarter",
+     3
+    ],
+    [
+     "quarter._fermata->quarter",
+     3
+    ],
+    [
+     "quarter->sixteenth",
+     3
+    ]
+   ]
+  },
+  "deletions": {
+   "n": 118,
+   "position": {
+    "internal": 42,
+    "inside_equal_duration_run": 19,
+    "after_barline": 43,
+    "before_barline": 41,
+    "repeats_previous_note": 4
+   },
+   "duration": {
+    "sixteenth": 3,
+    "eighth": 31,
+    "quarter._fermata": 15,
+    "whole_fermata": 3,
+    "half_fermata": 2,
+    "quarter": 31,
+    "half": 10,
+    "quarter.": 2,
+    "sixteenth.": 7,
+    "quarter_fermata": 1,
+    "whole": 12,
+    "eighth.": 1
+   }
+  },
+  "insertions": {
+   "n": 88,
+   "position": {
+    "after_barline": 7,
+    "internal": 65,
+    "inside_equal_duration_run": 9,
+    "before_barline": 3,
+    "repeats_previous_note": 6
+   },
+   "duration": {
+    "half_fermata": 1,
+    "quarter": 34,
+    "eighth": 43,
+    "sixteenth": 5,
+    "sixteenth_fermata": 1,
+    "eighth.": 1,
+    "quarter._fermata": 1,
+    "quarter.": 2
+   }
+  }
+ },
+ "grace": {
+  "official_errors": 20,
+  "order_free_errors": 20,
+  "order_only": 0,
+  "official_sub_kind": {},
+  "official_in_run": {
+   "single/ins": 18,
+   "run/ins": 2
+  },
+  "official_pitch_shape": {},
+  "official_pitch_diatonic": {},
+  "official_duration_pairs": [],
+  "class_change": {},
+  "score": {
+   "n_staves": 902,
+   "official": {
+    "total": 0,
+    "sub": 0,
+    "del": 0,
+    "ins": 20,
+    "errors": 20,
+    "error_pct": 2000.0
+   },
+   "order_free": {
+    "total": 0,
+    "sub": 0,
+    "del": 0,
+    "ins": 20,
+    "errors": 20,
+    "error_pct": 2000.0
+   },
+   "errors_removed_by_order": 0,
+   "share_of_errors_that_are_order": 0.0,
+   "official_breakdown": {
+    "tokens": {
+     "single": {
+      "tokens": 0,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "wrong": 0,
+      "wrong_pct": 0.0
+     },
+     "run": {
+      "tokens": 0,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "wrong": 0,
+      "wrong_pct": 0.0
+     }
+    },
+    "insertions_away_from_grace": 20,
+    "by_label_direction": {}
+   },
+   "order_free_breakdown": {
+    "tokens": {
+     "single": {
+      "tokens": 0,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "wrong": 0,
+      "wrong_pct": 0.0
+     },
+     "run": {
+      "tokens": 0,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "wrong": 0,
+      "wrong_pct": 0.0
+     }
+    },
+    "insertions_away_from_grace": 20,
+    "by_label_direction": {}
+   }
+  }
+ },
+ "ties": {
+  "errors": 82,
+  "by_type": {
+   "del": 42,
+   "ins": 10,
+   "sub": 30
+  },
+  "by_type_and_context": {
+   "del/barline-same": 34,
+   "del/other": 6,
+   "ins/adjacent-diff": 7,
+   "del/adjacent-same": 2,
+   "sub/barline-same": 5,
+   "ins/barline-diff": 1,
+   "sub/adjacent-same": 24,
+   "sub/other": 1,
+   "ins/other": 1,
+   "ins/barline-same": 1
+  },
+  "set_aside_class": {
+   "del/set-aside": 34,
+   "sub/set-aside": 5,
+   "ins/set-aside": 1
+  },
+  "official_row": {
+   "total": 371,
+   "sub": 30,
+   "del": 42,
+   "ins": 10,
+   "errors": 82,
+   "error_pct": 22.102
+  },
+  "set_aside_row": {
+   "total": 138,
+   "sub": 25,
+   "del": 8,
+   "ins": 12,
+   "errors": 45,
+   "error_pct": 32.609
+  },
+  "set_aside_detail": {
+   "removed_pred": 189,
+   "removed_gt": 233,
+   "pred_right": 188,
+   "pred_wrong": 1,
+   "gt_found": 194,
+   "gt_missed": 39
+  }
+ },
+ "barlines": {
+  "errors": 10,
+  "by_type": {
+   "sub": 10
+  },
+  "by_type_and_where": {
+   "sub/final": 6,
+   "sub/internal": 4
+  },
+  "doubled_barline": {},
+  "after_multirest": {},
+  "next_to_special_barline": {
+   "sub": 6
+  },
+  "variant": {
+   "barline-final": 6,
+   "barline": 4
+  },
+  "neighbour_classes": [
+   [
+    "sub: note|None",
+    6
+   ],
+   [
+    "sub: note|note",
+    2
+   ],
+   [
+    "sub: rest|rest",
+    1
+   ],
+   [
+    "sub: tie|note",
+    1
+   ]
+  ],
+  "substitution_pairs": [
+   [
+    "barline-final->barline",
+    6
+   ],
+   [
+    "barline->tie",
+    1
+   ],
+   [
+    "barline->timeSignature-4/4",
+    1
+   ],
+   [
+    "barline->rest-half",
+    1
+   ],
+   [
+    "barline->note-D4_half",
+    1
+   ]
+  ]
+ },
+ "rests": {
+  "errors": 17,
+  "by_type": {
+   "sub": 14,
+   "del": 2,
+   "ins": 1
+  },
+  "substitution_pairs": [
+   [
+    "rest-quarter->keySignature-BbM",
+    2
+   ],
+   [
+    "rest-quarter->clef-G1",
+    1
+   ],
+   [
+    "rest-quarter->keySignature-AbM",
+    1
+   ],
+   [
+    "rest-quarter->keySignature-DbM",
+    1
+   ],
+   [
+    "rest-whole->tie",
+    1
+   ],
+   [
+    "rest-whole->note-C4_quarter",
+    1
+   ],
+   [
+    "rest-whole->rest-half_fermata",
+    1
+   ],
+   [
+    "rest-whole->barline",
+    1
+   ],
+   [
+    "rest-whole->multirest-1",
+    1
+   ],
+   [
+    "rest-whole->note-D4_whole",
+    1
+   ],
+   [
+    "rest-half->rest-half_fermata",
+    1
+   ],
+   [
+    "rest-whole->note-E2_quarter",
+    1
+   ],
+   [
+    "rest-whole->note-D2_quarter",
+    1
+   ]
+  ],
+  "deleted": [
+   [
+    "rest-quarter",
+    1
+   ],
+   [
+    "rest-half",
+    1
+   ]
+  ],
+  "inserted": [
+   [
+    "rest-half_fermata",
+    1
+   ]
+  ],
+  "duration_subkind": {
+   "other": 1,
+   "fermata_only": 1
+  }
+ },
+ "multirests": {
+  "errors": 16,
+  "by_type": {
+   "ins": 16
+  },
+  "substitution_pairs": [],
+  "deleted": [],
+  "inserted": [
+   [
+    "multirest-1",
+    15
+   ],
+   [
+    "multirest-2",
+    1
+   ]
+  ],
+  "multirest_delta": {},
+  "multirest_digits": {}
+ },
+ "clefs": {
+  "errors": 9,
+  "by_type": {
+   "del": 4,
+   "sub": 5
+  },
+  "substitution_pairs": [
+   [
+    "clef-G2->clef-F4",
+    5
+   ]
+  ],
+  "deleted": [
+   [
+    "clef-G2",
+    3
+   ],
+   [
+    "clef-F4",
+    1
+   ]
+  ],
+  "inserted": []
+ },
+ "keySignatures": {
+  "errors": 8,
+  "by_type": {
+   "del": 6,
+   "sub": 2
+  },
+  "substitution_pairs": [
+   [
+    "keySignature-FM->clef-G1",
+    1
+   ],
+   [
+    "keySignature-FM->clef-G2",
+    1
+   ]
+  ],
+  "deleted": [
+   [
+    "keySignature-FM",
+    6
+   ]
+  ],
+  "inserted": []
+ },
+ "timeSignatures": {
+  "errors": 0,
+  "by_type": {},
+  "substitution_pairs": [],
+  "deleted": [],
+  "inserted": []
+ },
+ "staff_level": {
+  "staves": 902,
+  "exact": 439,
+  "wrong": 463,
+  "audible": 450,
+  "tie_only": 13,
+  "notation_only": 0,
+  "tie_notation": 0,
+  "errors_per_staff": {
+   "0": 439,
+   "1": 216,
+   "2": 98,
+   "3+": 149
+  },
+  "audible_staves_with_one_error": 210,
+  "audible_staves_with_one_audible_error": 215,
+  "audible_staves_single_class_dominant": {
+   "insertion": 22,
+   "pitch": 215,
+   "pitch+duration": 12,
+   "duration": 155,
+   "deletion": 38,
+   "other": 8
+  },
+  "audible_staves_single_class_pure": {
+   "insertion": 9,
+   "pitch": 126,
+   "mixed": 163,
+   "pitch+duration": 7,
+   "duration": 114,
+   "deletion": 23,
+   "other": 8
+  },
+  "size": {
+   "exact": {
+    "n": 439,
+    "tokens_median": 25,
+    "tokens_mean": 23.75,
+    "width_px_median": 2007.0,
+    "width_px_mean": 1838.6
+   },
+   "wrong": {
+    "n": 463,
+    "tokens_median": 28,
+    "tokens_mean": 26.94,
+    "width_px_median": 2095.0,
+    "width_px_mean": 1988.3
+   },
+   "audibly_wrong": {
+    "n": 450,
+    "tokens_median": 28.0,
+    "tokens_mean": 26.9,
+    "width_px_median": 2110.5,
+    "width_px_mean": 1990.1
+   }
+  },
+  "by_width": [
+   {
+    "width_px": "0-800",
+    "staves": 43,
+    "wrong_share": 0.3023,
+    "audible_share": 0.3023,
+    "errors_per_1000_tokens": 40.5
+   },
+   {
+    "width_px": "800-1200",
+    "staves": 46,
+    "wrong_share": 0.2609,
+    "audible_share": 0.2609,
+    "errors_per_1000_tokens": 31.86
+   },
+   {
+    "width_px": "1200-1600",
+    "staves": 72,
+    "wrong_share": 0.4306,
+    "audible_share": 0.4167,
+    "errors_per_1000_tokens": 39.29
+   },
+   {
+    "width_px": "1600-2000",
+    "staves": 236,
+    "wrong_share": 0.5212,
+    "audible_share": 0.4958,
+    "errors_per_1000_tokens": 51.95
+   },
+   {
+    "width_px": "2000-max",
+    "staves": 505,
+    "wrong_share": 0.5624,
+    "audible_share": 0.5505,
+    "errors_per_1000_tokens": 57.81
+   }
+  ],
+  "by_length": [
+   {
+    "tokens": "0-15",
+    "staves": 93,
+    "wrong_share": 0.2688,
+    "audible_share": 0.2688,
+    "errors_per_1000_tokens": 29.08
+   },
+   {
+    "tokens": "15-25",
+    "staves": 212,
+    "wrong_share": 0.4528,
+    "audible_share": 0.4481,
+    "errors_per_1000_tokens": 93.6
+   },
+   {
+    "tokens": "25-35",
+    "staves": 551,
+    "wrong_share": 0.5608,
+    "audible_share": 0.539,
+    "errors_per_1000_tokens": 45.97
+   },
+   {
+    "tokens": "35-50",
+    "staves": 46,
+    "wrong_share": 0.7174,
+    "audible_share": 0.7174,
+    "errors_per_1000_tokens": 39.76
+   }
+  ],
+  "top20": [
+   {
+    "id": "bach_bwv846_2.png#s7",
+    "errors": 28,
+    "audible_errors": 28,
+    "tokens": 23,
+    "classes": {
+     "note insertion": 15,
+     "grace insertion": 3,
+     "note substitution: pitch+duration": 6,
+     "tie substitution": 2,
+     "note substitution: duration only": 2
+    },
+    "audible_class": "insertion"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s11",
+    "errors": 21,
+    "audible_errors": 21,
+    "tokens": 29,
+    "classes": {
+     "keySignature deletion": 1,
+     "note deletion": 1,
+     "note read as keySignature": 1,
+     "note substitution: pitch only": 18
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv846_2.png#s11",
+    "errors": 21,
+    "audible_errors": 21,
+    "tokens": 23,
+    "classes": {
+     "note insertion": 12,
+     "grace insertion": 1,
+     "note substitution: pitch+duration": 3,
+     "tie substitution": 2,
+     "note substitution: pitch only": 1,
+     "note substitution: duration only": 2
+    },
+    "audible_class": "insertion"
+   },
+   {
+    "id": "bach_bwv846_2.png#s3",
+    "errors": 20,
+    "audible_errors": 20,
+    "tokens": 23,
+    "classes": {
+     "note insertion": 10,
+     "grace insertion": 1,
+     "note substitution: duration only": 4,
+     "tie substitution": 2,
+     "note substitution: pitch only": 2,
+     "note substitution: pitch+duration": 1
+    },
+    "audible_class": "insertion"
+   },
+   {
+    "id": "bach_bwv846_2.png#s5",
+    "errors": 20,
+    "audible_errors": 20,
+    "tokens": 23,
+    "classes": {
+     "note insertion": 12,
+     "note substitution: duration only": 4,
+     "tie substitution": 2,
+     "grace insertion": 1,
+     "note substitution: pitch only": 1
+    },
+    "audible_class": "insertion"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s17",
+    "errors": 19,
+    "audible_errors": 18,
+    "tokens": 24,
+    "classes": {
+     "clef deletion": 1,
+     "keySignature read as clef": 1,
+     "rest read as keySignature": 1,
+     "note substitution: pitch only": 14,
+     "note substitution: pitch+duration": 1,
+     "barline substitution": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s15",
+    "errors": 16,
+    "audible_errors": 15,
+    "tokens": 24,
+    "classes": {
+     "rest deletion": 1,
+     "note substitution: pitch only": 14,
+     "barline substitution": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "monteverdi_madrigal.3.14_1.png@66#s2",
+    "errors": 16,
+    "audible_errors": 14,
+    "tokens": 25,
+    "classes": {
+     "note deletion": 6,
+     "tie deletion": 1,
+     "barline substitution": 3,
+     "note read as rest": 3,
+     "tie substitution": 1,
+     "note substitution: pitch+duration": 2
+    },
+    "audible_class": "deletion"
+   },
+   {
+    "id": "bach_bwv846_2.png#s15",
+    "errors": 14,
+    "audible_errors": 14,
+    "tokens": 21,
+    "classes": {
+     "grace insertion": 1,
+     "note insertion": 2,
+     "note substitution: pitch only": 2,
+     "note substitution: duration only": 4,
+     "tie substitution": 3,
+     "note read as gracenote": 1,
+     "note substitution: pitch+duration": 1
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s9",
+    "errors": 12,
+    "audible_errors": 12,
+    "tokens": 33,
+    "classes": {
+     "clef deletion": 1,
+     "keySignature deletion": 1,
+     "note deletion": 1,
+     "note read as clef": 1,
+     "note substitution: pitch only": 7,
+     "note insertion": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv846_2.png#s13",
+    "errors": 12,
+    "audible_errors": 12,
+    "tokens": 23,
+    "classes": {
+     "multirest insertion": 5,
+     "note substitution: duration only": 4,
+     "tie substitution": 2,
+     "grace insertion": 1
+    },
+    "audible_class": "insertion"
+   },
+   {
+    "id": "bach_bwv846_2.png#s14",
+    "errors": 12,
+    "audible_errors": 12,
+    "tokens": 32,
+    "classes": {
+     "note substitution: pitch only": 9,
+     "note read as rest": 3
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv846_2.png#s9",
+    "errors": 12,
+    "audible_errors": 12,
+    "tokens": 23,
+    "classes": {
+     "multirest insertion": 6,
+     "note substitution: duration only": 4,
+     "tie substitution": 2
+    },
+    "audible_class": "insertion"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s16",
+    "errors": 12,
+    "audible_errors": 11,
+    "tokens": 21,
+    "classes": {
+     "clef deletion": 1,
+     "keySignature read as clef": 1,
+     "rest read as keySignature": 1,
+     "note substitution: pitch only": 4,
+     "note deletion": 3,
+     "note substitution: pitch+duration": 1,
+     "barline substitution": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s10",
+    "errors": 11,
+    "audible_errors": 11,
+    "tokens": 29,
+    "classes": {
+     "keySignature deletion": 1,
+     "note deletion": 1,
+     "note read as keySignature": 1,
+     "note substitution: pitch only": 8
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s13",
+    "errors": 11,
+    "audible_errors": 10,
+    "tokens": 27,
+    "classes": {
+     "clef deletion": 1,
+     "keySignature deletion": 1,
+     "rest read as clef": 1,
+     "note substitution: pitch only": 7,
+     "barline substitution": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv846_2.png#s1",
+    "errors": 9,
+    "audible_errors": 9,
+    "tokens": 23,
+    "classes": {
+     "multirest insertion": 3,
+     "note deletion": 1,
+     "tie substitution": 2,
+     "note substitution: duration only": 3
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s12",
+    "errors": 9,
+    "audible_errors": 8,
+    "tokens": 24,
+    "classes": {
+     "keySignature deletion": 1,
+     "rest read as keySignature": 1,
+     "note substitution: pitch only": 5,
+     "note substitution: duration only": 1,
+     "barline substitution": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "bach_bwv52.6_1.png#s14",
+    "errors": 9,
+    "audible_errors": 8,
+    "tokens": 24,
+    "classes": {
+     "keySignature deletion": 1,
+     "rest read as keySignature": 1,
+     "note substitution: pitch only": 4,
+     "note substitution: duration only": 2,
+     "barline substitution": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "monteverdi_madrigal.3.13_2.png#s3",
+    "errors": 9,
+    "audible_errors": 8,
+    "tokens": 25,
+    "classes": {
+     "rest deletion": 1,
+     "note read as multirest": 1,
+     "tie substitution": 1,
+     "note deletion": 1,
+     "tie deletion": 1,
+     "note substitution: pitch only": 3,
+     "note substitution: pitch+duration": 1
+    },
+    "audible_class": "pitch"
+   }
+  ]
+ },
+ "dump": "output/eval_v7/corpus_clean_staves.json",
+ "pages": {
+  "mapping": {
+   "mapping": "token walk over the pages in meta order (the dump carries no ids)",
+   "staves": 902,
+   "unmapped": 0,
+   "pages_with_staves": 80,
+   "box_source": {
+    "page_analysis": 902
+   },
+   "duplicate_page_names": [
+    "monteverdi_madrigal.3.14_1.png"
+   ],
+   "reanalysis": "PagePipeline(None).analyze(img, deskew=True): classical staff detection and crop boxes only, no recognizer; matched to the true staves as evaluate_pages does on clean pages",
+   "detected_staves": 919,
+   "true_staves": 913,
+   "reanalysis_matched_staves": 905,
+   "reanalysis_reproduces_archived_matching": false,
+   "pages_where_matching_differs": [
+    {
+     "page": "bach_bwv846_1.png",
+     "archived_matched": 13,
+     "reanalysis_matched": 16,
+     "true_staves": 16
+    }
+   ]
+  },
+  "pieces_by_composer": {
+   "bach": 60,
+   "monteverdi": 14
+  },
+  "pages_by_composer": {
+   "bach": 64,
+   "monteverdi": 16
+  },
+  "by_page": [
+   {
+    "page": "bach_bwv846_2.png",
+    "staves": 12,
+    "tokens": 307,
+    "errors": 170,
+    "audible_errors": 170,
+    "note_pitch_errors": 48,
+    "note_duration_errors": 38,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 32,
+    "notes": 193,
+    "notes_second_ledger": 42,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 553.75
+   },
+   {
+    "page": "bach_bwv52.6_1.png",
+    "staves": 18,
+    "tokens": 482,
+    "errors": 148,
+    "audible_errors": 142,
+    "note_pitch_errors": 93,
+    "note_duration_errors": 12,
+    "pitch_errors_accidental_only": 25,
+    "pitch_errors_second_ledger": 14,
+    "notes": 320,
+    "notes_second_ledger": 27,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 307.05
+   },
+   {
+    "page": "bach_bwv846_1.png",
+    "staves": 13,
+    "tokens": 341,
+    "errors": 53,
+    "audible_errors": 53,
+    "note_pitch_errors": 12,
+    "note_duration_errors": 28,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 4,
+    "notes": 216,
+    "notes_second_ledger": 16,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 155.43
+   },
+   {
+    "page": "monteverdi_madrigal.3.13_1.png",
+    "staves": 15,
+    "tokens": 331,
+    "errors": 47,
+    "audible_errors": 43,
+    "note_pitch_errors": 14,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 9,
+    "notes": 169,
+    "notes_second_ledger": 36,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 141.99
+   },
+   {
+    "page": "bach_bwv176.6_1.png",
+    "staves": 16,
+    "tokens": 489,
+    "errors": 31,
+    "audible_errors": 30,
+    "note_pitch_errors": 17,
+    "note_duration_errors": 17,
+    "pitch_errors_accidental_only": 9,
+    "pitch_errors_second_ledger": 9,
+    "notes": 361,
+    "notes_second_ledger": 21,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 63.39
+   },
+   {
+    "page": "bach_bwv278_1.png",
+    "staves": 12,
+    "tokens": 343,
+    "errors": 29,
+    "audible_errors": 29,
+    "note_pitch_errors": 15,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 7,
+    "notes": 248,
+    "notes_second_ledger": 18,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 84.55
+   },
+   {
+    "page": "monteverdi_madrigal.5.5_2.png",
+    "staves": 18,
+    "tokens": 428,
+    "errors": 29,
+    "audible_errors": 28,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 5,
+    "notes": 242,
+    "notes_second_ledger": 15,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 67.76
+   },
+   {
+    "page": "monteverdi_madrigal.3.13_2.png",
+    "staves": 15,
+    "tokens": 346,
+    "errors": 28,
+    "audible_errors": 26,
+    "note_pitch_errors": 11,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 7,
+    "notes": 182,
+    "notes_second_ledger": 21,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 80.92
+   },
+   {
+    "page": "bach_bwv429_1.png",
+    "staves": 16,
+    "tokens": 404,
+    "errors": 27,
+    "audible_errors": 27,
+    "note_pitch_errors": 18,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 10,
+    "pitch_errors_second_ledger": 5,
+    "notes": 289,
+    "notes_second_ledger": 19,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 66.83
+   },
+   {
+    "page": "bach_bwv128.5_1.png",
+    "staves": 18,
+    "tokens": 528,
+    "errors": 24,
+    "audible_errors": 24,
+    "note_pitch_errors": 14,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 6,
+    "notes": 383,
+    "notes_second_ledger": 26,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 45.45
+   },
+   {
+    "page": "bach_bwv294_1.png",
+    "staves": 16,
+    "tokens": 403,
+    "errors": 24,
+    "audible_errors": 22,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 14,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 5,
+    "notes": 294,
+    "notes_second_ledger": 13,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 59.55
+   },
+   {
+    "page": "bach_bwv409_1.png",
+    "staves": 12,
+    "tokens": 260,
+    "errors": 22,
+    "audible_errors": 21,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 14,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 3,
+    "notes": 177,
+    "notes_second_ledger": 14,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 84.62
+   },
+   {
+    "page": "bach_bwv329_1.png",
+    "staves": 12,
+    "tokens": 323,
+    "errors": 21,
+    "audible_errors": 19,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 2,
+    "notes": 232,
+    "notes_second_ledger": 7,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 65.02
+   },
+   {
+    "page": "bach_bwv108.6_1.png",
+    "staves": 12,
+    "tokens": 383,
+    "errors": 20,
+    "audible_errors": 20,
+    "note_pitch_errors": 14,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 6,
+    "notes": 291,
+    "notes_second_ledger": 23,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 52.22
+   },
+   {
+    "page": "bach_bwv426_1.png",
+    "staves": 16,
+    "tokens": 384,
+    "errors": 20,
+    "audible_errors": 19,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 3,
+    "notes": 278,
+    "notes_second_ledger": 13,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 52.08
+   },
+   {
+    "page": "monteverdi_madrigal.5.5_1.png",
+    "staves": 18,
+    "tokens": 433,
+    "errors": 20,
+    "audible_errors": 17,
+    "note_pitch_errors": 10,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 3,
+    "notes": 242,
+    "notes_second_ledger": 10,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 46.19
+   },
+   {
+    "page": "bach_bwv227.7_1.png",
+    "staves": 16,
+    "tokens": 399,
+    "errors": 19,
+    "audible_errors": 18,
+    "note_pitch_errors": 13,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 5,
+    "notes": 288,
+    "notes_second_ledger": 26,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 47.62
+   },
+   {
+    "page": "bach_bwv357_1.png",
+    "staves": 16,
+    "tokens": 391,
+    "errors": 19,
+    "audible_errors": 19,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 1,
+    "notes": 289,
+    "notes_second_ledger": 10,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 48.59
+   },
+   {
+    "page": "bach_bwv168.6_1.png",
+    "staves": 12,
+    "tokens": 293,
+    "errors": 17,
+    "audible_errors": 17,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 4,
+    "notes": 207,
+    "notes_second_ledger": 17,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 58.02
+   },
+   {
+    "page": "bach_bwv292_1.png",
+    "staves": 16,
+    "tokens": 336,
+    "errors": 17,
+    "audible_errors": 15,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 11,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 4,
+    "notes": 255,
+    "notes_second_ledger": 8,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 50.6
+   },
+   {
+    "page": "bach_bwv320_1.png",
+    "staves": 16,
+    "tokens": 459,
+    "errors": 17,
+    "audible_errors": 17,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 5,
+    "notes": 303,
+    "notes_second_ledger": 15,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 37.04
+   },
+   {
+    "page": "bach_bwv342_1.png",
+    "staves": 12,
+    "tokens": 342,
+    "errors": 17,
+    "audible_errors": 17,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 12,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 230,
+    "notes_second_ledger": 12,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 49.71
+   },
+   {
+    "page": "monteverdi_madrigal.3.14_1.png@66",
+    "staves": 1,
+    "tokens": 25,
+    "errors": 16,
+    "audible_errors": 14,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 11,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 640.0
+   },
+   {
+    "page": "bach_bwv174.5_1.png",
+    "staves": 16,
+    "tokens": 490,
+    "errors": 15,
+    "audible_errors": 14,
+    "note_pitch_errors": 11,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 3,
+    "notes": 369,
+    "notes_second_ledger": 11,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 30.61
+   },
+   {
+    "page": "bach_bwv410_1.png",
+    "staves": 12,
+    "tokens": 326,
+    "errors": 15,
+    "audible_errors": 15,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 233,
+    "notes_second_ledger": 9,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 46.01
+   },
+   {
+    "page": "bach_bwv7.7_1.png",
+    "staves": 16,
+    "tokens": 466,
+    "errors": 15,
+    "audible_errors": 15,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 2,
+    "notes": 354,
+    "notes_second_ledger": 15,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 32.19
+   },
+   {
+    "page": "bach_bwv184.5_1.png",
+    "staves": 12,
+    "tokens": 333,
+    "errors": 14,
+    "audible_errors": 14,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 11,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 1,
+    "notes": 237,
+    "notes_second_ledger": 15,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 42.04
+   },
+   {
+    "page": "bach_bwv190.7_1.png",
+    "staves": 16,
+    "tokens": 475,
+    "errors": 14,
+    "audible_errors": 14,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 2,
+    "notes": 339,
+    "notes_second_ledger": 25,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 29.47
+   },
+   {
+    "page": "bach_bwv38.6_1.png",
+    "staves": 12,
+    "tokens": 252,
+    "errors": 14,
+    "audible_errors": 14,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 1,
+    "notes": 183,
+    "notes_second_ledger": 11,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 55.56
+   },
+   {
+    "page": "bach_bwv406_1.png",
+    "staves": 12,
+    "tokens": 281,
+    "errors": 14,
+    "audible_errors": 14,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 202,
+    "notes_second_ledger": 2,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 49.82
+   },
+   {
+    "page": "bach_bwv16.6_1.png",
+    "staves": 12,
+    "tokens": 271,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 2,
+    "notes": 195,
+    "notes_second_ledger": 11,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 47.97
+   },
+   {
+    "page": "bach_bwv177.4_1.png",
+    "staves": 12,
+    "tokens": 280,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 5,
+    "notes": 204,
+    "notes_second_ledger": 12,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 46.43
+   },
+   {
+    "page": "bach_bwv194.6_1.png",
+    "staves": 12,
+    "tokens": 305,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 223,
+    "notes_second_ledger": 7,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 42.62
+   },
+   {
+    "page": "bach_bwv36.4-2_1.png",
+    "staves": 12,
+    "tokens": 334,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 3,
+    "notes": 238,
+    "notes_second_ledger": 10,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 38.92
+   },
+   {
+    "page": "bach_bwv369_1.png",
+    "staves": 12,
+    "tokens": 282,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 1,
+    "notes": 192,
+    "notes_second_ledger": 4,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 46.1
+   },
+   {
+    "page": "bach_bwv33.6_1.png",
+    "staves": 16,
+    "tokens": 411,
+    "errors": 12,
+    "audible_errors": 12,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 305,
+    "notes_second_ledger": 14,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 29.2
+   },
+   {
+    "page": "monteverdi_madrigal.4.15_1.png",
+    "staves": 5,
+    "tokens": 135,
+    "errors": 12,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 60,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 88.89
+   },
+   {
+    "page": "bach_bwv124.6_1.png",
+    "staves": 15,
+    "tokens": 433,
+    "errors": 11,
+    "audible_errors": 10,
+    "note_pitch_errors": 10,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 4,
+    "notes": 330,
+    "notes_second_ledger": 23,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 25.4
+   },
+   {
+    "page": "bach_bwv171.6_1.png",
+    "staves": 16,
+    "tokens": 315,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 6,
+    "notes": 167,
+    "notes_second_ledger": 11,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 34.92
+   },
+   {
+    "page": "bach_bwv308_1.png",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 5,
+    "notes": 187,
+    "notes_second_ledger": 10,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 40.89
+   },
+   {
+    "page": "bach_bwv375_1.png",
+    "staves": 12,
+    "tokens": 272,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 189,
+    "notes_second_ledger": 8,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 40.44
+   },
+   {
+    "page": "bach_bwv379_1.png",
+    "staves": 8,
+    "tokens": 212,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 2,
+    "notes": 152,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 51.89
+   },
+   {
+    "page": "bach_bwv412_1.png",
+    "staves": 16,
+    "tokens": 369,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 1,
+    "notes": 256,
+    "notes_second_ledger": 10,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 29.81
+   },
+   {
+    "page": "bach_bwv127.5_1.png",
+    "staves": 12,
+    "tokens": 330,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 2,
+    "notes": 242,
+    "notes_second_ledger": 9,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 30.3
+   },
+   {
+    "page": "bach_bwv264_1.png",
+    "staves": 12,
+    "tokens": 238,
+    "errors": 10,
+    "audible_errors": 9,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 144,
+    "notes_second_ledger": 3,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 42.02
+   },
+   {
+    "page": "bach_bwv352_1.png",
+    "staves": 12,
+    "tokens": 304,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 3,
+    "notes": 239,
+    "notes_second_ledger": 19,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 32.89
+   },
+   {
+    "page": "bach_bwv438_1.png",
+    "staves": 8,
+    "tokens": 225,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 2,
+    "notes": 162,
+    "notes_second_ledger": 7,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 44.44
+   },
+   {
+    "page": "bach_bwv245.3_1.png",
+    "staves": 12,
+    "tokens": 265,
+    "errors": 9,
+    "audible_errors": 9,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 3,
+    "notes": 189,
+    "notes_second_ledger": 12,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 33.96
+   },
+   {
+    "page": "bach_bwv248.42-s_1.png",
+    "staves": 16,
+    "tokens": 433,
+    "errors": 9,
+    "audible_errors": 8,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 3,
+    "notes": 284,
+    "notes_second_ledger": 22,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 20.79
+   },
+   {
+    "page": "bach_bwv116.6_1.png",
+    "staves": 12,
+    "tokens": 299,
+    "errors": 8,
+    "audible_errors": 8,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 0,
+    "notes": 215,
+    "notes_second_ledger": 6,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 26.76
+   },
+   {
+    "page": "bach_bwv171.6_2.png",
+    "staves": 16,
+    "tokens": 363,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 4,
+    "notes": 214,
+    "notes_second_ledger": 10,
+    "staves_exact": 13,
+    "errors_per_1000_tokens": 19.28
+   },
+   {
+    "page": "bach_bwv307_1.png",
+    "staves": 12,
+    "tokens": 270,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 4,
+    "notes": 194,
+    "notes_second_ledger": 14,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 25.93
+   },
+   {
+    "page": "bach_bwv13.6_1.png",
+    "staves": 12,
+    "tokens": 294,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 206,
+    "notes_second_ledger": 8,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 17.01
+   },
+   {
+    "page": "bach_bwv157.5_1.png",
+    "staves": 12,
+    "tokens": 326,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 1,
+    "notes": 246,
+    "notes_second_ledger": 7,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 15.34
+   },
+   {
+    "page": "bach_bwv248.9-s_1.png",
+    "staves": 10,
+    "tokens": 312,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 233,
+    "notes_second_ledger": 23,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 16.03
+   },
+   {
+    "page": "bach_bwv281_1.png",
+    "staves": 8,
+    "tokens": 190,
+    "errors": 5,
+    "audible_errors": 3,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 125,
+    "notes_second_ledger": 5,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 26.32
+   },
+   {
+    "page": "monteverdi_madrigal.3.18_1.png",
+    "staves": 5,
+    "tokens": 134,
+    "errors": 5,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 73,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 37.31
+   },
+   {
+    "page": "monteverdi_madrigal.4.7_1.png",
+    "staves": 5,
+    "tokens": 143,
+    "errors": 5,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 2,
+    "notes": 75,
+    "notes_second_ledger": 11,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 34.97
+   },
+   {
+    "page": "bach_bwv144.3_1.png",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 193,
+    "notes_second_ledger": 3,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 14.87
+   },
+   {
+    "page": "bach_bwv20.7_1.png",
+    "staves": 16,
+    "tokens": 396,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 292,
+    "notes_second_ledger": 5,
+    "staves_exact": 14,
+    "errors_per_1000_tokens": 10.1
+   },
+   {
+    "page": "bach_bwv190.7_2.png",
+    "staves": 8,
+    "tokens": 153,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 1,
+    "notes": 105,
+    "notes_second_ledger": 2,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 19.61
+   },
+   {
+    "page": "bach_bwv291_1.png",
+    "staves": 12,
+    "tokens": 268,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 186,
+    "notes_second_ledger": 4,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 11.19
+   },
+   {
+    "page": "monteverdi_madrigal.3.12_1.png",
+    "staves": 5,
+    "tokens": 154,
+    "errors": 3,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 88,
+    "notes_second_ledger": 2,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 19.48
+   },
+   {
+    "page": "monteverdi_madrigal.3.15_1.png",
+    "staves": 5,
+    "tokens": 133,
+    "errors": 3,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 71,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 22.56
+   },
+   {
+    "page": "monteverdi_madrigal.5.6_1.png",
+    "staves": 5,
+    "tokens": 136,
+    "errors": 3,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 69,
+    "notes_second_ledger": 5,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 22.06
+   },
+   {
+    "page": "bach_bwv320_2.png",
+    "staves": 4,
+    "tokens": 117,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 76,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 17.09
+   },
+   {
+    "page": "bach_bwv398_1.png",
+    "staves": 16,
+    "tokens": 382,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 258,
+    "notes_second_ledger": 7,
+    "staves_exact": 14,
+    "errors_per_1000_tokens": 5.24
+   },
+   {
+    "page": "monteverdi_madrigal.3.14_1.png@79",
+    "staves": 15,
+    "tokens": 364,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 190,
+    "notes_second_ledger": 2,
+    "staves_exact": 13,
+    "errors_per_1000_tokens": 5.49
+   },
+   {
+    "page": "monteverdi_madrigal.3.1_1.png",
+    "staves": 6,
+    "tokens": 163,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 2,
+    "notes": 98,
+    "notes_second_ledger": 24,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 12.27
+   },
+   {
+    "page": "monteverdi_madrigal.4.12_1.png",
+    "staves": 5,
+    "tokens": 134,
+    "errors": 2,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 67,
+    "notes_second_ledger": 7,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 14.93
+   },
+   {
+    "page": "monteverdi_madrigal.4.20_1.png",
+    "staves": 5,
+    "tokens": 105,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 58,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 19.05
+   },
+   {
+    "page": "bach_bwv293_1.png",
+    "staves": 8,
+    "tokens": 206,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 150,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 4.85
+   },
+   {
+    "page": "bach_riemenschneider007_1.png",
+    "staves": 5,
+    "tokens": 138,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 20,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 7.25
+   },
+   {
+    "page": "bach_riemenschneider012_1.png",
+    "staves": 2,
+    "tokens": 60,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 40,
+    "notes_second_ledger": 11,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 16.67
+   },
+   {
+    "page": "monteverdi_madrigal.3.2_1.png",
+    "staves": 5,
+    "tokens": 121,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 71,
+    "notes_second_ledger": 15,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 8.26
+   },
+   {
+    "page": "bach_bwv332_1.png",
+    "staves": 8,
+    "tokens": 214,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 153,
+    "notes_second_ledger": 3,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "bach_riemenschneider005_1.png",
+    "staves": 3,
+    "tokens": 100,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 75,
+    "notes_second_ledger": 19,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "bach_riemenschneider010_1.png",
+    "staves": 3,
+    "tokens": 62,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 45,
+    "notes_second_ledger": 5,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "bach_riemenschneider014_1.png",
+    "staves": 3,
+    "tokens": 81,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 59,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "bach_riemenschneider015_1.png",
+    "staves": 3,
+    "tokens": 80,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 60,
+    "notes_second_ledger": 8,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   }
+  ],
+  "by_piece": [
+   {
+    "source": "bwv846.mxl",
+    "staves": 25,
+    "tokens": 648,
+    "errors": 223,
+    "audible_errors": 223,
+    "note_pitch_errors": 60,
+    "note_duration_errors": 66,
+    "pitch_errors_accidental_only": 13,
+    "pitch_errors_second_ledger": 36,
+    "notes": 409,
+    "notes_second_ledger": 58,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 344.14
+   },
+   {
+    "source": "bwv52.6.mxl",
+    "staves": 18,
+    "tokens": 482,
+    "errors": 148,
+    "audible_errors": 142,
+    "note_pitch_errors": 93,
+    "note_duration_errors": 12,
+    "pitch_errors_accidental_only": 25,
+    "pitch_errors_second_ledger": 14,
+    "notes": 320,
+    "notes_second_ledger": 27,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 307.05
+   },
+   {
+    "source": "madrigal.3.13.mxl",
+    "staves": 30,
+    "tokens": 677,
+    "errors": 75,
+    "audible_errors": 69,
+    "note_pitch_errors": 25,
+    "note_duration_errors": 15,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 16,
+    "notes": 351,
+    "notes_second_ledger": 57,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 110.78
+   },
+   {
+    "source": "madrigal.5.5.mxl",
+    "staves": 36,
+    "tokens": 861,
+    "errors": 49,
+    "audible_errors": 45,
+    "note_pitch_errors": 19,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 10,
+    "pitch_errors_second_ledger": 8,
+    "notes": 484,
+    "notes_second_ledger": 25,
+    "staves_exact": 21,
+    "errors_per_1000_tokens": 56.91
+   },
+   {
+    "source": "bwv176.6.mxl",
+    "staves": 16,
+    "tokens": 489,
+    "errors": 31,
+    "audible_errors": 30,
+    "note_pitch_errors": 17,
+    "note_duration_errors": 17,
+    "pitch_errors_accidental_only": 9,
+    "pitch_errors_second_ledger": 9,
+    "notes": 361,
+    "notes_second_ledger": 21,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 63.39
+   },
+   {
+    "source": "bwv278.mxl",
+    "staves": 12,
+    "tokens": 343,
+    "errors": 29,
+    "audible_errors": 29,
+    "note_pitch_errors": 15,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 7,
+    "notes": 248,
+    "notes_second_ledger": 18,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 84.55
+   },
+   {
+    "source": "bwv429.mxl",
+    "staves": 16,
+    "tokens": 404,
+    "errors": 27,
+    "audible_errors": 27,
+    "note_pitch_errors": 18,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 10,
+    "pitch_errors_second_ledger": 5,
+    "notes": 289,
+    "notes_second_ledger": 19,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 66.83
+   },
+   {
+    "source": "bwv128.5.mxl",
+    "staves": 18,
+    "tokens": 528,
+    "errors": 24,
+    "audible_errors": 24,
+    "note_pitch_errors": 14,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 6,
+    "notes": 383,
+    "notes_second_ledger": 26,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 45.45
+   },
+   {
+    "source": "bwv294.mxl",
+    "staves": 16,
+    "tokens": 403,
+    "errors": 24,
+    "audible_errors": 22,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 14,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 5,
+    "notes": 294,
+    "notes_second_ledger": 13,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 59.55
+   },
+   {
+    "source": "bwv409.mxl",
+    "staves": 12,
+    "tokens": 260,
+    "errors": 22,
+    "audible_errors": 21,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 14,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 3,
+    "notes": 177,
+    "notes_second_ledger": 14,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 84.62
+   },
+   {
+    "source": "bwv329.mxl",
+    "staves": 12,
+    "tokens": 323,
+    "errors": 21,
+    "audible_errors": 19,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 2,
+    "notes": 232,
+    "notes_second_ledger": 7,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 65.02
+   },
+   {
+    "source": "bwv108.6.mxl",
+    "staves": 12,
+    "tokens": 383,
+    "errors": 20,
+    "audible_errors": 20,
+    "note_pitch_errors": 14,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 6,
+    "notes": 291,
+    "notes_second_ledger": 23,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 52.22
+   },
+   {
+    "source": "bwv426.mxl",
+    "staves": 16,
+    "tokens": 384,
+    "errors": 20,
+    "audible_errors": 19,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 3,
+    "notes": 278,
+    "notes_second_ledger": 13,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 52.08
+   },
+   {
+    "source": "bwv227.7.mxl",
+    "staves": 16,
+    "tokens": 399,
+    "errors": 19,
+    "audible_errors": 18,
+    "note_pitch_errors": 13,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 5,
+    "notes": 288,
+    "notes_second_ledger": 26,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 47.62
+   },
+   {
+    "source": "bwv320.mxl",
+    "staves": 20,
+    "tokens": 576,
+    "errors": 19,
+    "audible_errors": 19,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 9,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 5,
+    "notes": 379,
+    "notes_second_ledger": 15,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 32.99
+   },
+   {
+    "source": "bwv357.mxl",
+    "staves": 16,
+    "tokens": 391,
+    "errors": 19,
+    "audible_errors": 19,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 1,
+    "notes": 289,
+    "notes_second_ledger": 10,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 48.59
+   },
+   {
+    "source": "bwv171.6.mxl",
+    "staves": 32,
+    "tokens": 678,
+    "errors": 18,
+    "audible_errors": 18,
+    "note_pitch_errors": 11,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 10,
+    "notes": 381,
+    "notes_second_ledger": 21,
+    "staves_exact": 22,
+    "errors_per_1000_tokens": 26.55
+   },
+   {
+    "source": "bwv168.6.mxl",
+    "staves": 12,
+    "tokens": 293,
+    "errors": 17,
+    "audible_errors": 17,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 4,
+    "notes": 207,
+    "notes_second_ledger": 17,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 58.02
+   },
+   {
+    "source": "bwv190.7.mxl",
+    "staves": 24,
+    "tokens": 628,
+    "errors": 17,
+    "audible_errors": 17,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 3,
+    "notes": 444,
+    "notes_second_ledger": 27,
+    "staves_exact": 13,
+    "errors_per_1000_tokens": 27.07
+   },
+   {
+    "source": "bwv292.mxl",
+    "staves": 16,
+    "tokens": 336,
+    "errors": 17,
+    "audible_errors": 15,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 11,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 4,
+    "notes": 255,
+    "notes_second_ledger": 8,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 50.6
+   },
+   {
+    "source": "bwv342.mxl",
+    "staves": 12,
+    "tokens": 342,
+    "errors": 17,
+    "audible_errors": 17,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 12,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 230,
+    "notes_second_ledger": 12,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 49.71
+   },
+   {
+    "source": "madrigal.3.14.rntxt",
+    "staves": 1,
+    "tokens": 25,
+    "errors": 16,
+    "audible_errors": 14,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 11,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 640.0
+   },
+   {
+    "source": "bwv174.5.mxl",
+    "staves": 16,
+    "tokens": 490,
+    "errors": 15,
+    "audible_errors": 14,
+    "note_pitch_errors": 11,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 3,
+    "notes": 369,
+    "notes_second_ledger": 11,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 30.61
+   },
+   {
+    "source": "bwv410.mxl",
+    "staves": 12,
+    "tokens": 326,
+    "errors": 15,
+    "audible_errors": 15,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 233,
+    "notes_second_ledger": 9,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 46.01
+   },
+   {
+    "source": "bwv7.7.mxl",
+    "staves": 16,
+    "tokens": 466,
+    "errors": 15,
+    "audible_errors": 15,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 2,
+    "notes": 354,
+    "notes_second_ledger": 15,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 32.19
+   },
+   {
+    "source": "bwv184.5.mxl",
+    "staves": 12,
+    "tokens": 333,
+    "errors": 14,
+    "audible_errors": 14,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 11,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 1,
+    "notes": 237,
+    "notes_second_ledger": 15,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 42.04
+   },
+   {
+    "source": "bwv38.6.mxl",
+    "staves": 12,
+    "tokens": 252,
+    "errors": 14,
+    "audible_errors": 14,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 1,
+    "notes": 183,
+    "notes_second_ledger": 11,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 55.56
+   },
+   {
+    "source": "bwv406.mxl",
+    "staves": 12,
+    "tokens": 281,
+    "errors": 14,
+    "audible_errors": 14,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 202,
+    "notes_second_ledger": 2,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 49.82
+   },
+   {
+    "source": "bwv16.6.mxl",
+    "staves": 12,
+    "tokens": 271,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 2,
+    "notes": 195,
+    "notes_second_ledger": 11,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 47.97
+   },
+   {
+    "source": "bwv177.4.mxl",
+    "staves": 12,
+    "tokens": 280,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 5,
+    "notes": 204,
+    "notes_second_ledger": 12,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 46.43
+   },
+   {
+    "source": "bwv194.6.mxl",
+    "staves": 12,
+    "tokens": 305,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 223,
+    "notes_second_ledger": 7,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 42.62
+   },
+   {
+    "source": "bwv36.4-2.mxl",
+    "staves": 12,
+    "tokens": 334,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 3,
+    "notes": 238,
+    "notes_second_ledger": 10,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 38.92
+   },
+   {
+    "source": "bwv369.mxl",
+    "staves": 12,
+    "tokens": 282,
+    "errors": 13,
+    "audible_errors": 13,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 1,
+    "notes": 192,
+    "notes_second_ledger": 4,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 46.1
+   },
+   {
+    "source": "bwv33.6.mxl",
+    "staves": 16,
+    "tokens": 411,
+    "errors": 12,
+    "audible_errors": 12,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 305,
+    "notes_second_ledger": 14,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 29.2
+   },
+   {
+    "source": "madrigal.4.15.rntxt",
+    "staves": 5,
+    "tokens": 135,
+    "errors": 12,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 60,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 88.89
+   },
+   {
+    "source": "bwv124.6.mxl",
+    "staves": 15,
+    "tokens": 433,
+    "errors": 11,
+    "audible_errors": 10,
+    "note_pitch_errors": 10,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 4,
+    "notes": 330,
+    "notes_second_ledger": 23,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 25.4
+   },
+   {
+    "source": "bwv308.mxl",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 5,
+    "notes": 187,
+    "notes_second_ledger": 10,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 40.89
+   },
+   {
+    "source": "bwv375.mxl",
+    "staves": 12,
+    "tokens": 272,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 1,
+    "notes": 189,
+    "notes_second_ledger": 8,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 40.44
+   },
+   {
+    "source": "bwv379.mxl",
+    "staves": 8,
+    "tokens": 212,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 2,
+    "notes": 152,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 51.89
+   },
+   {
+    "source": "bwv412.mxl",
+    "staves": 16,
+    "tokens": 369,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 1,
+    "notes": 256,
+    "notes_second_ledger": 10,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 29.81
+   },
+   {
+    "source": "bwv127.5.mxl",
+    "staves": 12,
+    "tokens": 330,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 2,
+    "notes": 242,
+    "notes_second_ledger": 9,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 30.3
+   },
+   {
+    "source": "bwv264.mxl",
+    "staves": 12,
+    "tokens": 238,
+    "errors": 10,
+    "audible_errors": 9,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 144,
+    "notes_second_ledger": 3,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 42.02
+   },
+   {
+    "source": "bwv352.mxl",
+    "staves": 12,
+    "tokens": 304,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 3,
+    "notes": 239,
+    "notes_second_ledger": 19,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 32.89
+   },
+   {
+    "source": "bwv438.mxl",
+    "staves": 8,
+    "tokens": 225,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 2,
+    "notes": 162,
+    "notes_second_ledger": 7,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 44.44
+   },
+   {
+    "source": "bwv245.3.mxl",
+    "staves": 12,
+    "tokens": 265,
+    "errors": 9,
+    "audible_errors": 9,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 3,
+    "notes": 189,
+    "notes_second_ledger": 12,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 33.96
+   },
+   {
+    "source": "bwv248.42-s.mxl",
+    "staves": 16,
+    "tokens": 433,
+    "errors": 9,
+    "audible_errors": 8,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 3,
+    "notes": 284,
+    "notes_second_ledger": 22,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 20.79
+   },
+   {
+    "source": "bwv116.6.mxl",
+    "staves": 12,
+    "tokens": 299,
+    "errors": 8,
+    "audible_errors": 8,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 0,
+    "notes": 215,
+    "notes_second_ledger": 6,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 26.76
+   },
+   {
+    "source": "bwv307.mxl",
+    "staves": 12,
+    "tokens": 270,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 4,
+    "notes": 194,
+    "notes_second_ledger": 14,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 25.93
+   },
+   {
+    "source": "bwv13.6.mxl",
+    "staves": 12,
+    "tokens": 294,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 206,
+    "notes_second_ledger": 8,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 17.01
+   },
+   {
+    "source": "bwv157.5.mxl",
+    "staves": 12,
+    "tokens": 326,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 1,
+    "notes": 246,
+    "notes_second_ledger": 7,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 15.34
+   },
+   {
+    "source": "bwv248.9-s.mxl",
+    "staves": 10,
+    "tokens": 312,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 233,
+    "notes_second_ledger": 23,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 16.03
+   },
+   {
+    "source": "bwv281.mxl",
+    "staves": 8,
+    "tokens": 190,
+    "errors": 5,
+    "audible_errors": 3,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 125,
+    "notes_second_ledger": 5,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 26.32
+   },
+   {
+    "source": "madrigal.3.18.rntxt",
+    "staves": 5,
+    "tokens": 134,
+    "errors": 5,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 73,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 37.31
+   },
+   {
+    "source": "madrigal.4.7.rntxt",
+    "staves": 5,
+    "tokens": 143,
+    "errors": 5,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 2,
+    "notes": 75,
+    "notes_second_ledger": 11,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 34.97
+   },
+   {
+    "source": "bwv144.3.mxl",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 193,
+    "notes_second_ledger": 3,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 14.87
+   },
+   {
+    "source": "bwv20.7.mxl",
+    "staves": 16,
+    "tokens": 396,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 292,
+    "notes_second_ledger": 5,
+    "staves_exact": 14,
+    "errors_per_1000_tokens": 10.1
+   },
+   {
+    "source": "bwv291.mxl",
+    "staves": 12,
+    "tokens": 268,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 186,
+    "notes_second_ledger": 4,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 11.19
+   },
+   {
+    "source": "madrigal.3.12.rntxt",
+    "staves": 5,
+    "tokens": 154,
+    "errors": 3,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 88,
+    "notes_second_ledger": 2,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 19.48
+   },
+   {
+    "source": "madrigal.3.15.rntxt",
+    "staves": 5,
+    "tokens": 133,
+    "errors": 3,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 71,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 22.56
+   },
+   {
+    "source": "madrigal.5.6.rntxt",
+    "staves": 5,
+    "tokens": 136,
+    "errors": 3,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 69,
+    "notes_second_ledger": 5,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 22.06
+   },
+   {
+    "source": "bwv398.mxl",
+    "staves": 16,
+    "tokens": 382,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 258,
+    "notes_second_ledger": 7,
+    "staves_exact": 14,
+    "errors_per_1000_tokens": 5.24
+   },
+   {
+    "source": "madrigal.3.1.rntxt",
+    "staves": 6,
+    "tokens": 163,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 2,
+    "notes": 98,
+    "notes_second_ledger": 24,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 12.27
+   },
+   {
+    "source": "madrigal.3.14.mxl",
+    "staves": 15,
+    "tokens": 364,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 190,
+    "notes_second_ledger": 2,
+    "staves_exact": 13,
+    "errors_per_1000_tokens": 5.49
+   },
+   {
+    "source": "madrigal.4.12.rntxt",
+    "staves": 5,
+    "tokens": 134,
+    "errors": 2,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 67,
+    "notes_second_ledger": 7,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 14.93
+   },
+   {
+    "source": "madrigal.4.20.rntxt",
+    "staves": 5,
+    "tokens": 105,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 58,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 19.05
+   },
+   {
+    "source": "bwv293.mxl",
+    "staves": 8,
+    "tokens": 206,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 150,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 4.85
+   },
+   {
+    "source": "madrigal.3.2.rntxt",
+    "staves": 5,
+    "tokens": 121,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 71,
+    "notes_second_ledger": 15,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 8.26
+   },
+   {
+    "source": "riemenschneider007.rntxt",
+    "staves": 5,
+    "tokens": 138,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 20,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 7.25
+   },
+   {
+    "source": "riemenschneider012.rntxt",
+    "staves": 2,
+    "tokens": 60,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 40,
+    "notes_second_ledger": 11,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 16.67
+   },
+   {
+    "source": "bwv332.mxl",
+    "staves": 8,
+    "tokens": 214,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 153,
+    "notes_second_ledger": 3,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "riemenschneider005.rntxt",
+    "staves": 3,
+    "tokens": 100,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 75,
+    "notes_second_ledger": 19,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "riemenschneider010.rntxt",
+    "staves": 3,
+    "tokens": 62,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 45,
+    "notes_second_ledger": 5,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "riemenschneider014.rntxt",
+    "staves": 3,
+    "tokens": 81,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 59,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "riemenschneider015.rntxt",
+    "staves": 3,
+    "tokens": 80,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 60,
+    "notes_second_ledger": 8,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   }
+  ],
+  "by_composer": [
+   {
+    "composer": "bach",
+    "staves": 769,
+    "tokens": 19618,
+    "errors": 1060,
+    "audible_errors": 1038,
+    "note_pitch_errors": 469,
+    "note_duration_errors": 383,
+    "pitch_errors_accidental_only": 171,
+    "pitch_errors_second_ledger": 184,
+    "notes": 13883,
+    "notes_second_ledger": 787,
+    "staves_exact": 364,
+    "errors_per_1000_tokens": 54.03
+   },
+   {
+    "composer": "monteverdi",
+    "staves": 133,
+    "tokens": 3285,
+    "errors": 180,
+    "audible_errors": 142,
+    "note_pitch_errors": 56,
+    "note_duration_errors": 22,
+    "pitch_errors_accidental_only": 19,
+    "pitch_errors_second_ledger": 32,
+    "notes": 1766,
+    "notes_second_ledger": 168,
+    "staves_exact": 75,
+    "errors_per_1000_tokens": 54.79
+   }
+  ],
+  "by_clef": [
+   {
+    "clef": "clef-F4",
+    "staves": 380,
+    "tokens": 9953,
+    "errors": 753,
+    "audible_errors": 738,
+    "note_pitch_errors": 286,
+    "note_duration_errors": 305,
+    "pitch_errors_accidental_only": 81,
+    "pitch_errors_second_ledger": 122,
+    "notes": 7044,
+    "notes_second_ledger": 576,
+    "staves_exact": 115,
+    "errors_per_1000_tokens": 75.66
+   },
+   {
+    "clef": "clef-G2",
+    "staves": 522,
+    "tokens": 12950,
+    "errors": 487,
+    "audible_errors": 442,
+    "note_pitch_errors": 239,
+    "note_duration_errors": 100,
+    "pitch_errors_accidental_only": 109,
+    "pitch_errors_second_ledger": 94,
+    "notes": 8605,
+    "notes_second_ledger": 379,
+    "staves_exact": 324,
+    "errors_per_1000_tokens": 37.61
+   }
+  ],
+  "by_part_name": [
+   {
+    "part_name": "Tenor",
+    "staves": 184,
+    "tokens": 4785,
+    "errors": 405,
+    "audible_errors": 385,
+    "note_pitch_errors": 177,
+    "note_duration_errors": 170,
+    "pitch_errors_accidental_only": 38,
+    "pitch_errors_second_ledger": 129,
+    "notes": 3374,
+    "notes_second_ledger": 630,
+    "staves_exact": 37,
+    "errors_per_1000_tokens": 84.64
+   },
+   {
+    "part_name": "Piano",
+    "staves": 25,
+    "tokens": 648,
+    "errors": 223,
+    "audible_errors": 223,
+    "note_pitch_errors": 60,
+    "note_duration_errors": 66,
+    "pitch_errors_accidental_only": 13,
+    "pitch_errors_second_ledger": 36,
+    "notes": 409,
+    "notes_second_ledger": 58,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 344.14
+   },
+   {
+    "part_name": "Alto",
+    "staves": 184,
+    "tokens": 4698,
+    "errors": 207,
+    "audible_errors": 201,
+    "note_pitch_errors": 97,
+    "note_duration_errors": 63,
+    "pitch_errors_accidental_only": 54,
+    "pitch_errors_second_ledger": 17,
+    "notes": 3286,
+    "notes_second_ledger": 55,
+    "staves_exact": 81,
+    "errors_per_1000_tokens": 44.06
+   },
+   {
+    "part_name": "Bass",
+    "staves": 179,
+    "tokens": 4837,
+    "errors": 198,
+    "audible_errors": 190,
+    "note_pitch_errors": 103,
+    "note_duration_errors": 73,
+    "pitch_errors_accidental_only": 37,
+    "pitch_errors_second_ledger": 3,
+    "notes": 3487,
+    "notes_second_ledger": 17,
+    "staves_exact": 72,
+    "errors_per_1000_tokens": 40.93
+   },
+   {
+    "part_name": "Soprano",
+    "staves": 172,
+    "tokens": 3970,
+    "errors": 41,
+    "audible_errors": 40,
+    "note_pitch_errors": 23,
+    "note_duration_errors": 11,
+    "pitch_errors_accidental_only": 21,
+    "pitch_errors_second_ledger": 0,
+    "notes": 2750,
+    "notes_second_ledger": 10,
+    "staves_exact": 148,
+    "errors_per_1000_tokens": 10.33
+   },
+   {
+    "part_name": "Basso",
+    "staves": 15,
+    "tokens": 327,
+    "errors": 37,
+    "audible_errors": 35,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 159,
+    "notes_second_ledger": 1,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 113.15
+   },
+   {
+    "part_name": "Horn 2",
+    "staves": 6,
+    "tokens": 169,
+    "errors": 21,
+    "audible_errors": 20,
+    "note_pitch_errors": 12,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 9,
+    "notes": 118,
+    "notes_second_ledger": 14,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 124.26
+   },
+   {
+    "part_name": "English Horn",
+    "staves": 10,
+    "tokens": 278,
+    "errors": 17,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 2,
+    "notes": 135,
+    "notes_second_ledger": 11,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 61.15
+   },
+   {
+    "part_name": "Violin II",
+    "staves": 3,
+    "tokens": 85,
+    "errors": 17,
+    "audible_errors": 15,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 51,
+    "notes_second_ledger": 11,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 200.0
+   },
+   {
+    "part_name": "Continuo",
+    "staves": 11,
+    "tokens": 322,
+    "errors": 16,
+    "audible_errors": 16,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 4,
+    "notes": 229,
+    "notes_second_ledger": 14,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 49.69
+   },
+   {
+    "part_name": "Horn 1",
+    "staves": 6,
+    "tokens": 180,
+    "errors": 16,
+    "audible_errors": 15,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 0,
+    "notes": 129,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 88.89
+   },
+   {
+    "part_name": "Tenor / Viola",
+    "staves": 4,
+    "tokens": 87,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 10,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 10,
+    "notes": 53,
+    "notes_second_ledger": 21,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 126.44
+   },
+   {
+    "part_name": "Quinto",
+    "staves": 15,
+    "tokens": 381,
+    "errors": 6,
+    "audible_errors": 6,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 225,
+    "notes_second_ledger": 0,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 15.75
+   },
+   {
+    "part_name": "Violoncello",
+    "staves": 11,
+    "tokens": 296,
+    "errors": 5,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 2,
+    "notes": 169,
+    "notes_second_ledger": 24,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 16.89
+   },
+   {
+    "part_name": "Canto",
+    "staves": 15,
+    "tokens": 373,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 213,
+    "notes_second_ledger": 0,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 10.72
+   },
+   {
+    "part_name": "Alto / Viloin 2",
+    "staves": 4,
+    "tokens": 83,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 50,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 36.14
+   },
+   {
+    "part_name": "Violin I",
+    "staves": 5,
+    "tokens": 136,
+    "errors": 3,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 69,
+    "notes_second_ledger": 5,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 22.06
+   },
+   {
+    "part_name": "Harp",
+    "staves": 5,
+    "tokens": 105,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 58,
+    "notes_second_ledger": 10,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 19.05
+   },
+   {
+    "part_name": "Timpani",
+    "staves": 9,
+    "tokens": 223,
+    "errors": 2,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 112,
+    "notes_second_ledger": 7,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 8.97
+   },
+   {
+    "part_name": "Bass / Continuo",
+    "staves": 4,
+    "tokens": 85,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 52,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 11.76
+   },
+   {
+    "part_name": "Bassoon",
+    "staves": 5,
+    "tokens": 138,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 20,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 7.25
+   },
+   {
+    "part_name": "Horn in F",
+    "staves": 5,
+    "tokens": 121,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 1,
+    "notes": 71,
+    "notes_second_ledger": 15,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 8.26
+   },
+   {
+    "part_name": "Soprano / Oboe 1,2 / Violin1",
+    "staves": 4,
+    "tokens": 73,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 40,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 13.7
+   },
+   {
+    "part_name": "Trumpet 1",
+    "staves": 4,
+    "tokens": 86,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 48,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 11.63
+   },
+   {
+    "part_name": "Trumpet 2",
+    "staves": 4,
+    "tokens": 86,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 48,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 11.63
+   },
+   {
+    "part_name": "Flute",
+    "staves": 3,
+    "tokens": 100,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 75,
+    "notes_second_ledger": 19,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "part_name": "Oboe",
+    "staves": 3,
+    "tokens": 80,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 60,
+    "notes_second_ledger": 8,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "part_name": "Trumpet 3",
+    "staves": 4,
+    "tokens": 89,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 45,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "part_name": "Trumpet in Bb",
+    "staves": 3,
+    "tokens": 62,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 45,
+    "notes_second_ledger": 5,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   }
+  ],
+  "by_system": [
+   {
+    "system": "1",
+    "staves": 280,
+    "tokens": 8037,
+    "errors": 381,
+    "audible_errors": 370,
+    "note_pitch_errors": 174,
+    "note_duration_errors": 136,
+    "pitch_errors_accidental_only": 68,
+    "pitch_errors_second_ledger": 61,
+    "notes": 5712,
+    "notes_second_ledger": 331,
+    "staves_exact": 127,
+    "errors_per_1000_tokens": 47.41
+   },
+   {
+    "system": "2",
+    "staves": 235,
+    "tokens": 5205,
+    "errors": 341,
+    "audible_errors": 317,
+    "note_pitch_errors": 141,
+    "note_duration_errors": 94,
+    "pitch_errors_accidental_only": 55,
+    "pitch_errors_second_ledger": 40,
+    "notes": 3522,
+    "notes_second_ledger": 212,
+    "staves_exact": 119,
+    "errors_per_1000_tokens": 65.51
+   },
+   {
+    "system": "0",
+    "staves": 285,
+    "tokens": 7483,
+    "errors": 307,
+    "audible_errors": 294,
+    "note_pitch_errors": 137,
+    "note_duration_errors": 98,
+    "pitch_errors_accidental_only": 47,
+    "pitch_errors_second_ledger": 70,
+    "notes": 4983,
+    "notes_second_ledger": 288,
+    "staves_exact": 144,
+    "errors_per_1000_tokens": 41.03
+   },
+   {
+    "system": "3",
+    "staves": 78,
+    "tokens": 1614,
+    "errors": 91,
+    "audible_errors": 84,
+    "note_pitch_errors": 31,
+    "note_duration_errors": 43,
+    "pitch_errors_accidental_only": 11,
+    "pitch_errors_second_ledger": 14,
+    "notes": 1090,
+    "notes_second_ledger": 58,
+    "staves_exact": 41,
+    "errors_per_1000_tokens": 56.38
+   },
+   {
+    "system": "7",
+    "staves": 4,
+    "tokens": 107,
+    "errors": 38,
+    "audible_errors": 38,
+    "note_pitch_errors": 17,
+    "note_duration_errors": 9,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 14,
+    "notes": 73,
+    "notes_second_ledger": 22,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 355.14
+   },
+   {
+    "system": "4",
+    "staves": 14,
+    "tokens": 326,
+    "errors": 31,
+    "audible_errors": 26,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 9,
+    "notes": 193,
+    "notes_second_ledger": 36,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 95.09
+   },
+   {
+    "system": "5",
+    "staves": 3,
+    "tokens": 54,
+    "errors": 26,
+    "audible_errors": 26,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 9,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 28,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 481.48
+   },
+   {
+    "system": "6",
+    "staves": 3,
+    "tokens": 77,
+    "errors": 25,
+    "audible_errors": 25,
+    "note_pitch_errors": 10,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 8,
+    "notes": 48,
+    "notes_second_ledger": 8,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 324.68
+   }
+  ],
+  "detected_box": {
+   "definition": "crop box vs the page's median over its detected staves: wide > 1.2x, narrow < 0.8x, tall > 1.33x, short < 0.75x (height only known from the page analysis)",
+   "staves_unusual": 132,
+   "share_staves_unusual": 0.1463,
+   "errors_on_unusual": 68,
+   "share_errors_on_unusual": 0.0548,
+   "errors_per_1000_tokens_unusual": 41.24,
+   "errors_per_1000_tokens_regular": 55.14,
+   "staves_by_flag": {
+    "narrow": 128,
+    "wide": 4
+   },
+   "errors_by_flag": {
+    "narrow": 65,
+    "wide": 3
+   },
+   "ratio_w_distribution": {
+    "n": 902,
+    "median": 1.0,
+    "mean": 0.9251,
+    "share_below_0.9": 0.1475,
+    "share_below_0.6": 0.112
+   },
+   "unusual_ids": [
+    "bach_bwv398_1.png#s12",
+    "bach_bwv398_1.png#s13",
+    "bach_bwv398_1.png#s14",
+    "bach_bwv398_1.png#s15",
+    "bach_riemenschneider010_1.png#s2",
+    "bach_bwv33.6_1.png#s12",
+    "bach_bwv33.6_1.png#s13",
+    "bach_bwv33.6_1.png#s14",
+    "bach_bwv33.6_1.png#s15",
+    "bach_bwv127.5_1.png#s8",
+    "bach_bwv127.5_1.png#s9",
+    "bach_bwv127.5_1.png#s10",
+    "bach_bwv127.5_1.png#s11",
+    "bach_bwv352_1.png#s8",
+    "bach_bwv352_1.png#s9",
+    "bach_bwv352_1.png#s10",
+    "bach_bwv352_1.png#s11",
+    "bach_bwv292_1.png#s12",
+    "bach_bwv292_1.png#s13",
+    "bach_bwv292_1.png#s14",
+    "bach_bwv292_1.png#s15",
+    "bach_bwv307_1.png#s8",
+    "bach_bwv307_1.png#s9",
+    "bach_bwv307_1.png#s10",
+    "bach_bwv307_1.png#s11",
+    "bach_bwv369_1.png#s8",
+    "bach_bwv369_1.png#s9",
+    "bach_bwv369_1.png#s10",
+    "bach_bwv369_1.png#s11",
+    "bach_bwv426_1.png#s12",
+    "bach_bwv426_1.png#s13",
+    "bach_bwv426_1.png#s14",
+    "bach_bwv426_1.png#s15",
+    "bach_bwv13.6_1.png#s8",
+    "bach_bwv13.6_1.png#s9",
+    "bach_bwv13.6_1.png#s10",
+    "bach_bwv13.6_1.png#s11",
+    "bach_bwv264_1.png#s8",
+    "bach_bwv264_1.png#s9",
+    "bach_bwv264_1.png#s10"
+   ]
+  }
+ }
+}

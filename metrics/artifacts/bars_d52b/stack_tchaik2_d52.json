@@ -1,0 +1,547 @@
+{
+ "tag": "d52test_stack",
+ "repair": true,
+ "tau": 5.0,
+ "max_changes": 3,
+ "steps": "metre,split,tuplets,values",
+ "all": {
+  "truth_notes": 1155,
+  "read_notes": 1166,
+  "paired": 1138,
+  "pitch_acc": 0.8691,
+  "dur_acc": 0.9561,
+  "onset_acc": 0.7197,
+  "values_fixed_broken": [
+   8,
+   7
+  ],
+  "onsets_fixed_broken": [
+   211,
+   21
+  ],
+  "note_f1": 0.8221
+ },
+ "pages": {
+  "p055": {
+   "truth_notes": 332,
+   "read_notes": 340,
+   "paired": 331,
+   "pitch_acc": 0.7553,
+   "dur_acc": 0.8973,
+   "onset_acc": 0.6586,
+   "values_fixed_broken": [
+    5,
+    2
+   ],
+   "onsets_fixed_broken": [
+    61,
+    3
+   ],
+   "note_f1": 0.6786
+  },
+  "p059": {
+   "truth_notes": 283,
+   "read_notes": 274,
+   "paired": 270,
+   "pitch_acc": 0.8259,
+   "dur_acc": 0.9778,
+   "onset_acc": 0.4963,
+   "values_fixed_broken": [
+    1,
+    3
+   ],
+   "onsets_fixed_broken": [
+    62,
+    5
+   ],
+   "note_f1": 0.7864
+  },
+  "p066": {
+   "truth_notes": 234,
+   "read_notes": 232,
+   "paired": 232,
+   "pitch_acc": 0.9741,
+   "dur_acc": 0.9957,
+   "onset_acc": 0.9569,
+   "values_fixed_broken": [
+    1,
+    0
+   ],
+   "onsets_fixed_broken": [
+    75,
+    0
+   ],
+   "note_f1": 0.9657
+  },
+  "p073": {
+   "truth_notes": 306,
+   "read_notes": 320,
+   "paired": 305,
+   "pitch_acc": 0.9508,
+   "dur_acc": 0.9705,
+   "onset_acc": 0.8033,
+   "values_fixed_broken": [
+    1,
+    2
+   ],
+   "onsets_fixed_broken": [
+    13,
+    13
+   ],
+   "note_f1": 0.901
+  }
+ },
+ "bar_check": {
+  "before": {
+   "checked": 140,
+   "failing": 53
+  },
+  "after": {
+   "checked": 141,
+   "failing": 12
+  },
+  "pass_before": 0.6214,
+  "pass_after": 0.9149
+ },
+ "repairs": {
+  "p055": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 3,
+    "values": 7,
+    "joint": 0,
+    "none": 3,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 0,
+     "action": "none",
+     "status": "long",
+     "length": "23/4",
+     "expected": "4"
+    },
+    {
+     "bar": 1,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 2,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 3,
+     "action": "values",
+     "cost": 0.552,
+     "changes": [
+      [
+       "note-C#5_thirty_second",
+       "note-C#5_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 7,
+     "action": "values",
+     "cost": 0.846,
+     "changes": [
+      [
+       "note-G#5_sixteenth",
+       "note-G#5_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 8,
+     "action": "none",
+     "status": "short",
+     "length": "3",
+     "expected": "4"
+    },
+    {
+     "bar": 9,
+     "action": "none",
+     "status": "short",
+     "length": "3",
+     "expected": "4"
+    },
+    {
+     "bar": 10,
+     "action": "values",
+     "cost": 3.831,
+     "changes": [
+      [
+       "note-E4_thirty_second",
+       "note-E4_sixteenth"
+      ],
+      [
+       "note-G4_eighth",
+       "note-G4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 11,
+     "action": "values",
+     "cost": 1.146,
+     "changes": [
+      [
+       "note-A#4_thirty_second",
+       "note-A#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 14,
+     "action": "values",
+     "cost": 0.945,
+     "changes": [
+      [
+       "note-C5_sixteenth",
+       "note-C5_thirty_second"
+      ]
+     ]
+    },
+    {
+     "bar": 16,
+     "action": "values",
+     "cost": 1.653,
+     "changes": [
+      [
+       "note-F#4_thirty_second",
+       "note-F#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 17,
+     "action": "values",
+     "cost": 0.451,
+     "changes": [
+      [
+       "note-G#4_sixteenth",
+       "note-G#4_thirty_second"
+      ]
+     ]
+    },
+    {
+     "bar": 18,
+     "action": "triplets",
+     "groups": 1
+    }
+   ]
+  },
+  "p059": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 4,
+    "values": 2,
+    "joint": 0,
+    "none": 4,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 0,
+     "action": "none",
+     "status": "long",
+     "length": "6",
+     "expected": "4"
+    },
+    {
+     "bar": 1,
+     "action": "triplets",
+     "groups": 4
+    },
+    {
+     "bar": 2,
+     "action": "none",
+     "status": "long",
+     "length": "5",
+     "expected": "4"
+    },
+    {
+     "bar": 3,
+     "action": "triplets",
+     "groups": 8
+    },
+    {
+     "bar": 4,
+     "action": "triplets",
+     "groups": 8
+    },
+    {
+     "bar": 5,
+     "action": "none",
+     "status": "long",
+     "length": "25/4",
+     "expected": "4"
+    },
+    {
+     "bar": 8,
+     "action": "values",
+     "cost": 3.081,
+     "changes": [
+      [
+       "note-A4_thirty_second",
+       "note-A4_sixteenth"
+      ],
+      [
+       "note-B6_sixteenth",
+       "note-B6_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 9,
+     "action": "none",
+     "status": "short",
+     "length": "27/8",
+     "expected": "4"
+    },
+    {
+     "bar": 10,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 11,
+     "action": "values",
+     "cost": 0.677,
+     "changes": [
+      [
+       "note-B6_sixteenth",
+       "note-B6_eighth"
+      ],
+      [
+       "note-B6_sixteenth",
+       "note-B6_eighth"
+      ]
+     ]
+    }
+   ]
+  },
+  "p066": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 11,
+    "values": 1,
+    "joint": 0,
+    "none": 1,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 4,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 5,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 6,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 7,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 8,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 9,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 10,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 11,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 14,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 15,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 16,
+     "action": "values",
+     "cost": 0.206,
+     "changes": [
+      [
+       "note-D4_eighth",
+       "note-D4_quarter"
+      ]
+     ]
+    },
+    {
+     "bar": 21,
+     "action": "none",
+     "status": "short",
+     "length": "5/2",
+     "expected": "3"
+    },
+    {
+     "bar": 23,
+     "action": "triplets",
+     "groups": 1
+    }
+   ]
+  },
+  "p073": {
+   "counts": {
+    "split": 1,
+    "merge": 0,
+    "triplets": 8,
+    "values": 4,
+    "joint": 0,
+    "none": 4,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 1,
+     "action": "values",
+     "cost": 2.776,
+     "changes": [
+      [
+       "note-C#4_quarter",
+       "note-C#4_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 2,
+     "action": "split",
+     "at": [
+      12
+     ]
+    },
+    {
+     "bar": 4,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 6,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 8,
+     "action": "none",
+     "status": "long",
+     "length": "9/4",
+     "expected": "2"
+    },
+    {
+     "bar": 10,
+     "action": "none",
+     "status": "long",
+     "length": "5/2",
+     "expected": "2"
+    },
+    {
+     "bar": 14,
+     "action": "none",
+     "status": "long",
+     "length": "9/4",
+     "expected": "2"
+    },
+    {
+     "bar": 18,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 19,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 20,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 28,
+     "action": "none",
+     "status": "long",
+     "length": "9/4",
+     "expected": "2"
+    },
+    {
+     "bar": 35,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 36,
+     "action": "values",
+     "cost": 2.461,
+     "changes": [
+      [
+       "note-A3_eighth",
+       "note-A3_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 37,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 46,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 53,
+     "action": "values",
+     "cost": 0.334,
+     "changes": [
+      [
+       "note-D#4_thirty_second",
+       "note-D#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 58,
+     "action": "values",
+     "cost": 4.44,
+     "changes": [
+      [
+       "note-A5_sixteenth",
+       "note-A5_eighth"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

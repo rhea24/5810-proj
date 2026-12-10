@@ -1,0 +1,130 @@
+{
+ "pages": 84,
+ "photo": 0.0,
+ "seed": 0,
+ "page_ablation": [],
+ "staff_recall": 0.9957716701902748,
+ "staff_precision": 0.9989395546129375,
+ "system_count_acc": 1.0,
+ "part_count_acc": 1.0,
+ "staff_level": {
+  "SER": 0.07618512596689858,
+  "SeqER": 0.7484076433121019,
+  "n_seqs": 942,
+  "PA": 0.9421581642328845,
+  "RA": 0.9642202414817624,
+  "NLA": 0.9217396801314874,
+  "n_notes": 15819,
+  "n_chord_gt": 0,
+  "n_chord_pred": 0,
+  "chord_tp_recall": 0,
+  "chord_tp_precision": 0,
+  "chord_recall": null,
+  "chord_precision": null,
+  "SER_orderfree": 0.07618512596689858,
+  "chord_errors": 0,
+  "chord_errors_orderfree": 0,
+  "chord_order_errors": 0,
+  "bar_pitch_f1": 0.9404398600187001,
+  "bars_realigned": 5
+ },
+ "part_level": {
+  "SER": 0.08900357644076237,
+  "SeqER": 0.9728813559322034,
+  "n_seqs": 295,
+  "PA": 0.9376809769608461,
+  "RA": 0.9598388518192119,
+  "NLA": 0.9174745058542113,
+  "n_notes": 15886,
+  "n_chord_gt": 0,
+  "n_chord_pred": 0,
+  "chord_tp_recall": 0,
+  "chord_tp_precision": 0,
+  "chord_recall": null,
+  "chord_precision": null,
+  "SER_orderfree": 0.08900357644076237,
+  "chord_errors": 0,
+  "chord_errors_orderfree": 0,
+  "chord_order_errors": 0,
+  "bar_pitch_f1": 0.9476067519370927,
+  "bars_realigned": 6
+ },
+ "sec_per_page": 1.8383506309418451,
+ "skew_abs_err_deg": null,
+ "staff_categories": {
+  "clef": {
+   "total": 942,
+   "sub": 4,
+   "del": 1,
+   "ins": 0
+  },
+  "keySignature": {
+   "total": 777,
+   "sub": 200,
+   "del": 6,
+   "ins": 0
+  },
+  "timeSignature": {
+   "total": 251,
+   "sub": 217,
+   "del": 34,
+   "ins": 0
+  },
+  "note": {
+   "total": 15746,
+   "sub": 1102,
+   "del": 64,
+   "ins": 21
+  },
+  "barline": {
+   "total": 4569,
+   "sub": 0,
+   "del": 1,
+   "ins": 0
+  },
+  "rest": {
+   "total": 484,
+   "sub": 18,
+   "del": 0,
+   "ins": 2
+  },
+  "tie": {
+   "total": 372,
+   "sub": 32,
+   "del": 27,
+   "ins": 4
+  },
+  "gracenote": {
+   "total": 0,
+   "sub": 0,
+   "del": 0,
+   "ins": 28
+  },
+  "multirest": {
+   "total": 0,
+   "sub": 0,
+   "del": 0,
+   "ins": 2
+  }
+ },
+ "staff_kinds": {
+  "n": 942,
+  "symbols_per_staff": 24.565817409766453,
+  "exact": 237,
+  "wrong": 705,
+  "pitch": 464,
+  "rhythm": 418,
+  "audible": 687,
+  "tie_only": 3,
+  "notation_only": 15,
+  "tie_notation": 0,
+  "frac_exact": 0.2515923566878981,
+  "frac_wrong": 0.7484076433121019,
+  "frac_pitch": 0.49256900212314225,
+  "frac_rhythm": 0.4437367303609342,
+  "frac_audible": 0.7292993630573248,
+  "frac_tie_only": 0.0031847133757961785,
+  "frac_notation_only": 0.01592356687898089,
+  "frac_tie_notation": 0.0
+ }
+}

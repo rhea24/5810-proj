@@ -1,0 +1,145 @@
+{
+ "pages": 40,
+ "start": 0,
+ "photo": 0.8,
+ "normalize": true,
+ "meta": "data/synth_pages_test/meta.json",
+ "weights": "runs/yolo_dyn_v1/weights/best.pt",
+ "conf": 0.3,
+ "class_conf": {
+  "accent": 0.2,
+  "diminuendoHairpin": 0.4,
+  "slur": 0.35,
+  "staccatissimo": 0.25,
+  "staccato": 0.2,
+  "tenuto": 0.25,
+  "tie": 0.35
+ },
+ "ignore_classes": [
+  "repeatDot"
+ ],
+ "stitch": true,
+ "tp": 1952,
+ "fp": 20,
+ "fn": 62,
+ "precision": 0.9898580121703854,
+ "recall": 0.9692154915590864,
+ "sec_per_page": 1.4016826152801514,
+ "per_class": {
+  "crescendoHairpin": {
+   "tp": 108,
+   "fp": 0,
+   "fn": 1
+  },
+  "dyn_ff": {
+   "tp": 45,
+   "fp": 0,
+   "fn": 0
+  },
+  "marcato": {
+   "tp": 144,
+   "fp": 1,
+   "fn": 1
+  },
+  "fermata": {
+   "tp": 178,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_rfz": {
+   "tp": 32,
+   "fp": 0,
+   "fn": 0
+  },
+  "diminuendoHairpin": {
+   "tp": 89,
+   "fp": 1,
+   "fn": 7
+  },
+  "tie": {
+   "tp": 280,
+   "fp": 6,
+   "fn": 24
+  },
+  "dyn_pp": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_fz": {
+   "tp": 31,
+   "fp": 0,
+   "fn": 1
+  },
+  "dyn_f": {
+   "tp": 36,
+   "fp": 0,
+   "fn": 1
+  },
+  "staccato": {
+   "tp": 153,
+   "fp": 1,
+   "fn": 1
+  },
+  "dyn_mp": {
+   "tp": 37,
+   "fp": 0,
+   "fn": 0
+  },
+  "staccatissimo": {
+   "tp": 147,
+   "fp": 0,
+   "fn": 3
+  },
+  "accent": {
+   "tp": 140,
+   "fp": 1,
+   "fn": 1
+  },
+  "tenuto": {
+   "tp": 129,
+   "fp": 8,
+   "fn": 10
+  },
+  "dyn_fff": {
+   "tp": 38,
+   "fp": 0,
+   "fn": 2
+  },
+  "slur": {
+   "tp": 130,
+   "fp": 1,
+   "fn": 9
+  },
+  "dyn_p": {
+   "tp": 37,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_sf": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 1
+  },
+  "dyn_ppp": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_fp": {
+   "tp": 31,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_sfz": {
+   "tp": 30,
+   "fp": 1,
+   "fn": 0
+  },
+  "dyn_mf": {
+   "tp": 35,
+   "fp": 0,
+   "fn": 0
+  }
+ }
+}

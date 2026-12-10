@@ -1,0 +1,125 @@
+{
+ "design_iteration": "D46b",
+ "created": "2026-11-04",
+ "rule": "The four page switches (OMR_PAGE_TILT, OMR_PAGE_TRUE_LEFT, OMR_SKEW_REFINE, OMR_PAGE_BODY_LEFT) become the\ndefault only if (a) and (c) pass; OMR_SLOTS becomes the default only if the page switches do and (b) and (d) pass:\n  (a) T5-S2 (Tchaikovsky 5 PDF pages 17-24, typed twice before any code read them, d3f9a22), with the five switches: every\n      system's staff count right on at least 7 of the 8 pages;\n  (b) the same read: the instrument family right for at least 0.95 of the truth's 143 staves, the slot right for at least\n      0.90, and the family share above the default pipeline's on the same pages;\n  (c) page guards, with the four page switches: R1 (the concerto's pages 1-8) layout exact 8 of 8; P1 and P2 (80 pages\n      each, --analysis-only, seed 0), clean and photo 0.8, staff recall and precision each at least the default's; E1 (16\n      measures): 48 of 48 parts on time, mean onset F1 and staff -> instrument accuracy each at least the default's - 0.01;\n  (d) E1 with the five switches: 48 of 48 parts on time, mean onset F1 and staff -> instrument accuracy each at least the\n      default's - 0.01.",
+ "adopted": {
+  "page_switches": false,
+  "slots": false
+ },
+ "clauses": {
+  "a_heldout_layout": {
+   "layout_exact_pages": 8,
+   "need_at_least": 7,
+   "base": 5,
+   "ok": true
+  },
+  "b_heldout_assignment": {
+   "family": {
+    "base": 0.22377622377622378,
+    "switches": 0.951048951048951
+   },
+   "slot": 0.9300699300699301,
+   "staves": 143,
+   "ok": true
+  },
+  "c_page_guards": {
+   "R1_layout_exact": 7,
+   "P": {
+    "p1_clean": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "ok": true
+    },
+    "p1_photo": {
+     "recall": [
+      0.9910313901345291,
+      0.9910313901345291
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "ok": true
+    },
+    "p2_clean": {
+     "recall": [
+      0.9912376779846659,
+      0.9912376779846659
+     ],
+     "precision": [
+      0.984766050054407,
+      0.984766050054407
+     ],
+     "ok": true
+    },
+    "p2_photo": {
+     "recall": [
+      0.9507119386637459,
+      0.9507119386637459
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "ok": true
+    }
+   },
+   "E1_page_switches": {
+    "on_time": [
+     48,
+     48
+    ],
+    "onset_f1": [
+     0.9215,
+     0.9215
+    ],
+    "assign_acc": [
+     1.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "ok": false
+  },
+  "d_e1_slots": {
+   "E1_five_switches": {
+    "on_time": [
+     48,
+     48
+    ],
+    "onset_f1": [
+     0.9215,
+     0.9215
+    ],
+    "assign_acc": [
+     1.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "ok": true
+  }
+ },
+ "inputs": {
+  "held_sw": "output/d46b/heldout_switches.json",
+  "held_base": "output/d46b/heldout_base.json",
+  "r1": "output/d46b/r1_switches.json",
+  "e1_base": "output/d46b/e1_base.json",
+  "e1_pages": "output/d46b/e1_page_switches.json",
+  "e1_sw": "output/d46b/e1_switches.json",
+  "p1_clean_base": "output/d46b/p1_clean_base.json",
+  "p1_clean_sw": "output/d46b/p1_clean_switches.json",
+  "p1_photo_base": "output/d46b/p1_photo_base.json",
+  "p1_photo_sw": "output/d46b/p1_photo_switches.json",
+  "p2_clean_base": "output/d46b/p2_clean_base.json",
+  "p2_clean_sw": "output/d46b/p2_clean_switches.json",
+  "p2_photo_base": "output/d46b/p2_photo_base.json",
+  "p2_photo_sw": "output/d46b/p2_photo_switches.json"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "rule": "adopt only if S1 grace-note error falls and S1 SER rises by <= 0.02 points (tie thresholds re-tuned on validation first)",
+ "v3": {
+  "grace_error": 0.12994350282485875,
+  "grace_counts": {
+   "total": 2478,
+   "sub": 300,
+   "del": 11,
+   "ins": 11
+  },
+  "tie_error": 0.09649122807017543,
+  "SER": 0.0053404666937352215,
+  "staff_level": null,
+  "source": "output/eval_v3_tie/primus_test.json"
+ },
+ "v4": {
+  "grace_error": 0.129136400322841,
+  "grace_counts": {
+   "total": 2478,
+   "sub": 298,
+   "del": 11,
+   "ins": 11
+  },
+  "tie_error": 0.09888357256778309,
+  "SER": 0.005292698655329719,
+  "staff_level": {
+   "n": 8768,
+   "symbols_per_staff": 23.876026459854014,
+   "exact": 8017,
+   "wrong": 751,
+   "pitch": 284,
+   "rhythm": 133,
+   "audible": 378,
+   "tie_only": 90,
+   "notation_only": 275,
+   "tie_notation": 8,
+   "frac_exact": 0.9143476277372263,
+   "frac_wrong": 0.08565237226277372,
+   "frac_pitch": 0.03239051094890511,
+   "frac_rhythm": 0.015168795620437957,
+   "frac_audible": 0.04311131386861314,
+   "frac_tie_only": 0.010264598540145985,
+   "frac_notation_only": 0.03136405109489051,
+   "frac_tie_notation": 0.0009124087591240876
+  },
+  "source": "output/eval_v4/primus_test.json"
+ },
+ "grace_error_fell": true,
+ "ser_within_rule": true,
+ "adopted": true
+}

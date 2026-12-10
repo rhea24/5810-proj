@@ -1,0 +1,21 @@
+{
+ "default": 0.3,
+ "thresholds": {
+  "accent": 0.2,
+  "diminuendoHairpin": 0.4,
+  "slur": 0.35,
+  "staccatissimo": 0.25,
+  "staccato": 0.2,
+  "tenuto": 0.25,
+  "tie": 0.35
+ },
+ "tuned_on": [
+  "dev_v1_corpus_clean.json",
+  "dev_v1_corpus_photo08.json",
+  "dev_v1_synth_clean.json",
+  "dev_v1_synth_photo04.json",
+  "dev_v1_synth_photo08.json"
+ ],
+ "min_instances": 20,
+ "dev_pages": 134
+}

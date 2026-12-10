@@ -1,0 +1,126 @@
+{
+ "n_staves": 8768,
+ "official": {
+  "total": 2478,
+  "sub": 216,
+  "del": 27,
+  "ins": 25,
+  "errors": 268,
+  "error_pct": 10.815
+ },
+ "order_free": {
+  "total": 2478,
+  "sub": 28,
+  "del": 3,
+  "ins": 2,
+  "errors": 33,
+  "error_pct": 1.332
+ },
+ "errors_removed_by_order": 235,
+ "share_of_errors_that_are_order": 0.8769,
+ "official_breakdown": {
+  "tokens": {
+   "single": {
+    "tokens": 1952,
+    "sub": 15,
+    "del": 1,
+    "ins": 0,
+    "wrong": 16,
+    "wrong_pct": 0.82
+   },
+   "run": {
+    "tokens": 526,
+    "sub": 201,
+    "del": 26,
+    "ins": 25,
+    "wrong": 252,
+    "wrong_pct": 47.91
+   }
+  },
+  "insertions_away_from_grace": 0,
+  "by_label_direction": {
+   "asc": {
+    "runs": 95,
+    "runs_wrong": 25,
+    "tokens": 207,
+    "tokens_wrong": 51,
+    "exactly_reversed": 15,
+    "runs_wrong_pct": 26.3,
+    "tokens_wrong_pct": 24.6
+   },
+   "desc": {
+    "runs": 66,
+    "runs_wrong": 50,
+    "tokens": 143,
+    "tokens_wrong": 100,
+    "exactly_reversed": 47,
+    "runs_wrong_pct": 75.8,
+    "tokens_wrong_pct": 69.9
+   },
+   "mixed": {
+    "runs": 47,
+    "runs_wrong": 45,
+    "tokens": 176,
+    "tokens_wrong": 101,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 95.7,
+    "tokens_wrong_pct": 57.4
+   }
+  }
+ },
+ "order_free_breakdown": {
+  "tokens": {
+   "single": {
+    "tokens": 1952,
+    "sub": 15,
+    "del": 1,
+    "ins": 0,
+    "wrong": 16,
+    "wrong_pct": 0.82
+   },
+   "run": {
+    "tokens": 526,
+    "sub": 13,
+    "del": 2,
+    "ins": 2,
+    "wrong": 17,
+    "wrong_pct": 3.23
+   }
+  },
+  "insertions_away_from_grace": 0,
+  "by_label_direction": {
+   "asc": {
+    "runs": 95,
+    "runs_wrong": 6,
+    "tokens": 207,
+    "tokens_wrong": 7,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 6.3,
+    "tokens_wrong_pct": 3.4
+   },
+   "desc": {
+    "runs": 66,
+    "runs_wrong": 2,
+    "tokens": 143,
+    "tokens_wrong": 3,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 3.0,
+    "tokens_wrong_pct": 2.1
+   },
+   "mixed": {
+    "runs": 47,
+    "runs_wrong": 5,
+    "tokens": 176,
+    "tokens_wrong": 7,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 10.6,
+    "tokens_wrong_pct": 4.0
+   }
+  }
+ },
+ "label": "v7",
+ "dump": "output/eval_v7/primus_test_preds.json",
+ "ignore": [],
+ "tie_rescoring": null,
+ "record": "D29"
+}

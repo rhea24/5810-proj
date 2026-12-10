@@ -1,0 +1,4743 @@
+{
+ "benchmark": "C2",
+ "truth": "assets/benchmarks/rach2_piano_chords.json",
+ "truth_sha256": "5fc84cbf319a45bf3d2aae274674f7aae19bcf9e03e3be34b96d163bf420c7ff",
+ "reconciled_by": "AI assistant, 2026-11-03, against the crops; decisions in rach2_piano_chords.decisions.json",
+ "runs": {
+  "output/eval_v9/rach2_v9_p1_16/score.json": 1,
+  "output/eval_v9/rach2_v9_p050/score.json": 50
+ },
+ "created": "2026-11-03T05:26:25",
+ "pages": {
+  "p001": {
+   "run": "output/eval_v9/rach2_v9_p1_16/score.json",
+   "run_page_index": 0,
+   "role": "development",
+   "truth_onsets": 46,
+   "read_onsets": 37,
+   "aligned": 36,
+   "truth_pitches": 107,
+   "truth_chord_tones": 61,
+   "read_chord_tokens": 46,
+   "chord_recall": 0.2951,
+   "chord_precision": 0.3913,
+   "top_note_acc": 0.4348,
+   "onset_recall": 0.587,
+   "bar_pitch_f1": 0.4211,
+   "in_crop": {
+    "truth_pitches": 98,
+    "truth_chord_tones": 59,
+    "chord_recall": 0.3051,
+    "top_note_acc": 0.5128,
+    "bar_pitch_f1": 0.442
+   },
+   "staves": [
+    {
+     "system": 0,
+     "role": "upper",
+     "truth_lines": [
+      1435,
+      1444,
+      1454,
+      1464,
+      1474
+     ],
+     "run_staff_lines": [
+      1435,
+      1444,
+      1454,
+      1464,
+      1474
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 22,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 503,
+       "pitches": [
+        75,
+        70,
+        67,
+        65
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 606,
+       "pitches": [
+        75,
+        65,
+        61,
+        58,
+        53
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 705,
+       "pitches": [
+        74,
+        67,
+        65,
+        62,
+        60
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 790,
+       "pitches": [
+        72,
+        67,
+        65,
+        63
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 886,
+       "pitches": [
+        74,
+        69,
+        65,
+        63
+       ]
+      },
+      {
+       "bar": 6,
+       "x": 975,
+       "pitches": [
+        74,
+        70,
+        65,
+        63
+       ]
+      },
+      {
+       "bar": 7,
+       "x": 1056,
+       "pitches": [
+        72,
+        65,
+        62
+       ]
+      },
+      {
+       "bar": 8,
+       "x": 1144,
+       "pitches": [
+        72,
+        65,
+        62,
+        58,
+        53
+       ]
+      },
+      {
+       "bar": 8,
+       "x": 1177,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 8,
+       "x": 1207,
+       "pitches": [
+        53,
+        53,
+        53
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1373,
+       "pitches": [
+        56,
+        53,
+        53
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1410,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1428,
+       "pitches": [
+        63,
+        60
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1502,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1517,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1539,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1553,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1572,
+       "pitches": [
+        67
+       ]
+      }
+     ],
+     "aligned": 18,
+     "truth_pitches": 56,
+     "truth_chord_tones": 34,
+     "read_chord_tokens": 31,
+     "chord_recall": 0.4706,
+     "chord_precision": 0.5161,
+     "top_note_acc": 0.5909,
+     "onset_recall": 0.8182,
+     "bar_pitch_f1": 0.5714,
+     "in_crop": {
+      "truth_pitches": 56,
+      "truth_chord_tones": 34,
+      "chord_recall": 0.4706,
+      "top_note_acc": 0.5909,
+      "bar_pitch_f1": 0.5714
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 4,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 3,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 0,
+       "onset_hits": 1,
+       "chord_tp_recall": 1,
+       "chord_tp_precision": 1,
+       "chord_tp_recall_in_crop": 1,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.3333,
+       "bar_pitch_f1": 0.25
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 4,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 0,
+       "onset_hits": 1,
+       "chord_tp_recall": 2,
+       "chord_tp_precision": 2,
+       "chord_tp_recall_in_crop": 2,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.5,
+       "bar_pitch_f1": 0.4
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 4,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 0,
+       "onset_hits": 1,
+       "chord_tp_recall": 3,
+       "chord_tp_precision": 3,
+       "chord_tp_recall_in_crop": 3,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.75,
+       "bar_pitch_f1": 0.6
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 3,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 1,
+       "onset_hits": 1,
+       "chord_tp_recall": 2,
+       "chord_tp_precision": 2,
+       "chord_tp_recall_in_crop": 2,
+       "top_hits_in_crop": 1,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.5,
+       "bar_pitch_f1": 0.6667
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 3,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 0,
+       "onset_hits": 1,
+       "chord_tp_recall": 3,
+       "chord_tp_precision": 3,
+       "chord_tp_recall_in_crop": 3,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.75,
+       "bar_pitch_f1": 0.6667
+      },
+      {
+       "bar": 6,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 3,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 0,
+       "onset_hits": 1,
+       "chord_tp_recall": 2,
+       "chord_tp_precision": 2,
+       "chord_tp_recall_in_crop": 2,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.5,
+       "bar_pitch_f1": 0.4444
+      },
+      {
+       "bar": 7,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 2,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 1,
+       "onset_hits": 1,
+       "chord_tp_recall": 2,
+       "chord_tp_precision": 2,
+       "chord_tp_recall_in_crop": 2,
+       "top_hits_in_crop": 1,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.5,
+       "bar_pitch_f1": 0.75
+      },
+      {
+       "bar": 8,
+       "truth_onsets": 4,
+       "read_onsets": 3,
+       "aligned": 3,
+       "truth_pitches": 8,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 6,
+       "truth_pitches_in_crop": 8,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 3,
+       "onset_hits": 3,
+       "chord_tp_recall": 1,
+       "chord_tp_precision": 1,
+       "chord_tp_recall_in_crop": 1,
+       "top_hits_in_crop": 3,
+       "truth_onsets_in_crop": 4,
+       "chord_recall": 0.25,
+       "bar_pitch_f1": 0.4706
+      },
+      {
+       "bar": 9,
+       "truth_onsets": 11,
+       "read_onsets": 8,
+       "aligned": 8,
+       "truth_pitches": 14,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 3,
+       "truth_pitches_in_crop": 14,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 8,
+       "onset_hits": 8,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 8,
+       "truth_onsets_in_crop": 11,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.72
+      }
+     ]
+    },
+    {
+     "system": 0,
+     "role": "lower",
+     "truth_lines": [
+      1568,
+      1578,
+      1588,
+      1598,
+      1608
+     ],
+     "run_staff_lines": [
+      1568,
+      1578,
+      1588,
+      1598,
+      1608
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 24,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 553,
+       "pitches": [
+        33,
+        32
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 606,
+       "pitches": [
+        49,
+        48
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 655,
+       "pitches": [
+        33
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 749,
+       "pitches": [
+        33,
+        33
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 791,
+       "pitches": [
+        53,
+        36,
+        32,
+        36,
+        33
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 923,
+       "pitches": [
+        33,
+        33
+       ]
+      },
+      {
+       "bar": 6,
+       "x": 1014,
+       "pitches": [
+        33
+       ]
+      },
+      {
+       "bar": 7,
+       "x": 1056,
+       "pitches": [
+        55,
+        48
+       ]
+      },
+      {
+       "bar": 7,
+       "x": 1097,
+       "pitches": [
+        33
+       ]
+      },
+      {
+       "bar": 8,
+       "x": 1180,
+       "pitches": [
+        45,
+        36,
+        33
+       ]
+      },
+      {
+       "bar": 8,
+       "x": 1211,
+       "pitches": [
+        41,
+        33
+       ]
+      },
+      {
+       "bar": 8,
+       "x": 1237,
+       "pitches": [
+        40,
+        33
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1267,
+       "pitches": [
+        55,
+        48
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1301,
+       "pitches": [
+        36,
+        33
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1320,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1335,
+       "pitches": [
+        48
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1452,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1468,
+       "pitches": [
+        48
+       ]
+      },
+      {
+       "bar": 9,
+       "x": 1486,
+       "pitches": [
+        51
+       ]
+      }
+     ],
+     "aligned": 18,
+     "truth_pitches": 51,
+     "truth_chord_tones": 27,
+     "read_chord_tokens": 15,
+     "chord_recall": 0.0741,
+     "chord_precision": 0.1333,
+     "top_note_acc": 0.2917,
+     "onset_recall": 0.375,
+     "bar_pitch_f1": 0.2353,
+     "in_crop": {
+      "truth_pitches": 42,
+      "truth_chord_tones": 25,
+      "chord_recall": 0.08,
+      "top_note_acc": 0.4118,
+      "bar_pitch_f1": 0.2632
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 2,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 4,
+       "truth_chord_tones": 2,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 3,
+       "truth_chord_tones_in_crop": 2,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 2,
+       "read_onsets": 2,
+       "aligned": 2,
+       "truth_pitches": 5,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 0,
+       "onset_hits": 1,
+       "chord_tp_recall": 1,
+       "chord_tp_precision": 1,
+       "chord_tp_recall_in_crop": 1,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.3333,
+       "bar_pitch_f1": 0.5
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 2,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 2,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 4,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 2,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 6,
+       "truth_onsets": 2,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 5,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 7,
+       "truth_onsets": 2,
+       "read_onsets": 2,
+       "aligned": 2,
+       "truth_pitches": 5,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 0,
+       "onset_hits": 1,
+       "chord_tp_recall": 1,
+       "chord_tp_precision": 1,
+       "chord_tp_recall_in_crop": 1,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.3333,
+       "bar_pitch_f1": 0.25
+      },
+      {
+       "bar": 8,
+       "truth_onsets": 4,
+       "read_onsets": 3,
+       "aligned": 3,
+       "truth_pitches": 10,
+       "truth_chord_tones": 6,
+       "read_chord_tokens": 4,
+       "truth_pitches_in_crop": 9,
+       "truth_chord_tones_in_crop": 5,
+       "top_hits": 1,
+       "onset_hits": 1,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 1,
+       "truth_onsets_in_crop": 4,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.1176
+      },
+      {
+       "bar": 9,
+       "truth_onsets": 6,
+       "read_onsets": 7,
+       "aligned": 6,
+       "truth_pitches": 7,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 2,
+       "truth_pitches_in_crop": 6,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 6,
+       "onset_hits": 6,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 6,
+       "truth_onsets_in_crop": 6,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.75
+      }
+     ]
+    }
+   ],
+   "bars_with_both_staves_f1_ge_0_6": 1
+  },
+  "p005": {
+   "run": "output/eval_v9/rach2_v9_p1_16/score.json",
+   "run_page_index": 4,
+   "role": "held_out",
+   "truth_onsets": 148,
+   "read_onsets": 146,
+   "aligned": 146,
+   "truth_pitches": 172,
+   "truth_chord_tones": 24,
+   "read_chord_tokens": 0,
+   "chord_recall": 0.0,
+   "chord_precision": null,
+   "top_note_acc": 0.8378,
+   "onset_recall": 0.8378,
+   "bar_pitch_f1": 0.7862,
+   "in_crop": {
+    "truth_pitches": 152,
+    "truth_chord_tones": 19,
+    "chord_recall": 0.0,
+    "top_note_acc": 0.8421,
+    "bar_pitch_f1": 0.7584
+   },
+   "staves": [
+    {
+     "system": 0,
+     "role": "upper",
+     "truth_lines": [
+      356,
+      366,
+      376,
+      385,
+      395
+     ],
+     "run_staff_lines": [
+      356,
+      366,
+      376,
+      385,
+      395
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 30,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 335,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 372,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 398,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 431,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 490,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 524,
+       "pitches": [
+        77
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 557,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 601,
+       "pitches": [
+        77
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 642,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 704,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 726,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 760,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 782,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 822,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 859,
+       "pitches": [
+        47
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 955,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 988,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1014,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1051,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1110,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1140,
+       "pitches": [
+        79
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1173,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1228,
+       "pitches": [
+        79
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1265,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1335,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1368,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1409,
+       "pitches": [
+        72
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1435,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1483,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1519,
+       "pitches": [
+        49
+       ]
+      }
+     ],
+     "aligned": 30,
+     "truth_pitches": 44,
+     "truth_chord_tones": 14,
+     "read_chord_tokens": 0,
+     "chord_recall": 0.0,
+     "chord_precision": null,
+     "top_note_acc": 0.9333,
+     "onset_recall": 0.9333,
+     "bar_pitch_f1": 0.7568,
+     "in_crop": {
+      "truth_pitches": 43,
+      "truth_chord_tones": 14,
+      "chord_recall": 0.0,
+      "top_note_acc": 0.931,
+      "bar_pitch_f1": 0.7397
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 7,
+       "read_onsets": 7,
+       "aligned": 7,
+       "truth_pitches": 10,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 10,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 7,
+       "onset_hits": 7,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 7,
+       "truth_onsets_in_crop": 7,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.8235
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 8,
+       "read_onsets": 8,
+       "aligned": 8,
+       "truth_pitches": 12,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 11,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 8,
+       "onset_hits": 8,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 7,
+       "truth_onsets_in_crop": 7,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.8
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 7,
+       "read_onsets": 7,
+       "aligned": 7,
+       "truth_pitches": 10,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 10,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 7,
+       "onset_hits": 7,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 7,
+       "truth_onsets_in_crop": 7,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.8235
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 8,
+       "read_onsets": 8,
+       "aligned": 8,
+       "truth_pitches": 12,
+       "truth_chord_tones": 4,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 4,
+       "top_hits": 6,
+       "onset_hits": 6,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 6,
+       "truth_onsets_in_crop": 8,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.6
+      }
+     ]
+    },
+    {
+     "system": 0,
+     "role": "lower",
+     "truth_lines": [
+      479,
+      489,
+      499,
+      509,
+      518
+     ],
+     "run_staff_lines": [
+      479,
+      489,
+      499,
+      509,
+      518
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 48,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 302,
+       "pitches": [
+        38
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 324,
+       "pitches": [
+        44
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 354,
+       "pitches": [
+        51
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 372,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 391,
+       "pitches": [
+        44
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 406,
+       "pitches": [
+        50
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 428,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 476,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 509,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 527,
+       "pitches": [
+        69
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 546,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 560,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 605,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 634,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 653,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 701,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 719,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 737,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 760,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 778,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 804,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 833,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 852,
+       "pitches": [
+        39
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 874,
+       "pitches": [
+        38
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 926,
+       "pitches": [
+        39
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 948,
+       "pitches": [
+        46
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 966,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 988,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1010,
+       "pitches": [
+        46
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1029,
+       "pitches": [
+        51
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1051,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1099,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1125,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1143,
+       "pitches": [
+        70
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1165,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1184,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1228,
+       "pitches": [
+        70
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1261,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1280,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1331,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1365,
+       "pitches": [
+        52
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1383,
+       "pitches": [
+        50
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1424,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1453,
+       "pitches": [
+        48
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1483,
+       "pitches": [
+        48
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1505,
+       "pitches": [
+        44
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1527,
+       "pitches": [
+        43
+       ]
+      }
+     ],
+     "aligned": 47,
+     "truth_pitches": 50,
+     "truth_chord_tones": 2,
+     "read_chord_tokens": 0,
+     "chord_recall": 0.0,
+     "chord_precision": null,
+     "top_note_acc": 0.7708,
+     "onset_recall": 0.7708,
+     "bar_pitch_f1": 0.7629,
+     "in_crop": {
+      "truth_pitches": 36,
+      "truth_chord_tones": 0,
+      "chord_recall": null,
+      "top_note_acc": 0.75,
+      "bar_pitch_f1": 0.6506
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 13,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 5,
+       "onset_hits": 5,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 5,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.4
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 6,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 11,
+       "onset_hits": 11,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 6,
+       "truth_onsets_in_crop": 6,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.9167
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 13,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 11,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 11,
+       "onset_hits": 11,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 10,
+       "truth_onsets_in_crop": 11,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.88
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 12,
+       "read_onsets": 11,
+       "aligned": 11,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 7,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 10,
+       "onset_hits": 10,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 6,
+       "truth_onsets_in_crop": 7,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.8696
+      }
+     ]
+    },
+    {
+     "system": 1,
+     "role": "upper",
+     "truth_lines": [
+      1536,
+      1546,
+      1556,
+      1566,
+      1576
+     ],
+     "run_staff_lines": [
+      1536,
+      1546,
+      1556,
+      1566,
+      1576
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 32,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 330,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 362,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 390,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 418,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 475,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 496,
+       "pitches": [
+        80
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 524,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 641,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 680,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 704,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 754,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 782,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 807,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 959,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 976,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 994,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1012,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1029,
+       "pitches": [
+        72
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1121,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1139,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1156,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1174,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1192,
+       "pitches": [
+        72
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1365,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1397,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1414,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1435,
+       "pitches": [
+        74
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1460,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1478,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1499,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1517,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1534,
+       "pitches": [
+        60
+       ]
+      }
+     ],
+     "aligned": 32,
+     "truth_pitches": 37,
+     "truth_chord_tones": 5,
+     "read_chord_tokens": 0,
+     "chord_recall": 0.0,
+     "chord_precision": null,
+     "top_note_acc": 0.875,
+     "onset_recall": 0.875,
+     "bar_pitch_f1": 0.8406,
+     "in_crop": {
+      "truth_pitches": 37,
+      "truth_chord_tones": 5,
+      "chord_recall": 0.0,
+      "top_note_acc": 0.875,
+      "bar_pitch_f1": 0.8406
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 7,
+       "read_onsets": 7,
+       "aligned": 7,
+       "truth_pitches": 10,
+       "truth_chord_tones": 3,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 10,
+       "truth_chord_tones_in_crop": 3,
+       "top_hits": 7,
+       "onset_hits": 7,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 7,
+       "truth_onsets_in_crop": 7,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.8235
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 6,
+       "read_onsets": 6,
+       "aligned": 6,
+       "truth_pitches": 8,
+       "truth_chord_tones": 2,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 8,
+       "truth_chord_tones_in_crop": 2,
+       "top_hits": 6,
+       "onset_hits": 6,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 6,
+       "truth_onsets_in_crop": 6,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.8571
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 10,
+       "read_onsets": 10,
+       "aligned": 10,
+       "truth_pitches": 10,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 10,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 10,
+       "onset_hits": 10,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 10,
+       "truth_onsets_in_crop": 10,
+       "chord_recall": null,
+       "bar_pitch_f1": 1.0
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 9,
+       "read_onsets": 9,
+       "aligned": 9,
+       "truth_pitches": 9,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 9,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 5,
+       "onset_hits": 5,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 5,
+       "truth_onsets_in_crop": 9,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.6667
+      }
+     ]
+    },
+    {
+     "system": 1,
+     "role": "lower",
+     "truth_lines": [
+      1648,
+      1658,
+      1668,
+      1678,
+      1688
+     ],
+     "run_staff_lines": [
+      1648,
+      1658,
+      1668,
+      1678,
+      1688
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 38,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 302,
+       "pitches": [
+        41
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 324,
+       "pitches": [
+        48
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 342,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 357,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 379,
+       "pitches": [
+        48
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 397,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 415,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 467,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 485,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 500,
+       "pitches": [
+        72
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 518,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 532,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 609,
+       "pitches": [
+        41
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 628,
+       "pitches": [
+        46
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 660,
+       "pitches": [
+        49
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 679,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 693,
+       "pitches": [
+        50
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 708,
+       "pitches": [
+        46
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 730,
+       "pitches": [
+        39
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 748,
+       "pitches": [
+        46
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 766,
+       "pitches": [
+        51
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 781,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 803,
+       "pitches": [
+        51
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 818,
+       "pitches": [
+        46
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 869,
+       "pitches": [
+        33
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 891,
+       "pitches": [
+        44
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 909,
+       "pitches": [
+        51
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 924,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1052,
+       "pitches": [
+        51
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1070,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 1088,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1267,
+       "pitches": [
+        38
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1304,
+       "pitches": [
+        46
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1333,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1457,
+       "pitches": [
+        53
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1501,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1520,
+       "pitches": [
+        38
+       ]
+      }
+     ],
+     "aligned": 37,
+     "truth_pitches": 41,
+     "truth_chord_tones": 3,
+     "read_chord_tokens": 0,
+     "chord_recall": 0.0,
+     "chord_precision": null,
+     "top_note_acc": 0.8158,
+     "onset_recall": 0.8158,
+     "bar_pitch_f1": 0.7949,
+     "in_crop": {
+      "truth_pitches": 36,
+      "truth_chord_tones": 0,
+      "chord_recall": null,
+      "top_note_acc": 0.8333,
+      "bar_pitch_f1": 0.8219
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 13,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 11,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 12,
+       "onset_hits": 12,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 11,
+       "truth_onsets_in_crop": 11,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.96
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 14,
+       "truth_chord_tones": 2,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 10,
+       "onset_hits": 10,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 10,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.7692
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 7,
+       "read_onsets": 7,
+       "aligned": 7,
+       "truth_pitches": 7,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 7,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 6,
+       "onset_hits": 6,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 6,
+       "truth_onsets_in_crop": 7,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.8571
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 7,
+       "read_onsets": 6,
+       "aligned": 6,
+       "truth_pitches": 7,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 6,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 3,
+       "onset_hits": 3,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 3,
+       "truth_onsets_in_crop": 6,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.4615
+      }
+     ]
+    }
+   ],
+   "bars_with_both_staves_f1_ge_0_6": 6
+  },
+  "p050": {
+   "run": "output/eval_v9/rach2_v9_p050/score.json",
+   "run_page_index": 0,
+   "role": "held_out",
+   "truth_onsets": 217,
+   "read_onsets": 223,
+   "aligned": 215,
+   "truth_pitches": 226,
+   "truth_chord_tones": 9,
+   "read_chord_tokens": 8,
+   "chord_recall": 0.1111,
+   "chord_precision": 0.125,
+   "top_note_acc": 0.7143,
+   "onset_recall": 0.7143,
+   "bar_pitch_f1": 0.7133,
+   "in_crop": {
+    "truth_pitches": 226,
+    "truth_chord_tones": 9,
+    "chord_recall": 0.1111,
+    "top_note_acc": 0.7143,
+    "bar_pitch_f1": 0.7133
+   },
+   "staves": [
+    {
+     "system": 0,
+     "role": "upper",
+     "truth_lines": [
+      307,
+      315,
+      324,
+      332,
+      341
+     ],
+     "run_staff_lines": [
+      307,
+      315,
+      324,
+      332,
+      341
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 39,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 245,
+       "pitches": [
+        78
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 359,
+       "pitches": [
+        78
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 384,
+       "pitches": [
+        80
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 415,
+       "pitches": [
+        76
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 451,
+       "pitches": [
+        75
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 490,
+       "pitches": [
+        76
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 546,
+       "pitches": [
+        83
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 607,
+       "pitches": [
+        82
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 649,
+       "pitches": [
+        80
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 676,
+       "pitches": [
+        80
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 704,
+       "pitches": [
+        81
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 760,
+       "pitches": [
+        78
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 824,
+       "pitches": [
+        80
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 893,
+       "pitches": [
+        76
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 968,
+       "pitches": [
+        75
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1035,
+       "pitches": [
+        75
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1077,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1094,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1110,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1138,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1152,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1169,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1185,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1208,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1235,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1249,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1263,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1299,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1327,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1341,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1358,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1372,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1386,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1399,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1413,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1438,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1461,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1475,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1488,
+       "pitches": [
+        64
+       ]
+      }
+     ],
+     "aligned": 39,
+     "truth_pitches": 41,
+     "truth_chord_tones": 2,
+     "read_chord_tokens": 0,
+     "chord_recall": 0.0,
+     "chord_precision": null,
+     "top_note_acc": 0.8205,
+     "onset_recall": 0.8205,
+     "bar_pitch_f1": 0.825,
+     "in_crop": {
+      "truth_pitches": 41,
+      "truth_chord_tones": 2,
+      "chord_recall": 0.0,
+      "top_note_acc": 0.8205,
+      "bar_pitch_f1": 0.825
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 5,
+       "read_onsets": 5,
+       "aligned": 5,
+       "truth_pitches": 5,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 5,
+       "onset_hits": 5,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 5,
+       "truth_onsets_in_crop": 5,
+       "chord_recall": null,
+       "bar_pitch_f1": 1.0
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 6,
+       "read_onsets": 6,
+       "aligned": 6,
+       "truth_pitches": 6,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 6,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 5,
+       "onset_hits": 5,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 5,
+       "truth_onsets_in_crop": 6,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.8333
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 4,
+       "read_onsets": 4,
+       "aligned": 4,
+       "truth_pitches": 4,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 4,
+       "onset_hits": 4,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 4,
+       "truth_onsets_in_crop": 4,
+       "chord_recall": null,
+       "bar_pitch_f1": 1.0
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 14,
+       "truth_chord_tones": 2,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 14,
+       "truth_chord_tones_in_crop": 2,
+       "top_hits": 9,
+       "onset_hits": 9,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 9,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.7692
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 9,
+       "onset_hits": 9,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 9,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.75
+      }
+     ]
+    },
+    {
+     "system": 0,
+     "role": "lower",
+     "truth_lines": [
+      382,
+      390,
+      399,
+      407,
+      416
+     ],
+     "run_staff_lines": [
+      382,
+      390,
+      399,
+      407,
+      416
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 17,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 250,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 365,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 388,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 421,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 455,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 495,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 551,
+       "pitches": [
+        71
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 610,
+       "pitches": [
+        69
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 652,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 680,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 711,
+       "pitches": [
+        69
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 765,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 826,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 900,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 973,
+       "pitches": [
+        63
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1035,
+       "pitches": [
+        75
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1068,
+       "pitches": [
+        83
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1082,
+       "pitches": [
+        83
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1305,
+       "pitches": [
+        56
+       ]
+      }
+     ],
+     "aligned": 17,
+     "truth_pitches": 18,
+     "truth_chord_tones": 1,
+     "read_chord_tokens": 0,
+     "chord_recall": 0.0,
+     "chord_precision": null,
+     "top_note_acc": 0.7647,
+     "onset_recall": 0.7647,
+     "bar_pitch_f1": 0.7027,
+     "in_crop": {
+      "truth_pitches": 18,
+      "truth_chord_tones": 1,
+      "chord_recall": 0.0,
+      "top_note_acc": 0.7647,
+      "bar_pitch_f1": 0.7027
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 5,
+       "read_onsets": 5,
+       "aligned": 5,
+       "truth_pitches": 5,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 5,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 5,
+       "onset_hits": 5,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 5,
+       "truth_onsets_in_crop": 5,
+       "chord_recall": null,
+       "bar_pitch_f1": 1.0
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 6,
+       "read_onsets": 6,
+       "aligned": 6,
+       "truth_pitches": 6,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 6,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 4,
+       "onset_hits": 4,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 4,
+       "truth_onsets_in_crop": 6,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.6667
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 4,
+       "read_onsets": 4,
+       "aligned": 4,
+       "truth_pitches": 4,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 4,
+       "onset_hits": 4,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 4,
+       "truth_onsets_in_crop": 4,
+       "chord_recall": null,
+       "bar_pitch_f1": 1.0
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 1,
+       "read_onsets": 3,
+       "aligned": 1,
+       "truth_pitches": 2,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 2,
+       "truth_chord_tones_in_crop": 1,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 1,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 1,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.0
+      }
+     ]
+    },
+    {
+     "system": 1,
+     "role": "upper",
+     "truth_lines": [
+      997,
+      1006,
+      1015,
+      1024,
+      1032
+     ],
+     "run_staff_lines": [
+      997,
+      1006,
+      1015,
+      1024,
+      1032
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 60,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 229,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 253,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 271,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 289,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 306,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 321,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 342,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 357,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 384,
+       "pitches": [
+        52
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 401,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 419,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 434,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 476,
+       "pitches": [
+        52
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 493,
+       "pitches": [
+        56
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 511,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 532,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 559,
+       "pitches": [
+        52
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 574,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 591,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 609,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 627,
+       "pitches": [
+        52
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 657,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 680,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 698,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 737,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 752,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 769,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 787,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 817,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 832,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 853,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 867,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 885,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 915,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 930,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 948,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 980,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 998,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1016,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1037,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1075,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1093,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1108,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1126,
+       "pitches": [
+        64
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1146,
+       "pitches": [
+        52
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1173,
+       "pitches": [
+        58
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1191,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1209,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1247,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1265,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1283,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1322,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1339,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1357,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1378,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1393,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1416,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1434,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1452,
+       "pitches": [
+        66
+       ]
+      }
+     ],
+     "aligned": 58,
+     "truth_pitches": 60,
+     "truth_chord_tones": 0,
+     "read_chord_tokens": 0,
+     "chord_recall": null,
+     "chord_precision": null,
+     "top_note_acc": 0.5,
+     "onset_recall": 0.5,
+     "bar_pitch_f1": 0.5882,
+     "in_crop": {
+      "truth_pitches": 60,
+      "truth_chord_tones": 0,
+      "chord_recall": null,
+      "top_note_acc": 0.5,
+      "bar_pitch_f1": 0.5882
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 8,
+       "onset_hits": 8,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 8,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.6667
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 10,
+       "onset_hits": 10,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 10,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.9167
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 11,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 4,
+       "onset_hits": 4,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 4,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.5
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 5,
+       "onset_hits": 5,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 5,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.5833
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 12,
+       "read_onsets": 11,
+       "aligned": 11,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 3,
+       "onset_hits": 3,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 3,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.2609
+      }
+     ]
+    },
+    {
+     "system": 1,
+     "role": "lower",
+     "truth_lines": [
+      1081,
+      1089,
+      1098,
+      1107,
+      1115
+     ],
+     "run_staff_lines": [
+      1081,
+      1089,
+      1098,
+      1107,
+      1115
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 9,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 231,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 481,
+       "pitches": [
+        42
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 739,
+       "pitches": [
+        42
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 789,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 821,
+       "pitches": [
+        43
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 889,
+       "pitches": [
+        45
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 918,
+       "pitches": [
+        42
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 983,
+       "pitches": [
+        42
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1077,
+       "pitches": [
+        44
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1180,
+       "pitches": [
+        42
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1250,
+       "pitches": [
+        42,
+        33
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1365,
+       "pitches": [
+        42,
+        33
+       ]
+      }
+     ],
+     "aligned": 9,
+     "truth_pitches": 12,
+     "truth_chord_tones": 3,
+     "read_chord_tokens": 2,
+     "chord_recall": 0.0,
+     "chord_precision": 0.0,
+     "top_note_acc": 0.6667,
+     "onset_recall": 0.6667,
+     "bar_pitch_f1": 0.4615,
+     "in_crop": {
+      "truth_pitches": 12,
+      "truth_chord_tones": 3,
+      "chord_recall": 0.0,
+      "top_note_acc": 0.6667,
+      "bar_pitch_f1": 0.4615
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 1,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 1,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 1,
+       "read_onsets": 1,
+       "aligned": 1,
+       "truth_pitches": 1,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 1,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 0,
+       "onset_hits": 0,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 0,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 3,
+       "read_onsets": 5,
+       "aligned": 3,
+       "truth_pitches": 4,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 1,
+       "top_hits": 3,
+       "onset_hits": 3,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 3,
+       "truth_onsets_in_crop": 3,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.6667
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 3,
+       "read_onsets": 3,
+       "aligned": 3,
+       "truth_pitches": 4,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 4,
+       "truth_chord_tones_in_crop": 1,
+       "top_hits": 2,
+       "onset_hits": 2,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 2,
+       "truth_onsets_in_crop": 3,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.5714
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 1,
+       "read_onsets": 2,
+       "aligned": 1,
+       "truth_pitches": 2,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 2,
+       "truth_pitches_in_crop": 2,
+       "truth_chord_tones_in_crop": 1,
+       "top_hits": 1,
+       "onset_hits": 1,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 1,
+       "truth_onsets_in_crop": 1,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.3333
+      }
+     ]
+    },
+    {
+     "system": 2,
+     "role": "upper",
+     "truth_lines": [
+      1706,
+      1715,
+      1723,
+      1732,
+      1740
+     ],
+     "run_staff_lines": [
+      1706,
+      1715,
+      1723,
+      1732,
+      1740
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 35,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 196,
+       "pitches": [
+        75
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 486,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 521,
+       "pitches": [
+        83
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 560,
+       "pitches": [
+        81
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 582,
+       "pitches": [
+        83
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 611,
+       "pitches": [
+        83
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 640,
+       "pitches": [
+        85
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 669,
+       "pitches": [
+        78,
+        75
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 698,
+       "pitches": [
+        79
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 743,
+       "pitches": [
+        81,
+        78
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 779,
+       "pitches": [
+        83
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 814,
+       "pitches": [
+        80
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 840,
+       "pitches": [
+        78
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 869,
+       "pitches": [
+        80
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 898,
+       "pitches": [
+        81
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 930,
+       "pitches": [
+        78,
+        71
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 968,
+       "pitches": [
+        77
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1007,
+       "pitches": [
+        78,
+        71
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1036,
+       "pitches": [
+        69
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1078,
+       "pitches": [
+        71
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1104,
+       "pitches": [
+        73
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1136,
+       "pitches": [
+        73
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1162,
+       "pitches": [
+        74
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1191,
+       "pitches": [
+        76
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1216,
+       "pitches": [
+        69
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1258,
+       "pitches": [
+        76,
+        69
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1281,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1300,
+       "pitches": [
+        68
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1339,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1368,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1390,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1409,
+       "pitches": [
+        69
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1429,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1442,
+       "pitches": [
+        69
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1461,
+       "pitches": [
+        71
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1480,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1496,
+       "pitches": [
+        71
+       ]
+      }
+     ],
+     "aligned": 35,
+     "truth_pitches": 38,
+     "truth_chord_tones": 3,
+     "read_chord_tokens": 5,
+     "chord_recall": 0.3333,
+     "chord_precision": 0.2,
+     "top_note_acc": 0.8857,
+     "onset_recall": 0.8857,
+     "bar_pitch_f1": 0.825,
+     "in_crop": {
+      "truth_pitches": 38,
+      "truth_chord_tones": 3,
+      "chord_recall": 0.3333,
+      "top_note_acc": 0.8857,
+      "bar_pitch_f1": 0.825
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 0,
+       "read_onsets": 1,
+       "aligned": 0,
+       "truth_pitches": 0,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 0,
+       "truth_chord_tones_in_crop": 0,
+       "truth_onsets_in_crop": 0,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.0
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 7,
+       "read_onsets": 8,
+       "aligned": 7,
+       "truth_pitches": 8,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 8,
+       "truth_chord_tones_in_crop": 1,
+       "top_hits": 5,
+       "onset_hits": 5,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 5,
+       "truth_onsets_in_crop": 7,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.5882
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 8,
+       "read_onsets": 8,
+       "aligned": 8,
+       "truth_pitches": 9,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 2,
+       "truth_pitches_in_crop": 9,
+       "truth_chord_tones_in_crop": 1,
+       "top_hits": 8,
+       "onset_hits": 8,
+       "chord_tp_recall": 1,
+       "chord_tp_precision": 1,
+       "chord_tp_recall_in_crop": 1,
+       "top_hits_in_crop": 8,
+       "truth_onsets_in_crop": 8,
+       "chord_recall": 1.0,
+       "bar_pitch_f1": 0.9474
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 8,
+       "read_onsets": 8,
+       "aligned": 8,
+       "truth_pitches": 9,
+       "truth_chord_tones": 1,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 9,
+       "truth_chord_tones_in_crop": 1,
+       "top_hits": 7,
+       "onset_hits": 7,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 7,
+       "truth_onsets_in_crop": 8,
+       "chord_recall": 0.0,
+       "bar_pitch_f1": 0.8889
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 11,
+       "onset_hits": 11,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 11,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.88
+      }
+     ]
+    },
+    {
+     "system": 2,
+     "role": "lower",
+     "truth_lines": [
+      1817,
+      1826,
+      1834,
+      1843,
+      1851
+     ],
+     "run_staff_lines": [
+      1817,
+      1826,
+      1834,
+      1843,
+      1851
+     ],
+     "line_distance": 0.0,
+     "matched": true,
+     "truth_onsets": 57,
+     "read_onsets": [
+      {
+       "bar": 1,
+       "x": 231,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 250,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 269,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 288,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 313,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 331,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 360,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 378,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 397,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 419,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 435,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 1,
+       "x": 453,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 488,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 506,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 535,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 556,
+       "pitches": [
+        60
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 575,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 594,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 610,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 631,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 650,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 669,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 688,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 2,
+       "x": 710,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 741,
+       "pitches": [
+        66
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 763,
+       "pitches": [
+        67
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 791,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 813,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 831,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 847,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 869,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 888,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 906,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 928,
+       "pitches": [
+        55
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 959,
+       "pitches": [
+        51
+       ]
+      },
+      {
+       "bar": 3,
+       "x": 978,
+       "pitches": [
+        49
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1009,
+       "pitches": [
+        40
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1028,
+       "pitches": [
+        49
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1047,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1078,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1097,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1116,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1134,
+       "pitches": [
+        67,
+        64
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1153,
+       "pitches": [
+        65
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1172,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1191,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1209,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 4,
+       "x": 1225,
+       "pitches": [
+        48
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1256,
+       "pitches": [
+        42
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1278,
+       "pitches": [
+        49
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1297,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1334,
+       "pitches": [
+        62
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1372,
+       "pitches": [
+        57
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1406,
+       "pitches": [
+        61
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1434,
+       "pitches": [
+        54
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1459,
+       "pitches": [
+        59
+       ]
+      },
+      {
+       "bar": 5,
+       "x": 1488,
+       "pitches": [
+        51
+       ]
+      }
+     ],
+     "aligned": 57,
+     "truth_pitches": 57,
+     "truth_chord_tones": 0,
+     "read_chord_tokens": 1,
+     "chord_recall": null,
+     "chord_precision": 0.0,
+     "top_note_acc": 0.7544,
+     "onset_recall": 0.7544,
+     "bar_pitch_f1": 0.7478,
+     "in_crop": {
+      "truth_pitches": 57,
+      "truth_chord_tones": 0,
+      "chord_recall": null,
+      "top_note_acc": 0.7544,
+      "bar_pitch_f1": 0.7478
+     },
+     "bars": [
+      {
+       "bar": 1,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 9,
+       "onset_hits": 9,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 9,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.75
+      },
+      {
+       "bar": 2,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 9,
+       "onset_hits": 9,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 9,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.75
+      },
+      {
+       "bar": 3,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 9,
+       "onset_hits": 9,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 9,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.75
+      },
+      {
+       "bar": 4,
+       "truth_onsets": 12,
+       "read_onsets": 12,
+       "aligned": 12,
+       "truth_pitches": 12,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 1,
+       "truth_pitches_in_crop": 12,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 8,
+       "onset_hits": 8,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 8,
+       "truth_onsets_in_crop": 12,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.64
+      },
+      {
+       "bar": 5,
+       "truth_onsets": 9,
+       "read_onsets": 9,
+       "aligned": 9,
+       "truth_pitches": 9,
+       "truth_chord_tones": 0,
+       "read_chord_tokens": 0,
+       "truth_pitches_in_crop": 9,
+       "truth_chord_tones_in_crop": 0,
+       "top_hits": 8,
+       "onset_hits": 8,
+       "chord_tp_recall": 0,
+       "chord_tp_precision": 0,
+       "chord_tp_recall_in_crop": 0,
+       "top_hits_in_crop": 8,
+       "truth_onsets_in_crop": 9,
+       "chord_recall": null,
+       "bar_pitch_f1": 0.8889
+      }
+     ]
+    }
+   ],
+   "bars_with_both_staves_f1_ge_0_6": 6
+  }
+ }
+}

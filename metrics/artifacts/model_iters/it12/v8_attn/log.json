@@ -1,0 +1,307 @@
+{
+ "arm": "v8_attn",
+ "tag": "v8_attn",
+ "weights_between_projection_and_output_layer": 7605762,
+ "epochs": 4,
+ "kd": 0.0,
+ "lr": 0.0001,
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 0.2968,
+   "minutes": 5.5
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.1866,
+   "minutes": 11.1,
+   "val": {
+    "SER_pct": 0.4171,
+    "errors": 873,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8161,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      74,
+      143
+     ],
+     "10-99": [
+      32,
+      825
+     ],
+     "100-999": [
+      23,
+      5591
+     ],
+     "1,000-9,999": [
+      27,
+      46934
+     ],
+     "10,000+": [
+      10,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     130,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     60,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   }
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1554,
+   "minutes": 17.3
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1445,
+   "minutes": 22.8,
+   "val": {
+    "SER_pct": 0.4109,
+    "errors": 860,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8174,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      57,
+      143
+     ],
+     "10-99": [
+      29,
+      825
+     ],
+     "100-999": [
+      21,
+      5591
+     ],
+     "1,000-9,999": [
+      30,
+      46934
+     ],
+     "10,000+": [
+      13,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     110,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     64,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   }
+  }
+ ],
+ "final": {
+  "val": {
+   "SER_pct": 0.4109,
+   "errors": 860,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8174,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     57,
+     143
+    ],
+    "10-99": [
+     29,
+     825
+    ],
+    "100-999": [
+     21,
+     5591
+    ],
+    "1,000-9,999": [
+     30,
+     46934
+    ],
+    "10,000+": [
+     13,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    110,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    64,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "dev": {
+   "SER_pct": 0.7131,
+   "errors": 98,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 493,
+   "wrong_notes": {
+    "never": [
+     2,
+     2
+    ],
+    "1-9": [
+     21,
+     80
+    ],
+    "10-99": [
+     16,
+     289
+    ],
+    "100-999": [
+     28,
+     733
+    ],
+    "1,000-9,999": [
+     14,
+     4352
+    ],
+    "10,000+": [
+     11,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    39,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    53,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    165
+   ]
+  },
+  "test": {
+   "SER_pct": 0.428,
+   "errors": 896,
+   "tokens": 209345,
+   "staves": 8768,
+   "staves_exact": 8167,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     68,
+     168
+    ],
+    "10-99": [
+     44,
+     931
+    ],
+    "100-999": [
+     18,
+     5858
+    ],
+    "1,000-9,999": [
+     44,
+     47638
+    ],
+    "10,000+": [
+     21,
+     78930
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    136,
+    1123
+   ],
+   "wrong_notes_100_or_more": [
+    83,
+    132426
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    14
+   ]
+  },
+  "p2c": {
+   "SER_pct": 1.2595,
+   "errors": 228,
+   "tokens": 18103,
+   "staves": 738,
+   "staves_exact": 622,
+   "wrong_notes": {
+    "never": [
+     3,
+     3
+    ],
+    "1-9": [
+     17,
+     60
+    ],
+    "10-99": [
+     11,
+     325
+    ],
+    "100-999": [
+     36,
+     1131
+    ],
+    "1,000-9,999": [
+     60,
+     5749
+    ],
+    "10,000+": [
+     16,
+     4903
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    31,
+    388
+   ],
+   "wrong_notes_100_or_more": [
+    112,
+    11783
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    1,
+    110
+   ]
+  }
+ },
+ "gates": [
+  0.0171,
+  -0.0314
+ ],
+ "cpu_ms_per_staff": 152.5
+}

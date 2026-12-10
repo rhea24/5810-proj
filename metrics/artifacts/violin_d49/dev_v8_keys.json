@@ -1,0 +1,169 @@
+{
+ "tag": "v8_keys",
+ "skeleton": "assets/benchmarks/mendel64_t2_dev.skeleton.json",
+ "typings": [
+  "output\\violin_t2\\typings\\mendel_p001.json",
+  "output\\violin_t2\\typings\\mendel_p006.json",
+  "output\\violin_t2\\typings\\mendel_p012.json"
+ ],
+ "all": {
+  "truth_notes": 1083,
+  "read_notes": 1188,
+  "paired": 1058,
+  "recall": 0.9769,
+  "pitch_acc": 0.7609,
+  "dur_acc": 0.7098,
+  "both_acc": 0.5274,
+  "note_f1": 0.4914,
+  "outside_crop": 10,
+  "rests": {
+   "typed": 19,
+   "paired": 14,
+   "value_ok": 13
+  },
+  "unmatched_systems": 0,
+  "key_right": 1.0,
+  "key_systems": 33
+ },
+ "pages": {
+  "p001": {
+   "truth_notes": 279,
+   "read_notes": 400,
+   "paired": 271,
+   "recall": 0.9713,
+   "pitch_acc": 0.8708,
+   "dur_acc": 0.572,
+   "both_acc": 0.5092,
+   "note_f1": 0.4065,
+   "outside_crop": 8,
+   "rests": {
+    "typed": 3,
+    "paired": 0,
+    "value_ok": 0
+   },
+   "unmatched_systems": 0,
+   "key_right": 1.0,
+   "key_systems": 10
+  },
+  "p006": {
+   "truth_notes": 423,
+   "read_notes": 416,
+   "paired": 415,
+   "recall": 0.9811,
+   "pitch_acc": 0.7976,
+   "dur_acc": 0.6024,
+   "both_acc": 0.4747,
+   "note_f1": 0.4696,
+   "outside_crop": 0,
+   "rests": {
+    "typed": 12,
+    "paired": 11,
+    "value_ok": 11
+   },
+   "unmatched_systems": 0,
+   "key_right": 1.0,
+   "key_systems": 12
+  },
+  "p012": {
+   "truth_notes": 381,
+   "read_notes": 372,
+   "paired": 372,
+   "recall": 0.9764,
+   "pitch_acc": 0.6398,
+   "dur_acc": 0.9301,
+   "both_acc": 0.5995,
+   "note_f1": 0.5923,
+   "outside_crop": 2,
+   "rests": {
+    "typed": 4,
+    "paired": 3,
+    "value_ok": 2
+   },
+   "unmatched_systems": 0,
+   "key_right": 1.0,
+   "key_systems": 11
+  }
+ },
+ "by_ledger": {
+  "0": {
+   "truth_notes": 701,
+   "outside_crop": 0,
+   "recall": 0.98,
+   "pitch_acc": 0.7686,
+   "both_acc": 0.5313
+  },
+  "1-2": {
+   "truth_notes": 310,
+   "outside_crop": 0,
+   "recall": 0.9742,
+   "pitch_acc": 0.8113,
+   "both_acc": 0.6026
+  },
+  "3-4": {
+   "truth_notes": 69,
+   "outside_crop": 7,
+   "recall": 0.9565,
+   "pitch_acc": 0.4848,
+   "both_acc": 0.1667
+  },
+  "5+": {
+   "truth_notes": 3,
+   "outside_crop": 3,
+   "recall": 1.0,
+   "pitch_acc": 0.0,
+   "both_acc": 0.0
+  }
+ },
+ "duration_confusions": [
+  [
+   "quarter",
+   "eighth",
+   150
+  ],
+  [
+   "eighth",
+   "sixteenth",
+   122
+  ],
+  [
+   "quarter.",
+   "eighth.",
+   15
+  ],
+  [
+   "half",
+   "quarter",
+   8
+  ],
+  [
+   "quarter",
+   "sixteenth",
+   5
+  ],
+  [
+   "half.",
+   "quarter",
+   2
+  ],
+  [
+   "quarter.",
+   "eighth",
+   2
+  ],
+  [
+   "quarter.",
+   "half",
+   1
+  ],
+  [
+   "whole",
+   "quarter.",
+   1
+  ],
+  [
+   "sixteenth",
+   "thirty_second",
+   1
+  ]
+ ]
+}

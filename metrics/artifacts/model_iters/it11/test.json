@@ -1,0 +1,286 @@
+{
+ "selected": "parts layer, keep 0.01",
+ "best_parts_arm": "parts layer, keep 0.01",
+ "sets": {
+  "test": {
+   "reader v8 as it is": {
+    "SER_pct": 0.4901,
+    "errors": 1026,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 8082,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      142,
+      168
+     ],
+     "10-99": [
+      83,
+      931
+     ],
+     "100-999": [
+      13,
+      5858
+     ],
+     "1,000-9,999": [
+      27,
+      47638
+     ],
+     "10,000+": [
+      13,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     249,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     53,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     1,
+     14
+    ]
+   },
+   "plain layer, trained on": {
+    "SER_pct": 0.4614,
+    "errors": 966,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 8120,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      117,
+      168
+     ],
+     "10-99": [
+      61,
+      931
+     ],
+     "100-999": [
+      11,
+      5858
+     ],
+     "1,000-9,999": [
+      29,
+      47638
+     ],
+     "10,000+": [
+      14,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     202,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     54,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     14
+    ]
+   },
+   "parts layer, keep 0.01": {
+    "SER_pct": 0.4108,
+    "errors": 860,
+    "tokens": 209345,
+    "staves": 8768,
+    "staves_exact": 8178,
+    "wrong_notes": {
+     "never": [
+      15,
+      24
+     ],
+     "1-9": [
+      18,
+      168
+     ],
+     "10-99": [
+      28,
+      931
+     ],
+     "100-999": [
+      19,
+      5858
+     ],
+     "1,000-9,999": [
+      49,
+      47638
+     ],
+     "10,000+": [
+      21,
+      78930
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     61,
+     1123
+    ],
+    "wrong_notes_100_or_more": [
+     89,
+     132426
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     14
+    ]
+   }
+  },
+  "p2c": {
+   "reader v8 as it is": {
+    "SER_pct": 1.7179,
+    "errors": 311,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 552,
+    "wrong_notes": {
+     "never": [
+      3,
+      3
+     ],
+     "1-9": [
+      60,
+      60
+     ],
+     "10-99": [
+      37,
+      325
+     ],
+     "100-999": [
+      39,
+      1131
+     ],
+     "1,000-9,999": [
+      69,
+      5749
+     ],
+     "10,000+": [
+      16,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     100,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     124,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     56,
+     110
+    ]
+   },
+   "plain layer, trained on": {
+    "SER_pct": 1.5246,
+    "errors": 276,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 590,
+    "wrong_notes": {
+     "never": [
+      3,
+      3
+     ],
+     "1-9": [
+      44,
+      60
+     ],
+     "10-99": [
+      10,
+      325
+     ],
+     "100-999": [
+      39,
+      1131
+     ],
+     "1,000-9,999": [
+      67,
+      5749
+     ],
+     "10,000+": [
+      18,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     57,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     124,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     25,
+     110
+    ]
+   },
+   "parts layer, keep 0.01": {
+    "SER_pct": 1.3147,
+    "errors": 238,
+    "tokens": 18103,
+    "staves": 738,
+    "staves_exact": 619,
+    "wrong_notes": {
+     "never": [
+      2,
+      3
+     ],
+     "1-9": [
+      3,
+      60
+     ],
+     "10-99": [
+      13,
+      325
+     ],
+     "100-999": [
+      41,
+      1131
+     ],
+     "1,000-9,999": [
+      65,
+      5749
+     ],
+     "10,000+": [
+      16,
+      4903
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     18,
+     388
+    ],
+    "wrong_notes_100_or_more": [
+     122,
+     11783
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     110
+    ]
+   }
+  }
+ },
+ "clauses": {
+  "S1 test: wrong notes of classes under 100 examples fall by at least 25 %": true,
+  "S1 test errors do not rise": true,
+  "corrected-P2-crop errors do not rise": true
+ },
+ "parts_credited": true
+}

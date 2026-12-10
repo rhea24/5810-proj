@@ -1,0 +1,145 @@
+{
+ "name": "R1-A - staff -> instrument assignment truth on the real engraved score pages of R1 (condensed systems)",
+ "source": "the pages of assets/benchmarks/real_score_pages.json (Rachmaninoff, Piano Concerto No. 2 Op. 18, full score, A. Gutheil 1901, archive.org item rachmaninoff-1901-piano-concerto-no.-2-op.-18-full-score, 200 dpi)",
+ "pages_dir": "data/scores/rach2/pages",
+ "file_pattern": "p{page:03d}.png",
+ "labelled_by": "hand, from the page images, 2026-11-02 (pages 2-8 before D38, pages 9-16 after D38's verdict; the printed margin labels Cl. / Fag. / Cor. / Tr-be / Tr-ni e Tuba / Timp. / P-no / Archi / V-le / V-c / C-b and the clefs; each system top to bottom)",
+ "roster": [
+  "Flute",
+  "Oboe",
+  "Clarinet",
+  "Bassoon",
+  "Horn I.II",
+  "Horn III.IV",
+  "Trumpet",
+  "Trombone I.II",
+  "Trombone III + Tuba",
+  "Timpani",
+  "Piano upper",
+  "Piano lower",
+  "Violin I",
+  "Violin II",
+  "Viola",
+  "Cello",
+  "Contrabass"
+ ],
+ "roster_note": "the 17 staves of page 1's single system in order (page 1 is the roster page of the condensed score and is not scored). A staff's truth is the roster index, or a list of acceptable indices where the page does not say which: a single unmarked 'Cor.' staff may be either horn pair (4 or 5); on page 4 the horn staff is marked 'I.II' and counts only as 4. Pages 9 and 13 mark their horn staves (I; I and III) and count only as 4 (and 5).",
+ "piano": [10, 11],
+ "split": {
+  "development": [2, 3, 4],
+  "held_out": [5, 6, 7, 8],
+  "d39_development": [2, 3, 4, 5, 6, 7, 8],
+  "d39_held_out": [9, 10, 11, 12, 13, 14, 15, 16]
+ },
+ "split_note": "D38: pages 2-4 for development, pages 5-8 read once at its verdict. D39: pages 2-8 are development (D38's held-out read is spent - its four errors are what D39 revises) and pages 9-16, typed on 2026-11-02 after D38's verdict, are read once at D39's verdict.",
+ "pages": {
+  "2": {
+   "systems": [
+    [2, 10, 11, 12, 13, 14, 15, 16],
+    [2, 3, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, P-no x2, Archi x5 / Cl, Fag, P-no x2, Archi x5"
+  },
+  "3": {
+   "systems": [
+    [2, 3, 10, 11, 12, 13, 14, 15, 16],
+    [2, 3, [4, 5], 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, Fag, P-no x2, Archi x5 / Cl, Fag, Cor (one staff, unmarked), P-no x2, Archi x5"
+  },
+  "4": {
+   "systems": [
+    [2, 3, 4, 10, 11, 12, 13, 14, 15, 16],
+    [10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, Fag, Cor I.II (marked), P-no x2, Archi x5 / P-no x2, Archi x5"
+  },
+  "5": {
+   "systems": [
+    [2, 3, 10, 11, 12, 13, 14, 15, 16],
+    [2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, Fag, P-no x2, Archi x5 / Cl, Fag, Cor x2, P-no x2, Archi x5"
+  },
+  "6": {
+   "systems": [
+    [2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16],
+    [2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, Fag, Cor x2, P-no x2, Archi x5 twice"
+  },
+  "7": {
+   "systems": [
+    [2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16],
+    [2, 3, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, Fag, Cor x2, P-no x2, Archi x5 / Cl, Fag, P-no x2, Archi x5"
+  },
+  "8": {
+   "systems": [
+    [0, 2, 10, 11, 12, 13, 14, 15, 16],
+    [0, 2, [4, 5], 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Fl, Cl, P-no x2, Archi x5 / Fl, Cl, Cor (one staff, unmarked), P-no x2, Archi x5"
+  },
+  "9": {
+   "systems": [
+    [3, 4, 10, 11, 12, 13, 14, 15, 16],
+    [2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Fag, Cor I (marked 'I'), P-no x2, Archi x5 / Cl, Fag, Cor x2, Timp, P-no x2, Archi x5"
+  },
+  "10": {
+   "systems": [
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+    [10, 11]
+   ],
+   "note": "the full 17-staff tutti (Fl, Ob, Cl, Fag, Cor x2, Tr-be, Tr-ni e Tuba x2, Timp, P-no x2, Archi x5) / P-no x2 alone"
+  },
+  "11": {
+   "systems": [
+    [2, [4, 5], 10, 11, 14, 15, 16],
+    [10, 11, 14, 15, 16],
+    [2, 3, 10, 11, 14, 15, 16]
+   ],
+   "note": "Cl, Cor (one staff, unmarked), P-no x2, V-le, V-c, C-b / P-no x2, V-le, V-c, C-b / Cl, Fag, P-no x2, V-le, V-c, C-b (three systems)"
+  },
+  "12": {
+   "systems": [
+    [2, 3, 10, 11, 14, 15, 16],
+    [10, 11, 12, 13, 14, 15, 16],
+    [2, 3, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, Fag (tenor clef), P-no x2, V-le, V-c, C-b / P-no x2, Archi x5 / Cl, Fag, P-no x2, Archi x5 (three systems; the page analysis of D38 joins the first two)"
+  },
+  "13": {
+   "systems": [
+    [1, 2, 3, 4, 5, 10, 11],
+    [1, 2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Ob, Cl, Fag, Cor x2, P-no x2 / Ob, Cl, Fag, Cor x2 (marked I and III), P-no x2, Archi x5"
+  },
+  "14": {
+   "systems": [
+    [2, 3, 10, 11, 12, 13, 14, 15, 16],
+    [2, 3, 4, 5, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cl, Fag, P-no x2, Arch x5 / Cl, Fag, Cor x2, P-no x2, Arch x5 (the page analysis of D38 finds 10 staves in the second system)"
+  },
+  "15": {
+   "systems": [
+    [4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16],
+    [4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16]
+   ],
+   "note": "Cor x2, Tr-ni e Tuba x2, P-no x2, Archi x5 / Cor x2, Tr-be, Tr-ni e Tuba x2, P-no x2, Archi x5"
+  },
+  "16": {
+   "systems": [
+    [0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11],
+    [1, 2, 4, 5, 6, 7, 8, 9, 10, 11]
+   ],
+   "note": "Fl, Ob, Cl, Cor x2, Tr-be, Tr-ni e Tuba x2, Timp, P-no x2 / Ob, Cl, Cor x2, Tr-be, Tr-ni e Tuba x2, Timp, P-no x2 (no strings on this page)"
+  }
+ },
+ "design_note": "Written for D38 after the v8 read of pages 1-8 (output/rach2/v8_d36b_p1_8) put the piano's staves on the trombone slots; the per-staff truth here is independent of any read. The evaluator is scripts/eval_real_score_assignments.py."
+}

@@ -1,0 +1,35 @@
+{
+ "tune": "output/model_iters/readers/m11_full_parts/val_ties.json",
+ "validation_before": {
+  "SER": 0.003851115676812079,
+  "NLA": 0.9975303197353914,
+  "tie_errors": 131,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 3,
+   "del": 63,
+   "ins": 65
+  },
+  "n": 8768
+ },
+ "validation_after": {
+  "SER": 0.003755554493764633,
+  "NLA": 0.9975303197353914,
+  "tie_errors": 110,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 4,
+   "del": 28,
+   "ins": 78
+  },
+  "n": 8768
+ },
+ "params": {
+  "t_ins": 0.3,
+  "t_del": 0.9,
+  "t_del_same": null
+ },
+ "applied": {}
+}

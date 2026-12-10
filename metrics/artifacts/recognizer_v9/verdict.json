@@ -1,0 +1,538 @@
+{
+ "design_iteration": "D37",
+ "created": "2026-11-03",
+ "rule": "Adopt v9 as the default reader only if, against the base (v8 with its thresholds; its S1-S4 rows - the reader\nalone - from output/eval_v8; its P1 / P2, E1, C1 and C2 rows re-read in the same chain with the same pipeline code):\n  (a) C1-real (24 pages, 106 staves, 1,046 chord tones; scripts/eval_chords.py c1 --set real, --ignore-tokens\n      keySignature-CM as P2): chord-tone recall >= 0.75 at precision >= 0.85 on the staff alignment; mean bar pitch F1 of\n      the chordal staves rises by at least 0.20 absolute over the base's and reaches at least 0.70. C1-synth (seed 71,\n      40 pages): chord-tone recall >= 0.85, and recall >= 0.75 on its (>= 4 tones, half / whole) cell (565 tones) - the\n      real cell holds 3 tones in the whole free corpus (assets/benchmarks/c1_chords.json: pool_census) and is reported,\n      not ruled;\n  (b) C2 held-out pages 5 and 50 (scripts/eval_chords.py c2, staff-level: piano staves by band, read notes assigned to\n      printed bars by x, onsets aligned by pitch-set edit distance), EACH page separately: chord-tone recall >= 0.50 at\n      precision >= 0.80 at the onset level, and bar pitch F1 closing at least half of the gap between the base's F1 on\n      that page (the placeholder, filled from the base's read) and 1.0;\n  (b') demo acceptance, reported with its own PASS / FAIL and NOT part of adoption (page 1 is development and is never\n      used for epoch or threshold choices): page 1 bars 1-8, both piano staves reach bar pitch F1 >= 0.6 in at least 6\n      of the 8 bars, and at least 5 of the 8 bass F1 onsets (the bell, F1 = MIDI 29) are read;\n  (c) P1 clean, P2 clean and P2 photo (seed 0) staff-level SER rise by at most 0.2 points each, scored WITH chord tokens\n      left in (every emitted chord token on these monophonic truths is an insertion), and chord-token insertions are at\n      most 20 on P1 clean (481 staves) and 20 on P2 clean (1,010 staves);\n  (d) S1 SER with the final barline set aside rises by at most 0.005 points, staves with an audible error by at most 5,\n      the order-free grace row by at most 3 tokens and the official grace row by at most 5 % relative, and chord-token\n      insertions on S1 test are at most 20 (D30 clause c, D35 clause d);\n  (e) grace-note substitutions rise by at most 4 on S3 and 3 on S4 (D30 clause d);\n  (f) E1 keeps 48 of 48 parts on time, mean onset F1 and mean bar pitch F1 each at least the base's - 0.01, and the\n      chord-token count on E1 (no chord is drawn there) is 0.",
+ "adopted": false,
+ "demo_acceptance": {
+  "bars_both_staves_f1_ge_0_6": {
+   "base": null,
+   "v9": 0,
+   "need_at_least": 6
+  },
+  "bell_F1_onsets_read": {
+   "v9": 0,
+   "need_at_least": 5,
+   "note": "needs eval_chords.py c2 --verbose (read onsets kept)"
+  },
+  "page1_bar_pitch_f1": {
+   "base": 0.1395,
+   "v9": 0.4211
+  },
+  "ok": false
+ },
+ "clauses": {
+  "a_C1": {
+   "C1_real_chord_recall": {
+    "base": 0.0,
+    "v9": 0.37476099426386233,
+    "need_at_least": 0.75
+   },
+   "C1_real_chord_precision": {
+    "base": null,
+    "v9": 0.4100418410041841,
+    "need_at_least": 0.85
+   },
+   "C1_real_chordal_bar_pitch_f1": {
+    "base": 0.4614,
+    "v9": 0.6709,
+    "need_at_least": 0.7
+   },
+   "C1_synth_chord_recall": {
+    "v9": 0.38582413908391844,
+    "need_at_least": 0.85
+   },
+   "C1_synth_4plus_hollow_recall": {
+    "v9": 0.4319,
+    "n_gt": 565,
+    "need_at_least": 0.75
+   },
+   "C1_real_4plus_hollow_reported": {
+    "n_gt": 3,
+    "recall": 0.3333,
+    "n_pred": 3,
+    "precision": 0.3333
+   },
+   "C1_real_SER": {
+    "base": 0.4661152614727855,
+    "v9": 0.24946638207043756
+   },
+   "C1_real_order_free_reported": {
+    "SER_orderfree": 0.24946638207043756,
+    "chord_order_errors": 0
+   },
+   "ok": false
+  },
+  "b_C2_held_out": {
+   "p005": {
+    "chord_recall": {
+     "base": 0.0,
+     "v9": 0.0,
+     "need_at_least": 0.5
+    },
+    "chord_precision": {
+     "base": null,
+     "v9": null,
+     "need_at_least": 0.8
+    },
+    "bar_pitch_f1": {
+     "base": 0.7003,
+     "v9": 0.7862,
+     "need_at_least": 0.8501
+    },
+    "top_note_acc_reported": {
+     "base": 0.723,
+     "v9": 0.8378
+    },
+    "in_crop_reported": {
+     "truth_pitches": 152,
+     "truth_chord_tones": 19,
+     "chord_recall": 0.0,
+     "top_note_acc": 0.8421,
+     "bar_pitch_f1": 0.7584
+    },
+    "role": "held_out",
+    "ok": false
+   },
+   "p050": {
+    "chord_recall": {
+     "base": 0.0,
+     "v9": 0.1111,
+     "need_at_least": 0.5
+    },
+    "chord_precision": {
+     "base": null,
+     "v9": 0.125,
+     "need_at_least": 0.8
+    },
+    "bar_pitch_f1": {
+     "base": 0.7156,
+     "v9": 0.7133,
+     "need_at_least": 0.8578
+    },
+    "top_note_acc_reported": {
+     "base": 0.7189,
+     "v9": 0.7143
+    },
+    "in_crop_reported": {
+     "truth_pitches": 226,
+     "truth_chord_tones": 9,
+     "chord_recall": 0.1111,
+     "top_note_acc": 0.7143,
+     "bar_pitch_f1": 0.7133
+    },
+    "role": "held_out",
+    "ok": false
+   },
+   "ok": false
+  },
+  "c_P1_P2": {
+   "P1_clean": {
+    "base": 0.03278593396390646,
+    "v9": 0.0312772007195497,
+    "need_at_most": 0.03478593396390646,
+    "ok": true,
+    "chord_insertions": {
+     "base": 0,
+     "v9": 1,
+     "need_at_most": 20
+    }
+   },
+   "P2_clean": {
+    "base": 0.026787267350843625,
+    "v9": 0.025178291876848148,
+    "need_at_most": 0.028787267350843623,
+    "ok": true,
+    "chord_insertions": {
+     "base": 0,
+     "v9": 0,
+     "need_at_most": 20
+    }
+   },
+   "P2_photo": {
+    "base": 0.027895639613613795,
+    "v9": 0.0253227408142999,
+    "need_at_most": 0.029895639613613793,
+    "ok": true,
+    "chord_insertions": {
+     "base": 0,
+     "v9": 0,
+     "need_at_most": null
+    }
+   },
+   "ok": true
+  },
+  "d_S1_guards": {
+   "S1_SER_final_aside": {
+    "base": 0.0036205329659054265,
+    "v9": 0.003596102918902016,
+    "need_at_most": 0.0036705329659054266
+   },
+   "S1_audible_staves": {
+    "base": 335,
+    "v9": 333,
+    "need_at_most": 340
+   },
+   "S1_SER": {
+    "base": 0.004901000740404595,
+    "v9": 0.00481979507511524
+   },
+   "order_free_grace": {
+    "base": 31,
+    "v9": 29,
+    "need_at_most": 34
+   },
+   "official_grace": {
+    "base": 268,
+    "v9": 265,
+    "need_at_most": 281
+   },
+   "S1_chord_insertions": {
+    "v9": 0,
+    "need_at_most": 20
+   },
+   "ok": true
+  },
+  "e_S3_S4_grace": {
+   "S3": {
+    "base": 100,
+    "v9": 104,
+    "need_at_most": 104,
+    "ok": true
+   },
+   "S4": {
+    "base": 46,
+    "v9": 46,
+    "need_at_most": 49,
+    "ok": true
+   },
+   "ok": true
+  },
+  "f_E1": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "v9": 48,
+    "need": 48
+   },
+   "mean_onset_f1": {
+    "base": 0.9215,
+    "v9": 0.8891,
+    "need_at_least": 0.9115
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9631,
+    "v9": 0.9618,
+    "need_at_least": 0.9531
+   },
+   "chord_tokens_emitted": {
+    "base": 0,
+    "v9": 0,
+    "need": 0
+   },
+   "ok": false
+  }
+ },
+ "also_reported": {
+  "S2": {
+   "base": 0.011254149848336477,
+   "v9": 0.01213785855883828
+  },
+  "validation_SER": {
+   "base": 0.004563046490515553,
+   "v9": 0.0046203832003440205
+  },
+  "S1_tie_row": {
+   "base": 129,
+   "v9": 121
+  },
+  "C1_real_cells": {
+   "base": {
+    "2x16th": {
+     "n_gt": 127,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "2x8th": {
+     "n_gt": 289,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "2xhalf+": {
+     "n_gt": 14,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "2xquarter": {
+     "n_gt": 69,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "3x16th": {
+     "n_gt": 2,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "3x8th": {
+     "n_gt": 292,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "3xhalf+": {
+     "n_gt": 10,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "3xquarter": {
+     "n_gt": 150,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "4+x16th": {
+     "n_gt": 39,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "4+x8th": {
+     "n_gt": 51,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    },
+    "4+xhalf+": {
+     "n_gt": 3,
+     "recall": 0.0,
+     "n_pred": 0,
+     "precision": null
+    }
+   },
+   "v9": {
+    "2x16th": {
+     "n_gt": 127,
+     "recall": 0.3071,
+     "n_pred": 112,
+     "precision": 0.3482
+    },
+    "2x8th": {
+     "n_gt": 289,
+     "recall": 0.2422,
+     "n_pred": 230,
+     "precision": 0.3174
+    },
+    "2xhalf+": {
+     "n_gt": 14,
+     "recall": 0.2857,
+     "n_pred": 9,
+     "precision": 0.4444
+    },
+    "2xquarter": {
+     "n_gt": 69,
+     "recall": 0.2464,
+     "n_pred": 64,
+     "precision": 0.3125
+    },
+    "3x16th": {
+     "n_gt": 2,
+     "recall": 0.5,
+     "n_pred": 36,
+     "precision": 0.25
+    },
+    "3x8th": {
+     "n_gt": 292,
+     "recall": 0.5445,
+     "n_pred": 232,
+     "precision": 0.5388
+    },
+    "3xhalf+": {
+     "n_gt": 10,
+     "recall": 0.3,
+     "n_pred": 10,
+     "precision": 0.3
+    },
+    "3xquarter": {
+     "n_gt": 150,
+     "recall": 0.3933,
+     "n_pred": 116,
+     "precision": 0.4483
+    },
+    "4+x16th": {
+     "n_gt": 39,
+     "recall": 0.3846,
+     "n_pred": 21,
+     "precision": 0.381
+    },
+    "4+x8th": {
+     "n_gt": 51,
+     "recall": 0.4706,
+     "n_pred": 111,
+     "precision": 0.4865
+    },
+    "4+xhalf+": {
+     "n_gt": 3,
+     "recall": 0.3333,
+     "n_pred": 3,
+     "precision": 0.3333
+    },
+    "4+xquarter": {
+     "n_gt": 0,
+     "recall": null,
+     "n_pred": 12,
+     "precision": 0.3333
+    }
+   }
+  },
+  "C1_synth_cells": {
+   "2x16th": {
+    "n_gt": 178,
+    "recall": 0.2809,
+    "n_pred": 185,
+    "precision": 0.3514
+   },
+   "2x8th": {
+    "n_gt": 134,
+    "recall": 0.2612,
+    "n_pred": 142,
+    "precision": 0.3028
+   },
+   "2xhalf+": {
+    "n_gt": 221,
+    "recall": 0.2941,
+    "n_pred": 200,
+    "precision": 0.37
+   },
+   "2xquarter": {
+    "n_gt": 85,
+    "recall": 0.4,
+    "n_pred": 89,
+    "precision": 0.5169
+   },
+   "3x16th": {
+    "n_gt": 320,
+    "recall": 0.3656,
+    "n_pred": 216,
+    "precision": 0.3843
+   },
+   "3x8th": {
+    "n_gt": 308,
+    "recall": 0.3701,
+    "n_pred": 274,
+    "precision": 0.4234
+   },
+   "3xhalf+": {
+    "n_gt": 414,
+    "recall": 0.3913,
+    "n_pred": 384,
+    "precision": 0.4089
+   },
+   "3xquarter": {
+    "n_gt": 172,
+    "recall": 0.4709,
+    "n_pred": 160,
+    "precision": 0.4437
+   },
+   "4+x16th": {
+    "n_gt": 0,
+    "recall": null,
+    "n_pred": 57,
+    "precision": 0.2982
+   },
+   "4+x8th": {
+    "n_gt": 302,
+    "recall": 0.4272,
+    "n_pred": 282,
+    "precision": 0.4504
+   },
+   "4+xhalf+": {
+    "n_gt": 565,
+    "recall": 0.4319,
+    "n_pred": 506,
+    "precision": 0.4822
+   },
+   "4+xquarter": {
+    "n_gt": 292,
+    "recall": 0.4212,
+    "n_pred": 250,
+    "precision": 0.444
+   }
+  },
+  "C2_development_page1": {
+   "base": {
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "bar_pitch_f1": 0.1395,
+    "top_note_acc": 0.1522
+   },
+   "v9": {
+    "chord_recall": 0.2951,
+    "chord_precision": 0.3913,
+    "bar_pitch_f1": 0.4211,
+    "top_note_acc": 0.4348,
+    "in_crop": {
+     "truth_pitches": 98,
+     "truth_chord_tones": 59,
+     "chord_recall": 0.3051,
+     "top_note_acc": 0.5128,
+     "bar_pitch_f1": 0.442
+    }
+   }
+  },
+  "truth_sha256": "5fc84cbf319a45bf3d2aae274674f7aae19bcf9e03e3be34b96d163bf420c7ff",
+  "truth_reconciled_by": "AI assistant, 2026-11-03, against the crops; decisions in rach2_piano_chords.decisions.json",
+  "truth_hash_file": "assets/benchmarks/rach2_piano_chords.sha256"
+ },
+ "inputs": {
+  "base_P2": "output/eval_v9/base_v8/corpus_clean.json",
+  "v9_P2": "output/eval_v9/corpus_clean.json",
+  "base_P2_photo": "output/eval_v9/base_v8/corpus_photo.json",
+  "v9_P2_photo": "output/eval_v9/corpus_photo.json",
+  "base_P1": "output/eval_v9/base_v8/pages_clean.json",
+  "v9_P1": "output/eval_v9/pages_clean.json",
+  "base_S1": "output/eval_v8/primus_test.json",
+  "v9_S1": "output/eval_v9/primus_test.json",
+  "base_S3": "output/eval_v8/synth_incipits.json",
+  "v9_S3": "output/eval_v9/synth_incipits.json",
+  "base_S4": "output/eval_v8/synth_incipits_cont.json",
+  "v9_S4": "output/eval_v9/synth_incipits_cont.json",
+  "base_grace": "output/eval_v8/grace_order_v8_test.json",
+  "v9_grace": "output/eval_v9/grace_order_v9_test.json",
+  "base_e1": "output/eval_v9/base_v8/symphony.json",
+  "v9_e1": "output/addons/symphony_final_versions/v9.json",
+  "base_c1_real": "output/d37/c1_real_v8.json",
+  "v9_c1_real": "output/d37/c1_real_v9.json",
+  "v9_c1_synth": "output/d37/c1_synth_test_v9.json",
+  "base_c2": "output/d37/c2_v8_base.json",
+  "v9_c2": "output/d37/c2_v9.json",
+  "base_tie": "output/eval_v8/tie_audit_v8_test.json",
+  "v9_tie": "output/eval_v9/tie_audit_v9_test.json"
+ },
+ "base_c2_read": {
+  "source": "output/d37/c2_v8_base.json",
+  "pages": {
+   "p005": {
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "bar_pitch_f1": 0.7003,
+    "top_note_acc": 0.723
+   },
+   "p050": {
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "bar_pitch_f1": 0.7156,
+    "top_note_acc": 0.7189
+   },
+   "p001": {
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "bar_pitch_f1": 0.1395,
+    "top_note_acc": 0.1522
+   }
+  }
+ }
+}

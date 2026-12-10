@@ -1,0 +1,137 @@
+{
+ "design_iteration": "D40",
+ "created": "2026-11-03",
+ "rule": "Adopt D40 only if, on pages 1-16 re-read with reader v8, tie_rescoring_v8.json, --tempo 66 --condensed on (the read\nof output/eval_d39/rach2_d39 repeated with the D40 code):\n  (a) the share of the playing time below 0.8x the base tempo falls from 34.3 % to at most 2 %, tempo changes from 11 to at\n      most 10, and no entry of summary.symphony.tempo_changes has source \"metronome\" without \"=\" or a glyph letter in its OCR\n      text (the tempo words are reported);\n  (b) the read is otherwise D39's: the staff -> instrument assignments identical (R1-A 264 of 265 on the 28 scored systems)\n      and the exported part_tokens identical once tempo-N tokens are set aside;\n  (c) guard on E1 (base output/addons/symphony_final_versions/v8.json; its printed marks are \"q = N\" and tempo words): 48 of\n      48 parts end on time, mean onset F1 and mean bar-level pitch F1 each fall by at most 0.01.",
+ "adopted": false,
+ "clauses": {
+  "a_tempo": {
+   "share_below_0_8x": {
+    "base": 0.3425,
+    "after": 0.0084,
+    "need_at_most": 0.02
+   },
+   "tempo_changes": {
+    "base": 11,
+    "after": 10,
+    "need_at_most": 10
+   },
+   "metronome_changes_after": [],
+   "bare_number_changes_after": [],
+   "tempo_words_after": [
+    [
+     0,
+     7,
+     "rit."
+    ],
+    [
+     0,
+     8,
+     "tempo"
+    ],
+    [
+     9,
+     87,
+     "rit."
+    ],
+    [
+     9,
+     88,
+     "atempo"
+    ],
+    [
+     10,
+     101,
+     "a tempo"
+    ],
+    [
+     10,
+     100,
+     "rit."
+    ],
+    [
+     10,
+     112,
+     "rit."
+    ],
+    [
+     10,
+     112,
+     "tempo"
+    ]
+   ],
+   "duration_s": {
+    "base": 664.7,
+    "after": 580.3
+   },
+   "ok": true
+  },
+  "b_otherwise_D39": {
+   "assignments_identical": true,
+   "R1A": {
+    "base": 264,
+    "after": 264,
+    "of": 265
+   },
+   "part_tokens_identical_without_tempo": false,
+   "tempo_tokens": {
+    "base": 2,
+    "after": 0
+   },
+   "ok": false
+  },
+  "c_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "mean_onset_f1": {
+    "base": 0.9215,
+    "after": 0.9215,
+    "need_at_least": 0.9115
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9631,
+    "after": 0.9631,
+    "need_at_least": 0.9531
+   },
+   "assign_acc": {
+    "base": 1.0,
+    "after": 1.0
+   },
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "repairs": {
+   "base": 853,
+   "after": 853
+  },
+  "global_silences": {
+   "base": 27,
+   "after": 26
+  },
+  "fermatas": {
+   "base": {
+    "read": 109,
+    "applied": 0,
+    "rejected": 85
+   },
+   "after": {
+    "read": 109,
+    "applied": 0,
+    "rejected": 85
+   }
+  }
+ },
+ "inputs": {
+  "after_json": "output/eval_d40/rach2/score.json",
+  "base_json": "output/eval_d39/rach2_d39/score.json",
+  "smooth_after": "output/eval_d40/rach2/smoothness.json",
+  "smooth_base": "output/eval_d39/rach2_d39/smoothness.json",
+  "assign_after": "output/eval_d40/assign_after.json",
+  "assign_base": "output/eval_d39/assign_d39.json",
+  "e1_after": "output/eval_d40/symphony.json",
+  "e1_base": "output/addons/symphony_final_versions/v8.json"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "n": 8768,
+ "official": {
+  "total": 1254,
+  "sub": 3,
+  "del": 42,
+  "ins": 76,
+  "errors": 121,
+  "error_pct": 9.649
+ },
+ "setaside": {
+  "total": 660,
+  "sub": 1,
+  "del": 31,
+  "ins": 24,
+  "errors": 56,
+  "error_pct": 8.485
+ },
+ "setaside_class": {
+  "removed_pred": 635,
+  "removed_gt": 594,
+  "pred_right": 581,
+  "pred_wrong": 54,
+  "gt_found": 581,
+  "gt_missed": 13
+ },
+ "errors_removed_by_setaside": 65,
+ "SER": {
+  "official": 0.00481979507511524,
+  "setaside": 0.004512553233277925
+ },
+ "errors_by_context": {
+  "ins": {
+   "adjacent-same": 24,
+   "barline-same": 52
+  },
+  "del": {
+   "adjacent-diff": 17,
+   "adjacent-same": 11,
+   "barline-diff": 1,
+   "barline-same": 13
+  },
+  "sub": {
+   "adjacent-diff": 3
+  }
+ },
+ "dump": "output/eval_v9/primus_test_preds.json",
+ "ckpt": "runs/crnn_v9/best.pt",
+ "split": "test",
+ "tie_params": null,
+ "ignore": []
+}

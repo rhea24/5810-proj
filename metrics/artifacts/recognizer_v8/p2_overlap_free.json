@@ -1,0 +1,90 @@
+{
+ "overlapping_pieces": [
+  "bwv281",
+  "madrigal.3.1",
+  "madrigal.3.13",
+  "madrigal.3.8"
+ ],
+ "overlapping_p2_pages": [
+  "bach_bwv281_1.png",
+  "monteverdi_madrigal.3.13_1.png",
+  "monteverdi_madrigal.3.13_2.png",
+  "monteverdi_madrigal.3.1_1.png",
+  "monteverdi_madrigal.3.8_1.png",
+  "monteverdi_madrigal.3.8_2.png"
+ ],
+ "readers": {
+  "v7": {
+   "all_evaluated_pages": {
+    "pages": 80,
+    "staves": 902,
+    "tokens": 22903,
+    "errors": 1240,
+    "staff_SER": 0.0541413788586648,
+    "note_pitch_errors": 525,
+    "pitch_errors_second_ledger": 216,
+    "notes_second_ledger": 955,
+    "staves_exact": 439
+   },
+   "overlap_free": {
+    "pages": 76,
+    "staves": 858,
+    "tokens": 21873,
+    "errors": 1158,
+    "staff_SER": 0.05294198326704156,
+    "note_pitch_errors": 498,
+    "pitch_errors_second_ledger": 198,
+    "notes_second_ledger": 869,
+    "staves_exact": 418
+   },
+   "overlapping_only": {
+    "pages": 4,
+    "staves": 44,
+    "tokens": 1030,
+    "errors": 82,
+    "staff_SER": 0.07961165048543689,
+    "note_pitch_errors": 27,
+    "pitch_errors_second_ledger": 18,
+    "notes_second_ledger": 86,
+    "staves_exact": 21
+   },
+   "source": "output\\error_analysis_v7\\p2_pages.json"
+  },
+  "v8": {
+   "all_evaluated_pages": {
+    "pages": 80,
+    "staves": 905,
+    "tokens": 22996,
+    "errors": 616,
+    "staff_SER": 0.026787267350843625,
+    "note_pitch_errors": 287,
+    "pitch_errors_second_ledger": 79,
+    "notes_second_ledger": 955,
+    "staves_exact": 648
+   },
+   "overlap_free": {
+    "pages": 76,
+    "staves": 861,
+    "tokens": 21966,
+    "errors": 561,
+    "staff_SER": 0.025539470090139307,
+    "note_pitch_errors": 266,
+    "pitch_errors_second_ledger": 63,
+    "notes_second_ledger": 869,
+    "staves_exact": 621
+   },
+   "overlapping_only": {
+    "pages": 4,
+    "staves": 44,
+    "tokens": 1030,
+    "errors": 55,
+    "staff_SER": 0.05339805825242718,
+    "note_pitch_errors": 21,
+    "pitch_errors_second_ledger": 16,
+    "notes_second_ledger": 86,
+    "staves_exact": 27
+   },
+   "source": "output\\error_analysis_v8\\p2_pages.json"
+  }
+ }
+}

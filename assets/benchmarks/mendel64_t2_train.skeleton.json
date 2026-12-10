@@ -1,0 +1,2085 @@
+{
+ "name": "D49 - Mendelssohn Op. 64 solo violin part (Auer, Carl Fischer 1917), pages 2, 4, 7, 9, 11, 13: training",
+ "pages_dir": "data/scores/mendelssohn64/pages",
+ "role": "training",
+ "protocol": "Protocol T2-V (single-staff violin parts). Per page and system (one staff per system), fill 'key' (the key signature printed at the system's start: +n sharps or -n flats, 0 for none) and 'time' (the time signature printed at the system's start, e.g. 'C', 'C/', '3/4', '6/8', or null when none is printed there). Then 'bars': the system's bars IN ORDER, one object per printed bar (count the printed barlines; the crop pieces overlap slightly - a bar seen in two pieces is entered once; a bar that runs on into the next system is entered in both, each with the notes printed on that system). Each bar: {'onsets': [...], 'time': a time signature printed inside the system at this bar's start, else absent}. 'onsets' lists in time order one ENTRY per time at which at least one notehead starts, and one entry per rest. Entry fields: 'beat' = position in the bar in QUARTER notes from the barline (0, 0.5, 1, ...; triplet eighths 0, 0.333, 0.667; sixteenth sextuplets 0, 0.167, ...); 'heads' = every head that starts at this beat, TOP-DOWN (double stops and chords: every head of the stack), each {'p': the pitch as written with the accidental in force (key signature + an earlier accidental of the same line or space in the bar), e.g. 'E6', 'F#5', 'Bb3', 'd': the WRITTEN value of that head ('whole', 'half', 'quarter', 'eighth', 'sixteenth', 'thirty_second', 'sixty_fourth'; a dot as 'quarter.', two as 'quarter..'), 'tie': true when tied to the next head of the same pitch, 'tuplet': 3 / 5 / 6 / 7 when the head belongs to a tuplet (its written value stays the drawn one)}; 'rest' = the written value of a rest (an entry with 'rest' has no 'heads'; a whole-bar rest is 'whole'; a multi-bar rest of n bars is {'multirest': n} and counts as ONE bar entry); 'grace': true on an entry of grace notes (small notes before a main note: give them the main note's beat and put them BEFORE it); 'ottava': '8va' on entries under an 8va line (the WRITTEN pitch, the line not applied); 'note': free text for anything unsure. A TIED CONTINUATION IS ENTERED at its own beat. Small cue notes (the orchestra's notes printed small inside a rest) are NOT entered - the rest under them is. Red dashed lines in a crop mark halfway to the neighbouring systems: ink beyond them belongs to the system above or below. Harmonics (diamond or small-circle heads): enter the written head. Pitches far above the staff: read the ruled names in the crop's left margin (they name every line and space up to eight spacings above the staff). Fingerings, bowings, dynamics, slurs and articulations are not entered.",
+ "typing": {},
+ "pages": {
+  "p002": {
+   "file": "p002.png",
+   "angle": 0.0,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      306,
+      318,
+      330,
+      342,
+      353
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      525,
+      1490
+     ],
+     "crop_box": [
+      532,
+      259,
+      1491,
+      395
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s0_piece1.png",
+      "output/violin_t2/mendel_train/p002_s0_piece2.png",
+      "output/violin_t2/mendel_train/p002_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      437,
+      449,
+      461,
+      472,
+      484
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      292,
+      1490
+     ],
+     "crop_box": [
+      299,
+      395,
+      1491,
+      531
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s1_piece1.png",
+      "output/violin_t2/mendel_train/p002_s1_piece2.png",
+      "output/violin_t2/mendel_train/p002_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      591,
+      603,
+      616,
+      627,
+      639
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      185,
+      1445
+     ],
+     "crop_box": [
+      192,
+      543,
+      1446,
+      687
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s2_piece1.png",
+      "output/violin_t2/mendel_train/p002_s2_piece2.png",
+      "output/violin_t2/mendel_train/p002_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      749,
+      760,
+      772,
+      784,
+      795
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      277,
+      1474
+     ],
+     "crop_box": [
+      283,
+      703,
+      1475,
+      841
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s3_piece1.png",
+      "output/violin_t2/mendel_train/p002_s3_piece2.png",
+      "output/violin_t2/mendel_train/p002_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      904,
+      916,
+      928,
+      939,
+      952
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      185,
+      1411
+     ],
+     "crop_box": [
+      192,
+      856,
+      1412,
+      1000
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s4_piece1.png",
+      "output/violin_t2/mendel_train/p002_s4_piece2.png",
+      "output/violin_t2/mendel_train/p002_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1059,
+      1070,
+      1082,
+      1094,
+      1105
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      183,
+      1408
+     ],
+     "crop_box": [
+      189,
+      1013,
+      1409,
+      1151
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s5_piece1.png",
+      "output/violin_t2/mendel_train/p002_s5_piece2.png",
+      "output/violin_t2/mendel_train/p002_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1214,
+      1226,
+      1238,
+      1250,
+      1262
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      188,
+      1411
+     ],
+     "crop_box": [
+      195,
+      1166,
+      1412,
+      1309
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s6_piece1.png",
+      "output/violin_t2/mendel_train/p002_s6_piece2.png",
+      "output/violin_t2/mendel_train/p002_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1356,
+      1368,
+      1380,
+      1391,
+      1403
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      186,
+      1387
+     ],
+     "crop_box": [
+      193,
+      1309,
+      1388,
+      1450
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s7_piece1.png",
+      "output/violin_t2/mendel_train/p002_s7_piece2.png",
+      "output/violin_t2/mendel_train/p002_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1517,
+      1529,
+      1541,
+      1552,
+      1564
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      183,
+      1358
+     ],
+     "crop_box": [
+      190,
+      1470,
+      1359,
+      1599
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s8_piece1.png",
+      "output/violin_t2/mendel_train/p002_s8_piece2.png",
+      "output/violin_t2/mendel_train/p002_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 9,
+     "page_staff_index": 9,
+     "lines": [
+      1635,
+      1647,
+      1658,
+      1670,
+      1682
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      185,
+      1400
+     ],
+     "crop_box": [
+      192,
+      1599,
+      1401,
+      1729
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s9_piece1.png",
+      "output/violin_t2/mendel_train/p002_s9_piece2.png",
+      "output/violin_t2/mendel_train/p002_s9_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 10,
+     "page_staff_index": 10,
+     "lines": [
+      1790,
+      1802,
+      1814,
+      1825,
+      1837
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      186,
+      1359
+     ],
+     "crop_box": [
+      193,
+      1743,
+      1360,
+      1884
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s10_piece1.png",
+      "output/violin_t2/mendel_train/p002_s10_piece2.png",
+      "output/violin_t2/mendel_train/p002_s10_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 11,
+     "page_staff_index": 11,
+     "lines": [
+      1932,
+      1943,
+      1955,
+      1967,
+      1979
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      713,
+      1364
+     ],
+     "crop_box": [
+      720,
+      1885,
+      1365,
+      2005
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p002_s11_piece1.png",
+      "output/violin_t2/mendel_train/p002_s11_piece2.png",
+      "output/violin_t2/mendel_train/p002_s11_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  },
+  "p004": {
+   "file": "p004.png",
+   "angle": 0.2,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      277,
+      288,
+      300,
+      311,
+      323
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      192,
+      1477
+     ],
+     "crop_box": [
+      198,
+      231,
+      1478,
+      361
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s0_piece1.png",
+      "output/violin_t2/mendel_train/p004_s0_piece2.png",
+      "output/violin_t2/mendel_train/p004_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      399,
+      411,
+      423,
+      434,
+      446
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      192,
+      1372
+     ],
+     "crop_box": [
+      199,
+      361,
+      1373,
+      493
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s1_piece1.png",
+      "output/violin_t2/mendel_train/p004_s1_piece2.png",
+      "output/violin_t2/mendel_train/p004_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      549,
+      560,
+      572,
+      583,
+      596
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      193,
+      1320
+     ],
+     "crop_box": [
+      200,
+      502,
+      1321,
+      643
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s2_piece1.png",
+      "output/violin_t2/mendel_train/p004_s2_piece2.png",
+      "output/violin_t2/mendel_train/p004_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      697,
+      710,
+      721,
+      732,
+      744
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      191,
+      1364
+     ],
+     "crop_box": [
+      198,
+      650,
+      1365,
+      791
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s3_piece1.png",
+      "output/violin_t2/mendel_train/p004_s3_piece2.png",
+      "output/violin_t2/mendel_train/p004_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      847,
+      859,
+      871,
+      882,
+      894
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      189,
+      1498
+     ],
+     "crop_box": [
+      196,
+      800,
+      1499,
+      939
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s4_piece1.png",
+      "output/violin_t2/mendel_train/p004_s4_piece2.png",
+      "output/violin_t2/mendel_train/p004_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      984,
+      996,
+      1007,
+      1019,
+      1030
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      187,
+      1497
+     ],
+     "crop_box": [
+      193,
+      939,
+      1498,
+      1067
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s5_piece1.png",
+      "output/violin_t2/mendel_train/p004_s5_piece2.png",
+      "output/violin_t2/mendel_train/p004_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1104,
+      1115,
+      1127,
+      1138,
+      1150
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      354,
+      1498
+     ],
+     "crop_box": [
+      360,
+      1067,
+      1499,
+      1192
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s6_piece1.png",
+      "output/violin_t2/mendel_train/p004_s6_piece2.png",
+      "output/violin_t2/mendel_train/p004_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1234,
+      1246,
+      1258,
+      1269,
+      1281
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      188,
+      1497
+     ],
+     "crop_box": [
+      195,
+      1192,
+      1498,
+      1328
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s7_piece1.png",
+      "output/violin_t2/mendel_train/p004_s7_piece2.png",
+      "output/violin_t2/mendel_train/p004_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1386,
+      1397,
+      1409,
+      1421,
+      1432
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      182,
+      1398
+     ],
+     "crop_box": [
+      188,
+      1340,
+      1399,
+      1478
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s8_piece1.png",
+      "output/violin_t2/mendel_train/p004_s8_piece2.png",
+      "output/violin_t2/mendel_train/p004_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 9,
+     "page_staff_index": 9,
+     "lines": [
+      1555,
+      1567,
+      1579,
+      1590,
+      1601
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      188,
+      1363
+     ],
+     "crop_box": [
+      194,
+      1509,
+      1364,
+      1647
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s9_piece1.png",
+      "output/violin_t2/mendel_train/p004_s9_piece2.png",
+      "output/violin_t2/mendel_train/p004_s9_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 10,
+     "page_staff_index": 10,
+     "lines": [
+      1714,
+      1726,
+      1738,
+      1749,
+      1761
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      189,
+      1496
+     ],
+     "crop_box": [
+      196,
+      1667,
+      1497,
+      1808
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s10_piece1.png",
+      "output/violin_t2/mendel_train/p004_s10_piece2.png",
+      "output/violin_t2/mendel_train/p004_s10_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 11,
+     "page_staff_index": 11,
+     "lines": [
+      1885,
+      1897,
+      1908,
+      1920,
+      1932
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      186,
+      1453
+     ],
+     "crop_box": [
+      193,
+      1838,
+      1454,
+      1979
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p004_s11_piece1.png",
+      "output/violin_t2/mendel_train/p004_s11_piece2.png",
+      "output/violin_t2/mendel_train/p004_s11_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  },
+  "p007": {
+   "file": "p007.png",
+   "angle": 0.0,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      275,
+      287,
+      298,
+      310,
+      322
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      184,
+      1493
+     ],
+     "crop_box": [
+      191,
+      228,
+      1494,
+      369
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s0_piece1.png",
+      "output/violin_t2/mendel_train/p007_s0_piece2.png",
+      "output/violin_t2/mendel_train/p007_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      420,
+      432,
+      444,
+      455,
+      467
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      183,
+      1493
+     ],
+     "crop_box": [
+      190,
+      373,
+      1494,
+      514
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s1_piece1.png",
+      "output/violin_t2/mendel_train/p007_s1_piece2.png",
+      "output/violin_t2/mendel_train/p007_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      565,
+      577,
+      589,
+      601,
+      613
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      183,
+      1492
+     ],
+     "crop_box": [
+      190,
+      517,
+      1493,
+      661
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s2_piece1.png",
+      "output/violin_t2/mendel_train/p007_s2_piece2.png",
+      "output/violin_t2/mendel_train/p007_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      748,
+      760,
+      772,
+      784,
+      796
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      183,
+      1493
+     ],
+     "crop_box": [
+      190,
+      700,
+      1494,
+      844
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s3_piece1.png",
+      "output/violin_t2/mendel_train/p007_s3_piece2.png",
+      "output/violin_t2/mendel_train/p007_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      895,
+      907,
+      919,
+      931,
+      943
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      184,
+      1494
+     ],
+     "crop_box": [
+      191,
+      847,
+      1495,
+      981
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s4_piece1.png",
+      "output/violin_t2/mendel_train/p007_s4_piece2.png",
+      "output/violin_t2/mendel_train/p007_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1020,
+      1032,
+      1044,
+      1056,
+      1067
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      187,
+      1494
+     ],
+     "crop_box": [
+      194,
+      981,
+      1495,
+      1114
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s5_piece1.png",
+      "output/violin_t2/mendel_train/p007_s5_piece2.png",
+      "output/violin_t2/mendel_train/p007_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1225,
+      1237,
+      1249,
+      1261,
+      1273
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      496,
+      1492
+     ],
+     "crop_box": [
+      503,
+      1177,
+      1493,
+      1321
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s6_piece1.png",
+      "output/violin_t2/mendel_train/p007_s6_piece2.png",
+      "output/violin_t2/mendel_train/p007_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1384,
+      1395,
+      1407,
+      1418,
+      1430
+     ],
+     "spacing": 11.5,
+     "x_range": [
+      508,
+      1493
+     ],
+     "crop_box": [
+      514,
+      1338,
+      1494,
+      1461
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s7_piece1.png",
+      "output/violin_t2/mendel_train/p007_s7_piece2.png",
+      "output/violin_t2/mendel_train/p007_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1492,
+      1504,
+      1516,
+      1528,
+      1540
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      690,
+      1494
+     ],
+     "crop_box": [
+      697,
+      1461,
+      1495,
+      1577
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s8_piece1.png",
+      "output/violin_t2/mendel_train/p007_s8_piece2.png",
+      "output/violin_t2/mendel_train/p007_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 9,
+     "page_staff_index": 9,
+     "lines": [
+      1626,
+      1639,
+      1652,
+      1664,
+      1675
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      383,
+      1494
+     ],
+     "crop_box": [
+      390,
+      1583,
+      1495,
+      1724
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s9_piece1.png",
+      "output/violin_t2/mendel_train/p007_s9_piece2.png",
+      "output/violin_t2/mendel_train/p007_s9_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 10,
+     "page_staff_index": 10,
+     "lines": [
+      1795,
+      1806,
+      1817,
+      1831,
+      1843
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      517,
+      1495
+     ],
+     "crop_box": [
+      524,
+      1747,
+      1496,
+      1875
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s10_piece1.png",
+      "output/violin_t2/mendel_train/p007_s10_piece2.png",
+      "output/violin_t2/mendel_train/p007_s10_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 11,
+     "page_staff_index": 11,
+     "lines": [
+      1907,
+      1919,
+      1931,
+      1943,
+      1955
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      517,
+      1495
+     ],
+     "crop_box": [
+      524,
+      1875,
+      1496,
+      2003
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p007_s11_piece1.png",
+      "output/violin_t2/mendel_train/p007_s11_piece2.png",
+      "output/violin_t2/mendel_train/p007_s11_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  },
+  "p009": {
+   "file": "p009.png",
+   "angle": 0.1499999999999999,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      320,
+      333,
+      345,
+      357,
+      368
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      183,
+      1505
+     ],
+     "crop_box": [
+      190,
+      272,
+      1506,
+      416
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s0_piece1.png",
+      "output/violin_t2/mendel_train/p009_s0_piece2.png",
+      "output/violin_t2/mendel_train/p009_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      499,
+      511,
+      523,
+      535,
+      547
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      182,
+      1505
+     ],
+     "crop_box": [
+      189,
+      451,
+      1506,
+      595
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s1_piece1.png",
+      "output/violin_t2/mendel_train/p009_s1_piece2.png",
+      "output/violin_t2/mendel_train/p009_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      670,
+      682,
+      694,
+      708,
+      719
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      183,
+      1505
+     ],
+     "crop_box": [
+      190,
+      621,
+      1506,
+      768
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s2_piece1.png",
+      "output/violin_t2/mendel_train/p009_s2_piece2.png",
+      "output/violin_t2/mendel_train/p009_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      827,
+      839,
+      851,
+      863,
+      875
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      184,
+      1505
+     ],
+     "crop_box": [
+      191,
+      779,
+      1506,
+      923
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s3_piece1.png",
+      "output/violin_t2/mendel_train/p009_s3_piece2.png",
+      "output/violin_t2/mendel_train/p009_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      984,
+      996,
+      1008,
+      1020,
+      1032
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      186,
+      1469
+     ],
+     "crop_box": [
+      193,
+      936,
+      1470,
+      1080
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s4_piece1.png",
+      "output/violin_t2/mendel_train/p009_s4_piece2.png",
+      "output/violin_t2/mendel_train/p009_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1157,
+      1169,
+      1181,
+      1193,
+      1204
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      191,
+      1507
+     ],
+     "crop_box": [
+      198,
+      1110,
+      1508,
+      1251
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s5_piece1.png",
+      "output/violin_t2/mendel_train/p009_s5_piece2.png",
+      "output/violin_t2/mendel_train/p009_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1301,
+      1314,
+      1325,
+      1337,
+      1349
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      190,
+      1507
+     ],
+     "crop_box": [
+      197,
+      1253,
+      1508,
+      1397
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s6_piece1.png",
+      "output/violin_t2/mendel_train/p009_s6_piece2.png",
+      "output/violin_t2/mendel_train/p009_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1468,
+      1481,
+      1492,
+      1504,
+      1515
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      189,
+      1508
+     ],
+     "crop_box": [
+      196,
+      1421,
+      1509,
+      1562
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s7_piece1.png",
+      "output/violin_t2/mendel_train/p009_s7_piece2.png",
+      "output/violin_t2/mendel_train/p009_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1617,
+      1630,
+      1641,
+      1654,
+      1665
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      191,
+      1507
+     ],
+     "crop_box": [
+      198,
+      1569,
+      1508,
+      1713
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s8_piece1.png",
+      "output/violin_t2/mendel_train/p009_s8_piece2.png",
+      "output/violin_t2/mendel_train/p009_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 9,
+     "page_staff_index": 9,
+     "lines": [
+      1790,
+      1803,
+      1815,
+      1827,
+      1838
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      192,
+      1462
+     ],
+     "crop_box": [
+      199,
+      1742,
+      1463,
+      1886
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s9_piece1.png",
+      "output/violin_t2/mendel_train/p009_s9_piece2.png",
+      "output/violin_t2/mendel_train/p009_s9_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 10,
+     "page_staff_index": 10,
+     "lines": [
+      1934,
+      1946,
+      1957,
+      1969,
+      1981
+     ],
+     "spacing": 11.75,
+     "x_range": [
+      192,
+      1501
+     ],
+     "crop_box": [
+      199,
+      1887,
+      1502,
+      2018
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p009_s10_piece1.png",
+      "output/violin_t2/mendel_train/p009_s10_piece2.png",
+      "output/violin_t2/mendel_train/p009_s10_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  },
+  "p011": {
+   "file": "p011.png",
+   "angle": 0.0,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      271,
+      283,
+      295,
+      307,
+      319
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      461,
+      1515
+     ],
+     "crop_box": [
+      468,
+      223,
+      1516,
+      366
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s0_piece1.png",
+      "output/violin_t2/mendel_train/p011_s0_piece2.png",
+      "output/violin_t2/mendel_train/p011_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      414,
+      427,
+      439,
+      451,
+      463
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      322,
+      1519
+     ],
+     "crop_box": [
+      329,
+      366,
+      1520,
+      512
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s1_piece1.png",
+      "output/violin_t2/mendel_train/p011_s1_piece2.png",
+      "output/violin_t2/mendel_train/p011_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      607,
+      619,
+      631,
+      643,
+      655
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      331,
+      1518
+     ],
+     "crop_box": [
+      338,
+      559,
+      1519,
+      697
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s2_piece1.png",
+      "output/violin_t2/mendel_train/p011_s2_piece2.png",
+      "output/violin_t2/mendel_train/p011_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      739,
+      750,
+      763,
+      775,
+      787
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      257,
+      1519
+     ],
+     "crop_box": [
+      264,
+      697,
+      1520,
+      829
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s3_piece1.png",
+      "output/violin_t2/mendel_train/p011_s3_piece2.png",
+      "output/violin_t2/mendel_train/p011_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      872,
+      885,
+      897,
+      909,
+      921
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      258,
+      1518
+     ],
+     "crop_box": [
+      265,
+      829,
+      1519,
+      957
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s4_piece1.png",
+      "output/violin_t2/mendel_train/p011_s4_piece2.png",
+      "output/violin_t2/mendel_train/p011_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1017,
+      1030,
+      1041,
+      1054,
+      1066
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      243,
+      1519
+     ],
+     "crop_box": [
+      250,
+      969,
+      1520,
+      1114
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s5_piece1.png",
+      "output/violin_t2/mendel_train/p011_s5_piece2.png",
+      "output/violin_t2/mendel_train/p011_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1162,
+      1174,
+      1186,
+      1198,
+      1210
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      175,
+      1519
+     ],
+     "crop_box": [
+      182,
+      1114,
+      1520,
+      1251
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s6_piece1.png",
+      "output/violin_t2/mendel_train/p011_s6_piece2.png",
+      "output/violin_t2/mendel_train/p011_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1293,
+      1305,
+      1317,
+      1329,
+      1341
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      228,
+      1492
+     ],
+     "crop_box": [
+      235,
+      1251,
+      1493,
+      1389
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s7_piece1.png",
+      "output/violin_t2/mendel_train/p011_s7_piece2.png",
+      "output/violin_t2/mendel_train/p011_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1438,
+      1450,
+      1463,
+      1475,
+      1487
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      174,
+      1520
+     ],
+     "crop_box": [
+      181,
+      1389,
+      1521,
+      1531
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s8_piece1.png",
+      "output/violin_t2/mendel_train/p011_s8_piece2.png",
+      "output/violin_t2/mendel_train/p011_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 9,
+     "page_staff_index": 9,
+     "lines": [
+      1585,
+      1597,
+      1609,
+      1621,
+      1634
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      175,
+      1521
+     ],
+     "crop_box": [
+      182,
+      1536,
+      1522,
+      1661
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s9_piece1.png",
+      "output/violin_t2/mendel_train/p011_s9_piece2.png",
+      "output/violin_t2/mendel_train/p011_s9_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 10,
+     "page_staff_index": 10,
+     "lines": [
+      1731,
+      1744,
+      1756,
+      1768,
+      1781
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      176,
+      1521
+     ],
+     "crop_box": [
+      183,
+      1684,
+      1522,
+      1831
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s10_piece1.png",
+      "output/violin_t2/mendel_train/p011_s10_piece2.png",
+      "output/violin_t2/mendel_train/p011_s10_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 11,
+     "page_staff_index": 11,
+     "lines": [
+      1906,
+      1918,
+      1930,
+      1942,
+      1954
+     ],
+     "spacing": 12.0,
+     "x_range": [
+      173,
+      1522
+     ],
+     "crop_box": [
+      180,
+      1858,
+      1523,
+      2002
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p011_s11_piece1.png",
+      "output/violin_t2/mendel_train/p011_s11_piece2.png",
+      "output/violin_t2/mendel_train/p011_s11_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  },
+  "p013": {
+   "file": "p013.png",
+   "angle": 0.0,
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_index": 0,
+     "lines": [
+      291,
+      304,
+      316,
+      328,
+      340
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      193,
+      1517
+     ],
+     "crop_box": [
+      200,
+      242,
+      1518,
+      389
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s0_piece1.png",
+      "output/violin_t2/mendel_train/p013_s0_piece2.png",
+      "output/violin_t2/mendel_train/p013_s0_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 1,
+     "page_staff_index": 1,
+     "lines": [
+      441,
+      453,
+      465,
+      478,
+      490
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      193,
+      1517
+     ],
+     "crop_box": [
+      200,
+      392,
+      1518,
+      530
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s1_piece1.png",
+      "output/violin_t2/mendel_train/p013_s1_piece2.png",
+      "output/violin_t2/mendel_train/p013_s1_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 2,
+     "page_staff_index": 2,
+     "lines": [
+      625,
+      637,
+      648,
+      661,
+      674
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      195,
+      1515
+     ],
+     "crop_box": [
+      202,
+      576,
+      1516,
+      723
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s2_piece1.png",
+      "output/violin_t2/mendel_train/p013_s2_piece2.png",
+      "output/violin_t2/mendel_train/p013_s2_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 3,
+     "page_staff_index": 3,
+     "lines": [
+      811,
+      824,
+      836,
+      848,
+      860
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      196,
+      1516
+     ],
+     "crop_box": [
+      203,
+      762,
+      1517,
+      909
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s3_piece1.png",
+      "output/violin_t2/mendel_train/p013_s3_piece2.png",
+      "output/violin_t2/mendel_train/p013_s3_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 4,
+     "page_staff_index": 4,
+     "lines": [
+      970,
+      982,
+      995,
+      1007,
+      1019
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      194,
+      1494
+     ],
+     "crop_box": [
+      201,
+      921,
+      1495,
+      1068
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s4_piece1.png",
+      "output/violin_t2/mendel_train/p013_s4_piece2.png",
+      "output/violin_t2/mendel_train/p013_s4_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 5,
+     "page_staff_index": 5,
+     "lines": [
+      1477,
+      1490,
+      1502,
+      1515,
+      1526
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      195,
+      1488
+     ],
+     "crop_box": [
+      202,
+      1428,
+      1489,
+      1568
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s5_piece1.png",
+      "output/violin_t2/mendel_train/p013_s5_piece2.png",
+      "output/violin_t2/mendel_train/p013_s5_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 6,
+     "page_staff_index": 6,
+     "lines": [
+      1611,
+      1624,
+      1636,
+      1648,
+      1660
+     ],
+     "spacing": 12.25,
+     "x_range": [
+      196,
+      1290
+     ],
+     "crop_box": [
+      203,
+      1568,
+      1291,
+      1688
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s6_piece1.png",
+      "output/violin_t2/mendel_train/p013_s6_piece2.png",
+      "output/violin_t2/mendel_train/p013_s6_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 7,
+     "page_staff_index": 7,
+     "lines": [
+      1741,
+      1754,
+      1766,
+      1779,
+      1791
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      194,
+      1094
+     ],
+     "crop_box": [
+      201,
+      1703,
+      1095,
+      1841
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s7_piece1.png",
+      "output/violin_t2/mendel_train/p013_s7_piece2.png",
+      "output/violin_t2/mendel_train/p013_s7_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    },
+    {
+     "system": 8,
+     "page_staff_index": 8,
+     "lines": [
+      1930,
+      1942,
+      1954,
+      1967,
+      1980
+     ],
+     "spacing": 12.5,
+     "x_range": [
+      191,
+      1333
+     ],
+     "crop_box": [
+      198,
+      1880,
+      1334,
+      2030
+     ],
+     "crops": [
+      "output/violin_t2/mendel_train/p013_s8_piece1.png",
+      "output/violin_t2/mendel_train/p013_s8_piece2.png",
+      "output/violin_t2/mendel_train/p013_s8_piece3.png"
+     ],
+     "key": null,
+     "time": null,
+     "bars": []
+    }
+   ]
+  }
+ }
+}

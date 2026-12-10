@@ -1,0 +1,38 @@
+{
+ "dev/synth_clean": {
+  "staves": 14,
+  "pages": 3,
+  "errors_on_them": 170,
+  "note_pitch_on_them": 104,
+  "staves_total": 1226,
+  "errors_total": 909,
+  "note_pitch_total": 373
+ },
+ "dev/synth_photo": {
+  "staves": 5,
+  "pages": 1,
+  "errors_on_them": 138,
+  "note_pitch_on_them": 85,
+  "staves_total": 1216,
+  "errors_total": 914,
+  "note_pitch_total": 388
+ },
+ "dev/real_clean": {
+  "staves": 11,
+  "pages": 2,
+  "errors_on_them": 86,
+  "note_pitch_on_them": 69,
+  "staves_total": 696,
+  "errors_total": 297,
+  "note_pitch_total": 179
+ },
+ "dev/real_photo": {
+  "staves": 12,
+  "pages": 2,
+  "errors_on_them": 129,
+  "note_pitch_on_them": 93,
+  "staves_total": 679,
+  "errors_total": 302,
+  "note_pitch_total": 195
+ }
+}

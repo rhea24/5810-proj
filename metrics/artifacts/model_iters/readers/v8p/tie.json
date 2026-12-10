@@ -1,0 +1,12 @@
+{
+ "params": {
+  "t_ins": 0.3,
+  "t_del": 0.9,
+  "t_del_same": null
+ },
+ "tuned_on": "output/model_iters/readers/v8p/val_ties.json",
+ "validation_tie_errors": [
+  123,
+  115
+ ]
+}

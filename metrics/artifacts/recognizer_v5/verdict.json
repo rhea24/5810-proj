@@ -1,0 +1,41 @@
+{
+ "rule": "adopt only if P1 clean staff SER falls >= 20 % vs v4, P2 real clean staff SER falls >= 0.3 points, S1 SER (final barline set aside) rises <= 0.02 points, and E1 keeps 48 of 48 parts on time (rule 8)",
+ "v4": {
+  "P1": 0.1099634422329252,
+  "P2": 0.09103610880670654,
+  "S1_SER_final_barline_set_aside": 0.00395766761455249,
+  "S1_SER": 0.005292698655329719,
+  "S1_errors": {
+   "note": 327,
+   "gracenote": 320,
+   "barline": 301,
+   "tie": 124
+  }
+ },
+ "v5": {
+  "P1": 0.03708002089015262,
+  "P2": 0.05265685718028206,
+  "S1_SER_final_barline_set_aside": 0.0038843774735422593,
+  "S1_SER": 0.005211492990040364,
+  "S1_errors": {
+   "note": 318,
+   "gracenote": 315,
+   "barline": 299,
+   "tie": 125
+  },
+  "e1": {
+   "assign_acc": 0.9963,
+   "mean_onset_f1": 0.8989,
+   "mean_bar_pitch_f1": 0.9511,
+   "parts_ending_on_time": 48,
+   "staves": 268,
+   "parts_found": 48,
+   "parts_gt": 48
+  }
+ },
+ "a_P1_min_effect": true,
+ "b_P2_min_effect": true,
+ "c_S1_guard": true,
+ "d_E1_guard": true,
+ "adopted": true
+}

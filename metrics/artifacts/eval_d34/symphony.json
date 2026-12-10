@@ -1,0 +1,324 @@
+{
+ "seed": 61,
+ "n": 4,
+ "measures": 16,
+ "seconds": 119.1,
+ "ckpt": "runs/crnn_v7/best.pt",
+ "tie_rescoring": "assets/recognizer/tie_rescoring_v7.json",
+ "position": {
+  "assign_acc": 0.5597,
+  "mean_onset_f1": 0.5817,
+  "mean_bar_pitch_f1": 0.6198,
+  "parts_ending_on_time": 48,
+  "staves": 268,
+  "parts_found": 48,
+  "parts_gt": 48
+ },
+ "symphony": {
+  "assign_acc": 0.9963,
+  "mean_onset_f1": 0.8906,
+  "mean_bar_pitch_f1": 0.9538,
+  "parts_ending_on_time": 48,
+  "staves": 268,
+  "parts_found": 48,
+  "parts_gt": 48
+ },
+ "per_piece": [
+  {
+   "piece": 0,
+   "pages": 4,
+   "position": {
+    "assign_acc": 1.0,
+    "mean_onset_f1": 0.964,
+    "mean_bar_pitch_f1": 0.9724,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     0.967,
+     0.878,
+     0.987,
+     0.952,
+     1.0,
+     1.0,
+     1.0,
+     0.915,
+     0.985,
+     0.933,
+     0.95,
+     1.0
+    ]
+   },
+   "symphony": {
+    "assign_acc": 1.0,
+    "mean_onset_f1": 0.964,
+    "mean_bar_pitch_f1": 0.9724,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     0.967,
+     0.878,
+     0.987,
+     0.952,
+     1.0,
+     1.0,
+     1.0,
+     0.915,
+     0.985,
+     0.933,
+     0.95,
+     1.0
+    ]
+   }
+  },
+  {
+   "piece": 1,
+   "pages": 7,
+   "position": {
+    "assign_acc": 0.4157,
+    "mean_onset_f1": 0.3401,
+    "mean_bar_pitch_f1": 0.4001,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     0.643,
+     0.681,
+     0.464,
+     0.526,
+     0.212,
+     0.214,
+     0.19,
+     0.05,
+     0.159,
+     0.245,
+     0.447,
+     0.25
+    ]
+   },
+   "symphony": {
+    "assign_acc": 1.0,
+    "mean_onset_f1": 0.8213,
+    "mean_bar_pitch_f1": 0.9371,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     0.9,
+     1.0,
+     0.925,
+     0.919,
+     0.95,
+     0.924,
+     0.963,
+     0.971,
+     0.11,
+     0.93,
+     0.933,
+     0.329
+    ]
+   }
+  },
+  {
+   "piece": 2,
+   "pages": 6,
+   "position": {
+    "assign_acc": 0.7049,
+    "mean_onset_f1": 0.7154,
+    "mean_bar_pitch_f1": 0.737,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     1.0,
+     0.992,
+     0.864,
+     0.723,
+     0.786,
+     0.677,
+     0.661,
+     0.561,
+     0.602,
+     0.571,
+     0.595,
+     0.551
+    ]
+   },
+   "symphony": {
+    "assign_acc": 1.0,
+    "mean_onset_f1": 0.9616,
+    "mean_bar_pitch_f1": 0.9853,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     1.0,
+     0.992,
+     0.986,
+     0.978,
+     1.0,
+     0.977,
+     0.959,
+     1.0,
+     0.929,
+     0.889,
+     0.83,
+     1.0
+    ]
+   }
+  },
+  {
+   "piece": 3,
+   "pages": 6,
+   "position": {
+    "assign_acc": 0.3239,
+    "mean_onset_f1": 0.3072,
+    "mean_bar_pitch_f1": 0.3697,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     0.767,
+     0.715,
+     0.379,
+     0.426,
+     0.229,
+     0.187,
+     0.158,
+     0.096,
+     0.171,
+     0.236,
+     0.14,
+     0.182
+    ]
+   },
+   "symphony": {
+    "assign_acc": 0.9859,
+    "mean_onset_f1": 0.8154,
+    "mean_bar_pitch_f1": 0.9202,
+    "parts_ending_on_time": 12,
+    "n_parts": 12,
+    "instruments": [
+     "Flute",
+     "Oboe",
+     "Clarinet",
+     "Bassoon",
+     "Horn",
+     "Trumpet",
+     "Timpani",
+     "Violin",
+     "Violin",
+     "Viola",
+     "Cello",
+     "Contrabass"
+    ],
+    "per_part_f1": [
+     0.939,
+     0.977,
+     0.849,
+     0.962,
+     0.732,
+     0.954,
+     0.899,
+     0.124,
+     0.76,
+     0.754,
+     1.0,
+     0.835
+    ]
+   }
+  }
+ ]
+}

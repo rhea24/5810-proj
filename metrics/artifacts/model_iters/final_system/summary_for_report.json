@@ -1,0 +1,392 @@
+{
+ "totals": {
+  "start|P1C": {
+   "errors": 498,
+   "tokens": 17233,
+   "notes": 10815,
+   "note_pitch": 219,
+   "acc_only": 129,
+   "fermata_missed": 25,
+   "fermata_invented": 6,
+   "duration": 112,
+   "key_sub": 0,
+   "fermatas": 364,
+   "staves": 669,
+   "exact": 392,
+   "SER_pct": 2.8898
+  },
+  "start|P1P": {
+   "errors": 669,
+   "tokens": 17020,
+   "notes": 10675,
+   "note_pitch": 344,
+   "acc_only": 216,
+   "fermata_missed": 28,
+   "fermata_invented": 9,
+   "duration": 104,
+   "key_sub": 8,
+   "fermatas": 360,
+   "staves": 663,
+   "exact": 379,
+   "SER_pct": 3.9307
+  },
+  "start|P2C": {
+   "errors": 548,
+   "tokens": 22996,
+   "notes": 15721,
+   "note_pitch": 188,
+   "acc_only": 78,
+   "fermata_missed": 57,
+   "fermata_invented": 10,
+   "duration": 71,
+   "key_sub": 0,
+   "fermatas": 1035,
+   "staves": 905,
+   "exact": 687,
+   "SER_pct": 2.383
+  },
+  "start|P2P": {
+   "errors": 563,
+   "tokens": 22154,
+   "notes": 15184,
+   "note_pitch": 274,
+   "acc_only": 124,
+   "fermata_missed": 47,
+   "fermata_invented": 13,
+   "duration": 37,
+   "key_sub": 3,
+   "fermatas": 995,
+   "staves": 868,
+   "exact": 664,
+   "SER_pct": 2.5413
+  },
+  "both|P1C": {
+   "errors": 382,
+   "tokens": 17233,
+   "notes": 10815,
+   "note_pitch": 160,
+   "acc_only": 130,
+   "fermata_missed": 1,
+   "fermata_invented": 0,
+   "duration": 110,
+   "key_sub": 0,
+   "fermatas": 364,
+   "staves": 669,
+   "exact": 422,
+   "SER_pct": 2.2167
+  },
+  "both|P1P": {
+   "errors": 372,
+   "tokens": 17020,
+   "notes": 10675,
+   "note_pitch": 164,
+   "acc_only": 141,
+   "fermata_missed": 1,
+   "fermata_invented": 0,
+   "duration": 106,
+   "key_sub": 0,
+   "fermatas": 360,
+   "staves": 663,
+   "exact": 417,
+   "SER_pct": 2.1857
+  },
+  "both|P2C": {
+   "errors": 393,
+   "tokens": 22996,
+   "notes": 15721,
+   "note_pitch": 130,
+   "acc_only": 52,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 71,
+   "key_sub": 0,
+   "fermatas": 1035,
+   "staves": 905,
+   "exact": 737,
+   "SER_pct": 1.709
+  },
+  "both|P2P": {
+   "errors": 262,
+   "tokens": 22154,
+   "notes": 15184,
+   "note_pitch": 115,
+   "acc_only": 58,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 38,
+   "key_sub": 0,
+   "fermatas": 995,
+   "staves": 868,
+   "exact": 717,
+   "SER_pct": 1.1826
+  },
+  "final|P1C": {
+   "errors": 296,
+   "tokens": 17233,
+   "notes": 10815,
+   "note_pitch": 141,
+   "acc_only": 117,
+   "fermata_missed": 1,
+   "fermata_invented": 0,
+   "duration": 81,
+   "key_sub": 0,
+   "fermatas": 364,
+   "staves": 669,
+   "exact": 467,
+   "SER_pct": 1.7176
+  },
+  "final|P1P": {
+   "errors": 306,
+   "tokens": 17020,
+   "notes": 10675,
+   "note_pitch": 143,
+   "acc_only": 118,
+   "fermata_missed": 1,
+   "fermata_invented": 0,
+   "duration": 82,
+   "key_sub": 0,
+   "fermatas": 360,
+   "staves": 663,
+   "exact": 460,
+   "SER_pct": 1.7979
+  },
+  "final|P2C": {
+   "errors": 344,
+   "tokens": 22996,
+   "notes": 15721,
+   "note_pitch": 103,
+   "acc_only": 28,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 64,
+   "key_sub": 0,
+   "fermatas": 1035,
+   "staves": 905,
+   "exact": 767,
+   "SER_pct": 1.4959
+  },
+  "final|P2P": {
+   "errors": 231,
+   "tokens": 22154,
+   "notes": 15184,
+   "note_pitch": 87,
+   "acc_only": 36,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 32,
+   "key_sub": 0,
+   "fermatas": 995,
+   "staves": 868,
+   "exact": 740,
+   "SER_pct": 1.0427
+  },
+  "mid|P1C": {
+   "errors": 527,
+   "tokens": 17233,
+   "notes": 10815,
+   "note_pitch": 214,
+   "acc_only": 129,
+   "fermata_missed": 34,
+   "fermata_invented": 8,
+   "duration": 117,
+   "key_sub": 0,
+   "fermatas": 364,
+   "staves": 669,
+   "exact": 377,
+   "SER_pct": 3.0581
+  },
+  "mid|P1P": {
+   "errors": 701,
+   "tokens": 17020,
+   "notes": 10675,
+   "note_pitch": 328,
+   "acc_only": 210,
+   "fermata_missed": 33,
+   "fermata_invented": 10,
+   "duration": 123,
+   "key_sub": 3,
+   "fermatas": 360,
+   "staves": 663,
+   "exact": 357,
+   "SER_pct": 4.1187
+  },
+  "mid|P2C": {
+   "errors": 1119,
+   "tokens": 22996,
+   "notes": 15721,
+   "note_pitch": 301,
+   "acc_only": 83,
+   "fermata_missed": 85,
+   "fermata_invented": 2,
+   "duration": 234,
+   "key_sub": 0,
+   "fermatas": 1035,
+   "staves": 905,
+   "exact": 475,
+   "SER_pct": 4.8661
+  },
+  "mid|P2P": {
+   "errors": 1081,
+   "tokens": 22154,
+   "notes": 15184,
+   "note_pitch": 413,
+   "acc_only": 99,
+   "fermata_missed": 84,
+   "fermata_invented": 1,
+   "duration": 170,
+   "key_sub": 3,
+   "fermatas": 995,
+   "staves": 868,
+   "exact": 467,
+   "SER_pct": 4.8795
+  },
+  "start|QC": {
+   "errors": 610,
+   "tokens": 23159,
+   "notes": 15783,
+   "note_pitch": 257,
+   "acc_only": 99,
+   "fermata_missed": 57,
+   "fermata_invented": 6,
+   "duration": 92,
+   "key_sub": 1,
+   "fermatas": 1029,
+   "staves": 921,
+   "exact": 645,
+   "SER_pct": 2.634
+  },
+  "start|QP": {
+   "errors": 638,
+   "tokens": 23283,
+   "notes": 15879,
+   "note_pitch": 330,
+   "acc_only": 134,
+   "fermata_missed": 55,
+   "fermata_invented": 5,
+   "duration": 89,
+   "key_sub": 3,
+   "fermatas": 1029,
+   "staves": 925,
+   "exact": 650,
+   "SER_pct": 2.7402
+  },
+  "both|QC": {
+   "errors": 373,
+   "tokens": 23159,
+   "notes": 15783,
+   "note_pitch": 139,
+   "acc_only": 68,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 93,
+   "key_sub": 0,
+   "fermatas": 1029,
+   "staves": 921,
+   "exact": 699,
+   "SER_pct": 1.6106
+  },
+  "both|QP": {
+   "errors": 354,
+   "tokens": 23283,
+   "notes": 15879,
+   "note_pitch": 161,
+   "acc_only": 80,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 88,
+   "key_sub": 0,
+   "fermatas": 1029,
+   "staves": 925,
+   "exact": 695,
+   "SER_pct": 1.5204
+  },
+  "final|QC": {
+   "errors": 275,
+   "tokens": 23159,
+   "notes": 15783,
+   "note_pitch": 127,
+   "acc_only": 53,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 22,
+   "key_sub": 0,
+   "fermatas": 1029,
+   "staves": 921,
+   "exact": 788,
+   "SER_pct": 1.1874
+  },
+  "final|QP": {
+   "errors": 249,
+   "tokens": 23283,
+   "notes": 15879,
+   "note_pitch": 142,
+   "acc_only": 65,
+   "fermata_missed": 0,
+   "fermata_invented": 0,
+   "duration": 25,
+   "key_sub": 0,
+   "fermatas": 1029,
+   "staves": 925,
+   "exact": 785,
+   "SER_pct": 1.0694
+  }
+ },
+ "v8p_minus_v8_with_both_corrections_SER_points": {
+  "P1C": {
+   "diff": -0.499,
+   "ci95": [
+    -0.6597,
+    -0.3449
+   ]
+  },
+  "P1P": {
+   "diff": -0.3878,
+   "ci95": [
+    -0.5718,
+    -0.2058
+   ]
+  },
+  "P2C": {
+   "diff": -0.2131,
+   "ci95": [
+    -0.3167,
+    -0.1116
+   ]
+  },
+  "P2P": {
+   "diff": -0.1399,
+   "ci95": [
+    -0.2404,
+    -0.0449
+   ]
+  },
+  "QC": {
+   "diff": -0.4232,
+   "ci95": [
+    -0.601,
+    -0.2549
+   ]
+  },
+  "QP": {
+   "diff": -0.451,
+   "ci95": [
+    -0.6285,
+    -0.2889
+   ]
+  }
+ },
+ "filled": {
+  "@@FS_P1C_SER@@": "1.72",
+  "@@FS_P1P_SER@@": "1.80",
+  "@@FS_P2C_SER@@": "1.50",
+  "@@FS_P2P_SER@@": "1.04",
+  "@@FS_P2CC_SER@@": "1.19",
+  "@@FS_P2CP_SER@@": "1.07",
+  "@@FS_P2C_EXPCT@@": "84.8",
+  "@@MID_P2EXPCT@@": "52.5",
+  "@@MID_P1EX@@": "377",
+  "@@MID_P2EX@@": "475",
+  "@@FINAL_SYSTEM_PARAGRAPH@@": "\\textbf{The three adopted changes together.} The gains add up. Against the starting system, the final system makes 41\\% fewer errors on clean synthetic pages (498 to 296) and 37\\% fewer on clean real-composition pages (548 to 344); under simulated photography it makes 54\\% and 59\\% fewer (669 to 306 and 563 to 231). On the correctly rendered P2c pages the error count falls from 610 to 275 on clean pages and from 638 to 249 under simulated photography. The gain of reader v8p over v8 holds with the fermata correction enabled, and it holds on the photo-degraded pages, on which v8p had not been read before. With both pipeline corrections on both sides, v8p lowers staff SER by 0.50 points on clean P1 (95\\% interval $-0.66$ to $-0.34$), 0.39 points on photo-degraded P1 ($-0.57$ to $-0.21$), 0.21 points on clean P2 ($-0.32$ to $-0.11$), 0.14 points on photo-degraded P2 ($-0.24$ to $-0.04$), 0.42 points on clean P2c ($-0.60$ to $-0.25$), and 0.45 points on photo-degraded P2c ($-0.63$ to $-0.29$). Every fermata error on P2 and P2c is removed, and no P1 or P2 staff opens with a wrong key signature. Since the midterm report, the share of clean real-composition staves read without any error has risen from 52.5\\% to 84.8\\% on P2.",
+  "@@EXACT_SENTENCE@@": "The final system reads 84.8\\% of the matched staves on clean real-composition pages without any error (767 of 905), up from 52.5\\% with the midterm system, and 69.8\\% on synthetic pages (467 of 669). A complete piece therefore still requires manual review and correction."
+ }
+}

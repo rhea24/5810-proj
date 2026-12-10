@@ -1,0 +1,62 @@
+{
+ "rule": "An epoch is eligible when its validation SER is at most v8's (runs/crnn_v8/best.pt's metrics) + 0.02 points\n- the chord training must not cost the monophonic reader. Among the eligible epochs, the one with the highest seed-72\nchord-tone recall at chord-tone precision >= 0.80; when no eligible epoch reaches that precision, the eligible one with\nthe highest recall; when none is eligible, the epoch with the lowest validation SER. Ties go to the later epoch.\nThe chosen epoch is copied to <run>/best.pt (the trainer's own lowest-SER checkpoint is kept as best_valser.pt).",
+ "base_val_SER": 0.004567824549667925,
+ "max_val_SER": 0.004767824549667924,
+ "epochs": [
+  {
+   "epoch": 0,
+   "checkpoint": "runs/crnn_v9/epoch_0.pt",
+   "val_SER": 0.004782837211524679,
+   "dev_chord_recall": 0.3113815318539728,
+   "dev_chord_precision": 0.39118705035971224,
+   "dev_SER": 0.2956192877403089,
+   "dev_bar_pitch_f1": 0.693014415545334,
+   "dev_cell_4plus_hollow": {
+    "n_gt": 582,
+    "recall": 0.3488,
+    "n_pred": 360,
+    "precision": 0.425
+   },
+   "dev_file": "output/eval_v9/dev/c1_dev_epoch0.json"
+  },
+  {
+   "epoch": 1,
+   "checkpoint": "runs/crnn_v9/epoch_1.pt",
+   "val_SER": 0.004610827082039276,
+   "dev_chord_recall": 0.3933428775948461,
+   "dev_chord_precision": 0.4303054032889585,
+   "dev_SER": 0.25822040130265783,
+   "dev_bar_pitch_f1": 0.7228606883864085,
+   "dev_cell_4plus_hollow": {
+    "n_gt": 582,
+    "recall": 0.4261,
+    "n_pred": 507,
+    "precision": 0.4872
+   },
+   "dev_file": "output/eval_v9/dev/c1_dev_epoch1.json"
+  },
+  {
+   "epoch": 2,
+   "checkpoint": "runs/crnn_v9/epoch_2.pt",
+   "val_SER": 0.004625161259496392,
+   "dev_chord_recall": 0.39513242662848963,
+   "dev_chord_precision": 0.43074522044479124,
+   "dev_SER": 0.2571698707847463,
+   "dev_bar_pitch_f1": 0.7241339429527556,
+   "dev_cell_4plus_hollow": {
+    "n_gt": 582,
+    "recall": 0.433,
+    "n_pred": 511,
+    "precision": 0.4932
+   },
+   "dev_file": "output/eval_v9/dev/c1_dev_epoch2.json"
+  }
+ ],
+ "eligible": [
+  1,
+  2
+ ],
+ "chosen_epoch": 2,
+ "why": "eligible, no epoch reached precision 0.80: highest recall",
+ "best_pt": "runs/crnn_v9/best.pt"
+}

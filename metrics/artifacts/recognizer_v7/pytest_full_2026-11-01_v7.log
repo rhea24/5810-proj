@@ -1,0 +1,29 @@
+........................................................................ [ 88%]
+.........                                                                [100%]
+============================== warnings summary ===============================
+tests/test_omr.py::test_head_transfer_keeps_new_tokens_improbable
+  tests\test_omr.py:478: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+    assert float(b[new_v.stoi["x"]]) <= float(old.head_sem.bias.min()) - 19 and float(w[new_v.stoi["x"]].abs().max()) == 0.0
+
+tests/test_pipeline.py::test_baseline
+  ~\AppData\Roaming\Python\Python314\site-packages\_pytest\python.py:171: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_pipeline.py::test_baseline returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_pipeline.py::test_iteration1
+  ~\AppData\Roaming\Python\Python314\site-packages\_pytest\python.py:171: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_pipeline.py::test_iteration1 returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+tests/test_pipeline.py::test_evaluation
+  ~\AppData\Roaming\Python\Python314\site-packages\_pytest\python.py:171: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_pipeline.py::test_evaluation returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+81 passed, 4 warnings in 889.15s (0:14:49)
+PYTEST_EXIT=0

@@ -1,0 +1,36 @@
+{
+ "pages": 40,
+ "photo": 0.8,
+ "seed": 1,
+ "page_ablation": [
+  "legacy_binarize",
+  "legacy_paper",
+  "legacy_quad",
+  "no_min_spacing",
+  "no_rescue"
+ ],
+ "staff_recall": 0.8504672897196262,
+ "staff_precision": 1.0,
+ "system_count_acc": 0.875,
+ "part_count_acc": 0.875,
+ "staff_level": {
+  "SER": 1.0,
+  "SeqER": 1.0,
+  "n_seqs": 273,
+  "PA": 0.0,
+  "RA": 0.0,
+  "NLA": 0.0,
+  "n_notes": 4737
+ },
+ "part_level": {
+  "SER": 1.0,
+  "SeqER": 1.0,
+  "n_seqs": 100,
+  "PA": 0.0,
+  "RA": 0.0,
+  "NLA": 0.0,
+  "n_notes": 5552
+ },
+ "sec_per_page": 2.2891157925128938,
+ "skew_abs_err_deg": 0.6241350153131024
+}

@@ -1,0 +1,52 @@
+{
+ "alpha": "0.25",
+ "selected_by_the_rule": false,
+ "alpha 0": {
+  "scanned violin test pages (Tchaikovsky op. 35, pp. 52 / 61 / 70)": {
+   "truth_notes": 988,
+   "read_notes": 987,
+   "recall": 0.9949,
+   "pitch_acc": 0.8464,
+   "dur_acc": 0.9074,
+   "note_f1": 0.7737,
+   "key_right": 1.0
+  },
+  "corrected P2, photo": {
+   "SER_pct": 1.7824,
+   "staff_recall": 0.9936,
+   "exact_pct": 71.35
+  },
+  "corrected P2, clean": {
+   "SER_pct": 1.9042,
+   "staff_recall": 0.9893,
+   "exact_pct": 71.66
+  }
+ },
+ "alpha 0.25": {
+  "scanned violin test pages (Tchaikovsky op. 35, pp. 52 / 61 / 70)": {
+   "truth_notes": 988,
+   "read_notes": 985,
+   "recall": 0.9949,
+   "pitch_acc": 0.8708,
+   "dur_acc": 0.9217,
+   "note_f1": 0.8048,
+   "key_right": 1.0
+  },
+  "corrected P2, photo": {
+   "SER_pct": 1.7695,
+   "staff_recall": 0.9936,
+   "exact_pct": 71.57
+  },
+  "corrected P2, clean": {
+   "SER_pct": 1.9172,
+   "staff_recall": 0.9893,
+   "exact_pct": 71.66
+  }
+ },
+ "clauses": {
+  "note F1 on the scanned test pages rises by at least 0.02": true,
+  "corrected P2 photo SER does not rise": true,
+  "corrected P2 clean SER rises by at most 0.02 points": true
+ },
+ "verdict": "NOT ADOPTED"
+}

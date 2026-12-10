@@ -1,0 +1,635 @@
+{
+ "tag": "d52test_stack",
+ "repair": true,
+ "tau": 5.0,
+ "max_changes": 3,
+ "steps": "metre,values",
+ "all": {
+  "truth_notes": 1155,
+  "read_notes": 1166,
+  "paired": 1138,
+  "pitch_acc": 0.8699,
+  "dur_acc": 0.9587,
+  "onset_acc": 0.6257,
+  "values_fixed_broken": [
+   14,
+   10
+  ],
+  "onsets_fixed_broken": [
+   89,
+   6
+  ],
+  "note_f1": 0.8272
+ },
+ "pages": {
+  "p055": {
+   "truth_notes": 332,
+   "read_notes": 340,
+   "paired": 331,
+   "pitch_acc": 0.7553,
+   "dur_acc": 0.8912,
+   "onset_acc": 0.6828,
+   "values_fixed_broken": [
+    5,
+    4
+   ],
+   "onsets_fixed_broken": [
+    69,
+    3
+   ],
+   "note_f1": 0.6786
+  },
+  "p059": {
+   "truth_notes": 283,
+   "read_notes": 274,
+   "paired": 270,
+   "pitch_acc": 0.8296,
+   "dur_acc": 0.9815,
+   "onset_acc": 0.3,
+   "values_fixed_broken": [
+    3,
+    4
+   ],
+   "onsets_fixed_broken": [
+    6,
+    2
+   ],
+   "note_f1": 0.7935
+  },
+  "p066": {
+   "truth_notes": 234,
+   "read_notes": 232,
+   "paired": 232,
+   "pitch_acc": 0.9741,
+   "dur_acc": 0.9957,
+   "onset_acc": 0.6336,
+   "values_fixed_broken": [
+    1,
+    0
+   ],
+   "onsets_fixed_broken": [
+    0,
+    0
+   ],
+   "note_f1": 0.9657
+  },
+  "p073": {
+   "truth_notes": 306,
+   "read_notes": 320,
+   "paired": 305,
+   "pitch_acc": 0.9508,
+   "dur_acc": 0.9836,
+   "onset_acc": 0.8459,
+   "values_fixed_broken": [
+    5,
+    2
+   ],
+   "onsets_fixed_broken": [
+    14,
+    1
+   ],
+   "note_f1": 0.9137
+  }
+ },
+ "bar_check": {
+  "before": {
+   "checked": 140,
+   "failing": 53
+  },
+  "after": {
+   "checked": 140,
+   "failing": 33
+  },
+  "pass_before": 0.6214,
+  "pass_after": 0.7643
+ },
+ "repairs": {
+  "p055": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 0,
+    "values": 9,
+    "none": 4,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 0,
+     "action": "none",
+     "status": "long",
+     "length": "23/4",
+     "expected": "4"
+    },
+    {
+     "bar": 1,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "4"
+    },
+    {
+     "bar": 2,
+     "action": "values",
+     "cost": 4.096,
+     "changes": [
+      [
+       "note-E5_eighth",
+       "note-E5_thirty_second"
+      ],
+      [
+       "note-F5_sixteenth",
+       "note-F5_thirty_second"
+      ]
+     ]
+    },
+    {
+     "bar": 3,
+     "action": "values",
+     "cost": 0.552,
+     "changes": [
+      [
+       "note-C#5_thirty_second",
+       "note-C#5_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 7,
+     "action": "values",
+     "cost": 0.846,
+     "changes": [
+      [
+       "note-G#5_sixteenth",
+       "note-G#5_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 8,
+     "action": "none",
+     "status": "short",
+     "length": "3",
+     "expected": "4"
+    },
+    {
+     "bar": 9,
+     "action": "none",
+     "status": "short",
+     "length": "3",
+     "expected": "4"
+    },
+    {
+     "bar": 10,
+     "action": "values",
+     "cost": 3.831,
+     "changes": [
+      [
+       "note-E4_thirty_second",
+       "note-E4_sixteenth"
+      ],
+      [
+       "note-G4_eighth",
+       "note-G4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 11,
+     "action": "values",
+     "cost": 1.146,
+     "changes": [
+      [
+       "note-A#4_thirty_second",
+       "note-A#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 14,
+     "action": "values",
+     "cost": 0.945,
+     "changes": [
+      [
+       "note-C5_sixteenth",
+       "note-C5_thirty_second"
+      ]
+     ]
+    },
+    {
+     "bar": 16,
+     "action": "values",
+     "cost": 1.653,
+     "changes": [
+      [
+       "note-F#4_thirty_second",
+       "note-F#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 17,
+     "action": "values",
+     "cost": 0.451,
+     "changes": [
+      [
+       "note-G#4_sixteenth",
+       "note-G#4_thirty_second"
+      ]
+     ]
+    },
+    {
+     "bar": 18,
+     "action": "values",
+     "cost": 3.286,
+     "changes": [
+      [
+       "note-A#4_sixteenth",
+       "note-A#4_thirty_second"
+      ],
+      [
+       "note-G4_sixteenth",
+       "note-G4_thirty_second"
+      ]
+     ]
+    }
+   ]
+  },
+  "p059": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 0,
+    "values": 3,
+    "none": 7,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 0,
+     "action": "none",
+     "status": "long",
+     "length": "6",
+     "expected": "4"
+    },
+    {
+     "bar": 1,
+     "action": "none",
+     "status": "long",
+     "length": "5",
+     "expected": "4"
+    },
+    {
+     "bar": 2,
+     "action": "none",
+     "status": "long",
+     "length": "5",
+     "expected": "4"
+    },
+    {
+     "bar": 3,
+     "action": "none",
+     "status": "long",
+     "length": "6",
+     "expected": "4"
+    },
+    {
+     "bar": 4,
+     "action": "none",
+     "status": "long",
+     "length": "6",
+     "expected": "4"
+    },
+    {
+     "bar": 5,
+     "action": "none",
+     "status": "long",
+     "length": "25/4",
+     "expected": "4"
+    },
+    {
+     "bar": 8,
+     "action": "values",
+     "cost": 3.081,
+     "changes": [
+      [
+       "note-A4_thirty_second",
+       "note-A4_sixteenth"
+      ],
+      [
+       "note-B6_sixteenth",
+       "note-B6_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 9,
+     "action": "none",
+     "status": "short",
+     "length": "27/8",
+     "expected": "4"
+    },
+    {
+     "bar": 10,
+     "action": "values",
+     "cost": 1.838,
+     "changes": [
+      [
+       "note-B6_sixteenth",
+       "note-B6_thirty_second"
+      ],
+      [
+       "note-B6_sixteenth",
+       "note-B6_thirty_second"
+      ]
+     ]
+    },
+    {
+     "bar": 11,
+     "action": "values",
+     "cost": 0.677,
+     "changes": [
+      [
+       "note-B6_sixteenth",
+       "note-B6_eighth"
+      ],
+      [
+       "note-B6_sixteenth",
+       "note-B6_eighth"
+      ]
+     ]
+    }
+   ]
+  },
+  "p066": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 0,
+    "values": 1,
+    "none": 12,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 4,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 5,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 6,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 7,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 8,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 9,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 10,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 11,
+     "action": "none",
+     "status": "long",
+     "length": "9/2",
+     "expected": "3"
+    },
+    {
+     "bar": 14,
+     "action": "none",
+     "status": "long",
+     "length": "4",
+     "expected": "3"
+    },
+    {
+     "bar": 15,
+     "action": "none",
+     "status": "long",
+     "length": "25/8",
+     "expected": "3"
+    },
+    {
+     "bar": 16,
+     "action": "values",
+     "cost": 0.206,
+     "changes": [
+      [
+       "note-D4_eighth",
+       "note-D4_quarter"
+      ]
+     ]
+    },
+    {
+     "bar": 21,
+     "action": "none",
+     "status": "short",
+     "length": "5/2",
+     "expected": "3"
+    },
+    {
+     "bar": 23,
+     "action": "none",
+     "status": "long",
+     "length": "25/8",
+     "expected": "3"
+    }
+   ]
+  },
+  "p073": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 0,
+    "values": 7,
+    "none": 10,
+    "time_signatures_dropped": 0
+   },
+   "actions": [
+    {
+     "bar": 1,
+     "action": "values",
+     "cost": 2.776,
+     "changes": [
+      [
+       "note-C#4_quarter",
+       "note-C#4_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 2,
+     "action": "none",
+     "status": "long",
+     "length": "4",
+     "expected": "2"
+    },
+    {
+     "bar": 4,
+     "action": "none",
+     "status": "long",
+     "length": "3",
+     "expected": "2"
+    },
+    {
+     "bar": 6,
+     "action": "none",
+     "status": "long",
+     "length": "5/2",
+     "expected": "2"
+    },
+    {
+     "bar": 8,
+     "action": "none",
+     "status": "long",
+     "length": "9/4",
+     "expected": "2"
+    },
+    {
+     "bar": 10,
+     "action": "none",
+     "status": "long",
+     "length": "5/2",
+     "expected": "2"
+    },
+    {
+     "bar": 14,
+     "action": "none",
+     "status": "long",
+     "length": "9/4",
+     "expected": "2"
+    },
+    {
+     "bar": 18,
+     "action": "none",
+     "status": "long",
+     "length": "3",
+     "expected": "2"
+    },
+    {
+     "bar": 19,
+     "action": "none",
+     "status": "long",
+     "length": "5/2",
+     "expected": "2"
+    },
+    {
+     "bar": 20,
+     "action": "values",
+     "cost": 0.361,
+     "changes": [
+      [
+       "note-E5_quarter",
+       "note-E5_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 28,
+     "action": "none",
+     "status": "long",
+     "length": "9/4",
+     "expected": "2"
+    },
+    {
+     "bar": 35,
+     "action": "values",
+     "cost": 0.22,
+     "changes": [
+      [
+       "note-G#3_quarter",
+       "note-G#3_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 36,
+     "action": "values",
+     "cost": 2.461,
+     "changes": [
+      [
+       "note-A3_eighth",
+       "note-A3_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 37,
+     "action": "none",
+     "status": "long",
+     "length": "3",
+     "expected": "2"
+    },
+    {
+     "bar": 46,
+     "action": "values",
+     "cost": 0.753,
+     "changes": [
+      [
+       "note-D4_eighth",
+       "note-D4_sixteenth"
+      ],
+      [
+       "note-C#4_eighth",
+       "note-C#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 53,
+     "action": "values",
+     "cost": 0.334,
+     "changes": [
+      [
+       "note-D#4_thirty_second",
+       "note-D#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 58,
+     "action": "values",
+     "cost": 4.44,
+     "changes": [
+      [
+       "note-A5_sixteenth",
+       "note-A5_eighth"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

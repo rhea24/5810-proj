@@ -1,0 +1,3344 @@
+{
+ "page": "p061",
+ "systems": [
+  {
+   "system": 0,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "E4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.625,
+       "heads": [
+        {
+         "p": "F#4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.875,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ],
+       "note": "11 thirty-seconds printed with an 11 in one quarter (11:8)"
+      },
+      {
+       "beat": 1.091,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.182,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.273,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.364,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.455,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.545,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.636,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.727,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.818,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 1.909,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second",
+         "tuplet": 11
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "F#6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "rest": "quarter"
+      }
+     ]
+    },
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ],
+       "note": "5-group and 7-group of 32nds each fill an eighth (5:4, 7:4) so the bar (two runs, no barline between) totals 4 beats"
+      },
+      {
+       "beat": 0.1,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.2,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.3,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.4,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.571,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.643,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.714,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.786,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.857,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.929,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "F#6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ],
+       "note": "skeleton x_range stops at x=1346 but the staff runs to x=1521; this second run (beats 2-4) was read from the page"
+      },
+      {
+       "beat": 2.1,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.2,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.3,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.4,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.571,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ],
+       "note": "no accidental printed; G# carried from the sharp earlier in this bar (protocol)"
+      },
+      {
+       "beat": 2.643,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.714,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.786,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.857,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.929,
+       "heads": [
+        {
+         "p": "D#6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ],
+       "note": "D#6: sharp printed before a D6-position head (run goes D6 D#6 E6)"
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ],
+       "note": "no accidental printed; G#6 carried from earlier in this bar (protocol); E6-G6-A6 as printed"
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 1,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ],
+       "note": "one bar, two runs (no barline between); 5 and 7 groups each fill an eighth"
+      },
+      {
+       "beat": 0.1,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.2,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.3,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.4,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.571,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.643,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.714,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.786,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.857,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 0.929,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "F6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.1,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.2,
+       "heads": [
+        {
+         "p": "C5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.3,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.4,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second",
+         "tuplet": 5
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.571,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.643,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.714,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.786,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.857,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 2.929,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second",
+         "tuplet": 7
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "F6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 2,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "Bb6",
+         "d": "sixteenth"
+        }
+       ],
+       "note": "each sixteenth stem also carries a short thick horizontal stroke next to the beam (tremolo-like); entered as plain sixteenths (two beams)"
+      },
+      {
+       "beat": 0.25,
+       "heads": [
+        {
+         "p": "F4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "C5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "F#6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "sixteenth"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.25,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "E4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "G#4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "F#6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 3,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "D7",
+         "d": "sixteenth"
+        }
+       ],
+       "note": "each sixteenth stem also carries a short thick horizontal stroke next to the beam (tremolo-like); entered as plain sixteenths (two beams)"
+      },
+      {
+       "beat": 0.25,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.25,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 4,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "rest": "sixteenth",
+       "note": "each beat: sixteenth rest + 2 notes under one 3, then a sixteenth triplet"
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "E4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "E4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "rest": "sixteenth"
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "rest": "sixteenth"
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "rest": "sixteenth"
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "F5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "F5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "F5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 5,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "rest": "sixteenth"
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "E4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "E4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "rest": "sixteenth"
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "rest": "sixteenth"
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "rest": "sixteenth"
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        },
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 6,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ],
+       "note": "groups of six sixteenths per beat (secondary beam broken 3+3), no tuplet number printed; entered as sextuplets"
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 7,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ],
+       "note": "groups of six sixteenths per beat (secondary beam broken 3+3), no tuplet number printed; entered as sextuplets"
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 8,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ],
+       "note": "adjudicated: in this bar every three sixteenths have their own beams (primary beam broken between groups, 8 groups of 3), no number printed; entered as sixteenth triplets (tuplet 3). Skeleton x_range starts at 315 but the first notes (E5 C#5 A4) sit at x~220-280"
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ],
+       "note": "adjudicated: six sixteenths per beat on one continuous primary beam, secondary beam broken 3+3, no number printed (same beaming as systems 6-7, agreed as 6); entered as sextuplets (tuplet 6)"
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "typing": {
+  "A": "tchaik_p061_A.json",
+  "B": "tchaik_p061_B.json",
+  "reconciled_by": "adjudicator agent against the page"
+ },
+ "adjudication": [
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 0.0,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 0.167,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 0.333,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 0.5,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 0.667,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 0.833,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 1.0,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 1.167,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 1.333,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 1.5,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 1.667,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 1.833,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 2.0,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 2.167,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 2.333,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 2.5,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 2.667,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 2.833,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 3.0,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 3.167,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 3.333,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 3.5,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 3.667,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 1,
+   "beat": 3.833,
+   "decision": "B",
+   "reason": "bar 1 of system 8 (x~218-850): each group of three sixteenths has its own two beams with gaps between groups (primary beam broken), no tuplet number printed; three sixteenths filling half a beat is a sixteenth triplet, as in systems 4-5 where 3 is printed over such groups. A's 'groups of six, secondary broken 3+3' describes bar 2, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 0.0,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 0.167,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 0.333,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 0.5,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 0.667,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 0.833,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 1.0,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 1.167,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 1.333,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 1.5,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 1.667,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 1.833,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 2.0,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 2.167,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 2.333,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 2.5,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 2.667,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 2.833,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 3.0,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 3.167,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 3.333,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 3.5,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 3.667,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  },
+  {
+   "system": 8,
+   "bar": 2,
+   "beat": 3.833,
+   "decision": "A",
+   "reason": "bar 2 of system 8 (x~852-1515): each beat's six sixteenths hang from one continuous primary beam with the secondary beam broken 3+3, no number printed - the same beaming as systems 6-7, which both typists entered as 6. B's 'beamed in threes' describes bar 1, not this bar"
+  }
+ ]
+}

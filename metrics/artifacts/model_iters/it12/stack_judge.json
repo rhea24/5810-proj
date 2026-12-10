@@ -1,0 +1,281 @@
+{
+ "readers": {
+  "v8": {
+   "S1": {
+    "SER_pct": 0.4901,
+    "SER_final_barline_aside_pct": 0.3621,
+    "staves": 8768
+   },
+   "E1": {
+    "parts_on_time": 48,
+    "of": 48,
+    "onset_f1": 0.9313,
+    "bar_pitch_f1": 0.9724,
+    "onset_f1_per_score": [
+     0.9731,
+     0.8827,
+     0.9664,
+     0.903
+    ]
+   },
+   "pages_clean": {
+    "staff_recall": 1.0,
+    "SER_pct": 2.391,
+    "NLA_pct": 96.971,
+    "PA_pct": 98.32,
+    "RA_pct": 98.499,
+    "exact_pct": 60.09,
+    "sec_per_page": 5.77,
+    "errors": 412,
+    "note_pitch": 160,
+    "duration": 110,
+    "exact": 402,
+    "staves": 669
+   },
+   "p2c_clean": {
+    "staff_recall": 0.9893,
+    "SER_pct": 1.904,
+    "NLA_pct": 97.586,
+    "PA_pct": 98.61,
+    "RA_pct": 98.477,
+    "exact_pct": 71.66,
+    "sec_per_page": 1.42,
+    "errors": 441,
+    "note_pitch": 138,
+    "duration": 93,
+    "exact": 660,
+    "staves": 921
+   },
+   "violin": {
+    "recall": 0.9949,
+    "pitch_acc": 0.8464,
+    "dur_acc": 0.9074,
+    "note_f1": 0.7737,
+    "key_right": 1.0
+   }
+  },
+  "v8p": {
+   "S1": {
+    "SER_pct": 0.4041,
+    "SER_final_barline_aside_pct": 0.2809,
+    "staves": 8768
+   },
+   "E1": {
+    "parts_on_time": 48,
+    "of": 48,
+    "onset_f1": 0.9373,
+    "bar_pitch_f1": 0.9702,
+    "onset_f1_per_score": [
+     0.9781,
+     0.8911,
+     0.9808,
+     0.8991
+    ]
+   },
+   "pages_clean": {
+    "staff_recall": 1.0,
+    "SER_pct": 1.95,
+    "NLA_pct": 97.454,
+    "PA_pct": 98.606,
+    "RA_pct": 98.776,
+    "exact_pct": 65.62,
+    "sec_per_page": 3.25,
+    "errors": 336,
+    "note_pitch": 141,
+    "duration": 81,
+    "exact": 439,
+    "staves": 669
+   },
+   "p2c_clean": {
+    "staff_recall": 0.9893,
+    "SER_pct": 1.477,
+    "NLA_pct": 98.162,
+    "PA_pct": 98.75,
+    "RA_pct": 98.958,
+    "exact_pct": 80.89,
+    "sec_per_page": 4.01,
+    "errors": 342,
+    "note_pitch": 125,
+    "duration": 22,
+    "exact": 745,
+    "staves": 921
+   },
+   "violin": {
+    "recall": 0.9949,
+    "pitch_acc": 0.8454,
+    "dur_acc": 0.9034,
+    "note_f1": 0.7645,
+    "key_right": 1.0
+   }
+  },
+  "v8a": {
+   "S1": {
+    "SER_pct": 0.4237,
+    "SER_final_barline_aside_pct": 0.3142,
+    "staves": 8768
+   },
+   "E1": {
+    "parts_on_time": 48,
+    "of": 48,
+    "onset_f1": 0.9091,
+    "bar_pitch_f1": 0.9693,
+    "onset_f1_per_score": [
+     0.9685,
+     0.8299,
+     0.9828,
+     0.8554
+    ]
+   },
+   "pages_clean": {
+    "staff_recall": 1.0,
+    "SER_pct": 2.124,
+    "NLA_pct": 97.185,
+    "PA_pct": 98.356,
+    "RA_pct": 98.731,
+    "exact_pct": 63.68,
+    "sec_per_page": 2.03,
+    "errors": 366,
+    "note_pitch": 161,
+    "duration": 93,
+    "exact": 426,
+    "staves": 669
+   },
+   "p2c_clean": {
+    "staff_recall": 0.9893,
+    "SER_pct": 1.546,
+    "NLA_pct": 98.092,
+    "PA_pct": 98.673,
+    "RA_pct": 98.964,
+    "exact_pct": 79.7,
+    "sec_per_page": 12.47,
+    "errors": 358,
+    "note_pitch": 134,
+    "duration": 31,
+    "exact": 734,
+    "staves": 921
+   },
+   "violin": {
+    "recall": 0.9949,
+    "pitch_acc": 0.8596,
+    "dur_acc": 0.9125,
+    "note_f1": 0.7937,
+    "key_right": 1.0
+   }
+  },
+  "v8pa": {
+   "S1": {
+    "SER_pct": 0.3898,
+    "SER_final_barline_aside_pct": 0.277,
+    "staves": 8768
+   },
+   "E1": {
+    "parts_on_time": 48,
+    "of": 48,
+    "onset_f1": 0.9363,
+    "bar_pitch_f1": 0.968,
+    "onset_f1_per_score": [
+     0.9713,
+     0.8876,
+     0.9825,
+     0.9037
+    ]
+   },
+   "pages_clean": {
+    "staff_recall": 1.0,
+    "SER_pct": 1.834,
+    "NLA_pct": 97.588,
+    "PA_pct": 98.678,
+    "RA_pct": 98.865,
+    "exact_pct": 66.97,
+    "sec_per_page": 1.18,
+    "errors": 316,
+    "note_pitch": 138,
+    "duration": 74,
+    "exact": 448,
+    "staves": 669
+   },
+   "p2c_clean": {
+    "staff_recall": 0.9893,
+    "SER_pct": 1.516,
+    "NLA_pct": 98.093,
+    "PA_pct": 98.68,
+    "RA_pct": 98.908,
+    "exact_pct": 80.02,
+    "sec_per_page": 1.46,
+    "errors": 351,
+    "note_pitch": 128,
+    "duration": 28,
+    "exact": 737,
+    "staves": 921
+   },
+   "violin": {
+    "recall": 0.9949,
+    "pitch_acc": 0.8545,
+    "dur_acc": 0.9135,
+    "note_f1": 0.7872,
+    "key_right": 1.0
+   }
+  }
+ },
+ "clauses": {
+  "v8pa": {
+   "S1 test SER not above v8p's": true,
+   "corrected P2 clean errors not above v8p's": false,
+   "one of the two at least 5 % lower": false,
+   "P1 clean SER at most 0.15 points above v8's": true,
+   "E1 48 parts on time": true,
+   "E1 onset F1 within 0.01 of v8's": true
+  },
+  "v8a": {
+   "S1 test SER not above v8p's": false,
+   "corrected P2 clean errors not above v8p's": false,
+   "one of the two at least 5 % lower": false,
+   "P1 clean SER at most 0.15 points above v8's": true,
+   "E1 48 parts on time": true,
+   "E1 onset F1 within 0.01 of v8's": false
+  }
+ },
+ "verdict": "v8p stays; the attention layers remain an option of the reader class",
+ "bootstrap_SER_points_against_v8p": {
+  "v8a": {
+   "pages_clean": {
+    "pages": 80,
+    "diff": 0.1741,
+    "ci95": [
+     0.0155,
+     0.3344
+    ],
+    "share_not_better": 0.9848
+   },
+   "p2c_clean": {
+    "pages": 82,
+    "diff": 0.0691,
+    "ci95": [
+     -0.0405,
+     0.1803
+    ],
+    "share_not_better": 0.8969
+   }
+  },
+  "v8pa": {
+   "pages_clean": {
+    "pages": 80,
+    "diff": -0.1161,
+    "ci95": [
+     -0.2201,
+     -0.0169
+    ],
+    "share_not_better": 0.0141
+   },
+   "p2c_clean": {
+    "pages": 82,
+    "diff": 0.0389,
+    "ci95": [
+     -0.032,
+     0.1077
+    ],
+    "share_not_better": 0.8752
+   }
+  }
+ }
+}

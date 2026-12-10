@@ -1,0 +1,807 @@
+{
+ "fonts": {
+  "v8": {
+   "Leipzig": {
+    "staff_recall": 0.9893,
+    "SER_pct": 2.634,
+    "NLA_pct": 96.708,
+    "PA_pct": 97.7,
+    "RA_pct": 98.256,
+    "exact_pct": 70.03,
+    "sec_per_page": 1.63,
+    "staves": 921,
+    "tokens": 23159,
+    "errors": 610,
+    "note_pitch": 257,
+    "duration": 92,
+    "exact": 645,
+    "end_to_end_pct": 95.67
+   },
+   "Bravura": {
+    "staff_recall": 0.9903,
+    "SER_pct": 2.887,
+    "NLA_pct": 96.457,
+    "PA_pct": 97.475,
+    "RA_pct": 98.443,
+    "exact_pct": 70.21,
+    "sec_per_page": 1.44,
+    "staves": 923,
+    "tokens": 23139,
+    "errors": 668,
+    "note_pitch": 312,
+    "duration": 99,
+    "exact": 648,
+    "end_to_end_pct": 95.52
+   },
+   "Gootville": {
+    "staff_recall": 0.9946,
+    "SER_pct": 3.64,
+    "NLA_pct": 95.37,
+    "PA_pct": 96.434,
+    "RA_pct": 97.929,
+    "exact_pct": 69.55,
+    "sec_per_page": 1.63,
+    "staves": 926,
+    "tokens": 23102,
+    "errors": 841,
+    "note_pitch": 419,
+    "duration": 89,
+    "exact": 644,
+    "end_to_end_pct": 94.86
+   },
+   "Leland": {
+    "staff_recall": 0.9957,
+    "SER_pct": 2.874,
+    "NLA_pct": 96.425,
+    "PA_pct": 97.444,
+    "RA_pct": 98.31,
+    "exact_pct": 70.46,
+    "sec_per_page": 1.7,
+    "staves": 931,
+    "tokens": 23139,
+    "errors": 665,
+    "note_pitch": 299,
+    "duration": 94,
+    "exact": 656,
+    "end_to_end_pct": 96.01
+   },
+   "Petaluma": {
+    "staff_recall": 0.9958,
+    "SER_pct": 7.619,
+    "NLA_pct": 92.174,
+    "PA_pct": 94.216,
+    "RA_pct": 96.422,
+    "exact_pct": 25.16,
+    "sec_per_page": 1.84,
+    "staves": 942,
+    "tokens": 23141,
+    "errors": 1763,
+    "note_pitch": 664,
+    "duration": 167,
+    "exact": 237,
+    "end_to_end_pct": 91.79
+   }
+  },
+  "v8f": {
+   "Leipzig": {
+    "staff_recall": 0.9893,
+    "SER_pct": 2.431,
+    "NLA_pct": 97.003,
+    "PA_pct": 97.806,
+    "RA_pct": 98.495,
+    "exact_pct": 72.96,
+    "sec_per_page": 1.9,
+    "staves": 921,
+    "tokens": 23159,
+    "errors": 563,
+    "note_pitch": 249,
+    "duration": 62,
+    "exact": 672,
+    "end_to_end_pct": 95.97
+   },
+   "Bravura": {
+    "staff_recall": 0.9903,
+    "SER_pct": 2.654,
+    "NLA_pct": 96.797,
+    "PA_pct": 97.633,
+    "RA_pct": 98.626,
+    "exact_pct": 73.35,
+    "sec_per_page": 2.21,
+    "staves": 923,
+    "tokens": 23139,
+    "errors": 614,
+    "note_pitch": 287,
+    "duration": 73,
+    "exact": 677,
+    "end_to_end_pct": 95.86
+   },
+   "Gootville": {
+    "staff_recall": 0.9946,
+    "SER_pct": 3.376,
+    "NLA_pct": 95.76,
+    "PA_pct": 96.685,
+    "RA_pct": 98.162,
+    "exact_pct": 71.38,
+    "sec_per_page": 1.61,
+    "staves": 926,
+    "tokens": 23102,
+    "errors": 780,
+    "note_pitch": 393,
+    "duration": 75,
+    "exact": 661,
+    "end_to_end_pct": 95.24
+   },
+   "Leland": {
+    "staff_recall": 0.9957,
+    "SER_pct": 2.636,
+    "NLA_pct": 96.739,
+    "PA_pct": 97.581,
+    "RA_pct": 98.556,
+    "exact_pct": 72.72,
+    "sec_per_page": 1.74,
+    "staves": 931,
+    "tokens": 23139,
+    "errors": 610,
+    "note_pitch": 288,
+    "duration": 71,
+    "exact": 677,
+    "end_to_end_pct": 96.32
+   },
+   "Petaluma": {
+    "staff_recall": 0.9958,
+    "SER_pct": 6.205,
+    "NLA_pct": 93.474,
+    "PA_pct": 95.068,
+    "RA_pct": 96.939,
+    "exact_pct": 33.44,
+    "sec_per_page": 1.68,
+    "staves": 942,
+    "tokens": 23141,
+    "errors": 1436,
+    "note_pitch": 544,
+    "duration": 151,
+    "exact": 315,
+    "end_to_end_pct": 93.08
+   }
+  },
+  "v8c": {
+   "Leipzig": {
+    "staff_recall": 0.9893,
+    "SER_pct": 2.466,
+    "NLA_pct": 96.94,
+    "PA_pct": 97.958,
+    "RA_pct": 98.394,
+    "exact_pct": 71.88,
+    "sec_per_page": 1.71,
+    "staves": 921,
+    "tokens": 23159,
+    "errors": 571,
+    "note_pitch": 235,
+    "duration": 99,
+    "exact": 662,
+    "end_to_end_pct": 95.9
+   },
+   "Bravura": {
+    "staff_recall": 0.9903,
+    "SER_pct": 2.749,
+    "NLA_pct": 96.651,
+    "PA_pct": 97.638,
+    "RA_pct": 98.55,
+    "exact_pct": 71.61,
+    "sec_per_page": 2.26,
+    "staves": 923,
+    "tokens": 23139,
+    "errors": 636,
+    "note_pitch": 298,
+    "duration": 100,
+    "exact": 661,
+    "end_to_end_pct": 95.71
+   },
+   "Gootville": {
+    "staff_recall": 0.9946,
+    "SER_pct": 3.407,
+    "NLA_pct": 95.703,
+    "PA_pct": 96.831,
+    "RA_pct": 98.035,
+    "exact_pct": 69.98,
+    "sec_per_page": 1.63,
+    "staves": 926,
+    "tokens": 23102,
+    "errors": 787,
+    "note_pitch": 381,
+    "duration": 103,
+    "exact": 648,
+    "end_to_end_pct": 95.19
+   },
+   "Leland": {
+    "staff_recall": 0.9957,
+    "SER_pct": 2.688,
+    "NLA_pct": 96.639,
+    "PA_pct": 97.62,
+    "RA_pct": 98.418,
+    "exact_pct": 71.64,
+    "sec_per_page": 1.51,
+    "staves": 931,
+    "tokens": 23139,
+    "errors": 622,
+    "note_pitch": 282,
+    "duration": 94,
+    "exact": 667,
+    "end_to_end_pct": 96.22
+   },
+   "Petaluma": {
+    "staff_recall": 0.9958,
+    "SER_pct": 7.243,
+    "NLA_pct": 92.241,
+    "PA_pct": 94.184,
+    "RA_pct": 96.696,
+    "exact_pct": 27.81,
+    "sec_per_page": 1.46,
+    "staves": 942,
+    "tokens": 23141,
+    "errors": 1676,
+    "note_pitch": 698,
+    "duration": 165,
+    "exact": 262,
+    "end_to_end_pct": 91.85
+   }
+  }
+ },
+ "guards": {
+  "P1_clean_SER": {
+   "v8": 2.89,
+   "v8f": 3.006,
+   "v8c": 2.971
+  },
+  "P2_clean_SER": {
+   "v8": 2.383,
+   "v8f": 2.279,
+   "v8c": 2.179
+  },
+  "S1": {
+   "v8": {
+    "SER_pct": 0.4901,
+    "SER_final_barline_aside_pct": 0.3621,
+    "staves": 8768
+   },
+   "v8f": {
+    "SER_pct": 0.4863,
+    "SER_final_barline_aside_pct": 0.3586,
+    "staves": 8768
+   },
+   "v8c": {
+    "SER_pct": 0.4896,
+    "SER_final_barline_aside_pct": 0.3611,
+    "staves": 8768
+   }
+  },
+  "E1": {
+   "v8": {
+    "parts_on_time": 48,
+    "of": 48,
+    "onset_f1": 0.9313,
+    "bar_pitch_f1": 0.9724,
+    "onset_f1_per_score": [
+     0.9731,
+     0.8827,
+     0.9664,
+     0.903
+    ]
+   },
+   "v8f": {
+    "parts_on_time": 48,
+    "of": 48,
+    "onset_f1": 0.917,
+    "bar_pitch_f1": 0.9731,
+    "onset_f1_per_score": [
+     0.9696,
+     0.8825,
+     0.9071,
+     0.9087
+    ]
+   },
+   "v8c": {
+    "parts_on_time": 48,
+    "of": 48,
+    "onset_f1": 0.9138,
+    "bar_pitch_f1": 0.9721,
+    "onset_f1_per_score": [
+     0.9627,
+     0.8835,
+     0.9071,
+     0.902
+    ]
+   }
+  },
+  "scanned_violin_pages": {
+   "v8": {
+    "truth_notes": 988,
+    "read_notes": 927,
+    "paired": 926,
+    "recall": 0.9372,
+    "pitch_acc": 0.6998,
+    "dur_acc": 0.9017,
+    "both_acc": 0.6307,
+    "note_f1": 0.6099,
+    "outside_crop": 12,
+    "unmatched_systems": 0,
+    "key_right": 0.6129,
+    "key_systems": 31
+   },
+   "v8f": {
+    "truth_notes": 988,
+    "read_notes": 927,
+    "paired": 926,
+    "recall": 0.9372,
+    "pitch_acc": 0.6965,
+    "dur_acc": 0.8985,
+    "both_acc": 0.6285,
+    "note_f1": 0.6078,
+    "outside_crop": 12,
+    "unmatched_systems": 0,
+    "key_right": 0.6129,
+    "key_systems": 31
+   },
+   "v8c": {
+    "truth_notes": 988,
+    "read_notes": 927,
+    "paired": 926,
+    "recall": 0.9372,
+    "pitch_acc": 0.7009,
+    "dur_acc": 0.8996,
+    "both_acc": 0.6328,
+    "note_f1": 0.612,
+    "outside_crop": 12,
+    "unmatched_systems": 0,
+    "key_right": 0.6129,
+    "key_systems": 31
+   }
+  }
+ },
+ "bootstrap": {
+  "Leipzig v8f - v8 (SER points)": {
+   "pages": 82,
+   "diff": -0.2029,
+   "ci95": [
+    -0.3227,
+    -0.1127
+   ],
+   "share_not_better": 0.0
+  },
+  "Leipzig v8c - v8 (SER points)": {
+   "pages": 82,
+   "diff": -0.1684,
+   "ci95": [
+    -0.3211,
+    -0.058
+   ],
+   "share_not_better": 0.0002
+  },
+  "Leipzig v8f - v8c (SER points)": {
+   "pages": 82,
+   "diff": -0.0345,
+   "ci95": [
+    -0.1164,
+    0.0444
+   ],
+   "share_not_better": 0.217
+  },
+  "Bravura v8f - v8 (SER points)": {
+   "pages": 82,
+   "diff": -0.2334,
+   "ci95": [
+    -0.3812,
+    -0.1201
+   ],
+   "share_not_better": 0.0
+  },
+  "Bravura v8c - v8 (SER points)": {
+   "pages": 82,
+   "diff": -0.1383,
+   "ci95": [
+    -0.2516,
+    -0.0424
+   ],
+   "share_not_better": 0.0005
+  },
+  "Bravura v8f - v8c (SER points)": {
+   "pages": 82,
+   "diff": -0.0951,
+   "ci95": [
+    -0.1949,
+    -0.0041
+   ],
+   "share_not_better": 0.0246
+  },
+  "Gootville v8f - v8 (SER points)": {
+   "pages": 83,
+   "diff": -0.264,
+   "ci95": [
+    -0.4506,
+    -0.1218
+   ],
+   "share_not_better": 0.0
+  },
+  "Gootville v8c - v8 (SER points)": {
+   "pages": 83,
+   "diff": -0.2337,
+   "ci95": [
+    -0.4647,
+    -0.0639
+   ],
+   "share_not_better": 0.0007
+  },
+  "Gootville v8f - v8c (SER points)": {
+   "pages": 83,
+   "diff": -0.0303,
+   "ci95": [
+    -0.105,
+    0.0514
+   ],
+   "share_not_better": 0.2418
+  },
+  "Leland v8f - v8 (SER points)": {
+   "pages": 84,
+   "diff": -0.2377,
+   "ci95": [
+    -0.3963,
+    -0.1138
+   ],
+   "share_not_better": 0.0
+  },
+  "Leland v8c - v8 (SER points)": {
+   "pages": 84,
+   "diff": -0.1858,
+   "ci95": [
+    -0.3277,
+    -0.0764
+   ],
+   "share_not_better": 0.0
+  },
+  "Leland v8f - v8c (SER points)": {
+   "pages": 84,
+   "diff": -0.0519,
+   "ci95": [
+    -0.1196,
+    0.0125
+   ],
+   "share_not_better": 0.0641
+  },
+  "Petaluma v8f - v8 (SER points)": {
+   "pages": 84,
+   "diff": -1.4131,
+   "ci95": [
+    -1.762,
+    -1.0678
+   ],
+   "share_not_better": 0.0
+  },
+  "Petaluma v8c - v8 (SER points)": {
+   "pages": 84,
+   "diff": -0.376,
+   "ci95": [
+    -0.6066,
+    -0.1403
+   ],
+   "share_not_better": 0.001
+  },
+  "Petaluma v8f - v8c (SER points)": {
+   "pages": 84,
+   "diff": -1.0371,
+   "ci95": [
+    -1.4018,
+    -0.6874
+   ],
+   "share_not_better": 0.0
+  }
+ },
+ "glyphs": {
+  "v8": {
+   "Leipzig": {
+    "time_signatures": [
+     251,
+     251
+    ],
+    "key_signatures": [
+     746,
+     757
+    ],
+    "clefs": [
+     916,
+     921
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 57,
+    "accidental_only": 99
+   },
+   "Bravura": {
+    "time_signatures": [
+     246,
+     251
+    ],
+    "key_signatures": [
+     737,
+     757
+    ],
+    "clefs": [
+     916,
+     923
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 55,
+    "accidental_only": 124
+   },
+   "Gootville": {
+    "time_signatures": [
+     248,
+     251
+    ],
+    "key_signatures": [
+     741,
+     762
+    ],
+    "clefs": [
+     910,
+     926
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 68,
+    "accidental_only": 180
+   },
+   "Leland": {
+    "time_signatures": [
+     251,
+     251
+    ],
+    "key_signatures": [
+     749,
+     767
+    ],
+    "clefs": [
+     923,
+     931
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 4,
+    "fermata_missed": 58,
+    "accidental_only": 124
+   },
+   "Petaluma": {
+    "time_signatures": [
+     0,
+     251
+    ],
+    "key_signatures": [
+     571,
+     777
+    ],
+    "clefs": [
+     937,
+     942
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 54,
+    "key_one_sharp_too_many": 194,
+    "fermata_missed": 140,
+    "accidental_only": 442
+   }
+  },
+  "v8f": {
+   "Leipzig": {
+    "time_signatures": [
+     251,
+     251
+    ],
+    "key_signatures": [
+     745,
+     757
+    ],
+    "clefs": [
+     917,
+     921
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 55,
+    "accidental_only": 104
+   },
+   "Bravura": {
+    "time_signatures": [
+     246,
+     251
+    ],
+    "key_signatures": [
+     735,
+     757
+    ],
+    "clefs": [
+     916,
+     923
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 51,
+    "accidental_only": 114
+   },
+   "Gootville": {
+    "time_signatures": [
+     248,
+     251
+    ],
+    "key_signatures": [
+     735,
+     762
+    ],
+    "clefs": [
+     913,
+     926
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 60,
+    "accidental_only": 180
+   },
+   "Leland": {
+    "time_signatures": [
+     251,
+     251
+    ],
+    "key_signatures": [
+     750,
+     767
+    ],
+    "clefs": [
+     924,
+     931
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 4,
+    "fermata_missed": 52,
+    "accidental_only": 128
+   },
+   "Petaluma": {
+    "time_signatures": [
+     0,
+     251
+    ],
+    "key_signatures": [
+     691,
+     777
+    ],
+    "clefs": [
+     939,
+     942
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 54,
+    "key_one_sharp_too_many": 75,
+    "fermata_missed": 85,
+    "accidental_only": 334
+   }
+  },
+  "v8c": {
+   "Leipzig": {
+    "time_signatures": [
+     251,
+     251
+    ],
+    "key_signatures": [
+     745,
+     757
+    ],
+    "clefs": [
+     916,
+     921
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 53,
+    "accidental_only": 99
+   },
+   "Bravura": {
+    "time_signatures": [
+     246,
+     251
+    ],
+    "key_signatures": [
+     736,
+     757
+    ],
+    "clefs": [
+     916,
+     923
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 1,
+    "fermata_missed": 50,
+    "accidental_only": 120
+   },
+   "Gootville": {
+    "time_signatures": [
+     247,
+     251
+    ],
+    "key_signatures": [
+     735,
+     762
+    ],
+    "clefs": [
+     912,
+     926
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 0,
+    "fermata_missed": 64,
+    "accidental_only": 168
+   },
+   "Leland": {
+    "time_signatures": [
+     251,
+     251
+    ],
+    "key_signatures": [
+     750,
+     767
+    ],
+    "clefs": [
+     924,
+     931
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 0,
+    "key_one_sharp_too_many": 4,
+    "fermata_missed": 50,
+    "accidental_only": 127
+   },
+   "Petaluma": {
+    "time_signatures": [
+     0,
+     251
+    ],
+    "key_signatures": [
+     642,
+     777
+    ],
+    "clefs": [
+     938,
+     942
+    ],
+    "whole_notes": 301,
+    "whole_read_as_half": 41,
+    "key_one_sharp_too_many": 118,
+    "fermata_missed": 122,
+    "accidental_only": 419
+   }
+  }
+ },
+ "held_out_mean_SER": {
+  "v8": 5.247,
+  "v8f": 4.421,
+  "v8c": 4.966
+ },
+ "held_out_fall_pct": {
+  "v8f": 15.7,
+  "v8c": 5.4
+ },
+ "clauses": {
+  "(a) held-out fonts' mean SER falls >= 25 %": false,
+  "(b) P1 and P2 clean SER rise <= 0.15 points": true,
+  "(c) S1 SER, final barline aside, rises <= 0.02 points": true,
+  "(d) E1 48 parts on time, onset F1 >= base - 0.01": false
+ },
+ "verdict": "KEEP v8"
+}

@@ -1,0 +1,28 @@
+{
+ "tag": "test_v10p",
+ "snap": true,
+ "pages": {
+  "20": {
+   "bar_pitch_f1": 0.8616,
+   "top_note_acc": 0.9026,
+   "chord_recall": 0.6757,
+   "chord_precision": 0.6757,
+   "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+  },
+  "55": {
+   "bar_pitch_f1": 0.6022,
+   "top_note_acc": 0.6209,
+   "chord_recall": 0.4262,
+   "chord_precision": 0.3291,
+   "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+  },
+  "74": {
+   "bar_pitch_f1": 0.5046,
+   "top_note_acc": 0.6016,
+   "chord_recall": 0.4223,
+   "chord_precision": 0.4372,
+   "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+  }
+ },
+ "mean_bar_pitch_f1": 0.6561333333333333
+}

@@ -1,0 +1,354 @@
+{
+ "design_iteration": "D34",
+ "created": "2026-11-02",
+ "rule": "Adopt D34 only if:\n  (a) on R1 page 1 the number of correct instrument names (assets/benchmarks/real_score_pages.json, evaluator\n      scripts/eval_real_score_instruments.py) rises from 12 to at least 16 of 17, and the piano pair is found by a brace;\n  (b) on R1 all eight pages have the exact layout (the baseline after D33 is 7 of 8, page 7 split) and the held-out\n      pages 5-8 do not fall against output/real_score_pages/rach2_after.json;\n  (c) guards on P1 and P2, clean and photo, seed 0, reader v7, against the D33 run (output/eval_d33): staff recall\n      falls by at most 0.002, system-count accuracy does not fall, staff-level and part-level SER rise by at most\n      0.1 points;\n  (d) guard on E1 against output/eval_d33/symphony.json: 48 of 48 parts end on time, staff-to-instrument assignment\n      accuracy falls by at most 0.005, mean onset F1 and mean bar-level pitch F1 each fall by at most 0.01.",
+ "adopted": false,
+ "clauses": {
+  "a_R1_instruments": {
+   "correct": {
+    "before": 12,
+    "after": 16,
+    "of": 17,
+    "need_at_least": 16
+   },
+   "piano_pair_by_brace": true,
+   "braces_after": [
+    [
+     10,
+     11
+    ]
+   ],
+   "after_rows": [
+    [
+     "Flute",
+     "Flute",
+     "ocr"
+    ],
+    [
+     "Oboe",
+     "Oboe",
+     "ocr"
+    ],
+    [
+     "Clarinet",
+     "Clarinet",
+     "ocr"
+    ],
+    [
+     "Bassoon",
+     "Bassoon",
+     "ocr"
+    ],
+    [
+     "Horn",
+     "Horn",
+     "group-label"
+    ],
+    [
+     "Horn",
+     "Horn",
+     "group-label"
+    ],
+    [
+     "Trumpet",
+     "Trumpet",
+     "ocr"
+    ],
+    [
+     "Trombone",
+     "Trombone",
+     "ocr"
+    ],
+    [
+     "Trombone",
+     "Violin",
+     "clef"
+    ],
+    [
+     "Timpani",
+     "Timpani",
+     "ocr"
+    ],
+    [
+     "Piano",
+     "Piano",
+     "ocr"
+    ],
+    [
+     "Piano",
+     "Piano",
+     "ocr"
+    ],
+    [
+     "Violin",
+     "Violin",
+     "ocr"
+    ],
+    [
+     "Violin",
+     "Violin",
+     "ocr"
+    ],
+    [
+     "Viola",
+     "Viola",
+     "ocr"
+    ],
+    [
+     "Cello",
+     "Cello",
+     "ocr"
+    ],
+    [
+     "Contrabass",
+     "Contrabass",
+     "ocr"
+    ]
+   ],
+   "ok": true
+  },
+  "b_R1_layout": {
+   "all_layout_exact": {
+    "before": 7,
+    "after": 8,
+    "of": 8
+   },
+   "held_out_layout_exact": {
+    "before": 3,
+    "after": 4
+   },
+   "spurious": {
+    "before": 0,
+    "after": 0
+   },
+   "missing": {
+    "before": 0,
+    "after": 0
+   },
+   "per_page": {
+    "1": {
+     "truth": [
+      17
+     ],
+     "before": [
+      17
+     ],
+     "after": [
+      17
+     ]
+    },
+    "2": {
+     "truth": [
+      8,
+      9
+     ],
+     "before": [
+      8,
+      9
+     ],
+     "after": [
+      8,
+      9
+     ]
+    },
+    "3": {
+     "truth": [
+      9,
+      10
+     ],
+     "before": [
+      9,
+      10
+     ],
+     "after": [
+      9,
+      10
+     ]
+    },
+    "4": {
+     "truth": [
+      10,
+      7
+     ],
+     "before": [
+      10,
+      7
+     ],
+     "after": [
+      10,
+      7
+     ]
+    },
+    "5": {
+     "truth": [
+      9,
+      11
+     ],
+     "before": [
+      9,
+      11
+     ],
+     "after": [
+      9,
+      11
+     ]
+    },
+    "6": {
+     "truth": [
+      11,
+      11
+     ],
+     "before": [
+      11,
+      11
+     ],
+     "after": [
+      11,
+      11
+     ]
+    },
+    "7": {
+     "truth": [
+      11,
+      9
+     ],
+     "before": [
+      4,
+      7,
+      9
+     ],
+     "after": [
+      11,
+      9
+     ]
+    },
+    "8": {
+     "truth": [
+      9,
+      10
+     ],
+     "before": [
+      9,
+      10
+     ],
+     "after": [
+      9,
+      10
+     ]
+    }
+   },
+   "ok": true
+  },
+  "c_page_guards": {
+   "P1_clean": {
+    "staff_recall": {
+     "base": 1.0,
+     "after": 1.0
+    },
+    "system_count_acc": {
+     "base": 1.0,
+     "after": 1.0
+    },
+    "staff_SER": {
+     "base": 0.03307607497243661,
+     "after": 0.036847908083328496
+    },
+    "part_SER": {
+     "base": 0.03441962651043574,
+     "after": 0.03789820578542658
+    },
+    "ok": false
+   },
+   "P1_photo": {
+    "staff_recall": {
+     "base": 0.9910313901345291,
+     "after": 0.9910313901345291
+    },
+    "system_count_acc": {
+     "base": 0.9875,
+     "after": 0.9875
+    },
+    "staff_SER": {
+     "base": 0.04200940070505288,
+     "after": 0.054465334900117506
+    },
+    "part_SER": {
+     "base": 0.04876113755645063,
+     "after": 0.0631636763090443
+    },
+    "ok": false
+   },
+   "P2_clean": {
+    "staff_recall": {
+     "base": 0.9912376779846659,
+     "after": 0.9912376779846659
+    },
+    "system_count_acc": {
+     "base": 0.9875,
+     "after": 0.9875
+    },
+    "staff_SER": {
+     "base": 0.05427030787963124,
+     "after": 0.05857540441815968
+    },
+    "part_SER": {
+     "base": 0.06562938169976028,
+     "after": 0.07010719616445792
+    },
+    "ok": false
+   },
+   "P2_photo": {
+    "staff_recall": {
+     "base": 0.9507119386637459,
+     "after": 0.9507119386637459
+    },
+    "system_count_acc": {
+     "base": 0.9625,
+     "after": 0.9625
+    },
+    "staff_SER": {
+     "base": 0.05421142908729801,
+     "after": 0.058950979507086755
+    },
+    "part_SER": {
+     "base": 0.06933827852910579,
+     "after": 0.0816409606947397
+    },
+    "ok": false
+   },
+   "ok": false
+  },
+  "d_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "assign_acc": {
+    "base": 0.9963,
+    "after": 0.9963,
+    "need_at_least": 0.9913
+   },
+   "mean_onset_f1": {
+    "base": 0.8906,
+    "after": 0.8906,
+    "need_at_least": 0.8805999999999999
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9538,
+    "after": 0.9538,
+    "need_at_least": 0.9438
+   },
+   "ok": true
+  }
+ },
+ "inputs": {
+  "inst_before": "output/real_score_pages/instruments_before.json",
+  "inst_after": "output/real_score_pages/instruments_after.json",
+  "layout_before": "output/real_score_pages/rach2_after.json",
+  "layout_after": "output/real_score_pages/rach2_after_d34.json",
+  "base_eval": "output/eval_d33",
+  "after_eval": "output/eval_d34",
+  "out": "output/eval_d34/verdict.json"
+ }
+}

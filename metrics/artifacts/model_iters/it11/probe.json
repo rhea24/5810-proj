@@ -1,0 +1,554 @@
+{
+ "reader v8 as it is": {
+  "val": {
+   "SER_pct": 0.4563,
+   "errors": 955,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8112,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     112,
+     143
+    ],
+    "10-99": [
+     58,
+     825
+    ],
+    "100-999": [
+     24,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    194,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "dev": {
+   "SER_pct": 1.5353,
+   "errors": 211,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 405,
+   "wrong_notes": {
+    "never": [
+     2,
+     2
+    ],
+    "1-9": [
+     80,
+     80
+    ],
+    "10-99": [
+     66,
+     289
+    ],
+    "100-999": [
+     28,
+     733
+    ],
+    "1,000-9,999": [
+     19,
+     4352
+    ],
+    "10,000+": [
+     10,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    148,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    91,
+    165
+   ]
+  }
+ },
+ "plain layer, trained on": {
+  "val": {
+   "SER_pct": 0.4358,
+   "errors": 912,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8148,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     98,
+     143
+    ],
+    "10-99": [
+     44,
+     825
+    ],
+    "100-999": [
+     29,
+     5591
+    ],
+    "1,000-9,999": [
+     27,
+     46934
+    ],
+    "10,000+": [
+     8,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    166,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    64,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    1,
+    19
+   ]
+  },
+  "dev": {
+   "SER_pct": 0.9678,
+   "errors": 133,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 464,
+   "wrong_notes": {
+    "never": [
+     2,
+     2
+    ],
+    "1-9": [
+     55,
+     80
+    ],
+    "10-99": [
+     16,
+     289
+    ],
+    "100-999": [
+     27,
+     733
+    ],
+    "1,000-9,999": [
+     17,
+     4352
+    ],
+    "10,000+": [
+     10,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    73,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    54,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    26,
+    165
+   ]
+  }
+ },
+ "parts layer, no decay": {
+  "val": {
+   "SER_pct": 0.4128,
+   "errors": 864,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8176,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     73,
+     143
+    ],
+    "10-99": [
+     27,
+     825
+    ],
+    "100-999": [
+     23,
+     5591
+    ],
+    "1,000-9,999": [
+     28,
+     46934
+    ],
+    "10,000+": [
+     13,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    124,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    64,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "dev": {
+   "SER_pct": 0.6694,
+   "errors": 92,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 499,
+   "wrong_notes": {
+    "never": [
+     2,
+     2
+    ],
+    "1-9": [
+     20,
+     80
+    ],
+    "10-99": [
+     12,
+     289
+    ],
+    "100-999": [
+     26,
+     733
+    ],
+    "1,000-9,999": [
+     17,
+     4352
+    ],
+    "10,000+": [
+     9,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    34,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    52,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    165
+   ]
+  }
+ },
+ "parts layer, keep 0.5": {
+  "val": {
+   "SER_pct": 0.3913,
+   "errors": 819,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8201,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     35,
+     143
+    ],
+    "10-99": [
+     18,
+     825
+    ],
+    "100-999": [
+     24,
+     5591
+    ],
+    "1,000-9,999": [
+     29,
+     46934
+    ],
+    "10,000+": [
+     15,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    77,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    68,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "dev": {
+   "SER_pct": 0.6039,
+   "errors": 83,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 505,
+   "wrong_notes": {
+    "never": [
+     1,
+     2
+    ],
+    "1-9": [
+     12,
+     80
+    ],
+    "10-99": [
+     10,
+     289
+    ],
+    "100-999": [
+     27,
+     733
+    ],
+    "1,000-9,999": [
+     17,
+     4352
+    ],
+    "10,000+": [
+     9,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    23,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    53,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    165
+   ]
+  }
+ },
+ "parts layer, keep 0.1": {
+  "val": {
+   "SER_pct": 0.3865,
+   "errors": 809,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8208,
+   "wrong_notes": {
+    "never": [
+     23,
+     24
+    ],
+    "1-9": [
+     19,
+     143
+    ],
+    "10-99": [
+     21,
+     825
+    ],
+    "100-999": [
+     25,
+     5591
+    ],
+    "1,000-9,999": [
+     31,
+     46934
+    ],
+    "10,000+": [
+     17,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    63,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    73,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "dev": {
+   "SER_pct": 0.6185,
+   "errors": 85,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 503,
+   "wrong_notes": {
+    "never": [
+     0,
+     2
+    ],
+    "1-9": [
+     9,
+     80
+    ],
+    "10-99": [
+     12,
+     289
+    ],
+    "100-999": [
+     30,
+     733
+    ],
+    "1,000-9,999": [
+     18,
+     4352
+    ],
+    "10,000+": [
+     9,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    21,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    165
+   ]
+  }
+ },
+ "parts layer, keep 0.01": {
+  "val": {
+   "SER_pct": 0.3885,
+   "errors": 813,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8208,
+   "wrong_notes": {
+    "never": [
+     20,
+     24
+    ],
+    "1-9": [
+     20,
+     143
+    ],
+    "10-99": [
+     23,
+     825
+    ],
+    "100-999": [
+     29,
+     5591
+    ],
+    "1,000-9,999": [
+     30,
+     46934
+    ],
+    "10,000+": [
+     15,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    63,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    74,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "dev": {
+   "SER_pct": 0.5967,
+   "errors": 82,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 506,
+   "wrong_notes": {
+    "never": [
+     0,
+     2
+    ],
+    "1-9": [
+     6,
+     80
+    ],
+    "10-99": [
+     12,
+     289
+    ],
+    "100-999": [
+     30,
+     733
+    ],
+    "1,000-9,999": [
+     18,
+     4352
+    ],
+    "10,000+": [
+     9,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    18,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    165
+   ]
+  }
+ }
+}

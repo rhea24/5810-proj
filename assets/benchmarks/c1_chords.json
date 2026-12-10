@@ -1,0 +1,319 @@
+{
+ "name": "C1 - chordal pages rendered with exact truth (D37)",
+ "created": "2026-11-02",
+ "truth": "the same MeasureEv.tokens() that writes P1 / P2 truth: chord-<pitch> tokens after the main (top) note, top-down; chordified homorhythmic voices (omr.data.corpus, D37 stage 2), tuplet-free windows of supported bars",
+ "cells": "stack size (main note + tones: 2 / 3 / 4+) x column density of the main note's written value (16th: sixteenth and shorter; 8th; quarter; half+: half and whole, the hollow stacks)",
+ "synth": {
+  "generator": "scripts/gen_synthetic.py pages --p-chord 0.35 --grand-staff-frac 0.6 --n 30 --workers 6 (chunk seeds = seed * 1000003 + start; pages sorted by file name, the first 40 kept, the rest deleted)",
+  "test_seed": 71,
+  "dev_seed": 72,
+  "note": "seed 71 is the reserved test seed (read once per rule); seed 72 the development set for epoch choice and thresholds; training seeds 0 / 5 / 6, other test seeds 11 / 12 / 61"
+ },
+ "real": {
+  "render": "scripts/render_corpus.py --chords --only-keys <keys> --seed 71 --pages-per-window 2: the seven keyboard / chordal works with --max-windows 8 --min-chords 4 --min-measures 2, then beethoven/opus18no4 with --max-windows 1 --min-chords 40 --min-measures 4 (its first window with >= 40 chord tones: bars 1-17)",
+  "held_out_keys": "assets/benchmarks/c1_real_keys.txt (qualified piece keys, excluded from every chord training render; P2's 80 pieces excluded by piece key; bwv846 is P2's)",
+  "cell_4plus_hollow_requirement": {
+   "required": 300,
+   "note": "see pool_census"
+  }
+ },
+ "pool_census": {
+  "date": "2026-11-03",
+  "question": "which works of the local music21 corpus, not in P2, not in the v8 training render (data/corpus_pages_train) and not in the D37 chord training render (data/corpus_chords_v9), carry (>= 4 tones, half / whole) stacks under the stage-2 conversion (homorhythmic chordify, register A1-F6, tuplet-free windows)?",
+  "result": "every Monteverdi madrigal realisation (49 works) and every Riemenschneider chorale realisation (20) is already used (P2 19 + 6, v8 train 27 + 13, chord train 30 + 14); of the 44 remaining free chordal works scanned (Beethoven / Haydn / Mozart quartets, Schoenberg op. 19 no. 6, Schumann, Verdi, Webern, Beach, Corelli, Johnson, Lusitano) the cell holds 6 tones in all (mozart/k156/movement3); the eight C1-real works hold 3. The cell cannot reach 300 real tones from this corpus: the (>= 4, half / whole) floor of clause (a) therefore reads the C1-synth test cell (seed 71: 565 tones) and the real cell is reported, not ruled - recorded here before any run (scratchpad census: pool_census2.py / census_c1_real.py)."
+ },
+ "sets": {
+  "synth-test": {
+   "meta": "data/synth_chords_test/meta.json",
+   "meta_sha256": "051d771396e330809a7f3ea7676518ccbf8ae87ec507e8f98ae37919dd3d53f8",
+   "pages": 40,
+   "staves": 293,
+   "chordal_staves": 291,
+   "chord_tones": 2991,
+   "tones_by_cell": {
+    "2x16th": 178,
+    "2x8th": 134,
+    "2xhalf+": 221,
+    "2xquarter": 85,
+    "3x16th": 320,
+    "3x8th": 308,
+    "3xhalf+": 414,
+    "3xquarter": 172,
+    "4+x8th": 302,
+    "4+xhalf+": 565,
+    "4+xquarter": 292
+   },
+   "cell_4plus_hollow": 565,
+   "sources": [
+    "synthetic"
+   ],
+   "windows": null,
+   "tones_by_source": null
+  },
+  "synth-dev": {
+   "meta": "data/synth_chords_dev/meta.json",
+   "meta_sha256": "edb5070f202c9eae5f7d67bd7d9533de726a09d84592bba51314ee3dbf1c54a5",
+   "pages": 40,
+   "staves": 291,
+   "chordal_staves": 288,
+   "chord_tones": 2794,
+   "tones_by_cell": {
+    "2x16th": 135,
+    "2x8th": 132,
+    "2xhalf+": 179,
+    "2xquarter": 84,
+    "3x16th": 336,
+    "3x8th": 224,
+    "3xhalf+": 412,
+    "3xquarter": 164,
+    "4+x8th": 303,
+    "4+xhalf+": 582,
+    "4+xquarter": 243
+   },
+   "cell_4plus_hollow": 582,
+   "sources": [
+    "synthetic"
+   ],
+   "windows": null,
+   "tones_by_source": null
+  },
+  "real": {
+   "meta": "data/corpus_chords_test/meta.json",
+   "meta_sha256": "1ce9b245acd2fa7fde424759dd1928f055f7331565a0b4bc191c0f7388867082",
+   "pages": 24,
+   "staves": 106,
+   "chordal_staves": 68,
+   "chord_tones": 1046,
+   "tones_by_cell": {
+    "2x16th": 127,
+    "2x8th": 289,
+    "2xhalf+": 14,
+    "2xquarter": 69,
+    "3x16th": 2,
+    "3x8th": 292,
+    "3xhalf+": 10,
+    "3xquarter": 150,
+    "4+x16th": 39,
+    "4+x8th": 51,
+    "4+xhalf+": 3
+   },
+   "cell_4plus_hollow": 3,
+   "sources": [
+    "beethoven/opus18no4.mxl",
+    "chopin/mazurka06-2.krn",
+    "handel/rinaldo/lascia_chio_pianga.mxl",
+    "joplin/maple_leaf_rag.mxl",
+    "mozart/k545/movement1_exposition.mxl",
+    "schoenberg/opus19/movement2.mxl",
+    "schumann_clara/polonaise_op1n2.mxl",
+    "verdi/ladonnaemobile.mxl"
+   ],
+   "windows": [
+    {
+     "source": "beethoven/opus18no4.mxl",
+     "bars": [
+      1,
+      17
+     ]
+    },
+    {
+     "source": "chopin/mazurka06-2.krn",
+     "bars": [
+      9,
+      12
+     ]
+    },
+    {
+     "source": "chopin/mazurka06-2.krn",
+     "bars": [
+      15,
+      17
+     ]
+    },
+    {
+     "source": "chopin/mazurka06-2.krn",
+     "bars": [
+      26,
+      29
+     ]
+    },
+    {
+     "source": "chopin/mazurka06-2.krn",
+     "bars": [
+      32,
+      39
+     ]
+    },
+    {
+     "source": "chopin/mazurka06-2.krn",
+     "bars": [
+      60,
+      62
+     ]
+    },
+    {
+     "source": "chopin/mazurka06-2.krn",
+     "bars": [
+      65,
+      69
+     ]
+    },
+    {
+     "source": "chopin/mazurka06-2.krn",
+     "bars": [
+      73,
+      75
+     ]
+    },
+    {
+     "source": "handel/rinaldo/lascia_chio_pianga.mxl",
+     "bars": [
+      1,
+      9
+     ]
+    },
+    {
+     "source": "handel/rinaldo/lascia_chio_pianga.mxl",
+     "bars": [
+      13,
+      15
+     ]
+    },
+    {
+     "source": "handel/rinaldo/lascia_chio_pianga.mxl",
+     "bars": [
+      26,
+      29
+     ]
+    },
+    {
+     "source": "handel/rinaldo/lascia_chio_pianga.mxl",
+     "bars": [
+      34,
+      37
+     ]
+    },
+    {
+     "source": "handel/rinaldo/lascia_chio_pianga.mxl",
+     "bars": [
+      42,
+      52
+     ]
+    },
+    {
+     "source": "joplin/maple_leaf_rag.mxl",
+     "bars": [
+      1,
+      7
+     ]
+    },
+    {
+     "source": "joplin/maple_leaf_rag.mxl",
+     "bars": [
+      12,
+      41
+     ]
+    },
+    {
+     "source": "joplin/maple_leaf_rag.mxl",
+     "bars": [
+      46,
+      85
+     ]
+    },
+    {
+     "source": "mozart/k545/movement1_exposition.mxl",
+     "bars": [
+      1,
+      12
+     ]
+    },
+    {
+     "source": "schoenberg/opus19/movement2.mxl",
+     "bars": [
+      1,
+      8
+     ]
+    },
+    {
+     "source": "schumann_clara/polonaise_op1n2.mxl",
+     "bars": [
+      4,
+      5
+     ]
+    },
+    {
+     "source": "schumann_clara/polonaise_op1n2.mxl",
+     "bars": [
+      30,
+      31
+     ]
+    },
+    {
+     "source": "verdi/ladonnaemobile.mxl",
+     "bars": [
+      1,
+      2
+     ]
+    },
+    {
+     "source": "verdi/ladonnaemobile.mxl",
+     "bars": [
+      22,
+      23
+     ]
+    }
+   ],
+   "tones_by_source": {
+    "beethoven/opus18no4.mxl": {
+     "2x8th": 11,
+     "2xhalf+": 1,
+     "2xquarter": 11,
+     "3xquarter": 24
+    },
+    "chopin/mazurka06-2.krn": {
+     "2xquarter": 8,
+     "3xquarter": 80
+    },
+    "handel/rinaldo/lascia_chio_pianga.mxl": {
+     "2x8th": 8,
+     "2xhalf+": 11,
+     "2xquarter": 31,
+     "3x8th": 10,
+     "3xhalf+": 10,
+     "3xquarter": 42
+    },
+    "joplin/maple_leaf_rag.mxl": {
+     "2x16th": 127,
+     "2x8th": 234,
+     "2xquarter": 8,
+     "3x8th": 256,
+     "4+x16th": 39,
+     "4+x8th": 48
+    },
+    "mozart/k545/movement1_exposition.mxl": {
+     "2xhalf+": 1,
+     "2xquarter": 7,
+     "3xquarter": 2
+    },
+    "schoenberg/opus19/movement2.mxl": {
+     "2x8th": 35,
+     "2xhalf+": 1,
+     "2xquarter": 2,
+     "3x16th": 2,
+     "4+x8th": 3,
+     "4+xhalf+": 3
+    },
+    "schumann_clara/polonaise_op1n2.mxl": {
+     "2x8th": 1,
+     "3x8th": 14,
+     "3xquarter": 2
+    },
+    "verdi/ladonnaemobile.mxl": {
+     "2xquarter": 2,
+     "3x8th": 12
+    }
+   }
+  }
+ }
+}

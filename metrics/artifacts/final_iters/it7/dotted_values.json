@@ -1,0 +1,563 @@
+{
+ "note_values_in_the_truth": {
+  "P2 (rendered 2026-10-07, first 80 pages)": {
+   "whole": 284,
+   "half.": 0,
+   "half": 1363,
+   "quarter.": 322,
+   "quarter": 8013,
+   "eighth.": 181,
+   "eighth": 4797,
+   "sixteenth.": 77,
+   "sixteenth": 839,
+   "notes": 15878
+  },
+  "real-music training pages (2026-11-02)": {
+   "whole": 792,
+   "half.": 21,
+   "half": 5324,
+   "quarter.": 1402,
+   "quarter": 38202,
+   "eighth.": 1074,
+   "eighth": 26084,
+   "sixteenth.": 108,
+   "sixteenth": 2204,
+   "notes": 75229
+  },
+  "font benchmark, Leipzig (2026-12-06)": {
+   "whole": 320,
+   "half.": 320,
+   "half": 1407,
+   "quarter.": 185,
+   "quarter": 7991,
+   "eighth.": 76,
+   "eighth": 4748,
+   "sixteenth.": 0,
+   "sixteenth": 836,
+   "notes": 15885
+  }
+ },
+ "note_values_under_a_fermata": {
+  "real-music training pages": {
+   "quarter": 3114,
+   "half": 1932,
+   "quarter.": 863,
+   "whole": 154,
+   "eighth": 23,
+   "half.": 18
+  },
+  "P2 pages": {
+   "quarter": 586,
+   "half": 293,
+   "quarter.": 133,
+   "whole": 19,
+   "eighth": 4
+  },
+  "font benchmark, Leipzig": {
+   "quarter": 584,
+   "half": 292,
+   "half.": 132,
+   "whole": 19,
+   "eighth": 4
+  }
+ },
+ "value_read_wrong": {
+  "Leipzig": {
+   "v8": {
+    "half.": [
+     83,
+     314
+    ],
+    "half. under a fermata": [
+     76,
+     130
+    ],
+    "half. plain": [
+     7,
+     184
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     8,
+     76
+    ],
+    "dotted": [
+     95,
+     575
+    ],
+    "undotted": [
+     62,
+     15208
+    ],
+    "errors": 610
+   },
+   "v8c": {
+    "half.": [
+     86,
+     314
+    ],
+    "half. under a fermata": [
+     79,
+     130
+    ],
+    "half. plain": [
+     7,
+     184
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     7,
+     76
+    ],
+    "dotted": [
+     97,
+     575
+    ],
+    "undotted": [
+     56,
+     15208
+    ],
+    "errors": 571
+   },
+   "v8f": {
+    "half.": [
+     65,
+     314
+    ],
+    "half. under a fermata": [
+     59,
+     130
+    ],
+    "half. plain": [
+     6,
+     184
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     8,
+     76
+    ],
+    "dotted": [
+     77,
+     575
+    ],
+    "undotted": [
+     53,
+     15208
+    ],
+    "errors": 563
+   }
+  },
+  "Bravura": {
+   "v8": {
+    "half.": [
+     85,
+     314
+    ],
+    "half. under a fermata": [
+     79,
+     130
+    ],
+    "half. plain": [
+     6,
+     184
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     4,
+     76
+    ],
+    "dotted": [
+     93,
+     575
+    ],
+    "undotted": [
+     61,
+     15200
+    ],
+    "errors": 668
+   },
+   "v8c": {
+    "half.": [
+     86,
+     314
+    ],
+    "half. under a fermata": [
+     80,
+     130
+    ],
+    "half. plain": [
+     6,
+     184
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     4,
+     76
+    ],
+    "dotted": [
+     94,
+     575
+    ],
+    "undotted": [
+     55,
+     15200
+    ],
+    "errors": 636
+   },
+   "v8f": {
+    "half.": [
+     65,
+     314
+    ],
+    "half. under a fermata": [
+     60,
+     130
+    ],
+    "half. plain": [
+     5,
+     184
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     5,
+     76
+    ],
+    "dotted": [
+     74,
+     575
+    ],
+    "undotted": [
+     57,
+     15200
+    ],
+    "errors": 614
+   }
+  },
+  "Gootville": {
+   "v8": {
+    "half.": [
+     84,
+     318
+    ],
+    "half. under a fermata": [
+     75,
+     132
+    ],
+    "half. plain": [
+     9,
+     186
+    ],
+    "quarter.": [
+     4,
+     184
+    ],
+    "eighth.": [
+     5,
+     76
+    ],
+    "dotted": [
+     93,
+     578
+    ],
+    "undotted": [
+     86,
+     15159
+    ],
+    "errors": 841
+   },
+   "v8c": {
+    "half.": [
+     86,
+     318
+    ],
+    "half. under a fermata": [
+     78,
+     132
+    ],
+    "half. plain": [
+     8,
+     186
+    ],
+    "quarter.": [
+     4,
+     184
+    ],
+    "eighth.": [
+     5,
+     76
+    ],
+    "dotted": [
+     95,
+     578
+    ],
+    "undotted": [
+     84,
+     15159
+    ],
+    "errors": 787
+   },
+   "v8f": {
+    "half.": [
+     67,
+     318
+    ],
+    "half. under a fermata": [
+     61,
+     132
+    ],
+    "half. plain": [
+     6,
+     186
+    ],
+    "quarter.": [
+     4,
+     184
+    ],
+    "eighth.": [
+     6,
+     76
+    ],
+    "dotted": [
+     77,
+     578
+    ],
+    "undotted": [
+     85,
+     15159
+    ],
+    "errors": 780
+   }
+  },
+  "Leland": {
+   "v8": {
+    "half.": [
+     78,
+     320
+    ],
+    "half. under a fermata": [
+     73,
+     132
+    ],
+    "half. plain": [
+     5,
+     188
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     10,
+     76
+    ],
+    "dotted": [
+     92,
+     581
+    ],
+    "undotted": [
+     58,
+     15176
+    ],
+    "errors": 665
+   },
+   "v8c": {
+    "half.": [
+     81,
+     320
+    ],
+    "half. under a fermata": [
+     76,
+     132
+    ],
+    "half. plain": [
+     5,
+     188
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     8,
+     76
+    ],
+    "dotted": [
+     93,
+     581
+    ],
+    "undotted": [
+     50,
+     15176
+    ],
+    "errors": 622
+   },
+   "v8f": {
+    "half.": [
+     63,
+     320
+    ],
+    "half. under a fermata": [
+     59,
+     132
+    ],
+    "half. plain": [
+     4,
+     188
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     9,
+     76
+    ],
+    "dotted": [
+     76,
+     581
+    ],
+    "undotted": [
+     48,
+     15176
+    ],
+    "errors": 610
+   }
+  },
+  "Petaluma": {
+   "v8": {
+    "half.": [
+     79,
+     320
+    ],
+    "half. under a fermata": [
+     69,
+     132
+    ],
+    "half. plain": [
+     10,
+     188
+    ],
+    "quarter.": [
+     3,
+     185
+    ],
+    "eighth.": [
+     13,
+     76
+    ],
+    "dotted": [
+     95,
+     581
+    ],
+    "undotted": [
+     250,
+     15165
+    ],
+    "errors": 1763
+   },
+   "v8c": {
+    "half.": [
+     85,
+     320
+    ],
+    "half. under a fermata": [
+     76,
+     132
+    ],
+    "half. plain": [
+     9,
+     188
+    ],
+    "quarter.": [
+     3,
+     185
+    ],
+    "eighth.": [
+     12,
+     76
+    ],
+    "dotted": [
+     100,
+     581
+    ],
+    "undotted": [
+     229,
+     15165
+    ],
+    "errors": 1676
+   },
+   "v8f": {
+    "half.": [
+     63,
+     320
+    ],
+    "half. under a fermata": [
+     55,
+     132
+    ],
+    "half. plain": [
+     8,
+     188
+    ],
+    "quarter.": [
+     4,
+     185
+    ],
+    "eighth.": [
+     12,
+     76
+    ],
+    "dotted": [
+     79,
+     581
+    ],
+    "undotted": [
+     238,
+     15165
+    ],
+    "errors": 1436
+   }
+  }
+ },
+ "v8f_minus_v8c_errors": {
+  "Leipzig": {
+   "all": -8,
+   "dotted_values": -20
+  },
+  "Bravura": {
+   "all": -22,
+   "dotted_values": -20
+  },
+  "Gootville": {
+   "all": -7,
+   "dotted_values": -18
+  },
+  "Leland": {
+   "all": -12,
+   "dotted_values": -17
+  },
+  "Petaluma": {
+   "all": -240,
+   "dotted_values": -21
+  }
+ }
+}

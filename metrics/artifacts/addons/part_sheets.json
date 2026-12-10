@@ -1,0 +1,979 @@
+{
+ "seed": 31,
+ "photo": 0.8,
+ "markings": false,
+ "ckpt": "runs/crnn_v3/best.pt",
+ "by_mode": {
+  "clean": {
+   "pieces": 10,
+   "parts": 36,
+   "SER_mean": 0.03529225695832338,
+   "PA_mean": 0.9750990575973212,
+   "instruments_correct": 0.9722222222222222,
+   "bar_count_correct": 0.6
+  },
+  "photo": {
+   "pieces": 10,
+   "parts": 36,
+   "SER_mean": 0.1215843471003865,
+   "PA_mean": 0.8854700225533693,
+   "instruments_correct": 0.7777777777777778,
+   "bar_count_correct": 0.6
+  }
+ },
+ "seconds": 7567.537771224976,
+ "rows": [
+  {
+   "piece": 0,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 2,
+   "measures": 15,
+   "SER": 0.04838709677419355,
+   "PA": 0.9726027397260274,
+   "RA": 0.9726027397260274,
+   "NLA": 0.9452054794520548,
+   "instruments_ok": 1,
+   "instruments": [
+    [
+     "Cello",
+     "header"
+    ],
+    [
+     "Contrabass",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Violoncello",
+    "Bass"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    15,
+    15
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "VIOLONCCHLO | VIOLONCCHLO | VIO1IONCELLO . | VIO1IONCELLO\ni | 1 | 11 ."
+   },
+   "tempo_expected": null,
+   "seconds": 163.5502953529358
+  },
+  {
+   "piece": 0,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 2,
+   "measures": 15,
+   "SER": 0.056451612903225805,
+   "PA": 0.9726027397260274,
+   "RA": 0.9726027397260274,
+   "NLA": 0.9452054794520548,
+   "instruments_ok": 0,
+   "instruments": [
+    [
+     "Piano",
+     "default"
+    ],
+    [
+     "Contrabass",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Violoncello",
+    "Bass"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    15,
+    15
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": ". . .ot | . . .ot | . . ."
+   },
+   "tempo_expected": null,
+   "seconds": 147.18930649757385
+  },
+  {
+   "piece": 1,
+   "mode": "clean",
+   "n_parts": 4,
+   "n_pages": 4,
+   "measures": 12,
+   "SER": 0.014450867052023121,
+   "PA": 0.9915254237288136,
+   "RA": 0.9915254237288136,
+   "NLA": 0.9872881355932204,
+   "instruments_ok": 4,
+   "instruments": [
+    [
+     "Bassoon",
+     "header"
+    ],
+    [
+     "Cello",
+     "header"
+    ],
+    [
+     "Timpani",
+     "header"
+    ],
+    [
+     "English Horn",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Bassoon",
+    "Violoncello",
+    "Timpani",
+    "English Horn"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "tempo": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "Andante"
+   },
+   "tempo_expected": 84,
+   "seconds": 271.4514636993408
+  },
+  {
+   "piece": 1,
+   "mode": "photo",
+   "n_parts": 4,
+   "n_pages": 4,
+   "measures": 12,
+   "SER": 0.08670520231213873,
+   "PA": 0.9110169491525424,
+   "RA": 0.9830508474576272,
+   "NLA": 0.902542372881356,
+   "instruments_ok": 4,
+   "instruments": [
+    [
+     "Bassoon",
+     "header"
+    ],
+    [
+     "Cello",
+     "header"
+    ],
+    [
+     "Timpani",
+     "header"
+    ],
+    [
+     "English Horn",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Bassoon",
+    "Violoncello",
+    "Timpani",
+    "English Horn"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "tempo": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "a Andante"
+   },
+   "tempo_expected": 84,
+   "seconds": 434.6172149181366
+  },
+  {
+   "piece": 2,
+   "mode": "clean",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 12,
+   "SER": 0.014354066985645933,
+   "PA": 0.9846153846153847,
+   "RA": 0.9923076923076923,
+   "NLA": 0.9846153846153847,
+   "instruments_ok": 3,
+   "instruments": [
+    [
+     "English Horn",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ],
+    [
+     "Piccolo",
+     "header"
+    ]
+   ],
+   "expected": [
+    "English Horn",
+    "Violin",
+    "Piccolo"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    12,
+    12,
+    12
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "ue Horn . | EnglishHorn\nAil . I | ue Horn . | EnglishHorn\nAil . I | . | ."
+   },
+   "tempo_expected": null,
+   "seconds": 278.49664759635925
+  },
+  {
+   "piece": 2,
+   "mode": "photo",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 12,
+   "SER": 0.019138755980861243,
+   "PA": 0.9846153846153847,
+   "RA": 0.9846153846153847,
+   "NLA": 0.9769230769230769,
+   "instruments_ok": 2,
+   "instruments": [
+    [
+     "English Horn",
+     "header"
+    ],
+    [
+     "Alto",
+     "ocr"
+    ],
+    [
+     "Piccolo",
+     "header"
+    ]
+   ],
+   "expected": [
+    "English Horn",
+    "Violin",
+    "Piccolo"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    12,
+    12,
+    12
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "mee Horn . | EnglishHormn\nAil . 1 | mee Horn . | EnglishHorm\nAl . 1 | . | ."
+   },
+   "tempo_expected": null,
+   "seconds": 513.7532436847687
+  },
+  {
+   "piece": 3,
+   "mode": "clean",
+   "n_parts": 4,
+   "n_pages": 4,
+   "measures": 13,
+   "SER": 0.029239766081871343,
+   "PA": 0.9724770642201835,
+   "RA": 0.9908256880733946,
+   "NLA": 0.9678899082568807,
+   "instruments_ok": 4,
+   "instruments": [
+    [
+     "Alto Saxophone",
+     "header"
+    ],
+    [
+     "English Horn",
+     "header"
+    ],
+    [
+     "Trumpet",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Alto Saxophone",
+    "English Horn",
+    "Trumpet in Bb",
+    "Violin II"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "tempo": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "Al Allegro wy e N a . ."
+   },
+   "tempo_expected": 132,
+   "seconds": 276.86878085136414
+  },
+  {
+   "piece": 3,
+   "mode": "photo",
+   "n_parts": 4,
+   "n_pages": 4,
+   "measures": 13,
+   "SER": 0.04093567251461988,
+   "PA": 0.9724770642201835,
+   "RA": 0.9862385321100917,
+   "NLA": 0.963302752293578,
+   "instruments_ok": 4,
+   "instruments": [
+    [
+     "Alto Saxophone",
+     "header"
+    ],
+    [
+     "English Horn",
+     "header"
+    ],
+    [
+     "Trumpet",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Alto Saxophone",
+    "English Horn",
+    "Trumpet in Bb",
+    "Violin II"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "tempo": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "Al Allegro wy e NN Py . ."
+   },
+   "tempo_expected": 132,
+   "seconds": 468.89227175712585
+  },
+  {
+   "piece": 4,
+   "mode": "clean",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 15,
+   "SER": 0.03773584905660377,
+   "PA": 0.9642857142857143,
+   "RA": 0.9928571428571429,
+   "NLA": 0.9571428571428572,
+   "instruments_ok": 3,
+   "instruments": [
+    [
+     "Alto Saxophone",
+     "header"
+    ],
+    [
+     "Timpani",
+     "header"
+    ],
+    [
+     "Cello",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Alto Saxophone",
+    "Timpani",
+    "Cello"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    15,
+    15,
+    15
+   ],
+   "tempo": {
+    "bpm": 96,
+    "source": "metronome",
+    "ocr": "3 =96 F"
+   },
+   "tempo_expected": 96,
+   "seconds": 143.68142747879028
+  },
+  {
+   "piece": 4,
+   "mode": "photo",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 15,
+   "SER": 0.16037735849056603,
+   "PA": 0.7928571428571428,
+   "RA": 0.8857142857142857,
+   "NLA": 0.7928571428571428,
+   "instruments_ok": 3,
+   "instruments": [
+    [
+     "Alto Saxophone",
+     "header"
+    ],
+    [
+     "Timpani",
+     "header"
+    ],
+    [
+     "Cello",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Alto Saxophone",
+    "Timpani",
+    "Cello"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    15,
+    15,
+    15
+   ],
+   "tempo": {
+    "bpm": 96,
+    "source": "metronome",
+    "ocr": "A 7 =96"
+   },
+   "tempo_expected": 96,
+   "seconds": 221.98215174674988
+  },
+  {
+   "piece": 5,
+   "mode": "clean",
+   "n_parts": 5,
+   "n_pages": 5,
+   "measures": 11,
+   "SER": 0.03723404255319149,
+   "PA": 0.988,
+   "RA": 0.976,
+   "NLA": 0.964,
+   "instruments_ok": 5,
+   "instruments": [
+    [
+     "Trumpet",
+     "header"
+    ],
+    [
+     "Contrabass",
+     "header"
+    ],
+    [
+     "Oboe",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ],
+    [
+     "Clarinet",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Trumpet in Bb",
+    "Contrabass",
+    "Oboe",
+    "Violin II",
+    "Clarinet in Bb"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    11,
+    11,
+    11,
+    11,
+    11
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "InBD 7 . | irumpetInBb\nAli. . oN | InBD 7 . | irumpetInBb\nAli. . oN | 7 . | 7 ."
+   },
+   "tempo_expected": null,
+   "seconds": 395.5003249645233
+  },
+  {
+   "piece": 5,
+   "mode": "photo",
+   "n_parts": 5,
+   "n_pages": 5,
+   "measures": 11,
+   "SER": 0.05053191489361702,
+   "PA": 0.98,
+   "RA": 0.972,
+   "NLA": 0.952,
+   "instruments_ok": 3,
+   "instruments": [
+    [
+     "Trumpet",
+     "header"
+    ],
+    [
+     "Bassoon",
+     "ocr"
+    ],
+    [
+     "Alto",
+     "ocr"
+    ],
+    [
+     "Violin",
+     "header"
+    ],
+    [
+     "Clarinet",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Trumpet in Bb",
+    "Contrabass",
+    "Oboe",
+    "Violin II",
+    "Clarinet in Bb"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    11,
+    11,
+    11,
+    11,
+    11
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "In6bO 7 | Irumpetin6b\nal. . SN | In6bO 7 | Irumpetin5b\nal. . SN | 6 7 | 6 7"
+   },
+   "tempo_expected": null,
+   "seconds": 682.8283004760742
+  },
+  {
+   "piece": 6,
+   "mode": "clean",
+   "n_parts": 5,
+   "n_pages": 5,
+   "measures": 14,
+   "SER": 0.03571428571428571,
+   "PA": 0.9686520376175548,
+   "RA": 0.9749216300940439,
+   "NLA": 0.9529780564263323,
+   "instruments_ok": 5,
+   "instruments": [
+    [
+     "Harp",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ],
+    [
+     "Horn",
+     "header"
+    ],
+    [
+     "Trombone",
+     "header"
+    ],
+    [
+     "Contrabass",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Harp",
+    "Violin",
+    "Horn in F",
+    "Trombone",
+    "Contrabass"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "2 Yaft#fow.fo#O | LiaLp\nA\nA .# Yaft#fow.fo#O | 24 1aPPen.te#o | diaip\nA | 2 ... | 24 1.2"
+   },
+   "tempo_expected": null,
+   "seconds": 237.8346185684204
+  },
+  {
+   "piece": 6,
+   "mode": "photo",
+   "n_parts": 5,
+   "n_pages": 5,
+   "measures": 14,
+   "SER": 0.226890756302521,
+   "PA": 0.786833855799373,
+   "RA": 0.780564263322884,
+   "NLA": 0.7711598746081505,
+   "instruments_ok": 4,
+   "instruments": [
+    [
+     "Harp",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ],
+    [
+     "Horn",
+     "header"
+    ],
+    [
+     "Trombone",
+     "header"
+    ],
+    [
+     "Piano",
+     "default"
+    ]
+   ],
+   "expected": [
+    "Harp",
+    "Violin",
+    "Horn in F",
+    "Trombone",
+    "Contrabass"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    19,
+    19,
+    19,
+    19,
+    0
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "# Yaftfes.te#22 | ssaip\nA # Yaftfes.te#22 | f4 1athes.fe#22 | ssaip\nA\nA .# 4 Yatffep..foef2 | .22 | 4 1.22"
+   },
+   "tempo_expected": null,
+   "seconds": 676.9375507831573
+  },
+  {
+   "piece": 7,
+   "mode": "clean",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 11,
+   "SER": 0.022727272727272728,
+   "PA": 0.9931506849315068,
+   "RA": 0.9931506849315068,
+   "NLA": 0.9931506849315068,
+   "instruments_ok": 3,
+   "instruments": [
+    [
+     "Contrabass",
+     "header"
+    ],
+    [
+     "Clarinet",
+     "header"
+    ],
+    [
+     "Alto",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Contrabass",
+    "Clarinet in Bb",
+    "Alto"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    14,
+    14,
+    14
+   ],
+   "tempo": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "Allegretto a"
+   },
+   "tempo_expected": 112,
+   "seconds": 238.68158745765686
+  },
+  {
+   "piece": 7,
+   "mode": "photo",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 11,
+   "SER": 0.36818181818181817,
+   "PA": 0.6438356164383562,
+   "RA": 0.636986301369863,
+   "NLA": 0.636986301369863,
+   "instruments_ok": 2,
+   "instruments": [
+    [
+     "Contrabass",
+     "header"
+    ],
+    [
+     "Piano",
+     "default"
+    ],
+    [
+     "Alto",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Contrabass",
+    "Clarinet in Bb",
+    "Alto"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    14,
+    0,
+    14
+   ],
+   "tempo": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "Allegretto A"
+   },
+   "tempo_expected": 112,
+   "seconds": 357.9609167575836
+  },
+  {
+   "piece": 8,
+   "mode": "clean",
+   "n_parts": 4,
+   "n_pages": 4,
+   "measures": 13,
+   "SER": 0.0392156862745098,
+   "PA": 0.9661016949152542,
+   "RA": 0.9745762711864406,
+   "NLA": 0.9491525423728814,
+   "instruments_ok": 4,
+   "instruments": [
+    [
+     "Contrabass",
+     "header"
+    ],
+    [
+     "English Horn",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ],
+    [
+     "Alto Saxophone",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Contrabass",
+    "English Horn",
+    "Violin I",
+    "Alto Saxophone"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "tempo": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "at=108\nA"
+   },
+   "tempo_expected": 108,
+   "seconds": 178.1005129814148
+  },
+  {
+   "piece": 8,
+   "mode": "photo",
+   "n_parts": 4,
+   "n_pages": 4,
+   "measures": 13,
+   "SER": 0.05322128851540616,
+   "PA": 0.9449152542372882,
+   "RA": 0.9661016949152542,
+   "NLA": 0.9279661016949152,
+   "instruments_ok": 4,
+   "instruments": [
+    [
+     "Contrabass",
+     "header"
+    ],
+    [
+     "English Horn",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ],
+    [
+     "Alto Saxophone",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Contrabass",
+    "English Horn",
+    "Violin I",
+    "Alto Saxophone"
+   ],
+   "bar_count_ok": 0,
+   "measure_counts": [
+    15,
+    15,
+    15,
+    15
+   ],
+   "tempo": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "l=108\nA a"
+   },
+   "tempo_expected": 108,
+   "seconds": 346.6255075931549
+  },
+  {
+   "piece": 9,
+   "mode": "clean",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 8,
+   "SER": 0.07386363636363637,
+   "PA": 0.9495798319327731,
+   "RA": 0.9243697478991597,
+   "NLA": 0.8907563025210085,
+   "instruments_ok": 3,
+   "instruments": [
+    [
+     "Clarinet",
+     "header"
+    ],
+    [
+     "Cello",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Clarinet in A",
+    "Violoncello",
+    "Violin I"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    8,
+    8,
+    8
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "Staines nA 7 | ClarinetinA\nA = u4 | Staines nA 7 | ClarinetinA\nA = u4 | 7 | 7"
+   },
+   "tempo_expected": null,
+   "seconds": 164.044513463974
+  },
+  {
+   "piece": 9,
+   "mode": "photo",
+   "n_parts": 3,
+   "n_pages": 3,
+   "measures": 8,
+   "SER": 0.1534090909090909,
+   "PA": 0.865546218487395,
+   "RA": 0.8991596638655462,
+   "NLA": 0.8151260504201681,
+   "instruments_ok": 2,
+   "instruments": [
+    [
+     "Piano",
+     "default"
+    ],
+    [
+     "Cello",
+     "header"
+    ],
+    [
+     "Violin",
+     "header"
+    ]
+   ],
+   "expected": [
+    "Clarinet in A",
+    "Violoncello",
+    "Violin I"
+   ],
+   "bar_count_ok": 1,
+   "measure_counts": [
+    8,
+    8,
+    8
+   ],
+   "tempo": {
+    "bpm": 100,
+    "source": "default",
+    "ocr": "Al u4 | Al u4 | Al u4 | Al u4 | 4 | 4"
+   },
+   "tempo_expected": null,
+   "seconds": 380.4851999282837
+  }
+ ]
+}

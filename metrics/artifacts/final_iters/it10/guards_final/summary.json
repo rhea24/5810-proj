@@ -1,0 +1,182 @@
+{
+ "R1_real_full_score_pages": {
+  "default": {
+   "layouts_exact": 8,
+   "systems_exact": 8,
+   "pages": 8
+  },
+  "before_grouping (=1)": {
+   "layouts_exact": 7,
+   "systems_exact": 7,
+   "pages": 8
+  },
+  "late, first form": {
+   "layouts_exact": 8,
+   "systems_exact": 8,
+   "pages": 8
+  },
+  "late, final form": {
+   "layouts_exact": 8,
+   "systems_exact": 8,
+   "pages": 8
+  }
+ },
+ "M1_mixed_sheets": {
+  "default": {
+   "clean": {
+    "sheets_with_instruments_right": 40,
+    "sheets": 40,
+    "pianos_grouped": 18,
+    "pianos": 18,
+    "staves_matched": 497,
+    "staves": 497,
+    "clefs_right": 495,
+    "note_pitch_errors": 171,
+    "staff_SER_pct": 3.283,
+    "part_SER_mean_pct": 3.526
+   },
+   "photo": {
+    "sheets_with_instruments_right": 38,
+    "sheets": 40,
+    "pianos_grouped": 17,
+    "pianos": 18,
+    "staves_matched": 480,
+    "staves": 497,
+    "clefs_right": 463,
+    "note_pitch_errors": 290,
+    "staff_SER_pct": 5.069,
+    "part_SER_mean_pct": 9.726
+   }
+  },
+  "before_grouping (=1)": {
+   "clean": {
+    "sheets_with_instruments_right": 35,
+    "sheets": 40,
+    "pianos_grouped": 13,
+    "pianos": 18,
+    "staves_matched": 497,
+    "staves": 497,
+    "clefs_right": 483,
+    "note_pitch_errors": 189,
+    "staff_SER_pct": 3.61,
+    "part_SER_mean_pct": 3.846
+   },
+   "photo": {
+    "sheets_with_instruments_right": 35,
+    "sheets": 40,
+    "pianos_grouped": 14,
+    "pianos": 18,
+    "staves_matched": 480,
+    "staves": 497,
+    "clefs_right": 468,
+    "note_pitch_errors": 195,
+    "staff_SER_pct": 3.917,
+    "part_SER_mean_pct": 7.735
+   }
+  },
+  "late, first form": {
+   "clean": {
+    "sheets_with_instruments_right": 40,
+    "sheets": 40,
+    "pianos_grouped": 18,
+    "pianos": 18,
+    "staves_matched": 497,
+    "staves": 497,
+    "clefs_right": 483,
+    "note_pitch_errors": 189,
+    "staff_SER_pct": 3.61,
+    "part_SER_mean_pct": 3.846
+   },
+   "photo": {
+    "sheets_with_instruments_right": 38,
+    "sheets": 40,
+    "pianos_grouped": 17,
+    "pianos": 18,
+    "staves_matched": 480,
+    "staves": 497,
+    "clefs_right": 468,
+    "note_pitch_errors": 195,
+    "staff_SER_pct": 3.917,
+    "part_SER_mean_pct": 7.65
+   }
+  },
+  "late, final form": {
+   "clean": {
+    "sheets_with_instruments_right": 40,
+    "sheets": 40,
+    "pianos_grouped": 18,
+    "pianos": 18,
+    "staves_matched": 497,
+    "staves": 497,
+    "clefs_right": 495,
+    "note_pitch_errors": 174,
+    "staff_SER_pct": 3.339,
+    "part_SER_mean_pct": 3.57
+   },
+   "photo": {
+    "sheets_with_instruments_right": 38,
+    "sheets": 40,
+    "pianos_grouped": 17,
+    "pianos": 18,
+    "staves_matched": 480,
+    "staves": 497,
+    "clefs_right": 471,
+    "note_pitch_errors": 181,
+    "staff_SER_pct": 3.77,
+    "part_SER_mean_pct": 7.854
+   }
+  }
+ },
+ "E1": {
+  "default": {
+   "parts_on_time": 48,
+   "of": 48,
+   "onset_f1": 0.9313,
+   "bar_pitch_f1": 0.9724
+  },
+  "late, first form": {
+   "parts_on_time": 48,
+   "of": 48,
+   "onset_f1": 0.9313,
+   "bar_pitch_f1": 0.9724
+  },
+  "late, final form": {
+   "parts_on_time": 48,
+   "of": 48,
+   "onset_f1": 0.9313,
+   "bar_pitch_f1": 0.9724
+  }
+ },
+ "scanned_violin_pages": {
+  "default": {
+   "truth_notes": 988,
+   "read_notes": 927,
+   "recall": 0.9372,
+   "pitch_acc": 0.6998,
+   "dur_acc": 0.9017,
+   "note_f1": 0.6099,
+   "outside_crop": 12,
+   "key_right": 0.6129
+  },
+  "late, first form": {
+   "truth_notes": 988,
+   "read_notes": 987,
+   "recall": 0.9949,
+   "pitch_acc": 0.8464,
+   "dur_acc": 0.9074,
+   "note_f1": 0.7737,
+   "outside_crop": 12,
+   "key_right": 1.0
+  },
+  "late, final form": {
+   "truth_notes": 988,
+   "read_notes": 987,
+   "recall": 0.9949,
+   "pitch_acc": 0.8464,
+   "dur_acc": 0.9074,
+   "note_f1": 0.7737,
+   "outside_crop": 12,
+   "key_right": 1.0
+  }
+ }
+}

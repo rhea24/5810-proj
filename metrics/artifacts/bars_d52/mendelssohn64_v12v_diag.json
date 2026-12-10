@@ -1,0 +1,788 @@
+{
+ "score": "output/mendelssohn64_v12v/score.json",
+ "summary": {
+  "bars": 887,
+  "checked": 884,
+  "failing": 336,
+  "pass_rate": 0.6199,
+  "status": {
+   "ok": 545,
+   "short": 187,
+   "long": 149,
+   "pickup": 3,
+   "multirest": 3
+  }
+ },
+ "typed_pages": [
+  "p001",
+  "p002",
+  "p004",
+  "p006",
+  "p007",
+  "p009",
+  "p011",
+  "p012",
+  "p013"
+ ],
+ "read_bars_on_typed_staves": {
+  "ok": 357,
+  "short": 113,
+  "long": 94,
+  "pickup": 2
+ },
+ "typed_bars_fill_metre": {
+  "fills": 509,
+  "does_not_fill": 68
+ },
+ "failing_bar_causes": {
+  "unmatched": 129,
+  "tuplet": 78,
+  "value_some": 37,
+  "notes_missing": 31,
+  "truth_irregular": 27,
+  "barlines": 20,
+  "notes_extra": 10,
+  "value_uniform": 4
+ },
+ "examples": {
+  "notes_missing": [
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 2,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-B5_half",
+     "note-G5_quarter",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 5,
+    "length": "1",
+    "expected": "4",
+    "read": [
+     "note-B5_quarter"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 7,
+    "length": "1",
+    "expected": "4",
+    "read": [
+     "dim-start",
+     "note-B5_quarter",
+     "dim-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 2,
+    "system": 2,
+    "bar": 21,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "note-A5_quarter",
+     "artic-tenuto",
+     "note-A5_quarter"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 31,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "note-A5_eighth",
+     "artic-tenuto",
+     "note-A5_eighth",
+     "artic-tenuto",
+     "artic-staccatissimo",
+     "note-C6_eighth",
+     "artic-tenuto",
+     "note-E6_eighth",
+     "cresc-end",
+     "dynamic-sf",
+     "note-G6_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 6,
+    "system": 6,
+    "bar": 39,
+    "length": "1/2",
+    "expected": "4",
+    "read": [
+     "dynamic-f",
+     "dynamic-sf",
+     "artic-accent",
+     "note-A3_eighth"
+    ]
+   }
+  ],
+  "value_some": [
+   {
+    "page": 1,
+    "staff": 0,
+    "system": 0,
+    "bar": 3,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "cresc-start",
+     "slur-start",
+     "note-G6_quarter",
+     "note-B5_quarter",
+     "slur-end",
+     "slur-start",
+     "note-G6_quarter",
+     "slur-end",
+     "cresc-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 2,
+    "system": 2,
+    "bar": 22,
+    "length": "7/2",
+    "expected": "4",
+    "read": [
+     "note-C6_quarter",
+     "note-E6_quarter",
+     "note-G6_eighth",
+     "note-G6_quarter"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 2,
+    "system": 2,
+    "bar": 23,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "note-G6_quarter",
+     "slur-start",
+     "note-B5_quarter.",
+     "artic-staccato",
+     "note-B5_eighth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 28,
+    "length": "9/2",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "slur-start",
+     "dim-start",
+     "note-E6_half",
+     "note-E6_eighth",
+     "slur-end",
+     "dim-end",
+     "slur-start",
+     "note-B5_eighth",
+     "note-C6_eighth",
+     "tuplet-start-3",
+     "note-D6_eighth",
+     "note-C6_eighth",
+     "note-B5_eighth",
+     "slur-end",
+     "tuplet-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 6,
+    "system": 6,
+    "bar": 40,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-A#4_quarter",
+     "artic-accent",
+     "note-D#5_eighth",
+     "artic-accent",
+     "note-E5_eighth",
+     "artic-accent",
+     "note-G5_quarter"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 6,
+    "system": 6,
+    "bar": 41,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-A#5_eighth",
+     "artic-accent",
+     "note-A#5_eighth",
+     "artic-accent",
+     "note-E6_eighth",
+     "artic-accent",
+     "note-E6_quarter"
+    ]
+   }
+  ],
+  "tuplet": [
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 24,
+    "length": "5",
+    "expected": "4",
+    "read": [
+     "dynamic-f",
+     "slur-start",
+     "artic-accent",
+     "artic-accent",
+     "note-B5_half_fermata",
+     "note-B5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-F#5_eighth",
+     "note-G5_eighth",
+     "note-A5_eighth",
+     "note-G5_eighth",
+     "note-F#5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 25,
+    "length": "6",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-G5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-D#5_eighth",
+     "note-E5_eighth",
+     "note-F#5_eighth",
+     "note-E5_eighth",
+     "note-D5_eighth",
+     "artic-accent",
+     "note-E5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-C#5_eighth",
+     "note-B4_eighth",
+     "note-C5_eighth",
+     "note-B4_eighth",
+     "note-A4_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 3,
+    "system": 3,
+    "bar": 26,
+    "length": "5",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-B4_eighth",
+     "slur-end",
+     "slur-start",
+     "note-F#4_eighth",
+     "note-G4_eighth",
+     "note-A4_eighth",
+     "note-G4_eighth",
+     "note-F#4_eighth",
+     "slur-start",
+     "artic-accent",
+     "note-G4_eighth",
+     "slur-end",
+     "slur-start",
+     "cresc-start",
+     "note-E4_eighth",
+     "slur-end",
+     "artic-staccato",
+     "note-G4_eighth",
+     "slur-end",
+     "note-B4_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 29,
+    "length": "6",
+    "expected": "4",
+    "read": [
+     "note-C6_eighth",
+     "slur-start",
+     "note-G#5_eighth",
+     "note-A5_eighth",
+     "note-B5_eighth",
+     "note-A5_eighth",
+     "note-G5_eighth",
+     "artic-accent",
+     "note-A5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-D#5_eighth",
+     "note-E5_eighth",
+     "note-F5_eighth",
+     "note-E5_eighth",
+     "note-D5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 30,
+    "length": "5",
+    "expected": "4",
+    "read": [
+     "artic-accent",
+     "note-E5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-B4_eighth",
+     "note-C5_eighth",
+     "note-D5_eighth",
+     "note-C5_eighth",
+     "note-B4_eighth",
+     "artic-accent",
+     "note-C5_eighth",
+     "slur-end",
+     "slur-start",
+     "cresc-start",
+     "note-A4_eighth",
+     "note-C5_eighth",
+     "slur-end",
+     "note-E5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 4,
+    "system": 4,
+    "bar": 32,
+    "length": "11/2",
+    "expected": "4",
+    "read": [
+     "note-G6_quarter",
+     "slur-start",
+     "note-C6_eighth",
+     "note-B5_eighth",
+     "note-A5_eighth",
+     "artic-accent",
+     "note-G5_eighth",
+     "slur-end",
+     "slur-start",
+     "note-E5_eighth",
+     "note-F#5_eighth",
+     "note-G5_eighth",
+     "note-F#5_eighth",
+     "note-E5_eighth"
+    ]
+   }
+  ],
+  "barlines": [
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 45,
+    "length": "6",
+    "expected": "4",
+    "read": [
+     "cresc-start",
+     "artic-accent",
+     "note-A#5_eighth",
+     "note-C#5_eighth",
+     "note-A5_eighth",
+     "artic-accent",
+     "note-C#6_eighth",
+     "slur-start",
+     "note-C#5_eighth",
+     "note-E6_eighth",
+     "slur-end",
+     "artic-accent",
+     "note-E6_eighth",
+     "note-E5_eighth",
+     "note-E6_eighth",
+     "artic-accent",
+     "note-G6_eighth",
+     "note-B5_eighth",
+     "note-G6_eighth",
+     "cresc-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 46,
+    "length": "1",
+    "expected": "4",
+    "read": [
+     "dynamic-f",
+     "note-B5_eighth",
+     "artic-staccato",
+     "note-B5_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 47,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-B5_half",
+     "note-G5_quarter",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 48,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-E6_half",
+     "note-D6_eighth",
+     "slur-end",
+     "slur-start",
+     "note-G6_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 49,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "note-E6_quarter",
+     "note-E6_quarter"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 7,
+    "system": 7,
+    "bar": 50,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "note-D6_quarter.",
+     "slur-end",
+     "slur-start",
+     "cresc-start",
+     "note-B5_quarter"
+    ]
+   }
+  ],
+  "truth_irregular": [
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 55,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-A3_eighth",
+     "note-G3_eighth",
+     "note-A3_eighth",
+     "slur-end",
+     "gracenote-A3_eighth",
+     "note-A3_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 56,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "note-B3_quarter.",
+     "slur-start",
+     "note-B3_quarter"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 57,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "note-C4_eighth",
+     "note-B3_eighth",
+     "note-A3_eighth",
+     "slur-end",
+     "note-A3_eighth",
+     "note-A3_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 58,
+    "length": "5/2",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "note-B3_quarter.",
+     "note-B3_quarter"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 59,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "dynamic-sf",
+     "note-C4_quarter.",
+     "note-C#4_eighth"
+    ]
+   },
+   {
+    "page": 1,
+    "staff": 8,
+    "system": 8,
+    "bar": 60,
+    "length": "3/2",
+    "expected": "4",
+    "read": [
+     "dynamic-mf",
+     "note-F#4_quarter."
+    ]
+   }
+  ],
+  "notes_extra": [
+   {
+    "page": 2,
+    "staff": 8,
+    "system": 8,
+    "bar": 126,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "dynamic-p",
+     "note-G6_quarter",
+     "note-G6_quarter"
+    ]
+   },
+   {
+    "page": 2,
+    "staff": 8,
+    "system": 8,
+    "bar": 127,
+    "length": "3",
+    "expected": "4",
+    "read": [
+     "note-B6_eighth",
+     "cresc-start",
+     "note-G6_eighth",
+     "artic-tenuto",
+     "note-D6_quarter",
+     "artic-tenuto",
+     "note-B5_quarter"
+    ]
+   },
+   {
+    "page": 4,
+    "staff": 0,
+    "system": 0,
+    "bar": 234,
+    "length": "7/2",
+    "expected": "4",
+    "read": [
+     "slur-start",
+     "note-C5_quarter",
+     "note-D5_quarter",
+     "slur-end",
+     "slur-start",
+     "note-A5_quarter",
+     "note-D6_eighth"
+    ]
+   },
+   {
+    "page": 4,
+    "staff": 0,
+    "system": 0,
+    "bar": 236,
+    "length": "7/2",
+    "expected": "4",
+    "read": [
+     "note-A#4_eighth",
+     "note-D5_quarter",
+     "slur-end",
+     "dynamic-p",
+     "slur-start",
+     "note-D5_quarter",
+     "note-D6_quarter",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 9,
+    "staff": 7,
+    "system": 7,
+    "bar": 627,
+    "length": "7/2",
+    "expected": "3",
+    "read": [
+     "slur-start",
+     "gracenote-G5_sixteenth",
+     "gracenote-A5_sixteenth",
+     "note-G5_sixteenth",
+     "slur-end",
+     "slur-start",
+     "note-F#5_sixteenth",
+     "note-G5_sixteenth",
+     "note-A5_sixteenth",
+     "note-B5_sixteenth",
+     "note-C6_sixteenth",
+     "note-G6_eighth",
+     "note-D6_sixteenth",
+     "note-C#6_sixteenth",
+     "note-D6_sixteenth",
+     "note-E6_sixteenth",
+     "slur-start",
+     "note-F#6_sixteenth",
+     "slur-end",
+     "note-G6_sixteenth"
+    ]
+   },
+   {
+    "page": 9,
+    "staff": 7,
+    "system": 7,
+    "bar": 629,
+    "length": "13/4",
+    "expected": "3",
+    "read": [
+     "note-D6_sixteenth",
+     "slur-end",
+     "slur-end",
+     "slur-start",
+     "slur-start",
+     "note-C6_sixteenth",
+     "note-B5_sixteenth",
+     "note-A5_sixteenth",
+     "slur-end",
+     "note-G5_sixteenth",
+     "note-F#5_sixteenth",
+     "note-A5_sixteenth",
+     "note-G5_sixteenth",
+     "note-F5_sixteenth",
+     "note-F5_sixteenth",
+     "note-E5_sixteenth",
+     "note-F5_sixteenth",
+     "note-D5_sixteenth"
+    ]
+   }
+  ],
+  "value_uniform": [
+   {
+    "page": 2,
+    "staff": 9,
+    "system": 9,
+    "bar": 129,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "artic-tenuto",
+     "note-F#4_eighth",
+     "note-D4_eighth",
+     "dim-start",
+     "slur-start",
+     "artic-tenuto",
+     "note-C4_eighth",
+     "note-A3_eighth",
+     "slur-end"
+    ]
+   },
+   {
+    "page": 7,
+    "staff": 4,
+    "system": 4,
+    "bar": 460,
+    "length": "1",
+    "expected": "4",
+    "read": [
+     "note-G6_quarter",
+     "tie"
+    ]
+   },
+   {
+    "page": 7,
+    "staff": 4,
+    "system": 4,
+    "bar": 464,
+    "length": "1",
+    "expected": "4",
+    "read": [
+     "note-G6_quarter",
+     "tie"
+    ]
+   },
+   {
+    "page": 7,
+    "staff": 10,
+    "system": 10,
+    "bar": 510,
+    "length": "2",
+    "expected": "4",
+    "read": [
+     "note-G6_quarter",
+     "dynamic-f",
+     "dynamic-f",
+     "slur-start",
+     "note-E5_quarter"
+    ]
+   }
+  ]
+ }
+}

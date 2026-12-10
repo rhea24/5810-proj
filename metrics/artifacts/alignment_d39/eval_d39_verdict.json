@@ -1,0 +1,2313 @@
+{
+ "design_iteration": "D39",
+ "created": "2026-11-02",
+ "rule": "Adopt D39 only if, on pages 1-16 read with reader v8, tie_rescoring_v8.json, --tempo 66 --condensed on:\n  (a) development pages 2-8: at least 133 of 134 staves right (D38: 130) and the piano pair on the piano slots in all 14 systems;\n  (b) held-out pages 9-16, read once: the per-staff accuracy of the D39 read at least the base read's (the same chain with the\n      three parts switched off) and at least 0.90 on the scored systems, the piano pair right in at least as many systems as\n      the base, with the layout mismatches reported;\n  (c) guard on E1 (base output/addons/symphony_final_versions/v8.json): 48 of 48 parts on time, staff -> part assignment at\n      least 0.99, mean onset F1 and mean bar-level pitch F1 each fall by at most 0.01;\n  (d) guard on P1 and P2, clean and photo (base output/eval_v8): staff-level SER identical, part-level SER rises by at most\n      0.1 pt (the label matcher names the parts of the rendered pages too);\n  (e) R1's page-1 instrument names (base output/real_score_pages/instruments_after.json: 16 of 17) do not fall;\n  (f) reported, no bound: the smoothness numbers of the 16-page read (its printed accel. and a tempo are legitimate changes).",
+ "adopted": true,
+ "clauses": {
+  "a_development": {
+   "development": {
+    "base": {
+     "accuracy": 0.9701,
+     "correct": 130,
+     "staves": 134,
+     "systems_exact": 11,
+     "systems": 14,
+     "piano_pairs_right": 14,
+     "piano_systems": 14,
+     "layout_mismatch_pages": 0
+    },
+    "after": {
+     "accuracy": 1.0,
+     "correct": 134,
+     "staves": 134,
+     "systems_exact": 14,
+     "systems": 14,
+     "piano_pairs_right": 14,
+     "piano_systems": 14,
+     "layout_mismatch_pages": 0
+    },
+    "need_correct_at_least": 133,
+    "need_piano_pairs": 14
+   },
+   "ok": true
+  },
+  "b_held_out": {
+   "held_out": {
+    "base": {
+     "accuracy": 0.9466,
+     "correct": 124,
+     "staves": 131,
+     "systems_exact": 11,
+     "systems": 14,
+     "piano_pairs_right": 13,
+     "piano_systems": 14,
+     "layout_mismatch_pages": 2
+    },
+    "after": {
+     "accuracy": 0.9924,
+     "correct": 130,
+     "staves": 131,
+     "systems_exact": 13,
+     "systems": 14,
+     "piano_pairs_right": 14,
+     "piano_systems": 14,
+     "layout_mismatch_pages": 2
+    },
+    "need_accuracy_at_least": "max(base, 0.9)",
+    "need_piano_pairs_at_least": 13
+   },
+   "ok": true
+  },
+  "c_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "assign_acc": {
+    "base": 1.0,
+    "after": 1.0,
+    "need_at_least": 0.99
+   },
+   "mean_onset_f1": {
+    "base": 0.9215,
+    "after": 0.9215,
+    "need_at_least": 0.9115
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9631,
+    "after": 0.9631,
+    "need_at_least": 0.9531
+   },
+   "ok": true
+  },
+  "d_page_guards": {
+   "pages_clean": {
+    "staff_SER": {
+     "base": 0.03278593396390646,
+     "after": 0.03278593396390646
+    },
+    "part_SER": {
+     "base": 0.034297571097278164,
+     "after": 0.034297571097278164
+    },
+    "ok": true
+   },
+   "pages_photo": {
+    "staff_SER": {
+     "base": 0.04259694477085781,
+     "after": 0.04259694477085781
+    },
+    "part_SER": {
+     "base": 0.04949347003539607,
+     "after": 0.04949347003539607
+    },
+    "ok": true
+   },
+   "corpus_clean": {
+    "staff_SER": {
+     "base": 0.026787267350843625,
+     "after": 0.026787267350843625
+    },
+    "part_SER": {
+     "base": 0.03749604233570039,
+     "after": 0.03749604233570039
+    },
+    "ok": true
+   },
+   "corpus_photo": {
+    "staff_SER": {
+     "base": 0.027895639613613795,
+     "after": 0.027895639613613795
+    },
+    "part_SER": {
+     "base": 0.04007417793658691,
+     "after": 0.04007417793658691
+    },
+    "ok": true
+   },
+   "ok": true
+  },
+  "e_R1_names": {
+   "page1_names_correct": {
+    "base": 16,
+    "after": 16,
+    "of": 17
+   },
+   "wrong_after": [
+    [
+     "Trombone",
+     "Violin",
+     "clef"
+    ]
+   ],
+   "ok": true
+  },
+  "f_smoothness_reported": {
+   "tempo_changes": {
+    "base": 11,
+    "after": 11
+   },
+   "share_below_0_8x": {
+    "base": 0.3425,
+    "after": 0.3425
+   },
+   "system_repairs": {
+    "base": 853,
+    "after": 853
+   },
+   "global_silences": {
+    "base": 27,
+    "after": 27
+   },
+   "duration_s": {
+    "base": 664.7,
+    "after": 664.7
+   }
+  }
+ },
+ "rows_after": [
+  {
+   "page": 2,
+   "truth_systems": [
+    8,
+    9
+   ],
+   "found_systems": [
+    8,
+    9
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 8,
+     "staves": 8,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "truth_systems": [
+    9,
+    10
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      [
+       4,
+       5
+      ],
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "truth_systems": [
+    10,
+    7
+   ],
+   "found_systems": [
+    10,
+    7
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "truth_systems": [
+    9,
+    11
+   ],
+   "found_systems": [
+    9,
+    11
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "truth_systems": [
+    11,
+    11
+   ],
+   "found_systems": [
+    11,
+    11
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "truth_systems": [
+    11,
+    9
+   ],
+   "found_systems": [
+    11,
+    9
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "truth_systems": [
+    9,
+    10
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      0,
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      0,
+      2,
+      [
+       4,
+       5
+      ],
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      2,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "truth_systems": [
+    9,
+    12
+   ],
+   "found_systems": [
+    9,
+    12
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 12,
+     "staves": 12,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "truth_systems": [
+    17,
+    2
+   ],
+   "found_systems": [
+    17,
+    2
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 17,
+     "staves": 17,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      10,
+      11
+     ],
+     "got": [
+      10,
+      11
+     ],
+     "correct": 2,
+     "staves": 2,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 11,
+   "truth_systems": [
+    7,
+    5,
+    7
+   ],
+   "found_systems": [
+    7,
+    5,
+    7
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      [
+       4,
+       5
+      ],
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      4,
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "correct": 5,
+     "staves": 5,
+     "piano_pair_right": true
+    },
+    {
+     "system": 2,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 12,
+   "truth_systems": [
+    7,
+    7,
+    9
+   ],
+   "found_systems": [
+    14,
+    9
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": false
+    },
+    {
+     "system": 1,
+     "scored": false
+    },
+    {
+     "system": 2,
+     "scored": false
+    }
+   ]
+  },
+  {
+   "page": 13,
+   "truth_systems": [
+    7,
+    12
+   ],
+   "found_systems": [
+    7,
+    12
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11
+     ],
+     "got": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 12,
+     "staves": 12,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 14,
+   "truth_systems": [
+    9,
+    11
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": false
+    }
+   ]
+  },
+  {
+   "page": 15,
+   "truth_systems": [
+    11,
+    12
+   ],
+   "found_systems": [
+    11,
+    12
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 12,
+     "staves": 12,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 16,
+   "truth_systems": [
+    11,
+    10
+   ],
+   "found_systems": [
+    11,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "got": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "got": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    }
+   ]
+  }
+ ],
+ "rows_base": [
+  {
+   "page": 2,
+   "truth_systems": [
+    8,
+    9
+   ],
+   "found_systems": [
+    8,
+    9
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 8,
+     "staves": 8,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "truth_systems": [
+    9,
+    10
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      [
+       4,
+       5
+      ],
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "truth_systems": [
+    10,
+    7
+   ],
+   "found_systems": [
+    10,
+    7
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "truth_systems": [
+    9,
+    11
+   ],
+   "found_systems": [
+    9,
+    11
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 8,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "truth_systems": [
+    11,
+    11
+   ],
+   "found_systems": [
+    11,
+    11
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 11,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "truth_systems": [
+    11,
+    9
+   ],
+   "found_systems": [
+    11,
+    9
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "truth_systems": [
+    9,
+    10
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      0,
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      2,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      0,
+      2,
+      [
+       4,
+       5
+      ],
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      2,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "truth_systems": [
+    9,
+    12
+   ],
+   "found_systems": [
+    9,
+    12
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      3,
+      4,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      3,
+      4,
+      7,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 7,
+     "staves": 9,
+     "piano_pair_right": false
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 12,
+     "staves": 12,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "truth_systems": [
+    17,
+    2
+   ],
+   "found_systems": [
+    17,
+    2
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 17,
+     "staves": 17,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      10,
+      11
+     ],
+     "got": [
+      10,
+      11
+     ],
+     "correct": 2,
+     "staves": 2,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 11,
+   "truth_systems": [
+    7,
+    5,
+    7
+   ],
+   "found_systems": [
+    7,
+    5,
+    7
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      [
+       4,
+       5
+      ],
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      4,
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "correct": 5,
+     "staves": 5,
+     "piano_pair_right": true
+    },
+    {
+     "system": 2,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      14,
+      15,
+      16
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 12,
+   "truth_systems": [
+    7,
+    7,
+    9
+   ],
+   "found_systems": [
+    14,
+    9
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": false
+    },
+    {
+     "system": 1,
+     "scored": false
+    },
+    {
+     "system": 2,
+     "scored": false
+    }
+   ]
+  },
+  {
+   "page": 13,
+   "truth_systems": [
+    7,
+    12
+   ],
+   "found_systems": [
+    7,
+    12
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11
+     ],
+     "got": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11
+     ],
+     "correct": 7,
+     "staves": 7,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 12,
+     "staves": 12,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 14,
+   "truth_systems": [
+    9,
+    11
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      2,
+      3,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 9,
+     "staves": 9,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": false
+    }
+   ]
+  },
+  {
+   "page": 15,
+   "truth_systems": [
+    11,
+    12
+   ],
+   "found_systems": [
+    11,
+    12
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      0,
+      1,
+      4,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 8,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "got": [
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "correct": 10,
+     "staves": 12,
+     "piano_pair_right": true
+    }
+   ]
+  },
+  {
+   "page": 16,
+   "truth_systems": [
+    11,
+    10
+   ],
+   "found_systems": [
+    11,
+    10
+   ],
+   "systems": [
+    {
+     "system": 0,
+     "scored": true,
+     "truth": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "got": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "correct": 11,
+     "staves": 11,
+     "piano_pair_right": true
+    },
+    {
+     "system": 1,
+     "scored": true,
+     "truth": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "got": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ],
+     "correct": 10,
+     "staves": 10,
+     "piano_pair_right": true
+    }
+   ]
+  }
+ ],
+ "inputs": {
+  "assign_after": "output/eval_d39/assign_d39.json",
+  "assign_base": "output/eval_d39/assign_base.json",
+  "smooth_after": "output/eval_d39/rach2_d39/smoothness.json",
+  "smooth_base": "output/eval_d39/rach2_base/smoothness.json",
+  "e1_after": "output/eval_d39/symphony.json",
+  "e1_base": "output/addons/symphony_final_versions/v8.json",
+  "names_after": "output/eval_d39/instruments.json",
+  "names_base": "output/real_score_pages/instruments_after.json",
+  "after_pages_clean": "output/eval_d39/pages_clean.json",
+  "base_pages_clean": "output/eval_v8/pages_clean.json",
+  "after_pages_photo": "output/eval_d39/pages_photo.json",
+  "base_pages_photo": "output/eval_v8/pages_photo.json",
+  "after_corpus_clean": "output/eval_d39/corpus_clean.json",
+  "base_corpus_clean": "output/eval_v8/corpus_clean.json",
+  "after_corpus_photo": "output/eval_d39/corpus_photo.json",
+  "base_corpus_photo": "output/eval_v8/corpus_photo.json"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "rule": "the run (A: synthetic violin staves + squeeze; B: + the six typed Mendelssohn pages) and epoch with the highest strict note F1 on the development pages (Mendelssohn 1, 6, 12), read with OMR_CROP_TALL=1",
+ "ckpt": "runs/crnn_v12v_B/epoch_4.pt",
+ "dev_note_f1": 0.7819,
+ "all": [
+  [
+   0.7819,
+   "dev_v12v_B_epoch_4.json"
+  ],
+  [
+   0.7748,
+   "dev_v12v_B_epoch_3.json"
+  ],
+  [
+   0.7677,
+   "dev_v12v_B_epoch_2.json"
+  ],
+  [
+   0.7296,
+   "dev_v12v_B_epoch_1.json"
+  ],
+  [
+   0.6278,
+   "dev_v12v_B_epoch_0.json"
+  ],
+  [
+   0.5946,
+   "dev_v12v_A_epoch_4_dbl.json"
+  ],
+  [
+   0.5831,
+   "dev_v12v_A_epoch_4.json"
+  ],
+  [
+   0.5771,
+   "dev_v12v_A_epoch_3.json"
+  ],
+  [
+   0.5737,
+   "dev_v12v_A_epoch_2.json"
+  ],
+  [
+   0.5637,
+   "dev_v12v_A_epoch_1.json"
+  ],
+  [
+   0.5117,
+   "dev_v12v_A_epoch_0.json"
+  ]
+ ],
+ "v8_dev_note_f1": 0.48
+}

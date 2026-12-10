@@ -1,0 +1,4464 @@
+{
+ "benchmark": "p1_pages",
+ "record": "D32",
+ "totals": {
+  "staves": 669,
+  "tokens": 17233,
+  "errors": 570,
+  "audible_errors": 516,
+  "SER": 0.03307607497243661,
+  "SER_pct": 3.3076,
+  "SeqER": 0.4469357249626308,
+  "SER_final_barline_set_aside": 0.03430696335392551,
+  "PA": 0.9683702644746247,
+  "RA": 0.9816833452466047,
+  "NLA": 0.9552358827734095,
+  "staves_exact": 370,
+  "staves_audible": 278
+ },
+ "categories": {
+  "note": {
+   "total": 10815,
+   "sub": 449,
+   "del": 21,
+   "ins": 2,
+   "errors": 472,
+   "rate": 0.04364
+  },
+  "tie": {
+   "total": 587,
+   "sub": 0,
+   "del": 31,
+   "ins": 12,
+   "errors": 43,
+   "rate": 0.07325
+  },
+  "gracenote": {
+   "total": 376,
+   "sub": 30,
+   "del": 0,
+   "ins": 0,
+   "errors": 30,
+   "rate": 0.07979
+  },
+  "barline": {
+   "total": 2515,
+   "sub": 7,
+   "del": 0,
+   "ins": 2,
+   "errors": 9,
+   "rate": 0.00358
+  },
+  "clef": {
+   "total": 678,
+   "sub": 4,
+   "del": 1,
+   "ins": 0,
+   "errors": 5,
+   "rate": 0.00737
+  },
+  "keySignature": {
+   "total": 560,
+   "sub": 1,
+   "del": 0,
+   "ins": 4,
+   "errors": 5,
+   "rate": 0.00893
+  },
+  "rest": {
+   "total": 1468,
+   "sub": 2,
+   "del": 2,
+   "ins": 0,
+   "errors": 4,
+   "rate": 0.00272
+  },
+  "timeSignature": {
+   "total": 147,
+   "sub": 0,
+   "del": 0,
+   "ins": 2,
+   "errors": 2,
+   "rate": 0.01361
+  },
+  "multirest": {
+   "total": 87,
+   "sub": 0,
+   "del": 0,
+   "ins": 0,
+   "errors": 0,
+   "rate": 0.0
+  }
+ },
+ "ranked_classes": [
+  {
+   "class": "note substitution: pitch only",
+   "count": 296,
+   "share_of_all_errors": 0.5193,
+   "audible_count": 296
+  },
+  {
+   "class": "note substitution: duration only",
+   "count": 133,
+   "share_of_all_errors": 0.2333,
+   "audible_count": 133
+  },
+  {
+   "class": "tie deletion",
+   "count": 31,
+   "share_of_all_errors": 0.0544,
+   "audible_count": 0
+  },
+  {
+   "class": "grace residual substitution (order-free)",
+   "count": 30,
+   "share_of_all_errors": 0.0526,
+   "audible_count": 30
+  },
+  {
+   "class": "note deletion",
+   "count": 21,
+   "share_of_all_errors": 0.0368,
+   "audible_count": 21
+  },
+  {
+   "class": "note substitution: pitch+duration",
+   "count": 17,
+   "share_of_all_errors": 0.0298,
+   "audible_count": 17
+  },
+  {
+   "class": "tie insertion: other",
+   "count": 12,
+   "share_of_all_errors": 0.0211,
+   "audible_count": 0
+  },
+  {
+   "class": "barline substitution",
+   "count": 7,
+   "share_of_all_errors": 0.0123,
+   "audible_count": 0
+  },
+  {
+   "class": "keySignature insertion",
+   "count": 4,
+   "share_of_all_errors": 0.007,
+   "audible_count": 4
+  },
+  {
+   "class": "clef substitution",
+   "count": 4,
+   "share_of_all_errors": 0.007,
+   "audible_count": 4
+  },
+  {
+   "class": "note insertion",
+   "count": 2,
+   "share_of_all_errors": 0.0035,
+   "audible_count": 2
+  },
+  {
+   "class": "rest substitution",
+   "count": 2,
+   "share_of_all_errors": 0.0035,
+   "audible_count": 2
+  },
+  {
+   "class": "note read as gracenote",
+   "count": 2,
+   "share_of_all_errors": 0.0035,
+   "audible_count": 2
+  },
+  {
+   "class": "timeSignature insertion",
+   "count": 2,
+   "share_of_all_errors": 0.0035,
+   "audible_count": 0
+  },
+  {
+   "class": "barline insertion: internal",
+   "count": 2,
+   "share_of_all_errors": 0.0035,
+   "audible_count": 0
+  },
+  {
+   "class": "rest deletion",
+   "count": 2,
+   "share_of_all_errors": 0.0035,
+   "audible_count": 2
+  },
+  {
+   "class": "note read as tie",
+   "count": 1,
+   "share_of_all_errors": 0.0018,
+   "audible_count": 1
+  },
+  {
+   "class": "clef deletion",
+   "count": 1,
+   "share_of_all_errors": 0.0018,
+   "audible_count": 1
+  },
+  {
+   "class": "keySignature read as clef",
+   "count": 1,
+   "share_of_all_errors": 0.0018,
+   "audible_count": 1
+  }
+ ],
+ "audible_classes": [
+  {
+   "class": "note substitution: pitch only",
+   "count": 296,
+   "share_of_all_errors": 0.5736
+  },
+  {
+   "class": "note substitution: duration only",
+   "count": 133,
+   "share_of_all_errors": 0.2578
+  },
+  {
+   "class": "grace residual substitution (order-free)",
+   "count": 30,
+   "share_of_all_errors": 0.0581
+  },
+  {
+   "class": "note deletion",
+   "count": 21,
+   "share_of_all_errors": 0.0407
+  },
+  {
+   "class": "note substitution: pitch+duration",
+   "count": 17,
+   "share_of_all_errors": 0.0329
+  },
+  {
+   "class": "keySignature insertion",
+   "count": 4,
+   "share_of_all_errors": 0.0078
+  },
+  {
+   "class": "clef substitution",
+   "count": 4,
+   "share_of_all_errors": 0.0078
+  },
+  {
+   "class": "note insertion",
+   "count": 2,
+   "share_of_all_errors": 0.0039
+  },
+  {
+   "class": "rest substitution",
+   "count": 2,
+   "share_of_all_errors": 0.0039
+  },
+  {
+   "class": "note read as gracenote",
+   "count": 2,
+   "share_of_all_errors": 0.0039
+  },
+  {
+   "class": "rest deletion",
+   "count": 2,
+   "share_of_all_errors": 0.0039
+  },
+  {
+   "class": "note read as tie",
+   "count": 1,
+   "share_of_all_errors": 0.0019
+  },
+  {
+   "class": "clef deletion",
+   "count": 1,
+   "share_of_all_errors": 0.0019
+  },
+  {
+   "class": "keySignature read as clef",
+   "count": 1,
+   "share_of_all_errors": 0.0019
+  }
+ ],
+ "notes": {
+  "substitutions": {
+   "total": 449,
+   "pitch_only": 296,
+   "duration_only": 133,
+   "pitch_and_duration": 17,
+   "class_change": {
+    "note->tie": 1,
+    "note->gracenote": 2
+   }
+  },
+  "pitch_errors": {
+   "n": 313,
+   "diatonic_distance_signed": {
+    "-5": 1,
+    "-4": 1,
+    "-2": 7,
+    "-1": 4,
+    "0": 206,
+    "1": 3,
+    "2": 28,
+    "3": 1,
+    "4": 16,
+    "6": 1,
+    "8": 1,
+    "9": 1,
+    "11": 1,
+    "12": 37,
+    "13": 2,
+    "18": 1,
+    "20": 2
+   },
+   "semitone_distance_signed": {
+    "-8": 1,
+    "-6": 1,
+    "-4": 3,
+    "-3": 4,
+    "-2": 12,
+    "-1": 103,
+    "1": 94,
+    "2": 4,
+    "3": 17,
+    "4": 11,
+    "5": 1,
+    "6": 1,
+    "7": 15,
+    "10": 1,
+    "14": 1,
+    "15": 1,
+    "19": 1,
+    "20": 13,
+    "21": 24,
+    "22": 2,
+    "31": 1,
+    "34": 2
+   },
+   "shape": {
+    "accidental_only": 206,
+    "one_step": 7,
+    "other": 65,
+    "third": 35
+   },
+   "accidental_involved": 265,
+   "accidental_true": 205,
+   "accidental_pred": 87,
+   "accidental_only_same_position": 206,
+   "by_clef": {
+    "clef-G2": 121,
+    "clef-F4": 143,
+    "clef-G1": 3,
+    "clef-C2": 4,
+    "clef-F5": 28,
+    "clef-C3": 10,
+    "clef-F3": 3,
+    "clef-C1": 1
+   },
+   "true_position_band": {
+    "inside": 158,
+    "ledger1_below": 63,
+    "edge_space": 41,
+    "ledger1_above": 51
+   },
+   "pred_position_band": {
+    "inside": 138,
+    "ledger1_below": 45,
+    "ledger1_above": 43,
+    "edge_space": 38,
+    "ledger2_below": 1,
+    "ledger2_above": 16,
+    "beyond_above": 32
+   },
+   "true_outside_staff": 155,
+   "ledger_miscount": 41,
+   "ledger_miscount_share_of_outside": 0.2129,
+   "accidental_change": {
+    "dropped": 178,
+    "changed": 27,
+    "none": 48,
+    "added": 60
+   },
+   "rare_spelling_true": 0,
+   "true_at_or_beyond_second_ledger_line": 0,
+   "true_at_or_beyond_second_ledger_line_third_off": 0,
+   "population": {
+    "notes": 10815,
+    "with_accidental": 3976,
+    "rare_spelling": 0,
+    "at_or_beyond_second_ledger_line": 0,
+    "outside_staff": 5423
+   },
+   "wrong_share_of_population": {
+    "all_notes": 0.02894,
+    "with_accidental": 0.05156,
+    "rare_spelling": 0.0,
+    "at_or_beyond_second_ledger_line": 0.0,
+    "outside_staff": 0.02858
+   },
+   "shape_by_band": {
+    "edge_space": {
+     "one_step": 2,
+     "accidental_only": 23,
+     "third": 9,
+     "other": 7
+    },
+    "inside": {
+     "accidental_only": 111,
+     "one_step": 3,
+     "third": 8,
+     "other": 36
+    },
+    "ledger1_above": {
+     "accidental_only": 31,
+     "third": 10,
+     "other": 10
+    },
+    "ledger1_below": {
+     "accidental_only": 41,
+     "other": 12,
+     "third": 8,
+     "one_step": 2
+    }
+   },
+   "top_pairs": [
+    [
+     "Bb4->B4",
+     9
+    ],
+    [
+     "D#5->D5",
+     8
+    ],
+    [
+     "Bb5->B5",
+     8
+    ],
+    [
+     "C#4->C4",
+     7
+    ],
+    [
+     "D#4->D4",
+     7
+    ],
+    [
+     "C5->C#5",
+     7
+    ],
+    [
+     "Eb4->E4",
+     7
+    ],
+    [
+     "G#2->G2",
+     6
+    ],
+    [
+     "B3->D#4",
+     6
+    ],
+    [
+     "D2->B3",
+     6
+    ],
+    [
+     "D#2->Db2",
+     5
+    ],
+    [
+     "A#5->A5",
+     5
+    ],
+    [
+     "Ab2->A2",
+     5
+    ],
+    [
+     "Db3->D3",
+     5
+    ],
+    [
+     "C#5->C5",
+     5
+    ]
+   ],
+   "accidental_mechanism": null
+  },
+  "duration_errors": {
+   "n": 150,
+   "subkind": {
+    "one_flag_or_beam_level": 104,
+    "fermata_only": 34,
+    "dot_only": 10,
+    "two_or_more_levels": 2
+   },
+   "direction": {
+    "pred_coarser": 92,
+    "pred_finer": 14,
+    "none": 44
+   },
+   "level_delta": {
+    "-3": 1,
+    "-2": 1,
+    "-1": 90,
+    "0": 44,
+    "1": 14
+   },
+   "dot_delta": {
+    "0": 140,
+    "-1": 6,
+    "1": 4
+   },
+   "fermata_delta": {
+    "0": 116,
+    "1": 7,
+    "-1": 27
+   },
+   "top_pairs": [
+    [
+     "eighth->quarter",
+     40
+    ],
+    [
+     "thirty_second->sixteenth",
+     13
+    ],
+    [
+     "eighth.->quarter.",
+     12
+    ],
+    [
+     "thirty_second_fermata->sixteenth_fermata",
+     10
+    ],
+    [
+     "sixteenth->eighth",
+     9
+    ],
+    [
+     "sixteenth_fermata->sixteenth",
+     8
+    ],
+    [
+     "eighth_fermata->eighth",
+     7
+    ],
+    [
+     "quarter->eighth",
+     6
+    ],
+    [
+     "eighth->eighth_fermata",
+     5
+    ],
+    [
+     "quarter_fermata->quarter",
+     5
+    ],
+    [
+     "sixteenth_fermata->eighth_fermata",
+     5
+    ],
+    [
+     "eighth->sixteenth",
+     3
+    ],
+    [
+     "eighth._fermata->eighth_fermata",
+     3
+    ],
+    [
+     "quarter->quarter.",
+     3
+    ],
+    [
+     "quarter->quarter_fermata",
+     2
+    ],
+    [
+     "quarter.->eighth.",
+     2
+    ],
+    [
+     "half_fermata->half",
+     2
+    ],
+    [
+     "thirty_second_fermata->thirty_second",
+     2
+    ],
+    [
+     "half._fermata->half_fermata",
+     1
+    ],
+    [
+     "eighth_fermata->quarter_fermata",
+     1
+    ]
+   ]
+  },
+  "deletions": {
+   "n": 21,
+   "position": {
+    "before_barline": 6,
+    "after_barline": 4,
+    "internal": 12
+   },
+   "duration": {
+    "quarter.": 5,
+    "quarter._fermata": 2,
+    "eighth._fermata": 1,
+    "eighth_fermata": 1,
+    "eighth": 4,
+    "whole_fermata": 1,
+    "eighth.": 1,
+    "sixteenth": 3,
+    "quarter": 2,
+    "thirty_second_fermata": 1
+   }
+  },
+  "insertions": {
+   "n": 2,
+   "position": {
+    "internal": 1,
+    "before_barline": 1
+   },
+   "duration": {
+    "eighth": 1,
+    "quarter": 1
+   }
+  }
+ },
+ "grace": {
+  "official_errors": 30,
+  "order_free_errors": 30,
+  "order_only": 0,
+  "official_sub_kind": {
+   "duration": 13,
+   "pitch": 16,
+   "class": 1
+  },
+  "official_in_run": {
+   "single/sub": 30
+  },
+  "official_pitch_shape": {
+   "accidental_only": 14,
+   "third": 2
+  },
+  "official_pitch_diatonic": {
+   "-2": 1,
+   "0": 14,
+   "2": 1
+  },
+  "official_duration_pairs": [
+   [
+    "thirty_second->sixteenth",
+    7
+   ],
+   [
+    "eighth->sixteenth",
+    4
+   ],
+   [
+    "sixteenth->thirty_second",
+    1
+   ],
+   [
+    "sixteenth->eighth",
+    1
+   ]
+  ],
+  "class_change": {
+   "gracenote->note": 1
+  },
+  "score": {
+   "n_staves": 669,
+   "official": {
+    "total": 376,
+    "sub": 30,
+    "del": 0,
+    "ins": 0,
+    "errors": 30,
+    "error_pct": 7.979
+   },
+   "order_free": {
+    "total": 376,
+    "sub": 30,
+    "del": 0,
+    "ins": 0,
+    "errors": 30,
+    "error_pct": 7.979
+   },
+   "errors_removed_by_order": 0,
+   "share_of_errors_that_are_order": 0.0,
+   "official_breakdown": {
+    "tokens": {
+     "single": {
+      "tokens": 376,
+      "sub": 30,
+      "del": 0,
+      "ins": 0,
+      "wrong": 30,
+      "wrong_pct": 7.98
+     },
+     "run": {
+      "tokens": 0,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "wrong": 0,
+      "wrong_pct": 0.0
+     }
+    },
+    "insertions_away_from_grace": 0,
+    "by_label_direction": {}
+   },
+   "order_free_breakdown": {
+    "tokens": {
+     "single": {
+      "tokens": 376,
+      "sub": 30,
+      "del": 0,
+      "ins": 0,
+      "wrong": 30,
+      "wrong_pct": 7.98
+     },
+     "run": {
+      "tokens": 0,
+      "sub": 0,
+      "del": 0,
+      "ins": 0,
+      "wrong": 0,
+      "wrong_pct": 0.0
+     }
+    },
+    "insertions_away_from_grace": 0,
+    "by_label_direction": {}
+   }
+  }
+ },
+ "ties": {
+  "errors": 43,
+  "by_type": {
+   "del": 31,
+   "ins": 12
+  },
+  "by_type_and_context": {
+   "del/other": 11,
+   "del/adjacent-same": 17,
+   "ins/adjacent-same": 8,
+   "del/barline-same": 3,
+   "ins/adjacent-diff": 4
+  },
+  "set_aside_class": {
+   "del/set-aside": 3
+  },
+  "official_row": {
+   "total": 587,
+   "sub": 0,
+   "del": 31,
+   "ins": 12,
+   "errors": 43,
+   "error_pct": 7.325
+  },
+  "set_aside_row": {
+   "total": 518,
+   "sub": 0,
+   "del": 28,
+   "ins": 17,
+   "errors": 45,
+   "error_pct": 8.687
+  },
+  "set_aside_detail": {
+   "removed_pred": 61,
+   "removed_gt": 69,
+   "pred_right": 61,
+   "pred_wrong": 0,
+   "gt_found": 66,
+   "gt_missed": 3
+  }
+ },
+ "barlines": {
+  "errors": 9,
+  "by_type": {
+   "sub": 7,
+   "ins": 2
+  },
+  "by_type_and_where": {
+   "sub/final": 7,
+   "ins/internal": 2
+  },
+  "doubled_barline": {},
+  "after_multirest": {},
+  "next_to_special_barline": {
+   "sub": 7
+  },
+  "variant": {
+   "barline-repeat-both": 3,
+   "barline-double": 2,
+   "barline": 2,
+   "barline-repeat-end": 2
+  },
+  "neighbour_classes": [
+   [
+    "sub: note|None",
+    6
+   ],
+   [
+    "ins: rest|timeSignature",
+    2
+   ],
+   [
+    "sub: rest|None",
+    1
+   ]
+  ],
+  "substitution_pairs": [
+   [
+    "barline-repeat-both->barline-repeat-end",
+    3
+   ],
+   [
+    "barline-double->barline-final",
+    2
+   ],
+   [
+    "barline-repeat-end->barline",
+    2
+   ]
+  ]
+ },
+ "rests": {
+  "errors": 4,
+  "by_type": {
+   "sub": 2,
+   "del": 2
+  },
+  "substitution_pairs": [
+   [
+    "rest-sixteenth_fermata->rest-sixteenth",
+    1
+   ],
+   [
+    "rest-eighth->rest-eighth_fermata",
+    1
+   ]
+  ],
+  "deleted": [
+   [
+    "rest-eighth",
+    2
+   ]
+  ],
+  "inserted": [],
+  "duration_subkind": {
+   "fermata_only": 2
+  }
+ },
+ "multirests": {
+  "errors": 0,
+  "by_type": {},
+  "substitution_pairs": [],
+  "deleted": [],
+  "inserted": [],
+  "multirest_delta": {},
+  "multirest_digits": {}
+ },
+ "clefs": {
+  "errors": 5,
+  "by_type": {
+   "sub": 4,
+   "del": 1
+  },
+  "substitution_pairs": [
+   [
+    "clef-F5->clef-F4",
+    2
+   ],
+   [
+    "clef-F4->clef-G2",
+    2
+   ]
+  ],
+  "deleted": [
+   [
+    "clef-G2",
+    1
+   ]
+  ],
+  "inserted": []
+ },
+ "keySignatures": {
+  "errors": 5,
+  "by_type": {
+   "ins": 4,
+   "sub": 1
+  },
+  "substitution_pairs": [
+   [
+    "keySignature-DM->clef-C4",
+    1
+   ]
+  ],
+  "deleted": [],
+  "inserted": [
+   [
+    "keySignature-EbM",
+    2
+   ],
+   [
+    "keySignature-AM",
+    2
+   ]
+  ]
+ },
+ "timeSignatures": {
+  "errors": 2,
+  "by_type": {
+   "ins": 2
+  },
+  "substitution_pairs": [],
+  "deleted": [],
+  "inserted": [
+   [
+    "timeSignature-2/2",
+    2
+   ]
+  ]
+ },
+ "staff_level": {
+  "staves": 669,
+  "exact": 370,
+  "wrong": 299,
+  "audible": 278,
+  "tie_only": 19,
+  "notation_only": 2,
+  "tie_notation": 0,
+  "errors_per_staff": {
+   "0": 370,
+   "1": 178,
+   "2": 67,
+   "3+": 54
+  },
+  "audible_staves_with_one_error": 158,
+  "audible_staves_with_one_audible_error": 174,
+  "audible_staves_single_class_dominant": {
+   "pitch": 170,
+   "deletion": 8,
+   "duration": 95,
+   "other": 4,
+   "pitch+duration": 1
+  },
+  "audible_staves_single_class_pure": {
+   "pitch": 129,
+   "deletion": 8,
+   "duration": 85,
+   "mixed": 52,
+   "other": 3,
+   "pitch+duration": 1
+  },
+  "size": {
+   "exact": {
+    "n": 370,
+    "tokens_median": 25.0,
+    "tokens_mean": 24.56,
+    "width_px_median": 1900.0,
+    "width_px_mean": 1880.1
+   },
+   "wrong": {
+    "n": 299,
+    "tokens_median": 27,
+    "tokens_mean": 27.24,
+    "width_px_median": 2012.0,
+    "width_px_mean": 1965.5
+   },
+   "audibly_wrong": {
+    "n": 278,
+    "tokens_median": 26.0,
+    "tokens_mean": 27.06,
+    "width_px_median": 2026.0,
+    "width_px_mean": 1966.0
+   }
+  },
+  "by_width": [
+   {
+    "width_px": "0-800",
+    "staves": 17,
+    "wrong_share": 0.2353,
+    "audible_share": 0.2353,
+    "errors_per_1000_tokens": 42.25
+   },
+   {
+    "width_px": "800-1200",
+    "staves": 22,
+    "wrong_share": 0.1364,
+    "audible_share": 0.1364,
+    "errors_per_1000_tokens": 8.77
+   },
+   {
+    "width_px": "1200-1600",
+    "staves": 32,
+    "wrong_share": 0.625,
+    "audible_share": 0.5938,
+    "errors_per_1000_tokens": 124.83
+   },
+   {
+    "width_px": "1600-2000",
+    "staves": 290,
+    "wrong_share": 0.4207,
+    "audible_share": 0.3793,
+    "errors_per_1000_tokens": 30.79
+   },
+   {
+    "width_px": "2000-max",
+    "staves": 308,
+    "wrong_share": 0.487,
+    "audible_share": 0.461,
+    "errors_per_1000_tokens": 28.1
+   }
+  ],
+  "by_length": [
+   {
+    "tokens": "0-15",
+    "staves": 39,
+    "wrong_share": 0.2564,
+    "audible_share": 0.2564,
+    "errors_per_1000_tokens": 55.02
+   },
+   {
+    "tokens": "15-25",
+    "staves": 255,
+    "wrong_share": 0.4118,
+    "audible_share": 0.3882,
+    "errors_per_1000_tokens": 38.98
+   },
+   {
+    "tokens": "25-35",
+    "staves": 289,
+    "wrong_share": 0.4533,
+    "audible_share": 0.4256,
+    "errors_per_1000_tokens": 30.43
+   },
+   {
+    "tokens": "35-50",
+    "staves": 86,
+    "wrong_share": 0.6163,
+    "audible_share": 0.5349,
+    "errors_per_1000_tokens": 27.7
+   }
+  ],
+  "top20": [
+   {
+    "id": "page_00056_1.png#s5",
+    "errors": 22,
+    "audible_errors": 22,
+    "tokens": 31,
+    "classes": {
+     "clef substitution": 1,
+     "note substitution: pitch only": 17,
+     "note deletion": 2,
+     "rest deletion": 1,
+     "note substitution: pitch+duration": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00056_1.png#s7",
+    "errors": 18,
+    "audible_errors": 17,
+    "tokens": 21,
+    "classes": {
+     "clef substitution": 1,
+     "note substitution: pitch only": 9,
+     "note deletion": 3,
+     "note substitution: pitch+duration": 3,
+     "grace read as note": 1,
+     "barline substitution": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00056_1.png#s9",
+    "errors": 14,
+    "audible_errors": 14,
+    "tokens": 22,
+    "classes": {
+     "note substitution: pitch only": 10,
+     "note deletion": 1,
+     "note substitution: pitch+duration": 3
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00056_1.png#s3",
+    "errors": 12,
+    "audible_errors": 12,
+    "tokens": 30,
+    "classes": {
+     "note substitution: pitch only": 12
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00042_2.png#s1",
+    "errors": 9,
+    "audible_errors": 9,
+    "tokens": 24,
+    "classes": {
+     "clef substitution": 1,
+     "note substitution: pitch only": 8
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00042_2.png#s5",
+    "errors": 8,
+    "audible_errors": 8,
+    "tokens": 14,
+    "classes": {
+     "clef substitution": 1,
+     "note substitution: pitch only": 6,
+     "grace substitution: pitch only": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00019_2.png#s3",
+    "errors": 7,
+    "audible_errors": 7,
+    "tokens": 30,
+    "classes": {
+     "note read as gracenote": 1,
+     "note substitution: pitch+duration": 1,
+     "note substitution: duration only": 3,
+     "note substitution: pitch only": 1,
+     "grace substitution: duration only": 1
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "page_00029_2.png#s1",
+    "errors": 7,
+    "audible_errors": 7,
+    "tokens": 20,
+    "classes": {
+     "note substitution: pitch only": 5,
+     "note substitution: pitch+duration": 2
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00056_1.png#s1",
+    "errors": 7,
+    "audible_errors": 7,
+    "tokens": 16,
+    "classes": {
+     "note substitution: pitch only": 6,
+     "rest deletion": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00004_1.png#s3",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 37,
+    "classes": {
+     "note substitution: pitch only": 4,
+     "grace substitution: pitch only": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00033_2.png#s10",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 25,
+    "classes": {
+     "note substitution: duration only": 3,
+     "grace substitution: pitch only": 1,
+     "note substitution: pitch only": 1
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "page_00042_1.png#s9",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 12,
+    "classes": {
+     "note substitution: pitch only": 4,
+     "note insertion": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00060_2.png#s9",
+    "errors": 5,
+    "audible_errors": 5,
+    "tokens": 30,
+    "classes": {
+     "grace substitution: pitch only": 1,
+     "note substitution: pitch only": 4
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00023_1.png#s6",
+    "errors": 5,
+    "audible_errors": 4,
+    "tokens": 35,
+    "classes": {
+     "note substitution: pitch only": 1,
+     "note substitution: duration only": 3,
+     "tie insertion: other": 1
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "page_00000_1.png#s7",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 33,
+    "classes": {
+     "note substitution: duration only": 4
+    },
+    "audible_class": "duration"
+   },
+   {
+    "id": "page_00027_1.png#s0",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 40,
+    "classes": {
+     "note substitution: pitch only": 4
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00036_1.png#s1",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 43,
+    "classes": {
+     "note substitution: pitch only": 4
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00038_1.png#s6",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 25,
+    "classes": {
+     "note substitution: pitch only": 4
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00059_1.png#s5",
+    "errors": 4,
+    "audible_errors": 4,
+    "tokens": 30,
+    "classes": {
+     "note substitution: pitch only": 3,
+     "grace substitution: pitch only": 1
+    },
+    "audible_class": "pitch"
+   },
+   {
+    "id": "page_00028_1.png#s7",
+    "errors": 4,
+    "audible_errors": 3,
+    "tokens": 32,
+    "classes": {
+     "note substitution: pitch+duration": 1,
+     "tie insertion: other": 1,
+     "note substitution: duration only": 1,
+     "note substitution: pitch only": 1
+    },
+    "audible_class": "pitch"
+   }
+  ]
+ },
+ "dump": "output/eval_v7/pages_clean_staves.json",
+ "pages": {
+  "mapping": {
+   "mapping": "token walk over the pages in meta order (the dump carries no ids)",
+   "staves": 669,
+   "unmapped": 0,
+   "pages_with_staves": 80,
+   "box_source": {
+    "page_analysis": 669
+   },
+   "duplicate_page_names": [],
+   "reanalysis": "PagePipeline(None).analyze(img, deskew=True): classical staff detection and crop boxes only, no recognizer; matched to the true staves as evaluate_pages does on clean pages",
+   "detected_staves": 669,
+   "true_staves": 669,
+   "reanalysis_matched_staves": 669,
+   "reanalysis_reproduces_archived_matching": true,
+   "pages_where_matching_differs": []
+  },
+  "pieces_by_composer": {
+   "page": 80
+  },
+  "pages_by_composer": {
+   "page": 80
+  },
+  "by_page": [
+   {
+    "page": "page_00056_1.png",
+    "staves": 10,
+    "tokens": 240,
+    "errors": 86,
+    "audible_errors": 83,
+    "note_pitch_errors": 64,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 153,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 358.33
+   },
+   {
+    "page": "page_00042_2.png",
+    "staves": 8,
+    "tokens": 170,
+    "errors": 20,
+    "audible_errors": 20,
+    "note_pitch_errors": 17,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 101,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 117.65
+   },
+   {
+    "page": "page_00019_2.png",
+    "staves": 12,
+    "tokens": 259,
+    "errors": 19,
+    "audible_errors": 19,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 0,
+    "notes": 178,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 73.36
+   },
+   {
+    "page": "page_00023_1.png",
+    "staves": 12,
+    "tokens": 304,
+    "errors": 16,
+    "audible_errors": 15,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 9,
+    "pitch_errors_second_ledger": 0,
+    "notes": 210,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 52.63
+   },
+   {
+    "page": "page_00000_1.png",
+    "staves": 12,
+    "tokens": 385,
+    "errors": 14,
+    "audible_errors": 11,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 211,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 36.36
+   },
+   {
+    "page": "page_00059_1.png",
+    "staves": 10,
+    "tokens": 282,
+    "errors": 14,
+    "audible_errors": 12,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 180,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 49.65
+   },
+   {
+    "page": "page_00004_1.png",
+    "staves": 9,
+    "tokens": 287,
+    "errors": 13,
+    "audible_errors": 12,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 0,
+    "notes": 194,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 45.3
+   },
+   {
+    "page": "page_00045_1.png",
+    "staves": 14,
+    "tokens": 384,
+    "errors": 13,
+    "audible_errors": 11,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 253,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 33.85
+   },
+   {
+    "page": "page_00033_1.png",
+    "staves": 12,
+    "tokens": 213,
+    "errors": 12,
+    "audible_errors": 11,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 124,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 56.34
+   },
+   {
+    "page": "page_00040_2.png",
+    "staves": 16,
+    "tokens": 327,
+    "errors": 12,
+    "audible_errors": 9,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 209,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 36.7
+   },
+   {
+    "page": "page_00042_1.png",
+    "staves": 12,
+    "tokens": 257,
+    "errors": 12,
+    "audible_errors": 12,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 152,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 46.69
+   },
+   {
+    "page": "page_00053_1.png",
+    "staves": 12,
+    "tokens": 334,
+    "errors": 12,
+    "audible_errors": 7,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 213,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 35.93
+   },
+   {
+    "page": "page_00033_2.png",
+    "staves": 12,
+    "tokens": 287,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 179,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 38.33
+   },
+   {
+    "page": "page_00043_1.png",
+    "staves": 9,
+    "tokens": 284,
+    "errors": 11,
+    "audible_errors": 9,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 193,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 38.73
+   },
+   {
+    "page": "page_00046_1.png",
+    "staves": 15,
+    "tokens": 374,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 242,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 29.41
+   },
+   {
+    "page": "page_00060_2.png",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 11,
+    "audible_errors": 10,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 167,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 40.89
+   },
+   {
+    "page": "page_00002_2.png",
+    "staves": 12,
+    "tokens": 288,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 190,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 34.72
+   },
+   {
+    "page": "page_00015_1.png",
+    "staves": 12,
+    "tokens": 305,
+    "errors": 10,
+    "audible_errors": 9,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 172,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 32.79
+   },
+   {
+    "page": "page_00019_1.png",
+    "staves": 12,
+    "tokens": 244,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 159,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 40.98
+   },
+   {
+    "page": "page_00028_1.png",
+    "staves": 12,
+    "tokens": 350,
+    "errors": 10,
+    "audible_errors": 8,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 232,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 28.57
+   },
+   {
+    "page": "page_00034_2.png",
+    "staves": 12,
+    "tokens": 311,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 213,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 32.15
+   },
+   {
+    "page": "page_00013_1.png",
+    "staves": 12,
+    "tokens": 270,
+    "errors": 9,
+    "audible_errors": 9,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 169,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 33.33
+   },
+   {
+    "page": "page_00029_2.png",
+    "staves": 4,
+    "tokens": 79,
+    "errors": 9,
+    "audible_errors": 9,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 47,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 113.92
+   },
+   {
+    "page": "page_00055_1.png",
+    "staves": 9,
+    "tokens": 291,
+    "errors": 9,
+    "audible_errors": 8,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 189,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 30.93
+   },
+   {
+    "page": "page_00001_1.png",
+    "staves": 10,
+    "tokens": 254,
+    "errors": 8,
+    "audible_errors": 5,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 162,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 31.5
+   },
+   {
+    "page": "page_00005_1.png",
+    "staves": 12,
+    "tokens": 287,
+    "errors": 8,
+    "audible_errors": 7,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 173,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 27.87
+   },
+   {
+    "page": "page_00009_1.png",
+    "staves": 15,
+    "tokens": 421,
+    "errors": 7,
+    "audible_errors": 6,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 256,
+    "notes_second_ledger": 0,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 16.63
+   },
+   {
+    "page": "page_00011_1.png",
+    "staves": 8,
+    "tokens": 271,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 175,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 25.83
+   },
+   {
+    "page": "page_00016_1.png",
+    "staves": 8,
+    "tokens": 266,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 173,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 26.32
+   },
+   {
+    "page": "page_00017_1.png",
+    "staves": 12,
+    "tokens": 271,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 161,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 25.83
+   },
+   {
+    "page": "page_00034_1.png",
+    "staves": 12,
+    "tokens": 262,
+    "errors": 7,
+    "audible_errors": 6,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 167,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 26.72
+   },
+   {
+    "page": "page_00057_2.png",
+    "staves": 12,
+    "tokens": 250,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 150,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 28.0
+   },
+   {
+    "page": "page_00005_2.png",
+    "staves": 8,
+    "tokens": 210,
+    "errors": 6,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 113,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 28.57
+   },
+   {
+    "page": "page_00006_1.png",
+    "staves": 12,
+    "tokens": 365,
+    "errors": 6,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 239,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 16.44
+   },
+   {
+    "page": "page_00012_1.png",
+    "staves": 8,
+    "tokens": 250,
+    "errors": 6,
+    "audible_errors": 5,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 141,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 24.0
+   },
+   {
+    "page": "page_00029_1.png",
+    "staves": 12,
+    "tokens": 275,
+    "errors": 6,
+    "audible_errors": 6,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 171,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 21.82
+   },
+   {
+    "page": "page_00039_1.png",
+    "staves": 12,
+    "tokens": 336,
+    "errors": 6,
+    "audible_errors": 6,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 218,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 17.86
+   },
+   {
+    "page": "page_00026_1.png",
+    "staves": 10,
+    "tokens": 271,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 154,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 18.45
+   },
+   {
+    "page": "page_00027_1.png",
+    "staves": 3,
+    "tokens": 116,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 75,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 43.1
+   },
+   {
+    "page": "page_00038_1.png",
+    "staves": 12,
+    "tokens": 300,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 198,
+    "notes_second_ledger": 0,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 16.67
+   },
+   {
+    "page": "page_00038_2.png",
+    "staves": 8,
+    "tokens": 202,
+    "errors": 5,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 126,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 24.75
+   },
+   {
+    "page": "page_00040_1.png",
+    "staves": 16,
+    "tokens": 343,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 218,
+    "notes_second_ledger": 0,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 14.58
+   },
+   {
+    "page": "page_00046_2.png",
+    "staves": 15,
+    "tokens": 332,
+    "errors": 5,
+    "audible_errors": 3,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 225,
+    "notes_second_ledger": 0,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 15.06
+   },
+   {
+    "page": "page_00050_1.png",
+    "staves": 4,
+    "tokens": 128,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 39.06
+   },
+   {
+    "page": "page_00052_1.png",
+    "staves": 6,
+    "tokens": 136,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 81,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 36.76
+   },
+   {
+    "page": "page_00057_1.png",
+    "staves": 12,
+    "tokens": 215,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 119,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 23.26
+   },
+   {
+    "page": "page_00060_1.png",
+    "staves": 12,
+    "tokens": 236,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 148,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 21.19
+   },
+   {
+    "page": "page_00007_1.png",
+    "staves": 6,
+    "tokens": 169,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 110,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 23.67
+   },
+   {
+    "page": "page_00010_1.png",
+    "staves": 6,
+    "tokens": 213,
+    "errors": 4,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 140,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 18.78
+   },
+   {
+    "page": "page_00014_1.png",
+    "staves": 8,
+    "tokens": 224,
+    "errors": 4,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 142,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 17.86
+   },
+   {
+    "page": "page_00024_1.png",
+    "staves": 4,
+    "tokens": 157,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 93,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 25.48
+   },
+   {
+    "page": "page_00036_1.png",
+    "staves": 3,
+    "tokens": 80,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 38,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 50.0
+   },
+   {
+    "page": "page_00049_1.png",
+    "staves": 10,
+    "tokens": 261,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 164,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 15.33
+   },
+   {
+    "page": "page_00054_1.png",
+    "staves": 4,
+    "tokens": 145,
+    "errors": 4,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 97,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 27.59
+   },
+   {
+    "page": "page_00002_1.png",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 163,
+    "notes_second_ledger": 0,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 11.15
+   },
+   {
+    "page": "page_00022_1.png",
+    "staves": 4,
+    "tokens": 106,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 69,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 28.3
+   },
+   {
+    "page": "page_00025_1.png",
+    "staves": 8,
+    "tokens": 183,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 105,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 16.39
+   },
+   {
+    "page": "page_00035_1.png",
+    "staves": 3,
+    "tokens": 89,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 57,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 33.71
+   },
+   {
+    "page": "page_00041_1.png",
+    "staves": 4,
+    "tokens": 130,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 91,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 23.08
+   },
+   {
+    "page": "page_00044_1.png",
+    "staves": 4,
+    "tokens": 141,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 21.28
+   },
+   {
+    "page": "page_00047_1.png",
+    "staves": 8,
+    "tokens": 185,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 107,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 16.22
+   },
+   {
+    "page": "page_00051_1.png",
+    "staves": 4,
+    "tokens": 123,
+    "errors": 3,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 80,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 24.39
+   },
+   {
+    "page": "page_00009_2.png",
+    "staves": 3,
+    "tokens": 27,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 10,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 74.07
+   },
+   {
+    "page": "page_00018_1.png",
+    "staves": 4,
+    "tokens": 144,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 92,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 13.89
+   },
+   {
+    "page": "page_00020_1.png",
+    "staves": 5,
+    "tokens": 196,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 125,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 10.2
+   },
+   {
+    "page": "page_00021_2.png",
+    "staves": 4,
+    "tokens": 99,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 60,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 20.2
+   },
+   {
+    "page": "page_00032_1.png",
+    "staves": 6,
+    "tokens": 148,
+    "errors": 2,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 94,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 13.51
+   },
+   {
+    "page": "page_00000_2.png",
+    "staves": 4,
+    "tokens": 125,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 66,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 8.0
+   },
+   {
+    "page": "page_00003_1.png",
+    "staves": 4,
+    "tokens": 128,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 88,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 7.81
+   },
+   {
+    "page": "page_00006_2.png",
+    "staves": 2,
+    "tokens": 28,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 16,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 35.71
+   },
+   {
+    "page": "page_00028_2.png",
+    "staves": 4,
+    "tokens": 82,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 50,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 12.2
+   },
+   {
+    "page": "page_00048_1.png",
+    "staves": 3,
+    "tokens": 123,
+    "errors": 1,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 65,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 8.13
+   },
+   {
+    "page": "page_00053_2.png",
+    "staves": 2,
+    "tokens": 19,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 12,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 52.63
+   },
+   {
+    "page": "page_00008_1.png",
+    "staves": 2,
+    "tokens": 79,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 50,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "page_00021_1.png",
+    "staves": 12,
+    "tokens": 319,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 194,
+    "notes_second_ledger": 0,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "page_00030_1.png",
+    "staves": 2,
+    "tokens": 72,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 45,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "page_00031_1.png",
+    "staves": 4,
+    "tokens": 129,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 82,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "page_00037_1.png",
+    "staves": 3,
+    "tokens": 83,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 54,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "page_00045_2.png",
+    "staves": 2,
+    "tokens": 33,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 19,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "page": "page_00058_1.png",
+    "staves": 4,
+    "tokens": 133,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 86,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 0.0
+   }
+  ],
+  "by_piece": [
+   {
+    "source": "page_00056_1.png",
+    "staves": 10,
+    "tokens": 240,
+    "errors": 86,
+    "audible_errors": 83,
+    "note_pitch_errors": 64,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 153,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 358.33
+   },
+   {
+    "source": "page_00042_2.png",
+    "staves": 8,
+    "tokens": 170,
+    "errors": 20,
+    "audible_errors": 20,
+    "note_pitch_errors": 17,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 101,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 117.65
+   },
+   {
+    "source": "page_00019_2.png",
+    "staves": 12,
+    "tokens": 259,
+    "errors": 19,
+    "audible_errors": 19,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 0,
+    "notes": 178,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 73.36
+   },
+   {
+    "source": "page_00023_1.png",
+    "staves": 12,
+    "tokens": 304,
+    "errors": 16,
+    "audible_errors": 15,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 9,
+    "pitch_errors_second_ledger": 0,
+    "notes": 210,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 52.63
+   },
+   {
+    "source": "page_00000_1.png",
+    "staves": 12,
+    "tokens": 385,
+    "errors": 14,
+    "audible_errors": 11,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 211,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 36.36
+   },
+   {
+    "source": "page_00059_1.png",
+    "staves": 10,
+    "tokens": 282,
+    "errors": 14,
+    "audible_errors": 12,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 180,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 49.65
+   },
+   {
+    "source": "page_00004_1.png",
+    "staves": 9,
+    "tokens": 287,
+    "errors": 13,
+    "audible_errors": 12,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 7,
+    "pitch_errors_second_ledger": 0,
+    "notes": 194,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 45.3
+   },
+   {
+    "source": "page_00045_1.png",
+    "staves": 14,
+    "tokens": 384,
+    "errors": 13,
+    "audible_errors": 11,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 253,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 33.85
+   },
+   {
+    "source": "page_00033_1.png",
+    "staves": 12,
+    "tokens": 213,
+    "errors": 12,
+    "audible_errors": 11,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 124,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 56.34
+   },
+   {
+    "source": "page_00040_2.png",
+    "staves": 16,
+    "tokens": 327,
+    "errors": 12,
+    "audible_errors": 9,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 209,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 36.7
+   },
+   {
+    "source": "page_00042_1.png",
+    "staves": 12,
+    "tokens": 257,
+    "errors": 12,
+    "audible_errors": 12,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 152,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 46.69
+   },
+   {
+    "source": "page_00053_1.png",
+    "staves": 12,
+    "tokens": 334,
+    "errors": 12,
+    "audible_errors": 7,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 213,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 35.93
+   },
+   {
+    "source": "page_00033_2.png",
+    "staves": 12,
+    "tokens": 287,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 179,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 38.33
+   },
+   {
+    "source": "page_00043_1.png",
+    "staves": 9,
+    "tokens": 284,
+    "errors": 11,
+    "audible_errors": 9,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 193,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 38.73
+   },
+   {
+    "source": "page_00046_1.png",
+    "staves": 15,
+    "tokens": 374,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 242,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 29.41
+   },
+   {
+    "source": "page_00060_2.png",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 11,
+    "audible_errors": 10,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 167,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 40.89
+   },
+   {
+    "source": "page_00002_2.png",
+    "staves": 12,
+    "tokens": 288,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 190,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 34.72
+   },
+   {
+    "source": "page_00015_1.png",
+    "staves": 12,
+    "tokens": 305,
+    "errors": 10,
+    "audible_errors": 9,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 172,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 32.79
+   },
+   {
+    "source": "page_00019_1.png",
+    "staves": 12,
+    "tokens": 244,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 159,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 40.98
+   },
+   {
+    "source": "page_00028_1.png",
+    "staves": 12,
+    "tokens": 350,
+    "errors": 10,
+    "audible_errors": 8,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 232,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 28.57
+   },
+   {
+    "source": "page_00034_2.png",
+    "staves": 12,
+    "tokens": 311,
+    "errors": 10,
+    "audible_errors": 10,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 213,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 32.15
+   },
+   {
+    "source": "page_00013_1.png",
+    "staves": 12,
+    "tokens": 270,
+    "errors": 9,
+    "audible_errors": 9,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 169,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 33.33
+   },
+   {
+    "source": "page_00029_2.png",
+    "staves": 4,
+    "tokens": 79,
+    "errors": 9,
+    "audible_errors": 9,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 47,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 113.92
+   },
+   {
+    "source": "page_00055_1.png",
+    "staves": 9,
+    "tokens": 291,
+    "errors": 9,
+    "audible_errors": 8,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 189,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 30.93
+   },
+   {
+    "source": "page_00001_1.png",
+    "staves": 10,
+    "tokens": 254,
+    "errors": 8,
+    "audible_errors": 5,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 162,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 31.5
+   },
+   {
+    "source": "page_00005_1.png",
+    "staves": 12,
+    "tokens": 287,
+    "errors": 8,
+    "audible_errors": 7,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 173,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 27.87
+   },
+   {
+    "source": "page_00009_1.png",
+    "staves": 15,
+    "tokens": 421,
+    "errors": 7,
+    "audible_errors": 6,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 256,
+    "notes_second_ledger": 0,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 16.63
+   },
+   {
+    "source": "page_00011_1.png",
+    "staves": 8,
+    "tokens": 271,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 175,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 25.83
+   },
+   {
+    "source": "page_00016_1.png",
+    "staves": 8,
+    "tokens": 266,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 173,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 26.32
+   },
+   {
+    "source": "page_00017_1.png",
+    "staves": 12,
+    "tokens": 271,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 161,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 25.83
+   },
+   {
+    "source": "page_00034_1.png",
+    "staves": 12,
+    "tokens": 262,
+    "errors": 7,
+    "audible_errors": 6,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 167,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 26.72
+   },
+   {
+    "source": "page_00057_2.png",
+    "staves": 12,
+    "tokens": 250,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 150,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 28.0
+   },
+   {
+    "source": "page_00005_2.png",
+    "staves": 8,
+    "tokens": 210,
+    "errors": 6,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 113,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 28.57
+   },
+   {
+    "source": "page_00006_1.png",
+    "staves": 12,
+    "tokens": 365,
+    "errors": 6,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 239,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 16.44
+   },
+   {
+    "source": "page_00012_1.png",
+    "staves": 8,
+    "tokens": 250,
+    "errors": 6,
+    "audible_errors": 5,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 141,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 24.0
+   },
+   {
+    "source": "page_00029_1.png",
+    "staves": 12,
+    "tokens": 275,
+    "errors": 6,
+    "audible_errors": 6,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 171,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 21.82
+   },
+   {
+    "source": "page_00039_1.png",
+    "staves": 12,
+    "tokens": 336,
+    "errors": 6,
+    "audible_errors": 6,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 218,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 17.86
+   },
+   {
+    "source": "page_00026_1.png",
+    "staves": 10,
+    "tokens": 271,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 154,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 18.45
+   },
+   {
+    "source": "page_00027_1.png",
+    "staves": 3,
+    "tokens": 116,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 75,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 43.1
+   },
+   {
+    "source": "page_00038_1.png",
+    "staves": 12,
+    "tokens": 300,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 198,
+    "notes_second_ledger": 0,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 16.67
+   },
+   {
+    "source": "page_00038_2.png",
+    "staves": 8,
+    "tokens": 202,
+    "errors": 5,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 126,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 24.75
+   },
+   {
+    "source": "page_00040_1.png",
+    "staves": 16,
+    "tokens": 343,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 218,
+    "notes_second_ledger": 0,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 14.58
+   },
+   {
+    "source": "page_00046_2.png",
+    "staves": 15,
+    "tokens": 332,
+    "errors": 5,
+    "audible_errors": 3,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 225,
+    "notes_second_ledger": 0,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 15.06
+   },
+   {
+    "source": "page_00050_1.png",
+    "staves": 4,
+    "tokens": 128,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 39.06
+   },
+   {
+    "source": "page_00052_1.png",
+    "staves": 6,
+    "tokens": 136,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 81,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 36.76
+   },
+   {
+    "source": "page_00057_1.png",
+    "staves": 12,
+    "tokens": 215,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 119,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 23.26
+   },
+   {
+    "source": "page_00060_1.png",
+    "staves": 12,
+    "tokens": 236,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 148,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 21.19
+   },
+   {
+    "source": "page_00007_1.png",
+    "staves": 6,
+    "tokens": 169,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 110,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 23.67
+   },
+   {
+    "source": "page_00010_1.png",
+    "staves": 6,
+    "tokens": 213,
+    "errors": 4,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 140,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 18.78
+   },
+   {
+    "source": "page_00014_1.png",
+    "staves": 8,
+    "tokens": 224,
+    "errors": 4,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 142,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 17.86
+   },
+   {
+    "source": "page_00024_1.png",
+    "staves": 4,
+    "tokens": 157,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 93,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 25.48
+   },
+   {
+    "source": "page_00036_1.png",
+    "staves": 3,
+    "tokens": 80,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 38,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 50.0
+   },
+   {
+    "source": "page_00049_1.png",
+    "staves": 10,
+    "tokens": 261,
+    "errors": 4,
+    "audible_errors": 4,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 164,
+    "notes_second_ledger": 0,
+    "staves_exact": 7,
+    "errors_per_1000_tokens": 15.33
+   },
+   {
+    "source": "page_00054_1.png",
+    "staves": 4,
+    "tokens": 145,
+    "errors": 4,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 97,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 27.59
+   },
+   {
+    "source": "page_00002_1.png",
+    "staves": 12,
+    "tokens": 269,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 163,
+    "notes_second_ledger": 0,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 11.15
+   },
+   {
+    "source": "page_00022_1.png",
+    "staves": 4,
+    "tokens": 106,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 69,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 28.3
+   },
+   {
+    "source": "page_00025_1.png",
+    "staves": 8,
+    "tokens": 183,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 105,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 16.39
+   },
+   {
+    "source": "page_00035_1.png",
+    "staves": 3,
+    "tokens": 89,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 57,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 33.71
+   },
+   {
+    "source": "page_00041_1.png",
+    "staves": 4,
+    "tokens": 130,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 91,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 23.08
+   },
+   {
+    "source": "page_00044_1.png",
+    "staves": 4,
+    "tokens": 141,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 21.28
+   },
+   {
+    "source": "page_00047_1.png",
+    "staves": 8,
+    "tokens": 185,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 107,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 16.22
+   },
+   {
+    "source": "page_00051_1.png",
+    "staves": 4,
+    "tokens": 123,
+    "errors": 3,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 80,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 24.39
+   },
+   {
+    "source": "page_00009_2.png",
+    "staves": 3,
+    "tokens": 27,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 10,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 74.07
+   },
+   {
+    "source": "page_00018_1.png",
+    "staves": 4,
+    "tokens": 144,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 92,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 13.89
+   },
+   {
+    "source": "page_00020_1.png",
+    "staves": 5,
+    "tokens": 196,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 125,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 10.2
+   },
+   {
+    "source": "page_00021_2.png",
+    "staves": 4,
+    "tokens": 99,
+    "errors": 2,
+    "audible_errors": 2,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 60,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 20.2
+   },
+   {
+    "source": "page_00032_1.png",
+    "staves": 6,
+    "tokens": 148,
+    "errors": 2,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 94,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 13.51
+   },
+   {
+    "source": "page_00000_2.png",
+    "staves": 4,
+    "tokens": 125,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 66,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 8.0
+   },
+   {
+    "source": "page_00003_1.png",
+    "staves": 4,
+    "tokens": 128,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 88,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 7.81
+   },
+   {
+    "source": "page_00006_2.png",
+    "staves": 2,
+    "tokens": 28,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 16,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 35.71
+   },
+   {
+    "source": "page_00028_2.png",
+    "staves": 4,
+    "tokens": 82,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 50,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 12.2
+   },
+   {
+    "source": "page_00048_1.png",
+    "staves": 3,
+    "tokens": 123,
+    "errors": 1,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 65,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 8.13
+   },
+   {
+    "source": "page_00053_2.png",
+    "staves": 2,
+    "tokens": 19,
+    "errors": 1,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 12,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 52.63
+   },
+   {
+    "source": "page_00008_1.png",
+    "staves": 2,
+    "tokens": 79,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 50,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "page_00021_1.png",
+    "staves": 12,
+    "tokens": 319,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 194,
+    "notes_second_ledger": 0,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "page_00030_1.png",
+    "staves": 2,
+    "tokens": 72,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 45,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "page_00031_1.png",
+    "staves": 4,
+    "tokens": 129,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 82,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "page_00037_1.png",
+    "staves": 3,
+    "tokens": 83,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 54,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "page_00045_2.png",
+    "staves": 2,
+    "tokens": 33,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 19,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 0.0
+   },
+   {
+    "source": "page_00058_1.png",
+    "staves": 4,
+    "tokens": 133,
+    "errors": 0,
+    "audible_errors": 0,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 86,
+    "notes_second_ledger": 0,
+    "staves_exact": 4,
+    "errors_per_1000_tokens": 0.0
+   }
+  ],
+  "by_composer": [
+   {
+    "composer": "page",
+    "staves": 669,
+    "tokens": 17233,
+    "errors": 570,
+    "audible_errors": 516,
+    "note_pitch_errors": 313,
+    "note_duration_errors": 150,
+    "pitch_errors_accidental_only": 206,
+    "pitch_errors_second_ledger": 0,
+    "notes": 10815,
+    "notes_second_ledger": 0,
+    "staves_exact": 370,
+    "errors_per_1000_tokens": 33.08
+   }
+  ],
+  "by_clef": [
+   {
+    "clef": "clef-G2",
+    "staves": 450,
+    "tokens": 11378,
+    "errors": 279,
+    "audible_errors": 242,
+    "note_pitch_errors": 122,
+    "note_duration_errors": 94,
+    "pitch_errors_accidental_only": 112,
+    "pitch_errors_second_ledger": 0,
+    "notes": 7120,
+    "notes_second_ledger": 0,
+    "staves_exact": 267,
+    "errors_per_1000_tokens": 24.52
+   },
+   {
+    "clef": "clef-F4",
+    "staves": 184,
+    "tokens": 4890,
+    "errors": 233,
+    "audible_errors": 219,
+    "note_pitch_errors": 147,
+    "note_duration_errors": 46,
+    "pitch_errors_accidental_only": 76,
+    "pitch_errors_second_ledger": 0,
+    "notes": 3102,
+    "notes_second_ledger": 0,
+    "staves_exact": 88,
+    "errors_per_1000_tokens": 47.65
+   },
+   {
+    "clef": "clef-F5",
+    "staves": 4,
+    "tokens": 78,
+    "errors": 27,
+    "audible_errors": 27,
+    "note_pitch_errors": 24,
+    "note_duration_errors": 2,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 42,
+    "notes_second_ledger": 0,
+    "staves_exact": 0,
+    "errors_per_1000_tokens": 346.15
+   },
+   {
+    "clef": "clef-C3",
+    "staves": 15,
+    "tokens": 397,
+    "errors": 14,
+    "audible_errors": 13,
+    "note_pitch_errors": 10,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 0,
+    "notes": 241,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 35.26
+   },
+   {
+    "clef": "clef-G1",
+    "staves": 5,
+    "tokens": 113,
+    "errors": 6,
+    "audible_errors": 6,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 66,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 53.1
+   },
+   {
+    "clef": "clef-C2",
+    "staves": 3,
+    "tokens": 116,
+    "errors": 5,
+    "audible_errors": 4,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 75,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 43.1
+   },
+   {
+    "clef": "clef-C1",
+    "staves": 4,
+    "tokens": 123,
+    "errors": 3,
+    "audible_errors": 2,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 1,
+    "pitch_errors_second_ledger": 0,
+    "notes": 80,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 24.39
+   },
+   {
+    "clef": "clef-F3",
+    "staves": 4,
+    "tokens": 138,
+    "errors": 3,
+    "audible_errors": 3,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 89,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 21.74
+   }
+  ],
+  "by_part_name": [
+   {
+    "part_name": "Timpani",
+    "staves": 16,
+    "tokens": 378,
+    "errors": 79,
+    "audible_errors": 77,
+    "note_pitch_errors": 64,
+    "note_duration_errors": 9,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 234,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 208.99
+   },
+   {
+    "part_name": "Bass",
+    "staves": 22,
+    "tokens": 523,
+    "errors": 43,
+    "audible_errors": 43,
+    "note_pitch_errors": 30,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 11,
+    "pitch_errors_second_ledger": 0,
+    "notes": 321,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 82.22
+   },
+   {
+    "part_name": "Contrabass",
+    "staves": 34,
+    "tokens": 1010,
+    "errors": 36,
+    "audible_errors": 32,
+    "note_pitch_errors": 21,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 18,
+    "pitch_errors_second_ledger": 0,
+    "notes": 660,
+    "notes_second_ledger": 0,
+    "staves_exact": 17,
+    "errors_per_1000_tokens": 35.64
+   },
+   {
+    "part_name": "Soprano",
+    "staves": 46,
+    "tokens": 1131,
+    "errors": 34,
+    "audible_errors": 30,
+    "note_pitch_errors": 15,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 13,
+    "pitch_errors_second_ledger": 0,
+    "notes": 705,
+    "notes_second_ledger": 0,
+    "staves_exact": 25,
+    "errors_per_1000_tokens": 30.06
+   },
+   {
+    "part_name": "Harp",
+    "staves": 38,
+    "tokens": 983,
+    "errors": 26,
+    "audible_errors": 22,
+    "note_pitch_errors": 15,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 13,
+    "pitch_errors_second_ledger": 0,
+    "notes": 609,
+    "notes_second_ledger": 0,
+    "staves_exact": 25,
+    "errors_per_1000_tokens": 26.45
+   },
+   {
+    "part_name": "Cello",
+    "staves": 22,
+    "tokens": 553,
+    "errors": 25,
+    "audible_errors": 24,
+    "note_pitch_errors": 14,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 13,
+    "pitch_errors_second_ledger": 0,
+    "notes": 345,
+    "notes_second_ledger": 0,
+    "staves_exact": 9,
+    "errors_per_1000_tokens": 45.21
+   },
+   {
+    "part_name": "Clarinet in Bb",
+    "staves": 24,
+    "tokens": 721,
+    "errors": 24,
+    "audible_errors": 21,
+    "note_pitch_errors": 11,
+    "note_duration_errors": 9,
+    "pitch_errors_accidental_only": 11,
+    "pitch_errors_second_ledger": 0,
+    "notes": 443,
+    "notes_second_ledger": 0,
+    "staves_exact": 12,
+    "errors_per_1000_tokens": 33.29
+   },
+   {
+    "part_name": "Trumpet in Bb",
+    "staves": 36,
+    "tokens": 942,
+    "errors": 23,
+    "audible_errors": 21,
+    "note_pitch_errors": 12,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 10,
+    "pitch_errors_second_ledger": 0,
+    "notes": 622,
+    "notes_second_ledger": 0,
+    "staves_exact": 21,
+    "errors_per_1000_tokens": 24.42
+   },
+   {
+    "part_name": "English Horn",
+    "staves": 34,
+    "tokens": 829,
+    "errors": 22,
+    "audible_errors": 19,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 11,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 507,
+    "notes_second_ledger": 0,
+    "staves_exact": 18,
+    "errors_per_1000_tokens": 26.54
+   },
+   {
+    "part_name": "Oboe",
+    "staves": 26,
+    "tokens": 594,
+    "errors": 22,
+    "audible_errors": 21,
+    "note_pitch_errors": 18,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 0,
+    "notes": 362,
+    "notes_second_ledger": 0,
+    "staves_exact": 14,
+    "errors_per_1000_tokens": 37.04
+   },
+   {
+    "part_name": "Trombone",
+    "staves": 23,
+    "tokens": 666,
+    "errors": 21,
+    "audible_errors": 18,
+    "note_pitch_errors": 11,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 11,
+    "pitch_errors_second_ledger": 0,
+    "notes": 435,
+    "notes_second_ledger": 0,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 31.53
+   },
+   {
+    "part_name": "Tuba",
+    "staves": 28,
+    "tokens": 793,
+    "errors": 21,
+    "audible_errors": 21,
+    "note_pitch_errors": 11,
+    "note_duration_errors": 7,
+    "pitch_errors_accidental_only": 11,
+    "pitch_errors_second_ledger": 0,
+    "notes": 499,
+    "notes_second_ledger": 0,
+    "staves_exact": 15,
+    "errors_per_1000_tokens": 26.48
+   },
+   {
+    "part_name": "Violoncello",
+    "staves": 24,
+    "tokens": 635,
+    "errors": 19,
+    "audible_errors": 17,
+    "note_pitch_errors": 9,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 9,
+    "pitch_errors_second_ledger": 0,
+    "notes": 396,
+    "notes_second_ledger": 0,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 29.92
+   },
+   {
+    "part_name": "Alto",
+    "staves": 23,
+    "tokens": 578,
+    "errors": 17,
+    "audible_errors": 17,
+    "note_pitch_errors": 8,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 8,
+    "pitch_errors_second_ledger": 0,
+    "notes": 359,
+    "notes_second_ledger": 0,
+    "staves_exact": 14,
+    "errors_per_1000_tokens": 29.41
+   },
+   {
+    "part_name": "Horn in F",
+    "staves": 19,
+    "tokens": 492,
+    "errors": 16,
+    "audible_errors": 13,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 8,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 302,
+    "notes_second_ledger": 0,
+    "staves_exact": 5,
+    "errors_per_1000_tokens": 32.52
+   },
+   {
+    "part_name": "Violin I",
+    "staves": 28,
+    "tokens": 660,
+    "errors": 16,
+    "audible_errors": 13,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 5,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 421,
+    "notes_second_ledger": 0,
+    "staves_exact": 15,
+    "errors_per_1000_tokens": 24.24
+   },
+   {
+    "part_name": "Alto Saxophone",
+    "staves": 20,
+    "tokens": 505,
+    "errors": 15,
+    "audible_errors": 14,
+    "note_pitch_errors": 10,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 10,
+    "pitch_errors_second_ledger": 0,
+    "notes": 320,
+    "notes_second_ledger": 0,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 29.7
+   },
+   {
+    "part_name": "Bassoon",
+    "staves": 26,
+    "tokens": 668,
+    "errors": 15,
+    "audible_errors": 12,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 436,
+    "notes_second_ledger": 0,
+    "staves_exact": 16,
+    "errors_per_1000_tokens": 22.46
+   },
+   {
+    "part_name": "Guitar",
+    "staves": 19,
+    "tokens": 452,
+    "errors": 15,
+    "audible_errors": 12,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 286,
+    "notes_second_ledger": 0,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 33.19
+   },
+   {
+    "part_name": "Violin II",
+    "staves": 26,
+    "tokens": 691,
+    "errors": 15,
+    "audible_errors": 12,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 418,
+    "notes_second_ledger": 0,
+    "staves_exact": 16,
+    "errors_per_1000_tokens": 21.71
+   },
+   {
+    "part_name": "Organ",
+    "staves": 18,
+    "tokens": 435,
+    "errors": 13,
+    "audible_errors": 9,
+    "note_pitch_errors": 3,
+    "note_duration_errors": 4,
+    "pitch_errors_accidental_only": 3,
+    "pitch_errors_second_ledger": 0,
+    "notes": 288,
+    "notes_second_ledger": 0,
+    "staves_exact": 11,
+    "errors_per_1000_tokens": 29.89
+   },
+   {
+    "part_name": "Piano",
+    "staves": 33,
+    "tokens": 779,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 5,
+    "note_duration_errors": 6,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 487,
+    "notes_second_ledger": 0,
+    "staves_exact": 25,
+    "errors_per_1000_tokens": 14.12
+   },
+   {
+    "part_name": "Violin",
+    "staves": 23,
+    "tokens": 644,
+    "errors": 11,
+    "audible_errors": 11,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 406,
+    "notes_second_ledger": 0,
+    "staves_exact": 16,
+    "errors_per_1000_tokens": 17.08
+   },
+   {
+    "part_name": "Viola",
+    "staves": 12,
+    "tokens": 315,
+    "errors": 10,
+    "audible_errors": 8,
+    "note_pitch_errors": 7,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 5,
+    "pitch_errors_second_ledger": 0,
+    "notes": 195,
+    "notes_second_ledger": 0,
+    "staves_exact": 6,
+    "errors_per_1000_tokens": 31.75
+   },
+   {
+    "part_name": "Piccolo",
+    "staves": 14,
+    "tokens": 327,
+    "errors": 9,
+    "audible_errors": 8,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 186,
+    "notes_second_ledger": 0,
+    "staves_exact": 10,
+    "errors_per_1000_tokens": 27.52
+   },
+   {
+    "part_name": "Clarinet in A",
+    "staves": 22,
+    "tokens": 569,
+    "errors": 7,
+    "audible_errors": 5,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 352,
+    "notes_second_ledger": 0,
+    "staves_exact": 16,
+    "errors_per_1000_tokens": 12.3
+   },
+   {
+    "part_name": "Flute",
+    "staves": 13,
+    "tokens": 360,
+    "errors": 5,
+    "audible_errors": 5,
+    "note_pitch_errors": 2,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 2,
+    "pitch_errors_second_ledger": 0,
+    "notes": 221,
+    "notes_second_ledger": 0,
+    "staves_exact": 8,
+    "errors_per_1000_tokens": 13.89
+   }
+  ],
+  "by_system": [
+   {
+    "system": "0",
+    "staves": 201,
+    "tokens": 4756,
+    "errors": 154,
+    "audible_errors": 138,
+    "note_pitch_errors": 78,
+    "note_duration_errors": 49,
+    "pitch_errors_accidental_only": 54,
+    "pitch_errors_second_ledger": 0,
+    "notes": 2863,
+    "notes_second_ledger": 0,
+    "staves_exact": 118,
+    "errors_per_1000_tokens": 32.38
+   },
+   {
+    "system": "1",
+    "staves": 184,
+    "tokens": 4836,
+    "errors": 152,
+    "audible_errors": 141,
+    "note_pitch_errors": 88,
+    "note_duration_errors": 35,
+    "pitch_errors_accidental_only": 64,
+    "pitch_errors_second_ledger": 0,
+    "notes": 3025,
+    "notes_second_ledger": 0,
+    "staves_exact": 97,
+    "errors_per_1000_tokens": 31.43
+   },
+   {
+    "system": "2",
+    "staves": 122,
+    "tokens": 3338,
+    "errors": 108,
+    "audible_errors": 97,
+    "note_pitch_errors": 67,
+    "note_duration_errors": 21,
+    "pitch_errors_accidental_only": 40,
+    "pitch_errors_second_ledger": 0,
+    "notes": 2139,
+    "notes_second_ledger": 0,
+    "staves_exact": 67,
+    "errors_per_1000_tokens": 32.35
+   },
+   {
+    "system": "3",
+    "staves": 79,
+    "tokens": 2035,
+    "errors": 86,
+    "audible_errors": 77,
+    "note_pitch_errors": 42,
+    "note_duration_errors": 28,
+    "pitch_errors_accidental_only": 25,
+    "pitch_errors_second_ledger": 0,
+    "notes": 1297,
+    "notes_second_ledger": 0,
+    "staves_exact": 40,
+    "errors_per_1000_tokens": 42.26
+   },
+   {
+    "system": "4",
+    "staves": 44,
+    "tokens": 1146,
+    "errors": 41,
+    "audible_errors": 39,
+    "note_pitch_errors": 27,
+    "note_duration_errors": 10,
+    "pitch_errors_accidental_only": 13,
+    "pitch_errors_second_ledger": 0,
+    "notes": 748,
+    "notes_second_ledger": 0,
+    "staves_exact": 25,
+    "errors_per_1000_tokens": 35.78
+   },
+   {
+    "system": "5",
+    "staves": 24,
+    "tokens": 686,
+    "errors": 10,
+    "audible_errors": 8,
+    "note_pitch_errors": 4,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 4,
+    "pitch_errors_second_ledger": 0,
+    "notes": 466,
+    "notes_second_ledger": 0,
+    "staves_exact": 17,
+    "errors_per_1000_tokens": 14.58
+   },
+   {
+    "system": "6",
+    "staves": 7,
+    "tokens": 230,
+    "errors": 10,
+    "audible_errors": 8,
+    "note_pitch_errors": 6,
+    "note_duration_errors": 1,
+    "pitch_errors_accidental_only": 6,
+    "pitch_errors_second_ledger": 0,
+    "notes": 152,
+    "notes_second_ledger": 0,
+    "staves_exact": 3,
+    "errors_per_1000_tokens": 43.48
+   },
+   {
+    "system": "7",
+    "staves": 5,
+    "tokens": 145,
+    "errors": 7,
+    "audible_errors": 7,
+    "note_pitch_errors": 1,
+    "note_duration_errors": 3,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 90,
+    "notes_second_ledger": 0,
+    "staves_exact": 1,
+    "errors_per_1000_tokens": 48.28
+   },
+   {
+    "system": "8",
+    "staves": 3,
+    "tokens": 61,
+    "errors": 2,
+    "audible_errors": 1,
+    "note_pitch_errors": 0,
+    "note_duration_errors": 0,
+    "pitch_errors_accidental_only": 0,
+    "pitch_errors_second_ledger": 0,
+    "notes": 35,
+    "notes_second_ledger": 0,
+    "staves_exact": 2,
+    "errors_per_1000_tokens": 32.79
+   }
+  ],
+  "detected_box": {
+   "definition": "crop box vs the page's median over its detected staves: wide > 1.2x, narrow < 0.8x, tall > 1.33x, short < 0.75x (height only known from the page analysis)",
+   "staves_unusual": 59,
+   "share_staves_unusual": 0.0882,
+   "errors_on_unusual": 23,
+   "share_errors_on_unusual": 0.0404,
+   "errors_per_1000_tokens_unusual": 22.53,
+   "errors_per_1000_tokens_regular": 33.74,
+   "staves_by_flag": {
+    "narrow": 50,
+    "wide": 8,
+    "short": 3
+   },
+   "errors_by_flag": {
+    "narrow": 18,
+    "wide": 5,
+    "short": 0
+   },
+   "ratio_w_distribution": {
+    "n": 669,
+    "median": 1.0,
+    "mean": 0.9661,
+    "share_below_0.9": 0.0762,
+    "share_below_0.6": 0.0508
+   },
+   "unusual_ids": [
+    "page_00001_1.png#s8",
+    "page_00001_1.png#s9",
+    "page_00003_1.png#s3",
+    "page_00011_1.png#s7",
+    "page_00013_1.png#s10",
+    "page_00013_1.png#s11",
+    "page_00015_1.png#s9",
+    "page_00015_1.png#s10",
+    "page_00015_1.png#s11",
+    "page_00017_1.png#s9",
+    "page_00017_1.png#s10",
+    "page_00017_1.png#s11",
+    "page_00018_1.png#s3",
+    "page_00021_2.png#s0",
+    "page_00021_2.png#s1",
+    "page_00021_2.png#s2",
+    "page_00021_2.png#s3",
+    "page_00022_1.png#s3",
+    "page_00023_1.png#s10",
+    "page_00023_1.png#s11",
+    "page_00026_1.png#s8",
+    "page_00026_1.png#s9",
+    "page_00028_2.png#s0",
+    "page_00028_2.png#s1",
+    "page_00028_2.png#s2",
+    "page_00028_2.png#s3",
+    "page_00032_1.png#s4",
+    "page_00032_1.png#s5",
+    "page_00035_1.png#s2",
+    "page_00036_1.png#s2",
+    "page_00037_1.png#s2",
+    "page_00040_2.png#s12",
+    "page_00040_2.png#s13",
+    "page_00040_2.png#s14",
+    "page_00040_2.png#s15",
+    "page_00041_1.png#s3",
+    "page_00043_1.png#s8",
+    "page_00046_2.png#s12",
+    "page_00046_2.png#s13",
+    "page_00046_2.png#s14"
+   ]
+  }
+ }
+}

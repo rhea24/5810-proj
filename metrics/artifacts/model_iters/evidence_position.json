@@ -1,0 +1,98 @@
+{
+ "altered_by_key": [
+  {
+   "quintile": 1,
+   "notes": 602,
+   "pitch_wrong": 1,
+   "pct": 0.17
+  },
+  {
+   "quintile": 2,
+   "notes": 569,
+   "pitch_wrong": 5,
+   "pct": 0.88
+  },
+  {
+   "quintile": 3,
+   "notes": 571,
+   "pitch_wrong": 3,
+   "pct": 0.53
+  },
+  {
+   "quintile": 4,
+   "notes": 564,
+   "pitch_wrong": 4,
+   "pct": 0.71
+  },
+  {
+   "quintile": 5,
+   "notes": 455,
+   "pitch_wrong": 4,
+   "pct": 0.88
+  }
+ ],
+ "other": [
+  {
+   "quintile": 1,
+   "notes": 2935,
+   "pitch_wrong": 27,
+   "pct": 0.92
+  },
+  {
+   "quintile": 2,
+   "notes": 2576,
+   "pitch_wrong": 29,
+   "pct": 1.13
+  },
+  {
+   "quintile": 3,
+   "notes": 2593,
+   "pitch_wrong": 33,
+   "pct": 1.27
+  },
+  {
+   "quintile": 4,
+   "notes": 2581,
+   "pitch_wrong": 25,
+   "pct": 0.97
+  },
+  {
+   "quintile": 5,
+   "notes": 2337,
+   "pitch_wrong": 48,
+   "pct": 2.05
+  }
+ ],
+ "all": [
+  {
+   "quintile": 1,
+   "notes": 3537,
+   "pitch_wrong": 28,
+   "pct": 0.79
+  },
+  {
+   "quintile": 2,
+   "notes": 3145,
+   "pitch_wrong": 34,
+   "pct": 1.08
+  },
+  {
+   "quintile": 3,
+   "notes": 3164,
+   "pitch_wrong": 36,
+   "pct": 1.14
+  },
+  {
+   "quintile": 4,
+   "notes": 3145,
+   "pitch_wrong": 29,
+   "pct": 0.92
+  },
+  {
+   "quintile": 5,
+   "notes": 2792,
+   "pitch_wrong": 52,
+   "pct": 1.86
+  }
+ ]
+}

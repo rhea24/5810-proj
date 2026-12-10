@@ -1,0 +1,7 @@
+{
+ "OMR_UPSCALE_SMALL": 6,
+ "OMR_UPSCALE_TARGET": 20,
+ "chosen": "from the baseline curve on the development pages: nothing is lost down to 4.9 px a staff space (scale 0.25), staff recall halves at 3.9 px (scale 0.2); a page below 6 px a space is enlarged to 20",
+ "written": "2026-12-06T22:48:16-05:00",
+ "note": "the declared range (scales 1.5 to 0.33) holds no scale below 90 % of the scale-1 value, so plan.json's rule is not triggered; these runs are the extension below the declared range"
+}

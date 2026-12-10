@@ -1,0 +1,133 @@
+{
+ "pages": 40,
+ "photo": 0.8,
+ "normalize": true,
+ "tp": 2108,
+ "fp": 46,
+ "fn": 91,
+ "precision": 0.978644382544104,
+ "recall": 0.9586175534333788,
+ "sec_per_page": 13.823228430747985,
+ "per_class": {
+  "slur": {
+   "tp": 148,
+   "fp": 3,
+   "fn": 5
+  },
+  "dyn_ff": {
+   "tp": 45,
+   "fp": 0,
+   "fn": 0
+  },
+  "tie": {
+   "tp": 293,
+   "fp": 4,
+   "fn": 18
+  },
+  "fermata": {
+   "tp": 177,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_p": {
+   "tp": 41,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_mf": {
+   "tp": 41,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_ppp": {
+   "tp": 45,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_pp": {
+   "tp": 47,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_rfz": {
+   "tp": 52,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_fz": {
+   "tp": 39,
+   "fp": 1,
+   "fn": 0
+  },
+  "marcato": {
+   "tp": 141,
+   "fp": 0,
+   "fn": 0
+  },
+  "staccato": {
+   "tp": 147,
+   "fp": 0,
+   "fn": 9
+  },
+  "dyn_f": {
+   "tp": 55,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_mp": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0
+  },
+  "staccatissimo": {
+   "tp": 147,
+   "fp": 0,
+   "fn": 4
+  },
+  "dyn_sf": {
+   "tp": 45,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_fp": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 0
+  },
+  "dyn_sfz": {
+   "tp": 48,
+   "fp": 0,
+   "fn": 0
+  },
+  "tenuto": {
+   "tp": 153,
+   "fp": 7,
+   "fn": 23
+  },
+  "dyn_fff": {
+   "tp": 41,
+   "fp": 0,
+   "fn": 1
+  },
+  "accent": {
+   "tp": 134,
+   "fp": 1,
+   "fn": 6
+  },
+  "crescendoHairpin": {
+   "tp": 92,
+   "fp": 0,
+   "fn": 11
+  },
+  "diminuendoHairpin": {
+   "tp": 109,
+   "fp": 0,
+   "fn": 14
+  },
+  "repeatDot": {
+   "tp": 0,
+   "fp": 30,
+   "fn": 0
+  }
+ }
+}

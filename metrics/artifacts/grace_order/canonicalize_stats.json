@@ -1,0 +1,25 @@
+{
+ "record": "D30 training labels (D29 detector)",
+ "runs_file": "output/grace_order/runs_train.json",
+ "index": "data/primus_index.json",
+ "out": "data/primus_index_graceorder.json",
+ "camera": "data/camera_primus_index.json",
+ "camera_out": "data/camera_primus_index_graceorder.json",
+ "train_ids_only": true,
+ "stats": {
+  "camera_entries": 87678,
+  "camera_ids_not_in_primus": 0,
+  "camera_semantic_differs_before": 0,
+  "camera_skipped_unchanged_in_primus": 405,
+  "camera_staves_changed": 776,
+  "camera_staves_touched": 776,
+  "primus_runs_reordered": 954,
+  "primus_staves_changed": 776,
+  "primus_staves_identity": 405,
+  "primus_staves_touched": 776,
+  "runs_to_reorder": 954,
+  "runs_total_in_file": 1545,
+  "runs_unchanged_identity": 573,
+  "runs_unresolved": 18
+ }
+}

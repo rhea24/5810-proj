@@ -1,0 +1,736 @@
+{
+ "name": "C2b - the piano staves of the Rachmaninoff concerto (Op. 18, Gutheil 1901), pages 41 and 47, typed by hand (D43's held-out pages)",
+ "pages_dir": "data/scores/rach2/pages",
+ "split": {
+  "development": [],
+  "held_out": [
+   "p041",
+   "p047"
+  ]
+ },
+ "split_note": "pages 41 and 47 are D43's held-out pages, picked mechanically before any reader output for them was seen: ranks 2 and 3 of D37's census (output/d37/pick_page.json: the most >= 3-head columns on the piano staves of pages 9-51; rank 1 is p050, C2's held-out page)",
+ "protocol": "One entry per ONSET of a piano staff: every time at which at least one notehead of that staff starts to sound. 'beat' = the onset's position in the bar in QUARTER notes from the barline (0, 0.5, 1, 1.5, ... ; triplet eighths 0, 0.333, 0.667), 'dur' = the written value of the onset's longest new note (whole, half, quarter, eighth, sixteenth, thirty_second; a dot as '.', e.g. 'quarter.'), 'spelled' = every notehead that starts at this onset, top-down, as written: letter, accidental in force ('b', '#', 'bb', '##' or nothing for a natural / no accidental - apply the key signature and earlier accidentals of the bar on the same line or space), octave (scientific pitch, middle C = C4), 'midi' = the same notes as MIDI numbers in the same order. Rules: the WRITTEN pitch (an 8va / 8vb line is NOT applied; note it in 'ottava'); two voices on one staff are UNIONED per onset (a stem-up and a stem-down note starting together are one onset); a TIED continuation is not a new onset (the note sounds from its first onset; a tie into the next bar adds nothing there); grace notes are EXCLUDED; rests are not onsets; a note written on the other staff (cross-staff beaming) belongs to the staff whose lines it is drawn on. 'clef' on a bar = the clef in force at its start (G2 treble, F4 bass); a clef change inside the bar goes on the first onset after it as 'clef'. Mark anything unsure in 'note' (free text) rather than guessing silently.",
+ "typing": {
+  "typist": null,
+  "typed_at": null,
+  "reconciled_by": null,
+  "note": "two independent typings (rach2_piano_chords.typing1.json / typing2.json) from the same skeleton; the reconciled file carries reconciled_by and its SHA-256 is committed in rach2_piano_chords.sha256"
+ },
+ "geometry_source": "output/d43/c2_geometry.json",
+ "pages": {
+  "p041": {
+   "file": "data/scores/rach2/pages/p041.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      2,
+      3
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        407,
+        417,
+        427,
+        437,
+        447
+       ],
+       "spacing": 10.0,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 196,
+         "x1": 471,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b1-1.png",
+          "output/d43/c2_crops/p041_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 471,
+         "x1": 651,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b2-2.png",
+          "output/d43/c2_crops/p041_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 651,
+         "x1": 868,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b3-3.png",
+          "output/d43/c2_crops/p041_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 868,
+         "x1": 1366,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b4-4.png",
+          "output/d43/c2_crops/p041_s0_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1366,
+         "x1": 1578,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b5-5.png",
+          "output/d43/c2_crops/p041_s0_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        512,
+        522,
+        532,
+        542,
+        553
+       ],
+       "spacing": 10.25,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 196,
+         "x1": 471,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b1-1.png",
+          "output/d43/c2_crops/p041_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 471,
+         "x1": 651,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b2-2.png",
+          "output/d43/c2_crops/p041_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 651,
+         "x1": 868,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b3-3.png",
+          "output/d43/c2_crops/p041_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 868,
+         "x1": 1366,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b4-4.png",
+          "output/d43/c2_crops/p041_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1366,
+         "x1": 1578,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s0_b5-5.png",
+          "output/d43/c2_crops/p041_s0_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      11,
+      12
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        1566,
+        1576,
+        1586,
+        1596,
+        1606
+       ],
+       "spacing": 10.0,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 195,
+         "x1": 494,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b1-1.png",
+          "output/d43/c2_crops/p041_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 494,
+         "x1": 744,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b2-2.png",
+          "output/d43/c2_crops/p041_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 744,
+         "x1": 958,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b3-3.png",
+          "output/d43/c2_crops/p041_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 958,
+         "x1": 1191,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b4-4.png",
+          "output/d43/c2_crops/p041_s1_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1191,
+         "x1": 1378,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b5-5.png",
+          "output/d43/c2_crops/p041_s1_b5-5_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1378,
+         "x1": 1574,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b6-6.png",
+          "output/d43/c2_crops/p041_s1_b6-6_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1720,
+        1730,
+        1740,
+        1750,
+        1760
+       ],
+       "spacing": 10.0,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 195,
+         "x1": 494,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b1-1.png",
+          "output/d43/c2_crops/p041_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 494,
+         "x1": 744,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b2-2.png",
+          "output/d43/c2_crops/p041_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 744,
+         "x1": 958,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b3-3.png",
+          "output/d43/c2_crops/p041_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 958,
+         "x1": 1191,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b4-4.png",
+          "output/d43/c2_crops/p041_s1_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1191,
+         "x1": 1378,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b5-5.png",
+          "output/d43/c2_crops/p041_s1_b5-5_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1378,
+         "x1": 1574,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p041_s1_b6-6.png",
+          "output/d43/c2_crops/p041_s1_b6-6_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "p047": {
+   "file": "data/scores/rach2/pages/p047.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      1,
+      2
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        243,
+        253,
+        264,
+        273,
+        283
+       ],
+       "spacing": 10.0,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 184,
+         "x1": 531,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b1-1.png",
+          "output/d43/c2_crops/p047_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 531,
+         "x1": 773,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b2-2.png",
+          "output/d43/c2_crops/p047_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 773,
+         "x1": 1048,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b3-3.png",
+          "output/d43/c2_crops/p047_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1048,
+         "x1": 1298,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b4-4.png",
+          "output/d43/c2_crops/p047_s0_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1298,
+         "x1": 1564,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b5-5.png",
+          "output/d43/c2_crops/p047_s0_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        358,
+        368,
+        378,
+        388,
+        398
+       ],
+       "spacing": 10.0,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 184,
+         "x1": 531,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b1-1.png",
+          "output/d43/c2_crops/p047_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 531,
+         "x1": 773,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b2-2.png",
+          "output/d43/c2_crops/p047_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 773,
+         "x1": 1048,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b3-3.png",
+          "output/d43/c2_crops/p047_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1048,
+         "x1": 1298,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b4-4.png",
+          "output/d43/c2_crops/p047_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1298,
+         "x1": 1564,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s0_b5-5.png",
+          "output/d43/c2_crops/p047_s0_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      5,
+      6
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        724,
+        735,
+        744,
+        754,
+        764
+       ],
+       "spacing": 10.0,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 186,
+         "x1": 568,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b1-1.png",
+          "output/d43/c2_crops/p047_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 568,
+         "x1": 839,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b2-2.png",
+          "output/d43/c2_crops/p047_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 839,
+         "x1": 1247,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b3-3.png",
+          "output/d43/c2_crops/p047_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1247,
+         "x1": 1565,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b4-4.png",
+          "output/d43/c2_crops/p047_s1_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        836,
+        847,
+        856,
+        866,
+        876
+       ],
+       "spacing": 10.0,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 186,
+         "x1": 568,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b1-1.png",
+          "output/d43/c2_crops/p047_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 568,
+         "x1": 839,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b2-2.png",
+          "output/d43/c2_crops/p047_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 839,
+         "x1": 1247,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b3-3.png",
+          "output/d43/c2_crops/p047_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1247,
+         "x1": 1565,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s1_b4-4.png",
+          "output/d43/c2_crops/p047_s1_b4-4_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 2,
+     "page_staff_indices": [
+      14,
+      15
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        1654,
+        1664,
+        1674,
+        1684,
+        1694
+       ],
+       "spacing": 10.0,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 192,
+         "x1": 555,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b1-1.png",
+          "output/d43/c2_crops/p047_s2_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 555,
+         "x1": 973,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b2-2.png",
+          "output/d43/c2_crops/p047_s2_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 973,
+         "x1": 1269,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b3-3.png",
+          "output/d43/c2_crops/p047_s2_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1269,
+         "x1": 1537,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b4-4.png",
+          "output/d43/c2_crops/p047_s2_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1758,
+        1768,
+        1778,
+        1788,
+        1798
+       ],
+       "spacing": 10.0,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 192,
+         "x1": 555,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b1-1.png",
+          "output/d43/c2_crops/p047_s2_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 555,
+         "x1": 973,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b2-2.png",
+          "output/d43/c2_crops/p047_s2_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 973,
+         "x1": 1269,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b3-3.png",
+          "output/d43/c2_crops/p047_s2_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1269,
+         "x1": 1537,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/d43/c2_crops/p047_s2_b4-4.png",
+          "output/d43/c2_crops/p047_s2_b4-4_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     },
+     "geometry_note": "corrected before freezing: the census picked page staves 12 / 13 (flute, clarinet); the piano is 14 / 15 (lines from PagePipeline.analyze of p047, the pipeline's brace (14, 15)); bar x-ranges unchanged; the crops named per bar show the winds - output/d43/c2_crops_fix has the piano"
+    }
+   ]
+  }
+ }
+}

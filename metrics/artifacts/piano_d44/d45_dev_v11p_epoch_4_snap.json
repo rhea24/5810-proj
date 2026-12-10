@@ -1,0 +1,63 @@
+{
+ "tag": "v11p_epoch_4",
+ "snap": true,
+ "pages": {
+  "1": {
+   "bar_pitch_f1": 0.5946,
+   "top_note_acc": 0.6087,
+   "chord_recall": 0.3607,
+   "chord_precision": 0.5,
+   "truth_sha256": "5fc84cbf319a45bf3d2aae274674f7aae19bcf9e03e3be34b96d163bf420c7ff"
+  },
+  "5": {
+   "bar_pitch_f1": 0.7955,
+   "top_note_acc": 0.8784,
+   "chord_recall": 0.4167,
+   "chord_precision": 0.303,
+   "truth_sha256": "5fc84cbf319a45bf3d2aae274674f7aae19bcf9e03e3be34b96d163bf420c7ff"
+  },
+  "41": {
+   "bar_pitch_f1": 0.7349,
+   "top_note_acc": 0.7943,
+   "chord_recall": 0.4706,
+   "chord_precision": 0.4103,
+   "truth_sha256": "8ee177c0db5176d988c4cbcc9c5a094db06e117013224a113c2508267275f21e"
+  },
+  "47": {
+   "bar_pitch_f1": 0.8908,
+   "top_note_acc": 0.9113,
+   "chord_recall": 0.8889,
+   "chord_precision": 0.8571,
+   "truth_sha256": "8ee177c0db5176d988c4cbcc9c5a094db06e117013224a113c2508267275f21e"
+  },
+  "50": {
+   "bar_pitch_f1": 0.8377,
+   "top_note_acc": 0.8479,
+   "chord_recall": 0.5556,
+   "chord_precision": 0.3571,
+   "truth_sha256": "5fc84cbf319a45bf3d2aae274674f7aae19bcf9e03e3be34b96d163bf420c7ff"
+  },
+  "20": {
+   "bar_pitch_f1": 0.8691,
+   "top_note_acc": 0.9286,
+   "chord_recall": 0.5946,
+   "chord_precision": 0.6111,
+   "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+  },
+  "55": {
+   "bar_pitch_f1": 0.6083,
+   "top_note_acc": 0.6732,
+   "chord_recall": 0.4262,
+   "chord_precision": 0.2921,
+   "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+  },
+  "74": {
+   "bar_pitch_f1": 0.5827,
+   "top_note_acc": 0.6484,
+   "chord_recall": 0.4466,
+   "chord_precision": 0.5257,
+   "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+  }
+ },
+ "mean_bar_pitch_f1": 0.7392
+}

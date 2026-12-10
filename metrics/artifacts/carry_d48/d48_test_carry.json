@@ -1,0 +1,107 @@
+{
+ "tag": "d48test_v10p",
+ "carry": true,
+ "heads_changed": 60,
+ "pages": {
+  "29": {
+   "bar_pitch_f1": 0.6822,
+   "top_note_acc": 0.8939,
+   "chord_recall": 0.601,
+   "chord_precision": 0.5949
+  },
+  "32": {
+   "bar_pitch_f1": 0.677,
+   "top_note_acc": 0.5263,
+   "chord_recall": 0.5455,
+   "chord_precision": 0.7059
+  },
+  "35": {
+   "bar_pitch_f1": 0.7443,
+   "top_note_acc": 0.8232,
+   "chord_recall": 0.3279,
+   "chord_precision": 0.4651
+  },
+  "42": {
+   "bar_pitch_f1": 0.7393,
+   "top_note_acc": 0.801,
+   "chord_recall": 1.5652,
+   "chord_precision": 0.5143
+  },
+  "44": {
+   "bar_pitch_f1": 0.6527,
+   "top_note_acc": 0.7041,
+   "chord_recall": 0.3333,
+   "chord_precision": 0.1333
+  },
+  "48": {
+   "bar_pitch_f1": 0.8807,
+   "top_note_acc": 0.9307,
+   "chord_recall": 0.48,
+   "chord_precision": 0.8
+  },
+  "51": {
+   "bar_pitch_f1": 0.8106,
+   "top_note_acc": 0.8413,
+   "chord_recall": 0.3182,
+   "chord_precision": 0.3684
+  },
+  "65": {
+   "bar_pitch_f1": 0.491,
+   "top_note_acc": 0.4338,
+   "chord_recall": 0.4,
+   "chord_precision": 0.4
+  },
+  "71": {
+   "bar_pitch_f1": 0.7612,
+   "top_note_acc": 0.8088,
+   "chord_recall": 0.7206,
+   "chord_precision": 0.5568
+  },
+  "72": {
+   "bar_pitch_f1": 0.6881,
+   "top_note_acc": 0.7676,
+   "chord_recall": 0.5,
+   "chord_precision": 0.3077
+  },
+  "73": {
+   "bar_pitch_f1": 0.6651,
+   "top_note_acc": 0.766,
+   "chord_recall": 0.6167,
+   "chord_precision": 0.4066
+  },
+  "88": {
+   "bar_pitch_f1": 0.6371,
+   "top_note_acc": 0.6337,
+   "chord_recall": 0.8333,
+   "chord_precision": 0.625
+  },
+  "95": {
+   "bar_pitch_f1": 0.3939,
+   "top_note_acc": 0.75,
+   "chord_recall": 0.5,
+   "chord_precision": 0.2414
+  },
+  "97": {
+   "bar_pitch_f1": 0.6192,
+   "top_note_acc": 0.7037,
+   "chord_recall": 0.4328,
+   "chord_precision": 0.4085
+  }
+ },
+ "mean_bar_pitch_f1": 0.6744571428571428,
+ "head_classes": {
+  "key": {
+   "heads": 1960,
+   "read_right": 0.7724
+  },
+  "printed": {
+   "heads": 348,
+   "read_right": 0.5603
+  },
+  "carried": {
+   "heads": 174,
+   "read_right": 0.3621
+  }
+ },
+ "truth": "assets/benchmarks/rach2_piano_c2t2.json"
+}

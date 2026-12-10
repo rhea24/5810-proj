@@ -1,0 +1,19 @@
+{
+ "BASE": "v5",
+ "CK": "runs/crnn_v5/best.pt",
+ "TIE": "assets/recognizer/tie_rescoring_v5.json",
+ "EVAL": "output/eval_v5",
+ "PREDS": "output/eval_v5/primus_test_preds.json",
+ "VAL_TIES": "output/postproc/v5_primus_val_ties.json",
+ "TEST_TIES": "output/postproc/v5_primus_test_ties.json",
+ "E1": "output/addons/symphony_final_versions/v5.json",
+ "EXTRA_ALL": [
+  "data/synth_incipits_v3/index.json",
+  "data/synth_incipits_v4/index.json",
+  "data/page_crops_v5/index.json",
+  "data/page_crops_v5/index.json",
+  "data/page_crops_v5/index.json"
+ ],
+ "EXTRA_ALL_SOURCE": "runs/crnn_v5/args.json",
+ "BASE_REASON": "output/eval_v6/verdict.json: adopted false; -> base v5"
+}

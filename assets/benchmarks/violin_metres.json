@@ -1,0 +1,116 @@
+{
+ "note": "D52: the time signature in force at the top of each typed violin page (null: printed on the page's first system). Benchmark metadata for page-by-page reads, read from the movements' printed time signatures and the typed bar lengths; not part of any typing. tchaik35_test2 (D52 test pages) from the movements: I Allegro moderato C (pages 50-64), II Canzonetta 3/4 (65-66), III Allegro vivacissimo 2/4 (67-75), written before the pages were read. tchaik35_test3 (D52b test pages): p065 opens the Canzonetta with its 3/4 printed; written before the pages were read. D53: tchaik35_dev53 (development pages 55, 74); tchaik35_test4 (p067 opens the finale with its 2/4 printed) and mendel64_test (p003, alla breve) written before the pages were read for D53.",
+ "mendel64": {
+  "p001": null,
+  "p002": [
+   2,
+   2
+  ],
+  "p004": [
+   2,
+   2
+  ],
+  "p006": [
+   2,
+   2
+  ],
+  "p007": [
+   2,
+   2
+  ],
+  "p009": [
+   6,
+   8
+  ],
+  "p011": [
+   4,
+   4
+  ],
+  "p012": [
+   4,
+   4
+  ],
+  "p013": [
+   4,
+   4
+  ]
+ },
+ "tchaik35": {
+  "p052": [
+   4,
+   4
+  ],
+  "p061": [
+   4,
+   4
+  ],
+  "p070": [
+   2,
+   4
+  ]
+ },
+ "tchaik35_test2": {
+  "p055": [
+   4,
+   4
+  ],
+  "p059": [
+   4,
+   4
+  ],
+  "p066": [
+   3,
+   4
+  ],
+  "p073": [
+   2,
+   4
+  ]
+ },
+ "tchaik35_test3": {
+  "p054": [
+   4,
+   4
+  ],
+  "p062": [
+   4,
+   4
+  ],
+  "p065": null,
+  "p074": [
+   2,
+   4
+  ]
+ },
+ "tchaik35_dev53": {
+  "p055": [
+   4,
+   4
+  ],
+  "p074": [
+   2,
+   4
+  ]
+ },
+ "tchaik35_test4": {
+  "p053": [
+   4,
+   4
+  ],
+  "p064": [
+   4,
+   4
+  ],
+  "p067": null,
+  "p072": [
+   2,
+   4
+  ]
+ },
+ "mendel64_test": {
+  "p003": [
+   2,
+   2
+  ]
+ }
+}

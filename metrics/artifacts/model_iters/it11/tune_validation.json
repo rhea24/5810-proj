@@ -1,0 +1,336 @@
+{
+ "fit": {
+  "note": {
+   "classes": 1793,
+   "parameters": 187,
+   "explained_share_of_weight_variance": 0.739
+  },
+  "gracenote": {
+   "classes": 300,
+   "parameters": 133,
+   "explained_share_of_weight_variance": 0.8176
+  }
+ },
+ "validation": {
+  "reader v8 as it is": {
+   "SER_pct": 0.4563,
+   "errors": 955,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     112,
+     143
+    ],
+    "10-99": [
+     58,
+     825
+    ],
+    "100-999": [
+     24,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 194,
+   "wrong_notes_100_or_more": 57
+  },
+  "rare classes' bias raised (tau 0.5)": {
+   "SER_pct": 0.4558,
+   "errors": 954,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     111,
+     143
+    ],
+    "10-99": [
+     56,
+     825
+    ],
+    "100-999": [
+     26,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 191,
+   "wrong_notes_100_or_more": 59
+  },
+  "rare classes' bias raised (tau 1.0)": {
+   "SER_pct": 0.4544,
+   "errors": 951,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     110,
+     143
+    ],
+    "10-99": [
+     55,
+     825
+    ],
+    "100-999": [
+     26,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 189,
+   "wrong_notes_100_or_more": 59
+  },
+  "rare classes' bias raised (tau 2.0)": {
+   "SER_pct": 0.452,
+   "errors": 946,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     108,
+     143
+    ],
+    "10-99": [
+     52,
+     825
+    ],
+    "100-999": [
+     27,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 184,
+   "wrong_notes_100_or_more": 60
+  },
+  "composition, kappa 10": {
+   "SER_pct": 0.4769,
+   "errors": 998,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     130,
+     143
+    ],
+    "10-99": [
+     83,
+     825
+    ],
+    "100-999": [
+     24,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 237,
+   "wrong_notes_100_or_more": 57
+  },
+  "composition, kappa 30": {
+   "SER_pct": 0.4898,
+   "errors": 1025,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     135,
+     143
+    ],
+    "10-99": [
+     108,
+     825
+    ],
+    "100-999": [
+     25,
+     5591
+    ],
+    "1,000-9,999": [
+     25,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 267,
+   "wrong_notes_100_or_more": 57
+  },
+  "composition, kappa 100": {
+   "SER_pct": 0.5308,
+   "errors": 1111,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     132,
+     143
+    ],
+    "10-99": [
+     192,
+     825
+    ],
+    "100-999": [
+     31,
+     5591
+    ],
+    "1,000-9,999": [
+     23,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 348,
+   "wrong_notes_100_or_more": 61
+  },
+  "composition, kappa 300": {
+   "SER_pct": 0.5758,
+   "errors": 1205,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     124,
+     143
+    ],
+    "10-99": [
+     267,
+     825
+    ],
+    "100-999": [
+     57,
+     5591
+    ],
+    "1,000-9,999": [
+     23,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 415,
+   "wrong_notes_100_or_more": 87
+  },
+  "composition, kappa 1000": {
+   "SER_pct": 0.6207,
+   "errors": 1299,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     119,
+     143
+    ],
+    "10-99": [
+     304,
+     825
+    ],
+    "100-999": [
+     116,
+     5591
+    ],
+    "1,000-9,999": [
+     28,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 447,
+   "wrong_notes_100_or_more": 151
+  },
+  "composition, kappa 100, notes only": {
+   "SER_pct": 0.5323,
+   "errors": 1114,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     132,
+     143
+    ],
+    "10-99": [
+     194,
+     825
+    ],
+    "100-999": [
+     31,
+     5591
+    ],
+    "1,000-9,999": [
+     23,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": 350,
+   "wrong_notes_100_or_more": 61
+  }
+ }
+}

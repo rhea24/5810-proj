@@ -1,0 +1,1227 @@
+{
+ "development_sets": {
+  "synth clean": "output/final_iters/dev2/synth_clean_staves.json",
+  "synth photo": "output/final_iters/dev2/synth_photo_staves.json",
+  "real clean": "output/final_iters/dev/real_clean_staves.json",
+  "real photo": "output/final_iters/dev/real_photo_staves.json"
+ },
+ "reader_alone": {
+  "setting": {
+   "assign": "none"
+  },
+  "fermata_errors": 189,
+  "errors": 2416,
+  "per_set": {
+   "synth clean": {
+    "fermata_errors": 60,
+    "missed": 50,
+    "invented": 10,
+    "errors": 909,
+    "SER_pct": 2.8989,
+    "fermatas": 639,
+    "staves": 1226,
+    "exact": 728
+   },
+   "synth photo": {
+    "fermata_errors": 62,
+    "missed": 50,
+    "invented": 12,
+    "errors": 908,
+    "SER_pct": 2.9238,
+    "fermatas": 635,
+    "staves": 1216,
+    "exact": 719
+   },
+   "real clean": {
+    "fermata_errors": 33,
+    "missed": 31,
+    "invented": 2,
+    "errors": 297,
+    "SER_pct": 1.7286,
+    "fermatas": 1038,
+    "staves": 696,
+    "exact": 551
+   },
+   "real photo": {
+    "fermata_errors": 34,
+    "missed": 32,
+    "invented": 2,
+    "errors": 302,
+    "SER_pct": 1.7957,
+    "fermatas": 1013,
+    "staves": 679,
+    "exact": 532
+   }
+  }
+ },
+ "legacy_rule_of_the_full_pipeline": {
+  "setting": {
+   "assign": "nearest",
+   "mode": "add",
+   "t_add": 0.45,
+   "t_rm": null,
+   "reach": 1000000000.0
+  },
+  "fermata_errors": 307,
+  "errors": 2547,
+  "per_set": {
+   "synth clean": {
+    "fermata_errors": 118,
+    "missed": 46,
+    "invented": 72,
+    "errors": 971,
+    "SER_pct": 3.0966,
+    "fermatas": 639,
+    "staves": 1226,
+    "exact": 692
+   },
+   "synth photo": {
+    "fermata_errors": 118,
+    "missed": 47,
+    "invented": 71,
+    "errors": 971,
+    "SER_pct": 3.1266,
+    "fermatas": 635,
+    "staves": 1216,
+    "exact": 684
+   },
+   "real clean": {
+    "fermata_errors": 35,
+    "missed": 29,
+    "invented": 6,
+    "errors": 301,
+    "SER_pct": 1.7518,
+    "fermatas": 1038,
+    "staves": 696,
+    "exact": 549
+   },
+   "real photo": {
+    "fermata_errors": 36,
+    "missed": 30,
+    "invented": 6,
+    "errors": 304,
+    "SER_pct": 1.8076,
+    "fermatas": 1013,
+    "staves": 679,
+    "exact": 531
+   }
+  }
+ },
+ "chosen": {
+  "setting": {
+   "assign": "side",
+   "mode": "arbiter",
+   "t_add": 0.3,
+   "t_rm": 0.05,
+   "reach": 1.0
+  },
+  "fermata_errors": 3,
+  "errors": 2226,
+  "per_set": {
+   "synth clean": {
+    "fermata_errors": 1,
+    "missed": 1,
+    "invented": 0,
+    "errors": 848,
+    "SER_pct": 2.7043,
+    "fermatas": 639,
+    "staves": 1226,
+    "exact": 765
+   },
+   "synth photo": {
+    "fermata_errors": 0,
+    "missed": 0,
+    "invented": 0,
+    "errors": 844,
+    "SER_pct": 2.7177,
+    "fermatas": 635,
+    "staves": 1216,
+    "exact": 758
+   },
+   "real clean": {
+    "fermata_errors": 1,
+    "missed": 0,
+    "invented": 1,
+    "errors": 265,
+    "SER_pct": 1.5423,
+    "fermatas": 1038,
+    "staves": 696,
+    "exact": 575
+   },
+   "real photo": {
+    "fermata_errors": 1,
+    "missed": 0,
+    "invented": 1,
+    "errors": 269,
+    "SER_pct": 1.5995,
+    "fermatas": 1013,
+    "staves": 679,
+    "exact": 554
+   }
+  }
+ },
+ "diagnosis": {
+  "synth clean": {
+   "missed": {
+    "n": 50,
+    "seen_on_page": 49,
+    "share_seen": 0.98,
+    "box_outside_the_reader_crop": 47,
+    "median_height_above_top_line_sp": 3.4,
+    "nearest_rule_gives_it_here": 4,
+    "side_rule_gives_it_here": 49
+   },
+   "right": {
+    "n": 463,
+    "seen_on_page": 462,
+    "share_seen": 0.998,
+    "box_outside_the_reader_crop": 13,
+    "median_height_above_top_line_sp": 0.88,
+    "nearest_rule_gives_it_here": 450,
+    "side_rule_gives_it_here": 462
+   },
+   "page_boxes": {
+    "n": 643,
+    "upright": 641
+   }
+  },
+  "synth photo": {
+   "missed": {
+    "n": 50,
+    "seen_on_page": 50,
+    "share_seen": 1.0,
+    "box_outside_the_reader_crop": 48,
+    "median_height_above_top_line_sp": 3.33,
+    "nearest_rule_gives_it_here": 4,
+    "side_rule_gives_it_here": 50
+   },
+   "right": {
+    "n": 461,
+    "seen_on_page": 461,
+    "share_seen": 1.0,
+    "box_outside_the_reader_crop": 12,
+    "median_height_above_top_line_sp": 0.89,
+    "nearest_rule_gives_it_here": 451,
+    "side_rule_gives_it_here": 461
+   },
+   "page_boxes": {
+    "n": 643,
+    "upright": 641
+   }
+  },
+  "real clean": {
+   "missed": {
+    "n": 31,
+    "seen_on_page": 31,
+    "share_seen": 1.0,
+    "box_outside_the_reader_crop": 31,
+    "median_height_above_top_line_sp": 2.96,
+    "nearest_rule_gives_it_here": 2,
+    "side_rule_gives_it_here": 31
+   },
+   "right": {
+    "n": 928,
+    "seen_on_page": 928,
+    "share_seen": 1.0,
+    "box_outside_the_reader_crop": 40,
+    "median_height_above_top_line_sp": 0.89,
+    "nearest_rule_gives_it_here": 887,
+    "side_rule_gives_it_here": 928
+   },
+   "page_boxes": {
+    "n": 1056,
+    "upright": 1056
+   }
+  },
+  "real photo": {
+   "missed": {
+    "n": 32,
+    "seen_on_page": 32,
+    "share_seen": 1.0,
+    "box_outside_the_reader_crop": 32,
+    "median_height_above_top_line_sp": 2.96,
+    "nearest_rule_gives_it_here": 2,
+    "side_rule_gives_it_here": 32
+   },
+   "right": {
+    "n": 898,
+    "seen_on_page": 898,
+    "share_seen": 1.0,
+    "box_outside_the_reader_crop": 40,
+    "median_height_above_top_line_sp": 0.9,
+    "nearest_rule_gives_it_here": 857,
+    "side_rule_gives_it_here": 898
+   },
+   "page_boxes": {
+    "n": 1017,
+    "upright": 1014
+   }
+  }
+ },
+ "grid": [
+  {
+   "setting": {
+    "assign": "none"
+   },
+   "fermata_errors": 189,
+   "errors": 2416
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 210,
+   "errors": 2438
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 227,
+   "errors": 2457
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 263,
+   "errors": 2498
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 310,
+   "errors": 2551
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 210,
+   "errors": 2438
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 227,
+   "errors": 2457
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 262,
+   "errors": 2497
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 309,
+   "errors": 2550
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 210,
+   "errors": 2437
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 225,
+   "errors": 2454
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 260,
+   "errors": 2494
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 307,
+   "errors": 2547
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 210,
+   "errors": 2437
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 225,
+   "errors": 2453
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 260,
+   "errors": 2493
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 307,
+   "errors": 2546
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 28,
+   "errors": 2251
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 30,
+   "errors": 2255
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 36,
+   "errors": 2266
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.2,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 47,
+   "errors": 2283
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 28,
+   "errors": 2251
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 30,
+   "errors": 2255
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 35,
+   "errors": 2265
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.3,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 46,
+   "errors": 2282
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 28,
+   "errors": 2251
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 28,
+   "errors": 2253
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 33,
+   "errors": 2263
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.5,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 43,
+   "errors": 2279
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 1.0
+   },
+   "fermata_errors": 28,
+   "errors": 2251
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 1.5
+   },
+   "fermata_errors": 28,
+   "errors": 2252
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 2.5
+   },
+   "fermata_errors": 33,
+   "errors": 2262
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "add",
+    "t_add": 0.7,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 43,
+   "errors": 2278
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.05,
+    "reach": 1.0
+   },
+   "fermata_errors": 289,
+   "errors": 2517
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.05,
+    "reach": 1.5
+   },
+   "fermata_errors": 306,
+   "errors": 2536
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.05,
+    "reach": 2.5
+   },
+   "fermata_errors": 341,
+   "errors": 2576
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.1,
+    "reach": 1.0
+   },
+   "fermata_errors": 290,
+   "errors": 2518
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.1,
+    "reach": 1.5
+   },
+   "fermata_errors": 307,
+   "errors": 2537
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.1,
+    "reach": 2.5
+   },
+   "fermata_errors": 342,
+   "errors": 2577
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.3,
+    "reach": 1.0
+   },
+   "fermata_errors": 290,
+   "errors": 2518
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.3,
+    "reach": 1.5
+   },
+   "fermata_errors": 307,
+   "errors": 2537
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.3,
+    "reach": 2.5
+   },
+   "fermata_errors": 342,
+   "errors": 2577
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.05,
+    "reach": 1.0
+   },
+   "fermata_errors": 289,
+   "errors": 2516
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.05,
+    "reach": 1.5
+   },
+   "fermata_errors": 304,
+   "errors": 2533
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.05,
+    "reach": 2.5
+   },
+   "fermata_errors": 339,
+   "errors": 2573
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.1,
+    "reach": 1.0
+   },
+   "fermata_errors": 290,
+   "errors": 2517
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.1,
+    "reach": 1.5
+   },
+   "fermata_errors": 305,
+   "errors": 2534
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.1,
+    "reach": 2.5
+   },
+   "fermata_errors": 340,
+   "errors": 2574
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.3,
+    "reach": 1.0
+   },
+   "fermata_errors": 290,
+   "errors": 2517
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.3,
+    "reach": 1.5
+   },
+   "fermata_errors": 305,
+   "errors": 2534
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.3,
+    "reach": 2.5
+   },
+   "fermata_errors": 340,
+   "errors": 2574
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.05,
+    "reach": 1.0
+   },
+   "fermata_errors": 289,
+   "errors": 2516
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.05,
+    "reach": 1.5
+   },
+   "fermata_errors": 304,
+   "errors": 2532
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.05,
+    "reach": 2.5
+   },
+   "fermata_errors": 339,
+   "errors": 2572
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.1,
+    "reach": 1.0
+   },
+   "fermata_errors": 290,
+   "errors": 2517
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.1,
+    "reach": 1.5
+   },
+   "fermata_errors": 305,
+   "errors": 2533
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.1,
+    "reach": 2.5
+   },
+   "fermata_errors": 340,
+   "errors": 2573
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.3,
+    "reach": 1.0
+   },
+   "fermata_errors": 290,
+   "errors": 2517
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.3,
+    "reach": 1.5
+   },
+   "fermata_errors": 305,
+   "errors": 2533
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.3,
+    "reach": 2.5
+   },
+   "fermata_errors": 340,
+   "errors": 2573
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.05,
+    "reach": 1.0
+   },
+   "fermata_errors": 3,
+   "errors": 2226
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.05,
+    "reach": 1.5
+   },
+   "fermata_errors": 5,
+   "errors": 2230
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.05,
+    "reach": 2.5
+   },
+   "fermata_errors": 10,
+   "errors": 2240
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.1,
+    "reach": 1.0
+   },
+   "fermata_errors": 4,
+   "errors": 2227
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.1,
+    "reach": 1.5
+   },
+   "fermata_errors": 6,
+   "errors": 2231
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.1,
+    "reach": 2.5
+   },
+   "fermata_errors": 11,
+   "errors": 2241
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.3,
+    "reach": 1.0
+   },
+   "fermata_errors": 4,
+   "errors": 2227
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.3,
+    "reach": 1.5
+   },
+   "fermata_errors": 6,
+   "errors": 2231
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.3,
+    "t_rm": 0.3,
+    "reach": 2.5
+   },
+   "fermata_errors": 11,
+   "errors": 2241
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.05,
+    "reach": 1.0
+   },
+   "fermata_errors": 3,
+   "errors": 2226
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.05,
+    "reach": 1.5
+   },
+   "fermata_errors": 3,
+   "errors": 2228
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.05,
+    "reach": 2.5
+   },
+   "fermata_errors": 8,
+   "errors": 2238
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.1,
+    "reach": 1.0
+   },
+   "fermata_errors": 4,
+   "errors": 2227
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.1,
+    "reach": 1.5
+   },
+   "fermata_errors": 4,
+   "errors": 2229
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.1,
+    "reach": 2.5
+   },
+   "fermata_errors": 9,
+   "errors": 2239
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.3,
+    "reach": 1.0
+   },
+   "fermata_errors": 4,
+   "errors": 2227
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.3,
+    "reach": 1.5
+   },
+   "fermata_errors": 4,
+   "errors": 2229
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.5,
+    "t_rm": 0.3,
+    "reach": 2.5
+   },
+   "fermata_errors": 9,
+   "errors": 2239
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.05,
+    "reach": 1.0
+   },
+   "fermata_errors": 3,
+   "errors": 2226
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.05,
+    "reach": 1.5
+   },
+   "fermata_errors": 3,
+   "errors": 2227
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.05,
+    "reach": 2.5
+   },
+   "fermata_errors": 8,
+   "errors": 2237
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.1,
+    "reach": 1.0
+   },
+   "fermata_errors": 4,
+   "errors": 2227
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.1,
+    "reach": 1.5
+   },
+   "fermata_errors": 4,
+   "errors": 2228
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.1,
+    "reach": 2.5
+   },
+   "fermata_errors": 9,
+   "errors": 2238
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.3,
+    "reach": 1.0
+   },
+   "fermata_errors": 4,
+   "errors": 2227
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.3,
+    "reach": 1.5
+   },
+   "fermata_errors": 4,
+   "errors": 2228
+  },
+  {
+   "setting": {
+    "assign": "side",
+    "mode": "arbiter",
+    "t_add": 0.7,
+    "t_rm": 0.3,
+    "reach": 2.5
+   },
+   "fermata_errors": 9,
+   "errors": 2238
+  },
+  {
+   "setting": {
+    "assign": "nearest",
+    "mode": "add",
+    "t_add": 0.45,
+    "t_rm": null,
+    "reach": 1000000000.0
+   },
+   "fermata_errors": 307,
+   "errors": 2547
+  }
+ ]
+}

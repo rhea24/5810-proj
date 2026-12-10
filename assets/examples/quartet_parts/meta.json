@@ -1,0 +1,32 @@
+{
+ "parts": [
+  {
+   "name": "Alto",
+   "program": 52,
+   "transpose": 0
+  },
+  {
+   "name": "Flute",
+   "program": 73,
+   "transpose": 0
+  },
+  {
+   "name": "Trombone",
+   "program": 57,
+   "transpose": 0
+  },
+  {
+   "name": "Violin",
+   "program": 40,
+   "transpose": 0
+  }
+ ],
+ "measures": 10,
+ "tempo": null,
+ "files": [
+  "assets/examples/quartet_parts\\part1_Alto.png",
+  "assets/examples/quartet_parts\\part2_Flute.png",
+  "assets/examples/quartet_parts\\part3_Trombone.png",
+  "assets/examples/quartet_parts\\part4_Violin.png"
+ ]
+}

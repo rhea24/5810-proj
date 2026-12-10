@@ -1,0 +1,117 @@
+{
+ "written": "2026-12-06T22:02:16-05:00",
+ "what": "Five further iterations for the final report (6-10; the midterm report holds 1-5). Each rule below was written after the baseline of the current default pipeline was measured (output/final_iters/base) and before any changed system was read on a test set. Rejections are results.",
+ "baseline": {
+  "pipeline": "reader v8 (runs/crnn_v8/best.pt), tie rescoring v8, accidental carry, clef check, braces - the code's defaults",
+  "artifacts": "output/final_iters/base/{pages,corpus}_{clean,photo}.json, e1.json",
+  "P1_clean_SER_pct": 2.89,
+  "P1_photo_SER_pct": 3.931,
+  "P2_clean_SER_pct": 2.383,
+  "P2_clean": {
+   "staves": 905,
+   "errors": 548,
+   "note_pitch": 188,
+   "accidental_only": 78,
+   "fermata_missed": 57,
+   "fermata_invented": 10,
+   "other_duration": 71,
+   "exact_staves": 687,
+   "staves_with_wrong_opening_key": 8,
+   "errors_on_them": 72,
+   "note_pitch_on_them": 47
+  },
+  "E1": {
+   "parts_on_time": 48,
+   "of": 48,
+   "note_onset_f1": 0.9313,
+   "bar_pitch_f1": 0.9724,
+   "added": "2026-12-06T22:15 (the E1 run finished after the rules were written; no rule was changed)"
+  },
+  "S1": {
+   "SER_pct": 0.4901,
+   "SER_final_barline_aside_pct": 0.3621,
+   "from": "output/eval_v8/primus_test_preds.json"
+  }
+ },
+ "unit": "pages are resampled in every interval (paired bootstrap, 10,000 draws, scripts/final_iters/common.py)",
+ "iterations": {
+  "6_fermatas_second_opinion": {
+   "evidence": "P2 clean: 67 of 548 errors are a fermata missed (57) or invented (10) on an otherwise right note or rest; the full pipeline has always let the mark detector add fermatas (dynamics.associate_markings) but the benchmarks never ran the detector, so that rule was never measured",
+   "change": "omr/inference/fermata.py: the detector's fermata boxes fused into the reader's tokens, mode 'add' or 'arbiter'",
+   "development": "synthetic pages of seed 77 (data/synth_pages_clefdev) and the 60 real-music development pages (data/corpus_pages_train/meta_dev_v5.json; v8 trained on crops of these, so the reader's own fermata errors are rarer there than on test - stated with the result). Mode and thresholds = the setting with the fewest fermata errors on development, clean + photo pooled; ties go to 'add'",
+   "test": "P2 clean and photo. P1 is reported without a bound: its pages were training pages of the detector",
+   "rule": "ADOPT if P2 clean fermata errors (missed + invented) fall by at least 30 %, P2 photo fermata errors do not rise, and P2 clean and photo staff SER do not rise. Otherwise REJECT (the reader keeps its own fermatas)"
+  },
+  "7_music_font": {
+   "evidence": "every rendered page the reader has trained or been tested on uses one music font (Verovio's default, Leipzig; synth.render_pages has a font argument nothing passes), while real editions read far worse than P2 (demo pieces with typed answer keys: 77-87 % of notes right against P2's 97 %)",
+   "measurement": "the P2 recipe (render_corpus.py bach n 60 + monteverdi n 30, seed 0) rendered today in Leipzig, Bravura, Gootville, Leland and Petaluma (data/fonts/p2_<font>); pages whose piece is in v8's training renders are left out by piece key; default pipeline, clean",
+   "change": "reader v8f = v8 fine-tuned on its own mixture plus page crops of the real-music TRAINING pieces re-rendered in Bravura and Gootville; Leland and Petaluma are never trained on",
+   "skip": "if the mean staff SER on the four other fonts is below 1.25 x the Leipzig re-render's, no reader is trained",
+   "rule": "ADOPT v8f if (a) the mean clean staff SER on the two held-out fonts falls by at least 25 %, (b) P1 and P2 clean staff SER each rise by at most 0.15 points, (c) S1 SER with the final barline set aside rises by at most 0.02 points, (d) all 48 E1 parts on time and note-onset F1 at least baseline - 0.01. Otherwise KEEP v8",
+   "reported_without_bound": "real scanned parts with typed truth (the Tchaikovsky violin test pages), v8 against v8f",
+   "after_the_verdict": {
+    "written": "2026-12-07T03:23:00-05:00",
+    "verdict_by_the_rule": "KEEP v8 (output/final_iters/it7/verdict.json): clause (a) fails (held-out fonts' mean SER 5.247 -> 4.421 %, -15.7 %; the control v8c -5.4 %) and clause (d) fails (E1 note-onset F1 0.9313 -> 0.9170; the control 0.9138); (b) and (c) hold",
+    "analysis_added_afterwards": [
+     "cut staff starts per font under the default pipeline, and the five-font benchmark read again with OMR_PAGE_TRACK_EXTENT=late for v8, v8c and v8f (output/final_iters/fonts_late, it7/after_the_fix.json). Not part of the rule; the rule's answer is the same with the fix on (held-out mean -19.1 %)",
+     "note values in the truth of P2, of the real-music training pages and of the pages rendered on 2026-12-06, and each reader's value errors by printed value (it7/dotted_values.json): the converter fault of omr/data/corpus.py QL_TO_DUR (corrected 2026-11-02, commit 48f1ccd of refs/backup/iter-1) left P2 and the training pages with every dotted note drawn and labelled at half its value",
+     "the two adopted steps read on the corrected real-music pages (data/fonts/p2_Leipzig/meta_bench.json; output/final_iters/p2c), reported without a bound"
+    ],
+    "not_done": "a reader trained on corrected real-music crops; v8f's two light passes (corrected crops in two other fonts) leave 59 of 130 dotted halves under a fermata wrong on Leipzig, so that reader needs a full training run and its own rule"
+   }
+  },
+  "8_staff_size": {
+   "evidence": "the benchmarks' staff spacing is 15-23 px (median 20); scans and phone photos are often smaller, and nothing has measured how small a staff the pipeline reads",
+   "measurement": "P2 clean with every page resized by 1.5, 1.0, 0.8, 0.65, 0.5, 0.4, 0.33 (evaluate_pages --scale): staff recall, staff SER on matched staves, and end-to-end = staff recall x NLA",
+   "change": "decided from the curve on development pages (the 60 real-music development pages at the same scales): a page whose detected staff spacing is below a threshold is enlarged before it is analysed and read (OMR_UPSCALE_SMALL)",
+   "rule": "ADOPT if, at every scale where the baseline's end-to-end value is below 90 % of its value at scale 1, the change recovers at least a third of the loss, and at scale 1 (clean and photo, P1 and P2) every output token is identical. Otherwise REJECT; the curve is reported either way"
+  },
+  "9_confidence_on_pages": {
+   "evidence": "the review list's model (assets/recognizer/review_queue_v2.json) was fitted on isolated staves (S1 validation) and has only been tested there (92.8 % of staves with a pitch or rhythm error at 11.3 % load); the midterm report names its behaviour on full pages as unmeasured",
+   "measurement": "the shipped model on P1 and P2 page staves, clean and photo: share flagged, share of staves with a pitch or rhythm error caught, AUC; reliability of the reader's token confidence (expected calibration error) on S1 against page staves",
+   "change": "the same 14 features and logistic model fitted on development page staves (synthetic pages of seed 77, clean and photo), threshold set for the same load",
+   "rule": "SHIP the page-fitted model for page staves if, at the load the shipped model produces on each test set, it catches at least 5 points more of the staves with a pitch or rhythm error on P2 clean or P2 photo and no fewer on any of the four sets. Otherwise KEEP the shipped model"
+  },
+  "10_key_agreement": {
+   "evidence": "P2 clean: 8 of 905 staves open with a misread key signature (all truth F major, read as 2-5 flats or none); they hold 72 of 548 errors and 47 of 188 note pitch errors. The midterm report named a key check across a part's staves as its next step; D51 built one for single-staff parts only (OMR_KEY_SMOOTH, kept opt-in)",
+   "change": "OMR_KEY_VOTE=1 (omr/inference/keys.py): on a page of multi-staff systems, a staff's opening key is compared with the same part's key in the other systems and, where the page's staves share one key, with its own system; an outvoted key is replaced and the staff's notes re-spelled (keys.respell)",
+   "development": "synthetic pages of seed 77 and the 60 real-music development pages, clean and photo",
+   "rule": "ADOPT if P2 clean note pitch errors fall by at least 10 %, staff SER does not rise on P1 or P2 (clean or photo), and all 48 E1 parts are on time with note-onset F1 at least baseline - 0.01. Otherwise KEEP it opt-in",
+   "amendment": {
+    "written": "2026-12-06T22:30:21-05:00",
+    "before": "any test page was read with a changed pipeline",
+    "development_finding": "the misread keys are not misreadings of a printed key: on the development pages every one of them but one sits on a staff whose image strip starts 2.5 or more staff spacings right of the staff's true start, so the clef and key are cut off and the reader invents an opening (real-music development pages, clean: 17 of 696 staves, 138 of 297 errors, all 11 wrong keys; synthetic: 16 of 1,226 staves, 172 of 909 errors, 13 of 14 wrong keys). Traced on one page: the skew estimate of a straight render is -0.1 degrees, the page is rotated by it, and a staff's extent - its longest ink run in one pixel row - then stops short. OMR_PAGE_TRACK_EXTENT=1 (D50: each staff's ends followed outward along its lines; built for single-staff parts, kept opt-in, never read on P1 / P2) restores the start on that page",
+    "candidates": [
+     "OMR_KEY_VOTE=1 (the symptom: simulated on development, wrong keys 42 -> 35, errors 2,422 -> 2,388; the two-staff prior made it worse, 44 and 2,457, and is dropped)",
+     "OMR_PAGE_TRACK_EXTENT=1 (the cause)",
+     "both"
+    ],
+    "selection": "the candidate with the fewest errors pooled over the four development sets (synthetic and real, clean and photo); the two candidates with the extent switch are read with the real pipeline, the vote alone keeps its simulated figure (2,388); a tie goes to the single switch",
+    "rule": "unchanged, applied to the selected candidate: P2 clean note pitch errors fall by at least 10 %, staff SER does not rise on P1 or P2 (clean or photo), all 48 E1 parts on time with note-onset F1 at least baseline - 0.01; and, added because the page analysis changes: staff recall does not fall by more than 0.2 points on any of the four sets",
+    "selected_on_development": {
+     "written": "2026-12-06T23:18:31-05:00",
+     "pooled_errors": {
+      "baseline": 2410,
+      "extent": 1897,
+      "extent_and_vote": 1896,
+      "vote_alone_simulated": 2388
+     },
+     "selected": "extent_and_vote (fewest pooled errors, by one error - the rule's letter); the extent switch alone is read on the test sets too and reported beside it, since the two are indistinguishable on development",
+     "note": "the development baseline here is the paired one (photo sets re-read without the detector, 2,410 errors); the first dumps, whose photo simulation the detector's loading had shifted, gave 2,422"
+    }
+   },
+   "after_the_verdict": {
+    "written": "2026-12-07T00:14:22-05:00",
+    "guard_found_afterwards": "R1 (eight hand-labelled pages of a real orchestral full score; scripts/eval_real_score_pages.py), the guard that kept D50 opt-in in November, was not in this plan's rule. Re-run on 2026-12-07: default 8 of 8 layouts exact, OMR_PAGE_TRACK_EXTENT=1 alone 7 of 8 (the tracking moves staff ends before the systems are grouped), OMR_PAGE_TILT=1 alone 8 of 8 (output/final_iters/it10/r1/)",
+    "refinement": "OMR_PAGE_TRACK_EXTENT=late: the same line following applied after systems and braces are found (R1 8 of 8). It is accepted in place of '1' only where it gives, on a benchmark set, the same strip for every staff as '1' did (then the reads are the same reads); any set on which a strip differs is read again with 'late' and judged by the same rule",
+    "second_guard_found_afterwards": {
+     "written": "2026-12-07T15:35:00-05:00",
+     "what": "M1 (scripts/eval_mixed_sheets.py seed 52 n 40) and the three scanned violin pages, read 2026-12-07 with the default, with =1 and with =late (output/final_iters/it10/guards). =1: pianos grouped 18 -> 13 of 18 (clean), sheets with instruments right 40 -> 35. =late: grouping kept, but opening clefs right 495 -> 483 of 497 on clean sheets (staff SER 3.283 -> 3.610 %): the line following bridges 1.5 spacings to a piano system's brace and the strip starts inside it. Photo sheets 5.069 -> 3.917 %; violin pages note F1 0.610 -> 0.774",
+     "change": "=late follows ink met after a gap only where it is staff lines (omr/inference/page.py _track_end lines_only_after_gap; =1 is untouched). Worked out on the development sheets (M1 seed 51: strip starts of solo-and-piano staves -1.57 -> -0.43 spacings, default -0.39) and on the mechanism, before M1 seed 52 was read again",
+     "re_read_with_the_final_form": "output/final_iters/it10/guards_final (R1 8 of 8; M1 clean clefs 495, staff SER 3.339 %; M1 photo 3.770 %; E1 identical; violin pages note F1 0.774), output/final_iters/combined_final (P1 / P2 clean and photo with OMR_FERMATA_SIDE=1), output/final_iters/p2c/final, output/final_iters/fonts_final",
+     "caution": "M1 seed 52 had been read once with the first =late form before the final form existed; it is not an unseen set for the final form"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "classes_with_1000_or_more_examples": 241,
+ "left_out": 120,
+ "own vectors": {
+  "SER_pct": 0.4563,
+  "errors": 955,
+  "wrong_notes": {
+   "never": [
+    24,
+    24
+   ],
+   "1-9": [
+    112,
+    143
+   ],
+   "10-99": [
+    58,
+    825
+   ],
+   "100-999": [
+    24,
+    5591
+   ],
+   "1,000-9,999": [
+    26,
+    46934
+   ],
+   "10,000+": [
+    7,
+    80261
+   ]
+  },
+  "wrong_notes_under_100_examples": 194,
+  "wrong_notes_100_or_more": 57,
+  "wrong_notes_of_the_chosen_classes": [
+   17,
+   54519
+  ]
+ },
+ "composed vectors (fitted without them)": {
+  "SER_pct": 23.4851,
+  "errors": 49152,
+  "wrong_notes": {
+   "never": [
+    24,
+    24
+   ],
+   "1-9": [
+    112,
+    143
+   ],
+   "10-99": [
+    50,
+    825
+   ],
+   "100-999": [
+    18,
+    5591
+   ],
+   "1,000-9,999": [
+    18012,
+    46934
+   ],
+   "10,000+": [
+    30231,
+    80261
+   ]
+  },
+  "wrong_notes_under_100_examples": 186,
+  "wrong_notes_100_or_more": 48261,
+  "wrong_notes_of_the_chosen_classes": [
+   48230,
+   54519
+  ]
+ },
+ "vectors erased": {
+  "SER_pct": 124.0446,
+  "errors": 259613,
+  "wrong_notes": {
+   "never": [
+    24,
+    24
+   ],
+   "1-9": [
+    138,
+    143
+   ],
+   "10-99": [
+    575,
+    825
+   ],
+   "100-999": [
+    3528,
+    5591
+   ],
+   "1,000-9,999": [
+    31409,
+    46934
+   ],
+   "10,000+": [
+    38546,
+    80261
+   ]
+  },
+  "wrong_notes_under_100_examples": 737,
+  "wrong_notes_100_or_more": 73483,
+  "wrong_notes_of_the_chosen_classes": [
+   54454,
+   54519
+  ]
+ }
+}

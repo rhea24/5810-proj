@@ -1,0 +1,25 @@
+# core
+numpy>=1.26
+opencv-python-headless>=4.8
+scipy>=1.11
+pillow>=10
+tqdm
+editdistance
+pyyaml
+# deep learning (install the CUDA build: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128)
+torch>=2.4
+torchvision>=0.19
+ultralytics>=8.3
+# music
+midiutil>=1.2
+pretty_midi>=0.2.10
+mido
+music21>=9
+# synthetic data rendering
+verovio>=4.3
+resvg-py
+# OCR (needs the Tesseract binary)
+pytesseract
+# demo / tests
+gradio>=4
+pytest

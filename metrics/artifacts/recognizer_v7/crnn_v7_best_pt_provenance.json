@@ -1,0 +1,22 @@
+{
+  "best_pt": "runs/crnn_v7/best.pt",
+  "packaged_from": "runs/crnn_v7/last.pt",
+  "last_pt_sha256": "94bd9152697f9449ada8c24aca21e91c60a02e68ab3d320eff2ef7bc270a2a0f",
+  "last_pt_bytes": 111050882,
+  "last_pt_mtime": "2026-11-01T22:48:24",
+  "packaged_at": "2026-11-01T22:57:58",
+  "epoch": 1,
+  "epochs": 2,
+  "has_ema": true,
+  "model_params": 6931853,
+  "ema_params": 6931853,
+  "init": "runs/crnn_v5/best.pt",
+  "resume": "runs/crnn_v7/last.pt",
+  "keys_dropped": [
+    "optimizer",
+    "scheduler"
+  ],
+  "why": "trainer validation crashed twice with torch.AcceleratorError: CUDA error: out of memory (runs/crnn_v7/train.log, train_resume1.log); an Ollama llama-server was resident on the GPU; no epoch selection took place",
+  "best_pt_sha256": "0b34de5674e6024c8bfbf06b997b10c53d984d5d96c6b636dc2a76a1c1cfd71b",
+  "best_pt_bytes": 55576357
+}

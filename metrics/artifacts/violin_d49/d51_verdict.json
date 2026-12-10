@@ -1,0 +1,40 @@
+{
+ "design_iteration": "D51",
+ "created": "2026-11-04",
+ "rule": "Adopt OMR_KEY_SMOOTH=1 for single-staff parts only if, on the D49 test pages (Tchaikovsky Op. 35, 52 / 61 / 70,\nfrozen truth), with reader v8:\n  (a) the systems' keys right at least as often as without it and for at least 0.95 of the typed systems;\n  (b) pitch accuracy of the paired notes and strict note F1 each at least without it;\n  (c) guard: P1 clean (80 pages, seed 0, keySignature-CM ignored) staff-level SER with it at most without it.",
+ "adopted": false,
+ "clauses": {
+  "a_keys": {
+   "key_right": [
+    0.6129,
+    0.8387
+   ],
+   "systems": 31,
+   "ok": false
+  },
+  "b_pitch_f1": {
+   "pitch_acc": [
+    0.6825,
+    0.7106
+   ],
+   "note_f1": [
+    0.5932,
+    0.6183
+   ],
+   "ok": true
+  },
+  "c_p1_guard": {
+   "p1_SER": [
+    0.03278593396390646,
+    0.032843962165612486
+   ],
+   "ok": false
+  }
+ },
+ "inputs": {
+  "base": "output/violin_eval/test_v8.json",
+  "new": "output/violin_eval/test_v8_keys.json",
+  "p1_base": "output/violin_eval/p1_v8.json",
+  "p1_new": "output/violin_eval/p1_v8_keys.json"
+ }
+}

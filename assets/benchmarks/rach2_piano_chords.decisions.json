@@ -1,0 +1,164 @@
+{
+ "about": "Reconciliation of the two independent C2 typings (typing 1 and typing 2, AI agents working from the same skeleton and crops, neither opening the other's file nor any reader output; their scratch folders were checked for cross-references after the fact: none). scripts/d37_c2_reconcile.py diff: 404 of 411 onsets agreed exactly (pitches and written durations); 7 onsets in 4 of 64 staff-bars disagreed. Each was decided by the reconciler against the 3x crops (output/d37/c2_crops), as recorded below. Typing 1 is the base of the reconciled file.",
+ "reconciled_by": "AI assistant, 2026-11-03",
+ "decisions": [
+  {
+   "page": "p005",
+   "system": 1,
+   "role": "upper",
+   "bar": 1,
+   "onsets": "typing1",
+   "note": "beat 3: Ab5 over F5 (typing 1), not Ab5 over Eb5 - the two heads touch, as a third's do (A5 on the first ledger line, F5 on the top line); a fourth would leave a gap"
+  },
+  {
+   "page": "p005",
+   "system": 1,
+   "role": "upper",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "beats 3.333 / 3.667: C4 then Bb3 (typing 2) - the head after the beat-3 F#4 sits one step below the D4 of the previous triplet, the next one a step lower with the C4 ledger touching its top"
+  },
+  {
+   "page": "p005",
+   "system": 1,
+   "role": "lower",
+   "bar": 2,
+   "onsets": "typing1",
+   "note": "beats 1 and 3: Bb3 (typing 1), not Ab3 - the head sits above the top line with no ledger through it; the arpeggios over Fb and Eb peak on Bb3 in both halves"
+  },
+  {
+   "page": "p050",
+   "system": 1,
+   "role": "upper",
+   "bar": 2,
+   "onsets": [
+    {
+     "beat": 0,
+     "dur": "quarter",
+     "spelled": [
+      "E3"
+     ],
+     "midi": [
+      52
+     ],
+     "note": "courtesy natural (typing 2): the glyph matches the bar's other naturals, not its sharp; E#3 stood in the previous bar"
+    },
+    {
+     "beat": 0.333,
+     "dur": "eighth",
+     "spelled": [
+      "G#3"
+     ],
+     "midi": [
+      56
+     ]
+    },
+    {
+     "beat": 0.667,
+     "dur": "eighth",
+     "spelled": [
+      "B3"
+     ],
+     "midi": [
+      59
+     ]
+    },
+    {
+     "beat": 1.0,
+     "dur": "eighth",
+     "spelled": [
+      "C#4"
+     ],
+     "midi": [
+      61
+     ]
+    },
+    {
+     "beat": 1.333,
+     "dur": "quarter",
+     "spelled": [
+      "E3"
+     ],
+     "midi": [
+      52
+     ],
+     "note": "double-stemmed head: written quarter (quarter-note-triplet melody) plus triplet eighth of the accompaniment; natural on E3"
+    },
+    {
+     "beat": 1.667,
+     "dur": "eighth",
+     "spelled": [
+      "G#3"
+     ],
+     "midi": [
+      56
+     ]
+    },
+    {
+     "beat": 2.0,
+     "dur": "eighth",
+     "spelled": [
+      "B3"
+     ],
+     "midi": [
+      59
+     ]
+    },
+    {
+     "beat": 2.333,
+     "dur": "eighth",
+     "spelled": [
+      "C#4"
+     ],
+     "midi": [
+      61
+     ]
+    },
+    {
+     "beat": 2.667,
+     "dur": "quarter",
+     "spelled": [
+      "E3"
+     ],
+     "midi": [
+      52
+     ],
+     "note": "double-stemmed head: written quarter (quarter-note-triplet melody) plus triplet eighth of the accompaniment; natural carries"
+    },
+    {
+     "beat": 3.0,
+     "dur": "eighth",
+     "spelled": [
+      "G3"
+     ],
+     "midi": [
+      55
+     ],
+     "note": "an eighth (typing 1): no second, upward stem on this head; the melody's double stems are at 0, 4/3 and 8/3"
+    },
+    {
+     "beat": 3.333,
+     "dur": "eighth",
+     "spelled": [
+      "A#3"
+     ],
+     "midi": [
+      58
+     ],
+     "note": "sharp on A3"
+    },
+    {
+     "beat": 3.667,
+     "dur": "eighth",
+     "spelled": [
+      "C#4"
+     ],
+     "midi": [
+      61
+     ]
+    }
+   ],
+   "note": "beat 0 from typing 2 (E3), beat 3 from typing 1 (G3 eighth); the other onsets agreed"
+  }
+ ]
+}

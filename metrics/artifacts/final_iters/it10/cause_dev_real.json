@@ -1,0 +1,501 @@
+{
+ "meta": "data/corpus_pages_train/meta_dev_v5.json",
+ "pages": 60,
+ "pages_rotated": 3,
+ "skew_estimates": {
+  "-0.1": 3,
+  "0.0": 57
+ },
+ "cut_staves": {
+  "cut_default": 17,
+  "cut_without_rotation": 1,
+  "cut_with_extent_tracking": 1
+ },
+ "pages_with_cut_staves": {
+  "cut_default": 4,
+  "cut_without_rotation": 1,
+  "cut_with_extent_tracking": 1
+ },
+ "rows": [
+  {
+   "file": "bach_riemenschneider016_1.png",
+   "staves": 3,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv162.6-lpz_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv271_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv87.7_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv104.6_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_riemenschneider006_1.png",
+   "staves": 2,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv418_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv102.7_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv252_1.png",
+   "staves": 18,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv422_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv36.8-2_1.png",
+   "staves": 8,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv313_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv155.5_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv121.6_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv253_1.png",
+   "staves": 8,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv248.28_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_riemenschneider001_1.png",
+   "staves": 3,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv227.11_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_riemenschneider011_1.png",
+   "staves": 5,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv302_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv245.11_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv120.6_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv260_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv343_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv259_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv45.7_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv358_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv42.7_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv42.7_2.png",
+   "staves": 8,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv420_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv248.5_1.png",
+   "staves": 12,
+   "skew_estimate_deg": -0.1,
+   "cut_default": 8,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv95.7_1.png",
+   "staves": 15,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv95.7_2.png",
+   "staves": 5,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv371_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv371_2.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv248.64-6_1.png",
+   "staves": 14,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv248.64-6_2.png",
+   "staves": 14,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv339_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv90.5_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv245.15_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv133.6_1.png",
+   "staves": 12,
+   "skew_estimate_deg": -0.1,
+   "cut_default": 4,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv300_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv244.37_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv314_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv433_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv433_2.png",
+   "staves": 4,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv139.6_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv349_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv366_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 1,
+   "cut_without_rotation": 1,
+   "cut_with_extent_tracking": 1
+  },
+  {
+   "file": "bach_bwv326_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv229.2_1.png",
+   "staves": 16,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv229.2_2.png",
+   "staves": 4,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv419_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv359_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv81.7_1.png",
+   "staves": 12,
+   "skew_estimate_deg": -0.1,
+   "cut_default": 4,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv345_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv185.6_1.png",
+   "staves": 15,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv185.6_2.png",
+   "staves": 5,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv64.4_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  },
+  {
+   "file": "bach_bwv48.3_1.png",
+   "staves": 12,
+   "skew_estimate_deg": 0.0,
+   "cut_default": 0,
+   "cut_without_rotation": 0,
+   "cut_with_extent_tracking": 0
+  }
+ ]
+}

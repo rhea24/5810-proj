@@ -1,0 +1,975 @@
+{
+ "seed": 41,
+ "photo": 0.8,
+ "markings": false,
+ "ckpt": "runs/crnn_v3/best.pt",
+ "by_mode": {
+  "clean": {
+   "pieces": 12,
+   "brace_detected": 1.0,
+   "piano_identified": 1.0,
+   "instrument_count_correct": 1.0,
+   "SER_mean": 0.1423197046698749,
+   "PA_mean": 0.9323390911304722,
+   "bars_agree": 1.0
+  },
+  "photo": {
+   "pieces": 12,
+   "brace_detected": 0.4166666666666667,
+   "piano_identified": 0.4166666666666667,
+   "instrument_count_correct": 0.4166666666666667,
+   "SER_mean": 0.24398732126349906,
+   "PA_mean": 0.8381976256929479,
+   "bars_agree": 0.9166666666666666
+  }
+ },
+ "seconds": 470.1470594406128,
+ "rows": [
+  {
+   "piece": 0,
+   "mode": "clean",
+   "n_parts": 4,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 3,
+   "n_instruments_expected": 3,
+   "other_instruments_ok": 2,
+   "parts_found": 4,
+   "SER": 0.1722488038277512,
+   "PA": 0.9606299212598425,
+   "RA": 0.7559055118110236,
+   "NLA": 0.7244094488188977,
+   "bars_agree": 1,
+   "measure_counts": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ],
+    [
+     "Soprano",
+     "ocr",
+     null,
+     ""
+    ],
+    [
+     "Oboe",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 15.209455251693726
+  },
+  {
+   "piece": 0,
+   "mode": "photo",
+   "n_parts": 4,
+   "n_pages": 1,
+   "brace_detected": 0,
+   "piano_identified": 0,
+   "n_instruments": 4,
+   "n_instruments_expected": 3,
+   "other_instruments_ok": 2,
+   "parts_found": 4,
+   "SER": 0.19617224880382775,
+   "PA": 0.952755905511811,
+   "RA": 0.7322834645669292,
+   "NLA": 0.7165354330708661,
+   "bars_agree": 1,
+   "measure_counts": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "instruments": [
+    [
+     "Viola",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Viola",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Soprano",
+     "ocr",
+     null,
+     ""
+    ],
+    [
+     "Oboe",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 16.773179531097412
+  },
+  {
+   "piece": 1,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.10344827586206896,
+   "PA": 0.9494949494949495,
+   "RA": 0.898989898989899,
+   "NLA": 0.8585858585858586,
+   "bars_agree": 1,
+   "measure_counts": [
+    10,
+    10
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 9.856269836425781
+  },
+  {
+   "piece": 1,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.11724137931034483,
+   "PA": 0.94,
+   "RA": 0.89,
+   "NLA": 0.85,
+   "bars_agree": 1,
+   "measure_counts": [
+    11,
+    11
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "clefs",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "clefs",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 14.195449352264404
+  },
+  {
+   "piece": 2,
+   "mode": "clean",
+   "n_parts": 4,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 3,
+   "n_instruments_expected": 3,
+   "other_instruments_ok": 2,
+   "parts_found": 4,
+   "SER": 0.17045454545454544,
+   "PA": 0.9724770642201835,
+   "RA": 0.7614678899082569,
+   "NLA": 0.7522935779816514,
+   "bars_agree": 1,
+   "measure_counts": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ],
+    [
+     "Soprano",
+     "ocr",
+     null,
+     ""
+    ],
+    [
+     "Piccolo",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 10.441754817962646
+  },
+  {
+   "piece": 2,
+   "mode": "photo",
+   "n_parts": 4,
+   "n_pages": 1,
+   "brace_detected": 0,
+   "piano_identified": 0,
+   "n_instruments": 4,
+   "n_instruments_expected": 3,
+   "other_instruments_ok": 2,
+   "parts_found": 4,
+   "SER": 0.2840909090909091,
+   "PA": 0.9545454545454546,
+   "RA": 0.7,
+   "NLA": 0.6818181818181818,
+   "bars_agree": 1,
+   "measure_counts": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "instruments": [
+    [
+     "Viola",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Violin",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Soprano",
+     "ocr",
+     null,
+     ""
+    ],
+    [
+     "Piccolo",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 14.047702312469482
+  },
+  {
+   "piece": 3,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.09821428571428571,
+   "PA": 0.9746835443037974,
+   "RA": 0.8860759493670886,
+   "NLA": 0.8734177215189873,
+   "bars_agree": 1,
+   "measure_counts": [
+    10,
+    10
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 7.30757999420166
+  },
+  {
+   "piece": 3,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.19642857142857142,
+   "PA": 0.8227848101265823,
+   "RA": 0.8607594936708861,
+   "NLA": 0.7341772151898734,
+   "bars_agree": 1,
+   "measure_counts": [
+    9,
+    9
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 10.577913761138916
+  },
+  {
+   "piece": 4,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.13953488372093023,
+   "PA": 0.9767441860465116,
+   "RA": 0.813953488372093,
+   "NLA": 0.813953488372093,
+   "bars_agree": 1,
+   "measure_counts": [
+    11,
+    11
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 5.588095426559448
+  },
+  {
+   "piece": 4,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.10852713178294573,
+   "PA": 0.9767441860465116,
+   "RA": 0.8604651162790697,
+   "NLA": 0.8488372093023255,
+   "bars_agree": 1,
+   "measure_counts": [
+    11,
+    11
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 7.347369432449341
+  },
+  {
+   "piece": 5,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.0594059405940594,
+   "PA": 0.95,
+   "RA": 0.9666666666666667,
+   "NLA": 0.9166666666666666,
+   "bars_agree": 1,
+   "measure_counts": [
+    13,
+    13
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 7.532973527908325
+  },
+  {
+   "piece": 5,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 0,
+   "piano_identified": 0,
+   "n_instruments": 2,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.06930693069306931,
+   "PA": 0.95,
+   "RA": 0.95,
+   "NLA": 0.9,
+   "bars_agree": 1,
+   "measure_counts": [
+    13,
+    13
+   ],
+   "instruments": [
+    [
+     "Violin",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Cello",
+     "clef",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 10.679612398147583
+  },
+  {
+   "piece": 6,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.09871244635193133,
+   "PA": 0.9364161849710982,
+   "RA": 0.930635838150289,
+   "NLA": 0.8786127167630058,
+   "bars_agree": 1,
+   "measure_counts": [
+    13,
+    13
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 9.471263885498047
+  },
+  {
+   "piece": 6,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 0,
+   "piano_identified": 0,
+   "n_instruments": 2,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.10300429184549356,
+   "PA": 0.9364161849710982,
+   "RA": 0.9364161849710982,
+   "NLA": 0.8786127167630058,
+   "bars_agree": 1,
+   "measure_counts": [
+    13,
+    13
+   ],
+   "instruments": [
+    [
+     "Violin",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Violin",
+     "clef",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 12.06201958656311
+  },
+  {
+   "piece": 7,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.08333333333333333,
+   "PA": 0.95,
+   "RA": 0.9375,
+   "NLA": 0.9,
+   "bars_agree": 1,
+   "measure_counts": [
+    8,
+    8
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 6.149983644485474
+  },
+  {
+   "piece": 7,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 0,
+   "piano_identified": 0,
+   "n_instruments": 0,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 0,
+   "SER": 1.0,
+   "PA": 0.0,
+   "RA": 0.0,
+   "NLA": 0.0,
+   "bars_agree": 0,
+   "measure_counts": null,
+   "instruments": [],
+   "seconds": 6.0225677490234375
+  },
+  {
+   "piece": 8,
+   "mode": "clean",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.11904761904761904,
+   "PA": 0.9875,
+   "RA": 0.8125,
+   "NLA": 0.8125,
+   "bars_agree": 1,
+   "measure_counts": [
+    16,
+    16
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 4.794075012207031
+  },
+  {
+   "piece": 8,
+   "mode": "photo",
+   "n_parts": 2,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 1,
+   "n_instruments_expected": 1,
+   "other_instruments_ok": 0,
+   "parts_found": 2,
+   "SER": 0.12698412698412698,
+   "PA": 1.0,
+   "RA": 0.7974683544303798,
+   "NLA": 0.7974683544303798,
+   "bars_agree": 1,
+   "measure_counts": [
+    14,
+    14
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ]
+   ],
+   "seconds": 6.3115234375
+  },
+  {
+   "piece": 9,
+   "mode": "clean",
+   "n_parts": 3,
+   "n_pages": 2,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 2,
+   "n_instruments_expected": 2,
+   "other_instruments_ok": 1,
+   "parts_found": 3,
+   "SER": 0.21587301587301588,
+   "PA": 0.832579185520362,
+   "RA": 0.8642533936651584,
+   "NLA": 0.7239819004524887,
+   "bars_agree": 1,
+   "measure_counts": [
+    13,
+    13,
+    13
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ],
+    [
+     "Timpani",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 13.506147146224976
+  },
+  {
+   "piece": 9,
+   "mode": "photo",
+   "n_parts": 3,
+   "n_pages": 2,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 2,
+   "n_instruments_expected": 2,
+   "other_instruments_ok": 1,
+   "parts_found": 3,
+   "SER": 0.23174603174603176,
+   "PA": 0.8461538461538461,
+   "RA": 0.8733031674208145,
+   "NLA": 0.7330316742081447,
+   "bars_agree": 1,
+   "measure_counts": [
+    12,
+    12,
+    12
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "brace",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "brace",
+     "Piano",
+     "lower"
+    ],
+    [
+     "Timpani",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 16.423356294631958
+  },
+  {
+   "piece": 10,
+   "mode": "clean",
+   "n_parts": 3,
+   "n_pages": 2,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 2,
+   "n_instruments_expected": 2,
+   "other_instruments_ok": 0,
+   "parts_found": 3,
+   "SER": 0.2717391304347826,
+   "PA": 0.8467153284671532,
+   "RA": 0.781021897810219,
+   "NLA": 0.6897810218978102,
+   "bars_agree": 1,
+   "measure_counts": [
+    14,
+    14,
+    14
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ],
+    [
+     "Contrabass",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 19.38484287261963
+  },
+  {
+   "piece": 10,
+   "mode": "photo",
+   "n_parts": 3,
+   "n_pages": 2,
+   "brace_detected": 0,
+   "piano_identified": 0,
+   "n_instruments": 3,
+   "n_instruments_expected": 2,
+   "other_instruments_ok": 0,
+   "parts_found": 3,
+   "SER": 0.34782608695652173,
+   "PA": 0.7728937728937729,
+   "RA": 0.8241758241758241,
+   "NLA": 0.6373626373626373,
+   "bars_agree": 1,
+   "measure_counts": [
+    14,
+    14,
+    14
+   ],
+   "instruments": [
+    [
+     "Viola",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Violin",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Contrabass",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 34.46042466163635
+  },
+  {
+   "piece": 11,
+   "mode": "clean",
+   "n_parts": 3,
+   "n_pages": 1,
+   "brace_detected": 1,
+   "piano_identified": 1,
+   "n_instruments": 2,
+   "n_instruments_expected": 2,
+   "other_instruments_ok": 1,
+   "parts_found": 3,
+   "SER": 0.17582417582417584,
+   "PA": 0.850828729281768,
+   "RA": 0.9060773480662984,
+   "NLA": 0.7734806629834254,
+   "bars_agree": 1,
+   "measure_counts": [
+    15,
+    15,
+    15
+   ],
+   "instruments": [
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "upper"
+    ],
+    [
+     "Piano",
+     "ocr",
+     "Piano",
+     "lower"
+    ],
+    [
+     "Violin",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 11.861037015914917
+  },
+  {
+   "piece": 11,
+   "mode": "photo",
+   "n_parts": 3,
+   "n_pages": 1,
+   "brace_detected": 0,
+   "piano_identified": 0,
+   "n_instruments": 3,
+   "n_instruments_expected": 2,
+   "other_instruments_ok": 1,
+   "parts_found": 3,
+   "SER": 0.14652014652014653,
+   "PA": 0.9060773480662984,
+   "RA": 0.9116022099447514,
+   "NLA": 0.850828729281768,
+   "bars_agree": 1,
+   "measure_counts": [
+    14,
+    14,
+    14
+   ],
+   "instruments": [
+    [
+     "Viola",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Viola",
+     "clef",
+     null,
+     ""
+    ],
+    [
+     "Violin",
+     "ocr",
+     null,
+     ""
+    ]
+   ],
+   "seconds": 16.38762092590332
+  }
+ ]
+}

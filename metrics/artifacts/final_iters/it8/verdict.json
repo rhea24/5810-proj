@@ -1,0 +1,200 @@
+{
+ "setting": {
+  "OMR_UPSCALE_SMALL": 6,
+  "OMR_UPSCALE_TARGET": 20,
+  "chosen": "from the baseline curve on the development pages: nothing is lost down to 4.9 px a staff space (scale 0.25), staff recall halves at 3.9 px (scale 0.2); a page below 6 px a space is enlarged to 20",
+  "written": "2026-12-06T22:48:16-05:00",
+  "note": "the declared range (scales 1.5 to 0.33) holds no scale below 90 % of the scale-1 value, so plan.json's rule is not triggered; these runs are the extension below the declared range"
+ },
+ "scale_1_end_to_end_pct": 96.29,
+ "declared_range": {
+  "1.5": {
+   "staff_spacing_px": 30.6,
+   "end_to_end_pct": 97.28,
+   "below_90pct_of_scale_1": false
+  },
+  "1.0": {
+   "staff_spacing_px": 20.4,
+   "end_to_end_pct": 96.29,
+   "below_90pct_of_scale_1": false
+  },
+  "0.8": {
+   "staff_spacing_px": 16.3,
+   "end_to_end_pct": 96.93,
+   "below_90pct_of_scale_1": false
+  },
+  "0.65": {
+   "staff_spacing_px": 13.3,
+   "end_to_end_pct": 97.17,
+   "below_90pct_of_scale_1": false
+  },
+  "0.5": {
+   "staff_spacing_px": 10.2,
+   "end_to_end_pct": 97.15,
+   "below_90pct_of_scale_1": false
+  },
+  "0.4": {
+   "staff_spacing_px": 8.2,
+   "end_to_end_pct": 96.79,
+   "below_90pct_of_scale_1": false
+  },
+  "0.33": {
+   "staff_spacing_px": 6.7,
+   "end_to_end_pct": 97.16,
+   "below_90pct_of_scale_1": false
+  }
+ },
+ "scales_judged_by_the_rule": [],
+ "extension": {
+  "0.33": {
+   "staff_spacing_px": 6.7,
+   "base": {
+    "staff_recall": 0.9934,
+    "SER_pct": 1.835,
+    "NLA_pct": 97.803,
+    "end_to_end_pct": 97.16,
+    "staves": 907,
+    "note_pitch": 150
+   },
+   "upscale": {
+    "staff_recall": 0.9934,
+    "SER_pct": 1.822,
+    "NLA_pct": 97.822,
+    "end_to_end_pct": 97.18,
+    "staves": 907,
+    "note_pitch": 150
+   },
+   "development": {
+    "base": {
+     "staff_recall": 0.9747,
+     "SER_pct": 1.352,
+     "NLA_pct": 98.264,
+     "end_to_end_pct": 95.78,
+     "staves": 693,
+     "note_pitch": 129
+    },
+    "upscale": {
+     "staff_recall": 0.9747,
+     "SER_pct": 1.434,
+     "NLA_pct": 98.156,
+     "end_to_end_pct": 95.67,
+     "staves": 693,
+     "note_pitch": 137
+    }
+   }
+  },
+  "0.25": {
+   "staff_spacing_px": 5.1,
+   "base": {
+    "staff_recall": 0.9912,
+    "SER_pct": 2.203,
+    "NLA_pct": 97.297,
+    "end_to_end_pct": 96.44,
+    "staves": 905,
+    "note_pitch": 181
+   },
+   "upscale": {
+    "staff_recall": 0.9945,
+    "SER_pct": 2.114,
+    "NLA_pct": 97.423,
+    "end_to_end_pct": 96.89,
+    "staves": 908,
+    "note_pitch": 175
+   },
+   "development": {
+    "base": {
+     "staff_recall": 0.9775,
+     "SER_pct": 1.357,
+     "NLA_pct": 98.2,
+     "end_to_end_pct": 95.99,
+     "staves": 695,
+     "note_pitch": 138
+    },
+    "upscale": {
+     "staff_recall": 0.9789,
+     "SER_pct": 1.31,
+     "NLA_pct": 98.291,
+     "end_to_end_pct": 96.22,
+     "staves": 696,
+     "note_pitch": 129
+    }
+   }
+  },
+  "0.2": {
+   "staff_spacing_px": 4.1,
+   "base": {
+    "staff_recall": 0.6813,
+    "SER_pct": 3.195,
+    "NLA_pct": 96.197,
+    "end_to_end_pct": 65.54,
+    "staves": 622,
+    "note_pitch": 190
+   },
+   "upscale": {
+    "staff_recall": 0.8488,
+    "SER_pct": 3.144,
+    "NLA_pct": 96.309,
+    "end_to_end_pct": 81.75,
+    "staves": 775,
+    "note_pitch": 238
+   },
+   "development": {
+    "base": {
+     "staff_recall": 0.5527,
+     "SER_pct": 1.603,
+     "NLA_pct": 97.884,
+     "end_to_end_pct": 54.1,
+     "staves": 393,
+     "note_pitch": 93
+    },
+    "upscale": {
+     "staff_recall": 0.744,
+     "SER_pct": 2.072,
+     "NLA_pct": 97.343,
+     "end_to_end_pct": 72.42,
+     "staves": 529,
+     "note_pitch": 169
+    }
+   }
+  },
+  "0.15": {
+   "staff_spacing_px": 3.1,
+   "base": {
+    "staff_recall": 0.0,
+    "SER_pct": 100.0,
+    "NLA_pct": 0.0,
+    "end_to_end_pct": 0.0,
+    "staves": 0,
+    "note_pitch": 0
+   },
+   "upscale": {
+    "staff_recall": 0.4699,
+    "SER_pct": 17.316,
+    "NLA_pct": 80.231,
+    "end_to_end_pct": 37.7,
+    "staves": 429,
+    "note_pitch": 1142
+   },
+   "development": {
+    "base": {
+     "staff_recall": 0.0,
+     "SER_pct": 100.0,
+     "NLA_pct": 0.0,
+     "end_to_end_pct": 0.0,
+     "staves": 0,
+     "note_pitch": 0
+    },
+    "upscale": {
+     "staff_recall": 0.3783,
+     "SER_pct": 13.808,
+     "NLA_pct": 83.453,
+     "end_to_end_pct": 31.57,
+     "staves": 269,
+     "note_pitch": 648
+    }
+   }
+  }
+ },
+ "P2_clean_identical_at_scale_1_with_the_switch": true,
+ "verdict": "NOT ADOPTED: no scale of the declared range is below 90 % of the scale-1 value, so there is no loss for the change to recover (the rule is not triggered)"
+}

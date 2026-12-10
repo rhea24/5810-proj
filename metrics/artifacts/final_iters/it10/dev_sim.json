@@ -1,0 +1,466 @@
+{
+ "synth_clean": {
+  "base": {
+   "errors": 909,
+   "note_pitch": 373,
+   "wrong_key_staves": 14
+  },
+  "vote": {
+   "errors": 880,
+   "note_pitch": 348,
+   "wrong_key_staves": 10,
+   "staves_changed": 8,
+   "effects": {
+    "fixed": 5,
+    "broken": 1,
+    "still wrong": 2
+   },
+   "changes": [
+    {
+     "file": "page_00020_2.png",
+     "system": 2,
+     "part": 0,
+     "truth": "AM",
+     "read": "EM",
+     "used": "AM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 1,
+     "part": 0,
+     "truth": "DM",
+     "read": "DM",
+     "used": "EM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 2,
+     "part": 0,
+     "truth": "DM",
+     "read": "CM",
+     "used": "EM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 2,
+     "part": 1,
+     "truth": "DM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 2,
+     "part": 2,
+     "truth": "DM",
+     "read": "CM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 3,
+     "part": 0,
+     "truth": "DM",
+     "read": "FM",
+     "used": "EM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 3,
+     "part": 1,
+     "truth": "DM",
+     "read": "DbM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 3,
+     "part": 2,
+     "truth": "DM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "fixed"
+    }
+   ]
+  },
+  "vote_two_staff_prior": {
+   "errors": 910,
+   "note_pitch": 374,
+   "wrong_key_staves": 13,
+   "staves_changed": 11,
+   "effects": {
+    "broken": 4,
+    "fixed": 5,
+    "still wrong": 2
+   },
+   "changes": [
+    {
+     "file": "page_00017_1.png",
+     "system": 2,
+     "part": 1,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00017_1.png",
+     "system": 3,
+     "part": 1,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00017_1.png",
+     "system": 4,
+     "part": 1,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00020_2.png",
+     "system": 2,
+     "part": 0,
+     "truth": "AM",
+     "read": "EM",
+     "used": "AM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 1,
+     "part": 0,
+     "truth": "DM",
+     "read": "DM",
+     "used": "EM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 2,
+     "part": 0,
+     "truth": "DM",
+     "read": "CM",
+     "used": "EM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 2,
+     "part": 1,
+     "truth": "DM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 2,
+     "part": 2,
+     "truth": "DM",
+     "read": "CM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 3,
+     "part": 0,
+     "truth": "DM",
+     "read": "FM",
+     "used": "EM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 3,
+     "part": 1,
+     "truth": "DM",
+     "read": "DbM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "page_00083_1.png",
+     "system": 3,
+     "part": 2,
+     "truth": "DM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "fixed"
+    }
+   ]
+  }
+ },
+ "synth_photo": {
+  "base": {
+   "errors": 914,
+   "note_pitch": 388,
+   "wrong_key_staves": 5
+  },
+  "vote": {
+   "errors": 914,
+   "note_pitch": 388,
+   "wrong_key_staves": 5,
+   "staves_changed": 0,
+   "effects": {},
+   "changes": []
+  },
+  "vote_two_staff_prior": {
+   "errors": 953,
+   "note_pitch": 419,
+   "wrong_key_staves": 11,
+   "staves_changed": 6,
+   "effects": {
+    "broken": 6
+   },
+   "changes": [
+    {
+     "file": "page_00017_1.png",
+     "system": 2,
+     "part": 0,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DbM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00017_1.png",
+     "system": 2,
+     "part": 1,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00017_1.png",
+     "system": 3,
+     "part": 0,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DbM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00017_1.png",
+     "system": 3,
+     "part": 1,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00017_1.png",
+     "system": 4,
+     "part": 0,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DbM",
+     "effect": "broken"
+    },
+    {
+     "file": "page_00017_1.png",
+     "system": 4,
+     "part": 1,
+     "truth": "AbM",
+     "read": "AbM",
+     "used": "DM",
+     "effect": "broken"
+    }
+   ]
+  }
+ },
+ "real_clean": {
+  "base": {
+   "errors": 297,
+   "note_pitch": 179,
+   "wrong_key_staves": 11
+  },
+  "vote": {
+   "errors": 292,
+   "note_pitch": 177,
+   "wrong_key_staves": 8,
+   "staves_changed": 6,
+   "effects": {
+    "still wrong": 3,
+    "fixed": 3
+   },
+   "changes": [
+    {
+     "file": "bach_bwv248.5_1.png",
+     "system": 1,
+     "part": 1,
+     "truth": "CM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "bach_bwv248.5_1.png",
+     "system": 1,
+     "part": 2,
+     "truth": "CM",
+     "read": "GM",
+     "used": "DM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "bach_bwv248.5_1.png",
+     "system": 1,
+     "part": 3,
+     "truth": "CM",
+     "read": "DbM",
+     "used": "DM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "bach_bwv133.6_1.png",
+     "system": 1,
+     "part": 0,
+     "truth": "DM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "bach_bwv133.6_1.png",
+     "system": 1,
+     "part": 1,
+     "truth": "DM",
+     "read": "GM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "bach_bwv133.6_1.png",
+     "system": 1,
+     "part": 3,
+     "truth": "DM",
+     "read": "GM",
+     "used": "DM",
+     "effect": "fixed"
+    }
+   ]
+  },
+  "vote_two_staff_prior": {
+   "errors": 292,
+   "note_pitch": 177,
+   "wrong_key_staves": 8,
+   "staves_changed": 6,
+   "effects": {
+    "still wrong": 3,
+    "fixed": 3
+   },
+   "changes": [
+    {
+     "file": "bach_bwv248.5_1.png",
+     "system": 1,
+     "part": 1,
+     "truth": "CM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "bach_bwv248.5_1.png",
+     "system": 1,
+     "part": 2,
+     "truth": "CM",
+     "read": "GM",
+     "used": "DM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "bach_bwv248.5_1.png",
+     "system": 1,
+     "part": 3,
+     "truth": "CM",
+     "read": "DbM",
+     "used": "DM",
+     "effect": "still wrong"
+    },
+    {
+     "file": "bach_bwv133.6_1.png",
+     "system": 1,
+     "part": 0,
+     "truth": "DM",
+     "read": "FM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "bach_bwv133.6_1.png",
+     "system": 1,
+     "part": 1,
+     "truth": "DM",
+     "read": "GM",
+     "used": "DM",
+     "effect": "fixed"
+    },
+    {
+     "file": "bach_bwv133.6_1.png",
+     "system": 1,
+     "part": 3,
+     "truth": "DM",
+     "read": "GM",
+     "used": "DM",
+     "effect": "fixed"
+    }
+   ]
+  }
+ },
+ "real_photo": {
+  "base": {
+   "errors": 302,
+   "note_pitch": 195,
+   "wrong_key_staves": 12
+  },
+  "vote": {
+   "errors": 302,
+   "note_pitch": 195,
+   "wrong_key_staves": 12,
+   "staves_changed": 0,
+   "effects": {},
+   "changes": []
+  },
+  "vote_two_staff_prior": {
+   "errors": 302,
+   "note_pitch": 195,
+   "wrong_key_staves": 12,
+   "staves_changed": 0,
+   "effects": {},
+   "changes": []
+  }
+ },
+ "pooled": {
+  "base": {
+   "errors": 2422,
+   "note_pitch": 1135,
+   "wrong_key_staves": 42
+  },
+  "vote": {
+   "errors": 2388,
+   "note_pitch": 1108,
+   "wrong_key_staves": 35
+  },
+  "vote_two_staff_prior": {
+   "errors": 2457,
+   "note_pitch": 1165,
+   "wrong_key_staves": 44
+  }
+ },
+ "chosen": "vote"
+}

@@ -1,0 +1,30 @@
+{
+ "pages": 80,
+ "photo": 0.0,
+ "seed": 0,
+ "page_ablation": [],
+ "staff_recall": 1.0,
+ "staff_precision": 1.0,
+ "system_count_acc": 1.0,
+ "part_count_acc": 1.0,
+ "staff_level": {
+  "SER": 0.1099634422329252,
+  "SeqER": 0.8251121076233184,
+  "n_seqs": 669,
+  "PA": 0.9517438230309517,
+  "RA": 0.8884131656408885,
+  "NLA": 0.8554990634198555,
+  "n_notes": 11211
+ },
+ "part_level": {
+  "SER": 0.1148541437812767,
+  "SeqER": 0.945273631840796,
+  "n_seqs": 201,
+  "PA": 0.9516503122212311,
+  "RA": 0.8867082961641392,
+  "NLA": 0.855664585191793,
+  "n_notes": 11210
+ },
+ "sec_per_page": 1.2159693479537963,
+ "skew_abs_err_deg": null
+}

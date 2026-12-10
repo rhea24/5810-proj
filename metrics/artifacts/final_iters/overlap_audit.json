@@ -1,0 +1,90 @@
+{
+ "run_length": 8,
+ "shared_if_at_least": 0.4,
+ "training_crops": 4313,
+ "training_pages": 373,
+ "P2": {
+  "pages": 79,
+  "shared_pages": [
+   "bach_bwv16.6_1.png",
+   "bach_bwv177.4_1.png",
+   "bach_bwv190.7_1.png",
+   "bach_bwv20.7_1.png",
+   "bach_bwv248.9-s_1.png",
+   "bach_bwv281_1.png",
+   "bach_bwv398_1.png"
+  ],
+  "share_of_runs": {
+   "bach_bwv16.6_1.png": 0.459,
+   "bach_bwv177.4_1.png": 0.825,
+   "bach_bwv190.7_1.png": 0.511,
+   "bach_bwv20.7_1.png": 0.702,
+   "bach_bwv248.9-s_1.png": 0.454,
+   "bach_bwv281_1.png": 0.986,
+   "bach_bwv398_1.png": 1.0
+  },
+  "staves": 905,
+  "staves_on_shared_pages": 90,
+  "start": {
+   "errors": 548,
+   "SER_pct": 2.383,
+   "errors_without_shared_pages": 532,
+   "SER_pct_without_shared_pages": 2.571
+  },
+  "both pipeline steps": {
+   "errors": 393,
+   "SER_pct": 1.709,
+   "errors_without_shared_pages": 380,
+   "SER_pct_without_shared_pages": 1.837
+  },
+  "final": {
+   "errors": 344,
+   "SER_pct": 1.496,
+   "errors_without_shared_pages": 336,
+   "SER_pct_without_shared_pages": 1.624
+  }
+ },
+ "P2c": {
+  "pages": 82,
+  "shared_pages": [
+   "bach_bwv16.6_1.png",
+   "bach_bwv177.4_1.png",
+   "bach_bwv190.7_1.png",
+   "bach_bwv20.7_1.png",
+   "bach_bwv248.9-s_1.png",
+   "bach_bwv398_1.png",
+   "monteverdi_madrigal.3.1_old_1.png",
+   "monteverdi_madrigal.3.1_old_2.png"
+  ],
+  "share_of_runs": {
+   "bach_bwv16.6_1.png": 0.459,
+   "bach_bwv177.4_1.png": 0.657,
+   "bach_bwv190.7_1.png": 0.493,
+   "bach_bwv20.7_1.png": 0.702,
+   "bach_bwv248.9-s_1.png": 0.454,
+   "bach_bwv398_1.png": 1.0,
+   "monteverdi_madrigal.3.1_old_1.png": 0.731,
+   "monteverdi_madrigal.3.1_old_2.png": 0.6
+  },
+  "staves": 921,
+  "staves_on_shared_pages": 112,
+  "start": {
+   "errors": 610,
+   "SER_pct": 2.634,
+   "errors_without_shared_pages": 565,
+   "SER_pct_without_shared_pages": 2.753
+  },
+  "both pipeline steps": {
+   "errors": 373,
+   "SER_pct": 1.611,
+   "errors_without_shared_pages": 331,
+   "SER_pct_without_shared_pages": 1.613
+  },
+  "final": {
+   "errors": 275,
+   "SER_pct": 1.187,
+   "errors_without_shared_pages": 242,
+   "SER_pct_without_shared_pages": 1.179
+  }
+ }
+}

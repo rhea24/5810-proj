@@ -1,0 +1,2461 @@
+{
+ "summary": {
+  "layout": "score",
+  "symphony": {
+   "systems": 2,
+   "hidden_staff_slots": 0,
+   "tempo_changes": [],
+   "roster": [
+    "Flute",
+    "Oboe",
+    "Clarinet",
+    "Horn",
+    "Violin",
+    "Cello"
+   ],
+   "system_repairs": 23
+  },
+  "sync": {
+   "parts": 6,
+   "measures": 7,
+   "padded": 0,
+   "trimmed": 0,
+   "split_or_merged": 0,
+   "measure_counts": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  "tempo": {
+   "bpm": 66,
+   "source": "adagio",
+   "ocr": "a.Adagio 7 e"
+  },
+  "notes": [],
+  "n_pages": 1,
+  "n_staves": 12,
+  "n_systems": 2,
+  "n_parts": 6,
+  "instruments": [
+   {
+    "name": "Flute",
+    "program": 73,
+    "transpose": 0,
+    "source": "ocr",
+    "ocr": "Flute",
+    "group": null,
+    "staff_role": ""
+   },
+   {
+    "name": "Oboe",
+    "program": 68,
+    "transpose": 0,
+    "source": "ocr",
+    "ocr": "Oboe",
+    "group": null,
+    "staff_role": ""
+   },
+   {
+    "name": "Clarinet",
+    "program": 71,
+    "transpose": -2,
+    "source": "ocr",
+    "ocr": "ClarinetinBb",
+    "group": null,
+    "staff_role": ""
+   },
+   {
+    "name": "Horn",
+    "program": 60,
+    "transpose": -7,
+    "source": "ocr",
+    "ocr": "HorninF",
+    "group": null,
+    "staff_role": ""
+   },
+   {
+    "name": "Violin",
+    "program": 40,
+    "transpose": 0,
+    "source": "ocr",
+    "ocr": "Violin",
+    "group": null,
+    "staff_role": ""
+   },
+   {
+    "name": "Cello",
+    "program": 42,
+    "transpose": 0,
+    "source": "ocr",
+    "ocr": "Violoncello",
+    "group": null,
+    "staff_role": ""
+   }
+  ],
+  "instrument_groups": [],
+  "braces": [
+   []
+  ],
+  "n_markings": 66,
+  "parts": [
+   {
+    "clefs": [
+     "G2"
+    ],
+    "keys": [
+     "DbM",
+     "FM"
+    ],
+    "times": [
+     "3/4"
+    ],
+    "n_notes": 22,
+    "n_rests": 7,
+    "n_measures": 7,
+    "key_changes": 1
+   },
+   {
+    "clefs": [
+     "G2"
+    ],
+    "keys": [
+     "DbM",
+     "FM"
+    ],
+    "times": [
+     "3/4"
+    ],
+    "n_notes": 31,
+    "n_rests": 6,
+    "n_measures": 6,
+    "key_changes": 1
+   },
+   {
+    "clefs": [
+     "G2"
+    ],
+    "keys": [
+     "DbM",
+     "FM"
+    ],
+    "times": [
+     "3/4"
+    ],
+    "n_notes": 28,
+    "n_rests": 7,
+    "n_measures": 7,
+    "key_changes": 1
+   },
+   {
+    "clefs": [
+     "G2"
+    ],
+    "keys": [
+     "DbM",
+     "FM"
+    ],
+    "times": [
+     "3/4"
+    ],
+    "n_notes": 27,
+    "n_rests": 2,
+    "n_measures": 7,
+    "key_changes": 1
+   },
+   {
+    "clefs": [
+     "G2"
+    ],
+    "keys": [
+     "DbM",
+     "FM"
+    ],
+    "times": [
+     "3/4"
+    ],
+    "n_notes": 21,
+    "n_rests": 4,
+    "n_measures": 7,
+    "key_changes": 1
+   },
+   {
+    "clefs": [
+     "F4",
+     "G2"
+    ],
+    "keys": [
+     "DbM",
+     "FM"
+    ],
+    "times": [
+     "3/4"
+    ],
+    "n_notes": 28,
+    "n_rests": 3,
+    "n_measures": 7,
+    "key_changes": 1
+   }
+  ],
+  "skew_deg": [
+   0.0
+  ],
+  "timings": {
+   "analyze": 0.8866534233093262,
+   "recognize": 0.5957715511322021,
+   "markings": 3.1920056343078613,
+   "instruments": 3.044569969177246,
+   "sync": 0.0018780231475830078,
+   "total": 8.506340503692627
+  }
+ },
+ "studio": {
+  "performance": {
+   "profile": "romantic",
+   "description": "expansive rubato, wide dynamics, rolled chords, singing legato, pedal",
+   "tempo_bpm": [
+    33.4,
+    69.2
+   ],
+   "duration_s": 22.72,
+   "velocity": [
+    4,
+    127
+   ],
+   "phrases": 3,
+   "cadences": 0,
+   "melody_notes": 22
+  },
+  "analysis": {
+   "key": "Eb minor",
+   "phrases": 3,
+   "cadences": [],
+   "modulations": [
+    "Eb minor",
+    "Eb major"
+   ],
+   "warnings": 0
+  },
+  "transposed": [
+   {
+    "target": "Alto Saxophone",
+    "transposition": -9,
+    "octave_shift": 0,
+    "notes_out_of_range": 0,
+    "range": [
+     49,
+     81
+    ],
+    "written_key_fifths": 0
+   }
+  ]
+ },
+ "part_tokens": [
+  [
+   "clef-G2",
+   "keySignature-DbM",
+   "timeSignature-3/4",
+   "rest-quarter.",
+   "note-Ab5_half",
+   "barline",
+   "note-Bb5_half",
+   "note-Bb5_quarter",
+   "note-Ab5_eighth",
+   "barline",
+   "note-F5_quarter",
+   "note-Bb5_quarter",
+   "note-Bb5_eighth",
+   "rest-quarter",
+   "barline",
+   "dynamic-fff",
+   "note-Bb5_eighth_fermata",
+   "artic-tenuto",
+   "note-Gb5_half",
+   "note-Ab5_thirty_second",
+   "artic-tenuto",
+   "note-Db5_sixteenth",
+   "tie",
+   "note-Db5_thirty_second",
+   "barline-double",
+   "note-Gb5_half",
+   "artic-staccato",
+   "note-Bb5_eighth",
+   "rest-eighth",
+   "barline",
+   "keySignature-FM",
+   "rest-quarter.",
+   "note-Bb4_eighth",
+   "rest-eighth",
+   "artic-marcato",
+   "note-F4_eighth",
+   "barline-repeat-start",
+   "artic-tenuto",
+   "note-D4_eighth",
+   "artic-tenuto",
+   "note-D4_quarter",
+   "rest-eighth",
+   "note-A4_thirty_second",
+   "note-G4_sixteenth",
+   "rest-sixteenth",
+   "note-B3_sixteenth",
+   "note-B3_thirty_second",
+   "barline"
+  ],
+  [
+   "clef-G2",
+   "keySignature-DbM",
+   "timeSignature-3/4",
+   "rest-quarter",
+   "note-Bb4_quarter",
+   "rest-sixteenth",
+   "note-Gb5_sixteenth",
+   "artic-staccatissimo",
+   "note-Gb5_quarter",
+   "barline",
+   "note-Eb5_quarter",
+   "tie",
+   "note-Eb5_quarter",
+   "note-Ab4_quarter.",
+   "rest-eighth",
+   "note-F4_sixteenth",
+   "barline",
+   "note-Bb3_quarter",
+   "tie",
+   "note-Bb3_quarter",
+   "note-B4_half",
+   "barline",
+   "note-Bb3_sixteenth",
+   "note-B3_eighth",
+   "note-Db4_eighth.",
+   "rest-quarter",
+   "note-B3_sixteenth_fermata",
+   "barline",
+   "artic-tenuto",
+   "note-Eb4_quarter",
+   "note-Ab4_eighth",
+   "dynamic-p",
+   "note-B4_sixteenth",
+   "tie",
+   "note-B4_quarter",
+   "note-Ab4_quarter",
+   "note-G4_sixteenth_fermata",
+   "keySignature-FM",
+   "note-Eb5_quarter.",
+   "dynamic-fff",
+   "note-C5_quarter",
+   "note-Db5_eighth.",
+   "note-Bb5_sixteenth",
+   "note-B5_thirty_second",
+   "note-Bb5_quarter",
+   "rest-thirty_second",
+   "barline-repeat-start",
+   "rest-quarter",
+   "note-Bb5_quarter",
+   "note-Bb5_quarter.",
+   "note-G5_thirty_second",
+   "artic-staccato",
+   "note-F5_sixteenth",
+   "note-F5_thirty_second",
+   "barline"
+  ],
+  [
+   "clef-G2",
+   "keySignature-DbM",
+   "timeSignature-3/4",
+   "note-Bb3_eighth",
+   "note-C4_eighth.",
+   "gracenote-Eb4_sixteenth",
+   "note-Bb3_quarter",
+   "note-Bb3_eighth",
+   "rest-sixteenth",
+   "barline",
+   "note-F4_quarter",
+   "artic-accent",
+   "note-C4_quarter.",
+   "artic-tenuto",
+   "note-Bb3_quarter",
+   "note-Bb3_quarter",
+   "artic-tenuto",
+   "note-B3_eighth",
+   "barline",
+   "dim-start",
+   "rest-quarter",
+   "dynamic-sfz",
+   "artic-staccato",
+   "note-B3_quarter.",
+   "dim-end",
+   "note-B3_quarter",
+   "note-F4_sixteenth",
+   "note-B3_sixteenth",
+   "barline",
+   "note-Bb4_quarter",
+   "rest-quarter",
+   "note-Gb4_eighth",
+   "rest-eighth",
+   "barline-double",
+   "note-Ab4_quarter",
+   "artic-staccato",
+   "note-Eb5_sixteenth",
+   "dynamic-mp",
+   "artic-staccato",
+   "note-C5_quarter.",
+   "note-Ab5_sixteenth",
+   "barline",
+   "keySignature-FM",
+   "note-F5_quarter",
+   "dynamic-mf",
+   "rest-eighth",
+   "note-Bb4_quarter",
+   "rest-eighth",
+   "note-C5_sixteenth",
+   "artic-staccato",
+   "note-A4_sixteenth",
+   "barline-repeat-start",
+   "gracenote-C5_sixteenth",
+   "artic-tenuto",
+   "note-E4_quarter.",
+   "note-F4_eighth",
+   "dynamic-fff",
+   "note-D4_eighth.",
+   "rest-sixteenth",
+   "barline"
+  ],
+  [
+   "clef-G2",
+   "keySignature-DbM",
+   "timeSignature-3/4",
+   "note-D#5_quarter",
+   "tie",
+   "dynamic-mf",
+   "note-D#5_quarter.",
+   "rest-quarter",
+   "note-Eb5_sixteenth",
+   "barline",
+   "note-Bb5_thirty_second",
+   "note-Db5_half",
+   "dynamic-mf",
+   "note-C5_quarter",
+   "note-Gb5_sixteenth",
+   "rest-thirty_second",
+   "barline",
+   "artic-accent",
+   "note-Bb5_sixteenth",
+   "note-Ab5_thirty_second",
+   "note-Bb5_quarter",
+   "note-Bb5_eighth.",
+   "slur-start",
+   "note-Bb5_quarter.",
+   "note-G#5_thirty_second",
+   "slur-end",
+   "barline",
+   "note-Gb5_half",
+   "note-Gb5_sixteenth",
+   "note-F5_sixteenth",
+   "note-Eb5_quarter",
+   "barline-double",
+   "note-Bb5_eighth",
+   "note-Bb5_half",
+   "artic-marcato",
+   "note-Gb5_eighth",
+   "barline",
+   "keySignature-FM",
+   "note-A5_sixteenth",
+   "note-A5_quarter",
+   "note-Bb5_quarter",
+   "dynamic-ppp",
+   "note-Bb5_quarter",
+   "note-Bb4_sixteenth",
+   "barline-repeat-start",
+   "note-G5_half",
+   "artic-accent",
+   "note-D5_quarter.",
+   "barline"
+  ],
+  [
+   "clef-G2",
+   "keySignature-DbM",
+   "timeSignature-3/4",
+   "dim-start",
+   "note-F#4_eighth_fermata",
+   "note-Eb4_quarter",
+   "rest-quarter.",
+   "dim-end",
+   "barline",
+   "dynamic-sf",
+   "note-C#4_sixteenth",
+   "gracenote-B3_sixteenth",
+   "note-F#4_quarter",
+   "note-Gb4_quarter_fermata",
+   "note-C4_quarter",
+   "artic-accent",
+   "note-Gb4_sixteenth",
+   "barline",
+   "note-Ab4_quarter",
+   "note-C5_half",
+   "barline",
+   "note-Db5_half",
+   "note-Bb4_quarter_fermata",
+   "barline",
+   "artic-accent",
+   "note-Bb5_sixteenth",
+   "note-Bb5_eighth",
+   "artic-staccatissimo",
+   "note-B5_half",
+   "note-G5_sixteenth",
+   "barline",
+   "keySignature-FM",
+   "cresc-start",
+   "slur-start",
+   "note-E5_quarter_fermata",
+   "rest-quarter",
+   "rest-eighth",
+   "cresc-end",
+   "note-G5_eighth",
+   "slur-end",
+   "barline-repeat-start",
+   "note-D5_eighth",
+   "artic-accent",
+   "note-E5_eighth",
+   "note-C5_quarter",
+   "dynamic-f",
+   "rest-quarter",
+   "barline"
+  ],
+  [
+   "clef-F4",
+   "keySignature-DbM",
+   "timeSignature-3/4",
+   "dynamic-sf",
+   "note-Ab3_eighth",
+   "note-F3_quarter.",
+   "tie",
+   "note-F3_quarter",
+   "barline",
+   "rest-eighth.",
+   "note-C4_quarter",
+   "note-C3_quarter",
+   "note-C4_eighth.",
+   "dynamic-ff",
+   "note-Db4_eighth",
+   "barline",
+   "rest-eighth.",
+   "note-Bb3_eighth",
+   "note-G3_sixteenth",
+   "note-Bb2_sixteenth",
+   "note-Ab2_quarter",
+   "note-Bb2_quarter",
+   "note-F3_thirty_second",
+   "note-Db3_thirty_second",
+   "barline",
+   "clef-G2",
+   "note-Db3_half",
+   "note-Gb2_quarter",
+   "barline-double",
+   "artic-staccatissimo",
+   "note-Db2_quarter.",
+   "artic-tenuto",
+   "note-Eb2_thirty_second",
+   "note-F2_quarter",
+   "note-Gb2_quarter",
+   "note-Db2_thirty_second",
+   "note-Bb2_sixteenth",
+   "barline",
+   "keySignature-FM",
+   "note-A2_quarter",
+   "note-Bb2_quarter",
+   "rest-quarter",
+   "barline-repeat-start",
+   "cresc-start",
+   "note-Eb3_quarter",
+   "artic-tenuto",
+   "note-F3_eighth",
+   "tie",
+   "dynamic-fff",
+   "note-F3_eighth",
+   "note-Db3_quarter",
+   "cresc-end",
+   "tie",
+   "barline"
+  ]
+ ],
+ "pages": [
+  {
+   "angle": 0.0,
+   "scale": 1.0,
+   "n_staves": 12,
+   "n_systems": 2,
+   "staves": [
+    {
+     "lines": [
+      90,
+      108,
+      126,
+      144,
+      162
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      309,
+      45,
+      2053,
+      198
+     ],
+     "system": 0,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "timeSignature-3/4",
+      "rest-quarter.",
+      "note-Ab5_half",
+      "barline",
+      "note-Bb5_half",
+      "note-Bb5_quarter",
+      "note-Ab5_eighth",
+      "barline",
+      "note-F5_quarter",
+      "note-Bb5_quarter",
+      "note-Bb5_eighth",
+      "rest-quarter",
+      "barline"
+     ],
+     "confidences": [
+      0.7222359776496887,
+      0.9832603335380554,
+      0.9026086330413818,
+      0.8629423975944519,
+      0.9941173791885376,
+      0.9999920129776001,
+      0.9992098808288574,
+      0.9997280240058899,
+      0.9223198890686035,
+      0.9999983310699463,
+      0.9991896748542786,
+      0.9998151659965515,
+      0.561760425567627,
+      0.999505877494812,
+      0.9981204867362976
+     ]
+    },
+    {
+     "lines": [
+      234,
+      252,
+      270,
+      288,
+      306
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      309,
+      198,
+      2053,
+      348
+     ],
+     "system": 0,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "timeSignature-3/4",
+      "rest-quarter",
+      "note-Bb4_quarter",
+      "rest-sixteenth",
+      "note-Gb5_sixteenth",
+      "artic-staccatissimo",
+      "note-Gb5_quarter",
+      "barline",
+      "note-Eb5_quarter",
+      "tie",
+      "note-Eb5_quarter",
+      "note-Ab4_quarter.",
+      "rest-eighth",
+      "note-F4_sixteenth",
+      "barline",
+      "note-Bb3_quarter",
+      "tie",
+      "note-Bb3_quarter",
+      "note-B4_half",
+      "barline"
+     ],
+     "confidences": [
+      0.9790352582931519,
+      0.9925826787948608,
+      0.9954702854156494,
+      0.9999924898147583,
+      0.999203622341156,
+      0.999976396560669,
+      0.9875132441520691,
+      0.8062835335731506,
+      0.9997314810752869,
+      0.9960986375808716,
+      0.9968819618225098,
+      0.9989288449287415,
+      0.581973671913147,
+      0.9990781545639038,
+      0.9942891597747803,
+      0.9998835325241089,
+      0.9983389377593994,
+      0.981971800327301,
+      0.9990215301513672,
+      0.9997870326042175,
+      0.9947155117988586
+     ]
+    },
+    {
+     "lines": [
+      390,
+      408,
+      426,
+      444,
+      462
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      309,
+      348,
+      2053,
+      515
+     ],
+     "system": 0,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "timeSignature-3/4",
+      "note-Bb3_eighth",
+      "note-C4_eighth.",
+      "gracenote-Eb4_sixteenth",
+      "note-Bb3_quarter",
+      "note-Bb3_eighth",
+      "rest-sixteenth",
+      "barline",
+      "note-F4_quarter",
+      "artic-accent",
+      "note-C4_quarter.",
+      "artic-tenuto",
+      "note-Bb3_quarter",
+      "note-Bb3_quarter",
+      "artic-tenuto",
+      "note-B3_eighth",
+      "barline",
+      "dim-start",
+      "rest-quarter",
+      "dynamic-sfz",
+      "artic-staccato",
+      "note-B3_quarter.",
+      "dim-end",
+      "note-B3_quarter",
+      "note-F4_sixteenth",
+      "note-B3_sixteenth",
+      "barline"
+     ],
+     "confidences": [
+      0.996755063533783,
+      0.9989140033721924,
+      0.9965320825576782,
+      0.9995636343955994,
+      0.9673967957496643,
+      0.9136411547660828,
+      0.997650682926178,
+      0.9993481040000916,
+      0.9999973773956299,
+      0.9991843104362488,
+      0.9989038705825806,
+      0.9956501126289368,
+      0.9995744824409485,
+      0.9992691874504089,
+      0.5372453927993774,
+      0.9993645548820496,
+      0.9904718399047852,
+      0.9653470516204834,
+      0.9521384239196777,
+      0.6017811298370361,
+      0.4515666365623474,
+      0.9991351962089539
+     ]
+    },
+    {
+     "lines": [
+      569,
+      587,
+      605,
+      623,
+      641
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      309,
+      515,
+      2053,
+      689
+     ],
+     "system": 0,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "timeSignature-3/4",
+      "note-D#5_quarter",
+      "tie",
+      "dynamic-mf",
+      "note-D#5_quarter.",
+      "rest-quarter",
+      "note-Eb5_sixteenth",
+      "barline",
+      "note-Bb5_thirty_second",
+      "note-Db5_half",
+      "dynamic-mf",
+      "note-C5_quarter",
+      "note-Gb5_sixteenth",
+      "rest-thirty_second",
+      "barline",
+      "artic-accent",
+      "note-Bb5_sixteenth",
+      "note-Ab5_thirty_second",
+      "note-Bb5_quarter",
+      "note-Bb5_eighth.",
+      "slur-start",
+      "note-Bb5_quarter.",
+      "note-G#5_thirty_second",
+      "slur-end",
+      "barline"
+     ],
+     "confidences": [
+      0.9979311227798462,
+      0.9986923336982727,
+      0.9926648736000061,
+      0.999883770942688,
+      0.9858863353729248,
+      0.5931858420372009,
+      0.9984159469604492,
+      0.981764018535614,
+      0.9978495836257935,
+      0.9982178807258606,
+      0.9997687935829163,
+      0.9986187219619751,
+      0.9840999841690063,
+      0.9999426603317261,
+      0.9996415376663208,
+      0.9993094205856323,
+      0.9986175298690796,
+      0.9995239973068237,
+      0.9698375463485718,
+      0.9962467551231384,
+      0.9979816675186157,
+      0.9981608986854553
+     ]
+    },
+    {
+     "lines": [
+      737,
+      755,
+      773,
+      791,
+      809
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      309,
+      689,
+      2053,
+      845
+     ],
+     "system": 0,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "timeSignature-3/4",
+      "dim-start",
+      "note-F#4_eighth_fermata",
+      "note-Eb4_quarter",
+      "rest-quarter.",
+      "dim-end",
+      "barline",
+      "dynamic-sf",
+      "note-C#4_sixteenth",
+      "gracenote-B3_sixteenth",
+      "note-F#4_quarter",
+      "note-Gb4_quarter_fermata",
+      "note-C4_quarter",
+      "artic-accent",
+      "note-Gb4_sixteenth",
+      "barline",
+      "note-Ab4_quarter",
+      "note-C5_half",
+      "barline"
+     ],
+     "confidences": [
+      0.9761918783187866,
+      0.9933887720108032,
+      0.970949113368988,
+      0.8498209118843079,
+      0.9940568208694458,
+      0.9999980926513672,
+      0.9999232292175293,
+      0.9044210314750671,
+      0.4868856370449066,
+      0.5296501517295837,
+      0.978363037109375,
+      0.9393450021743774,
+      0.9901623725891113,
+      0.9998654127120972,
+      0.9469261765480042,
+      0.97898268699646,
+      0.9971411228179932
+     ]
+    },
+    {
+     "lines": [
+      881,
+      899,
+      917,
+      935,
+      953
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      309,
+      845,
+      2053,
+      1010
+     ],
+     "system": 0,
+     "tokens": [
+      "clef-F4",
+      "keySignature-DbM",
+      "timeSignature-3/4",
+      "dynamic-sf",
+      "note-Ab3_eighth",
+      "note-F3_quarter.",
+      "tie",
+      "note-F3_quarter",
+      "barline",
+      "rest-eighth.",
+      "note-C4_quarter",
+      "note-C3_quarter",
+      "note-C4_eighth.",
+      "dynamic-ff",
+      "note-Db4_eighth",
+      "barline",
+      "rest-eighth.",
+      "note-Bb3_eighth",
+      "note-G3_sixteenth",
+      "note-Bb2_sixteenth",
+      "note-Ab2_quarter",
+      "note-Bb2_quarter",
+      "note-F3_thirty_second",
+      "note-Db3_thirty_second",
+      "barline"
+     ],
+     "confidences": [
+      0.7052603363990784,
+      0.9992656111717224,
+      0.9980297684669495,
+      0.9966874718666077,
+      0.6953179836273193,
+      0.8213327527046204,
+      0.9746354222297668,
+      0.9997267127037048,
+      0.9802650213241577,
+      0.9924989342689514,
+      0.9567018747329712,
+      0.9381633400917053,
+      0.9932938814163208,
+      0.9999696016311646,
+      0.8999779224395752,
+      0.9364531636238098,
+      0.5817215442657471,
+      0.9978912472724915,
+      0.9753867387771606,
+      0.9808089733123779,
+      0.9952453970909119,
+      0.9413415193557739,
+      0.9964832067489624
+     ]
+    },
+    {
+     "lines": [
+      1123,
+      1141,
+      1159,
+      1177,
+      1195
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      148,
+      1054,
+      2053,
+      1233
+     ],
+     "system": 1,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "dynamic-fff",
+      "note-Bb5_eighth_fermata",
+      "artic-tenuto",
+      "note-Gb5_half",
+      "note-Ab5_thirty_second",
+      "artic-tenuto",
+      "note-Db5_sixteenth",
+      "tie",
+      "note-Db5_thirty_second",
+      "barline-double",
+      "note-Gb5_half",
+      "artic-staccato",
+      "note-Bb5_eighth",
+      "rest-eighth",
+      "barline",
+      "keySignature-FM",
+      "rest-quarter.",
+      "note-Bb4_eighth",
+      "rest-eighth",
+      "artic-marcato",
+      "note-F4_eighth",
+      "barline-repeat-start",
+      "artic-tenuto",
+      "note-D4_eighth",
+      "artic-tenuto",
+      "note-D4_quarter",
+      "rest-eighth",
+      "note-A4_thirty_second",
+      "note-G4_sixteenth",
+      "rest-sixteenth",
+      "note-B3_sixteenth",
+      "note-B3_thirty_second",
+      "barline"
+     ],
+     "confidences": [
+      0.9864038228988647,
+      0.997718334197998,
+      0.8857138156890869,
+      0.9433791041374207,
+      0.9966155886650085,
+      0.9982966780662537,
+      0.9973899722099304,
+      0.9795958995819092,
+      0.9999351501464844,
+      0.9819532036781311,
+      0.9579319357872009,
+      0.9996693134307861,
+      0.999955415725708,
+      0.9997904896736145,
+      0.9999963045120239,
+      0.9874165058135986,
+      0.9854860305786133,
+      0.9507619738578796,
+      0.9999288320541382,
+      0.9975284934043884,
+      0.9961822628974915,
+      0.999996542930603,
+      0.9977089166641235,
+      0.8839848637580872,
+      0.9999978542327881,
+      0.9997796416282654,
+      0.9444797039031982,
+      0.9957323670387268
+     ]
+    },
+    {
+     "lines": [
+      1271,
+      1289,
+      1307,
+      1325,
+      1343
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      148,
+      1233,
+      2053,
+      1382
+     ],
+     "system": 1,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "note-Bb3_sixteenth",
+      "note-B3_eighth",
+      "note-Db4_eighth.",
+      "rest-quarter",
+      "note-B3_sixteenth_fermata",
+      "barline",
+      "artic-tenuto",
+      "note-Eb4_quarter",
+      "note-Ab4_eighth",
+      "dynamic-p",
+      "note-B4_sixteenth",
+      "tie",
+      "note-B4_quarter",
+      "note-Ab4_quarter",
+      "note-G4_sixteenth_fermata",
+      "keySignature-FM",
+      "note-Eb5_quarter.",
+      "dynamic-fff",
+      "note-C5_quarter",
+      "note-Db5_eighth.",
+      "note-Bb5_sixteenth",
+      "note-B5_thirty_second",
+      "note-Bb5_quarter",
+      "rest-thirty_second",
+      "barline-repeat-start",
+      "rest-quarter",
+      "note-Bb5_quarter",
+      "note-Bb5_quarter.",
+      "note-G5_thirty_second",
+      "artic-staccato",
+      "note-F5_sixteenth",
+      "note-F5_thirty_second",
+      "barline"
+     ],
+     "confidences": [
+      0.978021502494812,
+      0.9944164752960205,
+      0.7470273971557617,
+      0.9998338222503662,
+      0.7322214841842651,
+      0.9997760653495789,
+      0.5784799456596375,
+      0.5562073588371277,
+      0.9757243990898132,
+      0.9961663484573364,
+      0.9936980605125427,
+      0.9903291463851929,
+      0.6991917490959167,
+      0.9348938465118408,
+      0.6653341054916382,
+      0.5891562700271606,
+      0.933967649936676,
+      0.9742380976676941,
+      0.8462182283401489,
+      0.999351441860199,
+      0.8627686500549316,
+      0.8360316753387451,
+      0.9999949932098389,
+      0.9841051697731018,
+      0.50239098072052,
+      0.9998660087585449,
+      0.9992511868476868,
+      0.5574514269828796,
+      0.9923135638237,
+      0.9983958601951599,
+      0.9956587553024292
+     ]
+    },
+    {
+     "lines": [
+      1421,
+      1439,
+      1457,
+      1475,
+      1493
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      148,
+      1382,
+      2053,
+      1542
+     ],
+     "system": 1,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "note-Bb4_quarter",
+      "rest-quarter",
+      "note-Gb4_eighth",
+      "rest-eighth",
+      "barline-double",
+      "note-Ab4_quarter",
+      "artic-staccato",
+      "note-Eb5_sixteenth",
+      "dynamic-mp",
+      "artic-staccato",
+      "note-C5_quarter.",
+      "note-Ab5_sixteenth",
+      "barline",
+      "keySignature-FM",
+      "note-F5_quarter",
+      "dynamic-mf",
+      "rest-eighth",
+      "note-Bb4_quarter",
+      "rest-eighth",
+      "note-C5_sixteenth",
+      "artic-staccato",
+      "note-A4_sixteenth",
+      "barline-repeat-start",
+      "gracenote-C5_sixteenth",
+      "artic-tenuto",
+      "note-E4_quarter.",
+      "note-F4_eighth",
+      "dynamic-fff",
+      "note-D4_eighth.",
+      "rest-sixteenth",
+      "barline"
+     ],
+     "confidences": [
+      0.9945831894874573,
+      0.9983357787132263,
+      0.9987919926643372,
+      0.9999992847442627,
+      0.9939168095588684,
+      0.999422550201416,
+      0.6891078948974609,
+      0.9909021258354187,
+      0.9594736695289612,
+      0.9943698048591614,
+      0.9926038384437561,
+      0.9992548823356628,
+      0.9984153509140015,
+      0.7376856803894043,
+      0.9995130300521851,
+      0.9873760938644409,
+      0.9762603640556335,
+      0.9961546063423157,
+      0.8418885469436646,
+      0.9994388222694397,
+      0.959775984287262,
+      0.7597485780715942,
+      0.8837361335754395,
+      0.9009451270103455,
+      0.9999896287918091,
+      0.9970982074737549
+     ]
+    },
+    {
+     "lines": [
+      1592,
+      1610,
+      1628,
+      1646,
+      1664
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      148,
+      1542,
+      2053,
+      1716
+     ],
+     "system": 1,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "note-Gb5_half",
+      "note-Gb5_sixteenth",
+      "note-F5_sixteenth",
+      "note-Eb5_quarter",
+      "barline-double",
+      "note-Bb5_eighth",
+      "note-Bb5_half",
+      "artic-marcato",
+      "note-Gb5_eighth",
+      "barline",
+      "keySignature-FM",
+      "note-A5_sixteenth",
+      "note-A5_quarter",
+      "note-Bb5_quarter",
+      "dynamic-ppp",
+      "note-Bb5_quarter",
+      "note-Bb4_sixteenth",
+      "barline-repeat-start",
+      "note-G5_half",
+      "artic-accent",
+      "note-D5_quarter.",
+      "barline"
+     ],
+     "confidences": [
+      0.9984898567199707,
+      0.9987247586250305,
+      0.9611205458641052,
+      0.9800893068313599,
+      0.9993751645088196,
+      0.9974563717842102,
+      0.8611262440681458,
+      0.9894410371780396,
+      0.9993671774864197,
+      0.9830255508422852,
+      0.9994200468063354,
+      0.998695433139801,
+      0.9801719784736633,
+      0.9624457955360413,
+      0.9985699653625488,
+      0.9906586408615112,
+      0.6194119453430176,
+      0.4640541672706604,
+      0.9913922548294067,
+      0.6709446907043457,
+      0.9970194697380066
+     ]
+    },
+    {
+     "lines": [
+      1769,
+      1787,
+      1805,
+      1823,
+      1841
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      148,
+      1716,
+      2053,
+      1877
+     ],
+     "system": 1,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "note-Db5_half",
+      "note-Bb4_quarter_fermata",
+      "barline",
+      "artic-accent",
+      "note-Bb5_sixteenth",
+      "note-Bb5_eighth",
+      "artic-staccatissimo",
+      "note-B5_half",
+      "note-G5_sixteenth",
+      "barline",
+      "keySignature-FM",
+      "cresc-start",
+      "slur-start",
+      "note-E5_quarter_fermata",
+      "rest-quarter",
+      "rest-eighth",
+      "cresc-end",
+      "note-G5_eighth",
+      "slur-end",
+      "barline-repeat-start",
+      "note-D5_eighth",
+      "artic-accent",
+      "note-E5_eighth",
+      "note-C5_quarter",
+      "dynamic-f",
+      "rest-quarter",
+      "barline"
+     ],
+     "confidences": [
+      0.9951944947242737,
+      0.997459352016449,
+      0.9998143315315247,
+      0.7290943264961243,
+      0.8830741047859192,
+      0.9981942772865295,
+      0.9255901575088501,
+      0.9995693564414978,
+      0.9989594221115112,
+      0.9987167119979858,
+      0.9979526996612549,
+      0.9476850032806396,
+      0.9995587468147278,
+      0.9415503144264221,
+      0.9781749248504639,
+      0.9541093707084656,
+      0.9971913695335388,
+      0.9686551690101624,
+      0.9960975646972656,
+      0.9988576173782349,
+      0.9959282279014587
+     ]
+    },
+    {
+     "lines": [
+      1913,
+      1931,
+      1949,
+      1967,
+      1985
+     ],
+     "spacing": 18.0,
+     "crop_box": [
+      148,
+      1877,
+      2053,
+      2057
+     ],
+     "system": 1,
+     "tokens": [
+      "clef-G2",
+      "keySignature-DbM",
+      "note-Db3_half",
+      "note-Gb2_quarter",
+      "barline-double",
+      "artic-staccatissimo",
+      "note-Db2_quarter.",
+      "artic-tenuto",
+      "note-Eb2_thirty_second",
+      "note-F2_quarter",
+      "note-Gb2_quarter",
+      "note-Db2_thirty_second",
+      "note-Bb2_sixteenth",
+      "barline",
+      "keySignature-FM",
+      "note-A2_quarter",
+      "note-Bb2_quarter",
+      "rest-quarter",
+      "barline-repeat-start",
+      "cresc-start",
+      "note-Eb3_quarter",
+      "artic-tenuto",
+      "note-F3_eighth",
+      "tie",
+      "dynamic-fff",
+      "note-F3_eighth",
+      "note-Db3_quarter",
+      "cresc-end",
+      "tie",
+      "barline"
+     ],
+     "confidences": [
+      0.5061067342758179,
+      0.9986662864685059,
+      0.9816362857818604,
+      0.9634111523628235,
+      0.8549637794494629,
+      0.8452000617980957,
+      0.923039436340332,
+      0.9098541736602783,
+      0.8280528783798218,
+      0.9554206728935242,
+      0.676727831363678,
+      0.9938672184944153,
+      0.9984240531921387,
+      0.9520412683486938,
+      0.9875555634498596,
+      0.9996540546417236,
+      0.9858283996582031,
+      0.9923731684684753,
+      0.9506180286407471,
+      0.9382451772689819,
+      0.7510719299316406,
+      0.7494121193885803,
+      0.695646345615387,
+      0.9977518916130066
+     ]
+    }
+   ],
+   "parts": [
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "part_tokens": [
+    [
+     "clef-G2",
+     "keySignature-DbM",
+     "timeSignature-3/4",
+     "rest-quarter.",
+     "note-Ab5_half",
+     "barline",
+     "note-Bb5_half",
+     "note-Bb5_quarter",
+     "note-Ab5_eighth",
+     "barline",
+     "note-F5_quarter",
+     "note-Bb5_quarter",
+     "note-Bb5_eighth",
+     "rest-quarter",
+     "barline",
+     "dynamic-fff",
+     "note-Bb5_eighth_fermata",
+     "artic-tenuto",
+     "note-Gb5_half",
+     "note-Ab5_thirty_second",
+     "artic-tenuto",
+     "note-Db5_sixteenth",
+     "tie",
+     "note-Db5_thirty_second",
+     "barline-double",
+     "note-Gb5_half",
+     "artic-staccato",
+     "note-Bb5_eighth",
+     "rest-eighth",
+     "barline",
+     "keySignature-FM",
+     "rest-quarter.",
+     "note-Bb4_eighth",
+     "rest-eighth",
+     "artic-marcato",
+     "note-F4_eighth",
+     "barline-repeat-start",
+     "artic-tenuto",
+     "note-D4_eighth",
+     "artic-tenuto",
+     "note-D4_quarter",
+     "rest-eighth",
+     "note-A4_thirty_second",
+     "note-G4_sixteenth",
+     "rest-sixteenth",
+     "note-B3_sixteenth",
+     "note-B3_thirty_second",
+     "barline"
+    ],
+    [
+     "clef-G2",
+     "keySignature-DbM",
+     "timeSignature-3/4",
+     "rest-quarter",
+     "note-Bb4_quarter",
+     "rest-sixteenth",
+     "note-Gb5_sixteenth",
+     "artic-staccatissimo",
+     "note-Gb5_quarter",
+     "barline",
+     "note-Eb5_quarter",
+     "tie",
+     "note-Eb5_quarter",
+     "note-Ab4_quarter.",
+     "rest-eighth",
+     "note-F4_sixteenth",
+     "barline",
+     "note-Bb3_quarter",
+     "tie",
+     "note-Bb3_quarter",
+     "note-B4_half",
+     "barline",
+     "note-Bb3_sixteenth",
+     "note-B3_eighth",
+     "note-Db4_eighth.",
+     "rest-quarter",
+     "note-B3_sixteenth_fermata",
+     "barline",
+     "artic-tenuto",
+     "note-Eb4_quarter",
+     "note-Ab4_eighth",
+     "dynamic-p",
+     "note-B4_sixteenth",
+     "tie",
+     "note-B4_quarter",
+     "note-Ab4_quarter",
+     "note-G4_sixteenth_fermata",
+     "keySignature-FM",
+     "note-Eb5_quarter.",
+     "dynamic-fff",
+     "note-C5_quarter",
+     "note-Db5_eighth.",
+     "note-Bb5_sixteenth",
+     "note-B5_thirty_second",
+     "note-Bb5_quarter",
+     "rest-thirty_second",
+     "barline-repeat-start",
+     "rest-quarter",
+     "note-Bb5_quarter",
+     "note-Bb5_quarter.",
+     "note-G5_thirty_second",
+     "artic-staccato",
+     "note-F5_sixteenth",
+     "note-F5_thirty_second",
+     "barline"
+    ],
+    [
+     "clef-G2",
+     "keySignature-DbM",
+     "timeSignature-3/4",
+     "note-Bb3_eighth",
+     "note-C4_eighth.",
+     "gracenote-Eb4_sixteenth",
+     "note-Bb3_quarter",
+     "note-Bb3_eighth",
+     "rest-sixteenth",
+     "barline",
+     "note-F4_quarter",
+     "artic-accent",
+     "note-C4_quarter.",
+     "artic-tenuto",
+     "note-Bb3_quarter",
+     "note-Bb3_quarter",
+     "artic-tenuto",
+     "note-B3_eighth",
+     "barline",
+     "dim-start",
+     "rest-quarter",
+     "dynamic-sfz",
+     "artic-staccato",
+     "note-B3_quarter.",
+     "dim-end",
+     "note-B3_quarter",
+     "note-F4_sixteenth",
+     "note-B3_sixteenth",
+     "barline",
+     "note-Bb4_quarter",
+     "rest-quarter",
+     "note-Gb4_eighth",
+     "rest-eighth",
+     "barline-double",
+     "note-Ab4_quarter",
+     "artic-staccato",
+     "note-Eb5_sixteenth",
+     "dynamic-mp",
+     "artic-staccato",
+     "note-C5_quarter.",
+     "note-Ab5_sixteenth",
+     "barline",
+     "keySignature-FM",
+     "note-F5_quarter",
+     "dynamic-mf",
+     "rest-eighth",
+     "note-Bb4_quarter",
+     "rest-eighth",
+     "note-C5_sixteenth",
+     "artic-staccato",
+     "note-A4_sixteenth",
+     "barline-repeat-start",
+     "gracenote-C5_sixteenth",
+     "artic-tenuto",
+     "note-E4_quarter.",
+     "note-F4_eighth",
+     "dynamic-fff",
+     "note-D4_eighth.",
+     "rest-sixteenth",
+     "barline"
+    ],
+    [
+     "clef-G2",
+     "keySignature-DbM",
+     "timeSignature-3/4",
+     "note-D#5_quarter",
+     "tie",
+     "dynamic-mf",
+     "note-D#5_quarter.",
+     "rest-quarter",
+     "note-Eb5_sixteenth",
+     "barline",
+     "note-Bb5_thirty_second",
+     "note-Db5_half",
+     "dynamic-mf",
+     "note-C5_quarter",
+     "note-Gb5_sixteenth",
+     "rest-thirty_second",
+     "barline",
+     "artic-accent",
+     "note-Bb5_sixteenth",
+     "note-Ab5_thirty_second",
+     "note-Bb5_quarter",
+     "note-Bb5_eighth.",
+     "slur-start",
+     "note-Bb5_quarter.",
+     "note-G#5_thirty_second",
+     "slur-end",
+     "barline",
+     "note-Gb5_half",
+     "note-Gb5_sixteenth",
+     "note-F5_sixteenth",
+     "note-Eb5_quarter",
+     "barline-double",
+     "note-Bb5_eighth",
+     "note-Bb5_half",
+     "artic-marcato",
+     "note-Gb5_eighth",
+     "barline",
+     "keySignature-FM",
+     "note-A5_sixteenth",
+     "note-A5_quarter",
+     "note-Bb5_quarter",
+     "dynamic-ppp",
+     "note-Bb5_quarter",
+     "note-Bb4_sixteenth",
+     "barline-repeat-start",
+     "note-G5_half",
+     "artic-accent",
+     "note-D5_quarter.",
+     "barline"
+    ],
+    [
+     "clef-G2",
+     "keySignature-DbM",
+     "timeSignature-3/4",
+     "dim-start",
+     "note-F#4_eighth_fermata",
+     "note-Eb4_quarter",
+     "rest-quarter.",
+     "dim-end",
+     "barline",
+     "dynamic-sf",
+     "note-C#4_sixteenth",
+     "gracenote-B3_sixteenth",
+     "note-F#4_quarter",
+     "note-Gb4_quarter_fermata",
+     "note-C4_quarter",
+     "artic-accent",
+     "note-Gb4_sixteenth",
+     "barline",
+     "note-Ab4_quarter",
+     "note-C5_half",
+     "barline",
+     "note-Db5_half",
+     "note-Bb4_quarter_fermata",
+     "barline",
+     "artic-accent",
+     "note-Bb5_sixteenth",
+     "note-Bb5_eighth",
+     "artic-staccatissimo",
+     "note-B5_half",
+     "note-G5_sixteenth",
+     "barline",
+     "keySignature-FM",
+     "cresc-start",
+     "slur-start",
+     "note-E5_quarter_fermata",
+     "rest-quarter",
+     "rest-eighth",
+     "cresc-end",
+     "note-G5_eighth",
+     "slur-end",
+     "barline-repeat-start",
+     "note-D5_eighth",
+     "artic-accent",
+     "note-E5_eighth",
+     "note-C5_quarter",
+     "dynamic-f",
+     "rest-quarter",
+     "barline"
+    ],
+    [
+     "clef-F4",
+     "keySignature-DbM",
+     "timeSignature-3/4",
+     "dynamic-sf",
+     "note-Ab3_eighth",
+     "note-F3_quarter.",
+     "tie",
+     "note-F3_quarter",
+     "barline",
+     "rest-eighth.",
+     "note-C4_quarter",
+     "note-C3_quarter",
+     "note-C4_eighth.",
+     "dynamic-ff",
+     "note-Db4_eighth",
+     "barline",
+     "rest-eighth.",
+     "note-Bb3_eighth",
+     "note-G3_sixteenth",
+     "note-Bb2_sixteenth",
+     "note-Ab2_quarter",
+     "note-Bb2_quarter",
+     "note-F3_thirty_second",
+     "note-Db3_thirty_second",
+     "barline",
+     "clef-G2",
+     "note-Db3_half",
+     "note-Gb2_quarter",
+     "barline-double",
+     "artic-staccatissimo",
+     "note-Db2_quarter.",
+     "artic-tenuto",
+     "note-Eb2_thirty_second",
+     "note-F2_quarter",
+     "note-Gb2_quarter",
+     "note-Db2_thirty_second",
+     "note-Bb2_sixteenth",
+     "barline",
+     "keySignature-FM",
+     "note-A2_quarter",
+     "note-Bb2_quarter",
+     "rest-quarter",
+     "barline-repeat-start",
+     "cresc-start",
+     "note-Eb3_quarter",
+     "artic-tenuto",
+     "note-F3_eighth",
+     "tie",
+     "dynamic-fff",
+     "note-F3_eighth",
+     "note-Db3_quarter",
+     "cresc-end",
+     "tie",
+     "barline"
+    ]
+   ],
+   "braces": []
+  }
+ ],
+ "detections": [
+  [
+   {
+    "cls": "dyn_ff",
+    "box": [
+     1318.8035888671875,
+     957.8895263671875,
+     1369.1064453125,
+     1005.9703369140625
+    ],
+    "conf": 0.9832446575164795
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     1132.285400390625,
+     826.4071044921875,
+     1175.474609375,
+     849.4671630859375
+    ],
+    "conf": 0.9672122597694397
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     561.6539306640625,
+     709.2134399414062,
+     604.7319946289062,
+     732.0294189453125
+    ],
+    "conf": 0.964531660079956
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     336.8053283691406,
+     1059.957763671875,
+     380.1813049316406,
+     1083.15283203125
+    ],
+    "conf": 0.9628200531005859
+   },
+   {
+    "cls": "dyn_sf",
+    "box": [
+     832.8692016601562,
+     814.2488403320312,
+     869.2354125976562,
+     862.1570434570312
+    ],
+    "conf": 0.9620201587677002
+   },
+   {
+    "cls": "dyn_mf",
+    "box": [
+     568.8564453125,
+     657.1263427734375,
+     623.258544921875,
+     704.564697265625
+    ],
+    "conf": 0.9567413926124573
+   },
+   {
+    "cls": "dyn_sf",
+    "box": [
+     571.8340454101562,
+     958.30712890625,
+     608.1199340820312,
+     1005.61669921875
+    ],
+    "conf": 0.9562336206436157
+   },
+   {
+    "cls": "dyn_mf",
+    "box": [
+     1191.21533203125,
+     1498.503662109375,
+     1245.3472900390625,
+     1546.4097900390625
+    ],
+    "conf": 0.9559025764465332
+   },
+   {
+    "cls": "diminuendoHairpin",
+    "box": [
+     570.8674926757812,
+     824.5425415039062,
+     827.5029296875,
+     850.74365234375
+    ],
+    "conf": 0.9497921466827393
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     632.9766235351562,
+     1244.26123046875,
+     676.0032348632812,
+     1267.7984619140625
+    ],
+    "conf": 0.9445850849151611
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     1102.0743408203125,
+     1367.0736083984375,
+     1144.33349609375,
+     1389.9683837890625
+    ],
+    "conf": 0.9439318180084229
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     1102.2685546875,
+     1231.662353515625,
+     1144.4432373046875,
+     1254.6319580078125
+    ],
+    "conf": 0.9364176392555237
+   },
+   {
+    "cls": "marcato",
+    "box": [
+     1064.669189453125,
+     1549.177490234375,
+     1084.39599609375,
+     1568.5374755859375
+    ],
+    "conf": 0.9359516501426697
+   },
+   {
+    "cls": "marcato",
+    "box": [
+     1524.521728515625,
+     1098.1849365234375,
+     1544.3634033203125,
+     1117.544189453125
+    ],
+    "conf": 0.9336163997650146
+   },
+   {
+    "cls": "dyn_fff",
+    "box": [
+     1858.1685791015625,
+     1516.8277587890625,
+     1923.7459716796875,
+     1564.8096923828125
+    ],
+    "conf": 0.9294681549072266
+   },
+   {
+    "cls": "diminuendoHairpin",
+    "box": [
+     1539.719970703125,
+     357.69476318359375,
+     1874.6895751953125,
+     386.8092041015625
+    ],
+    "conf": 0.9269274473190308
+   },
+   {
+    "cls": "dyn_mp",
+    "box": [
+     843.671630859375,
+     1517.1761474609375,
+     899.900390625,
+     1548.657470703125
+    ],
+    "conf": 0.9171002507209778
+   },
+   {
+    "cls": "dyn_fff",
+    "box": [
+     1183.7886962890625,
+     1359.6177978515625,
+     1249.083740234375,
+     1407.85595703125
+    ],
+    "conf": 0.9121426939964294
+   },
+   {
+    "cls": "accent",
+    "box": [
+     1459.10595703125,
+     816.1648559570312,
+     1484.6033935546875,
+     833.22314453125
+    ],
+    "conf": 0.9108549356460571
+   },
+   {
+    "cls": "dyn_p",
+    "box": [
+     842.2904663085938,
+     1373.71875,
+     870.42431640625,
+     1404.6881103515625
+    ],
+    "conf": 0.9071454405784607
+   },
+   {
+    "cls": "dyn_fff",
+    "box": [
+     336.5751647949219,
+     1200.767578125,
+     402.2995910644531,
+     1248.681396484375
+    ],
+    "conf": 0.9064907431602478
+   },
+   {
+    "cls": "tie",
+    "box": [
+     857.2759399414062,
+     1283.037353515625,
+     903.9627685546875,
+     1294.8773193359375
+    ],
+    "conf": 0.9019765257835388
+   },
+   {
+    "cls": "dyn_mf",
+    "box": [
+     1177.1248779296875,
+     518.0584106445312,
+     1231.0889892578125,
+     566.049560546875
+    ],
+    "conf": 0.8964222073554993
+   },
+   {
+    "cls": "tie",
+    "box": [
+     646.4305419921875,
+     1117.1695556640625,
+     674.7994995117188,
+     1128.822998046875
+    ],
+    "conf": 0.8949909806251526
+   },
+   {
+    "cls": "staccatissimo",
+    "box": [
+     913.3771362304688,
+     194.02635192871094,
+     924.7283935546875,
+     210.0037078857422
+    ],
+    "conf": 0.8922353982925415
+   },
+   {
+    "cls": "staccato",
+    "box": [
+     1000.798828125,
+     1077.9520263671875,
+     1008.4086303710938,
+     1084.8912353515625
+    ],
+    "conf": 0.8846657872200012
+   },
+   {
+    "cls": "staccato",
+    "box": [
+     1561.96533203125,
+     1445.3544921875,
+     1568.90966796875,
+     1452.35498046875
+    ],
+    "conf": 0.8793964982032776
+   },
+   {
+    "cls": "tie",
+    "box": [
+     1047.8013916015625,
+     227.18997192382812,
+     1175.3204345703125,
+     239.8136444091797
+    ],
+    "conf": 0.8791913390159607
+   },
+   {
+    "cls": "tie",
+    "box": [
+     1567.5006103515625,
+     338.4382019042969,
+     1626.5611572265625,
+     350.3791198730469
+    ],
+    "conf": 0.8771955370903015
+   },
+   {
+    "cls": "staccato",
+    "box": [
+     854.5315551757812,
+     1409.362548828125,
+     861.1209106445312,
+     1416.2332763671875
+    ],
+    "conf": 0.8702174425125122
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     1183.4776611328125,
+     1721.9166259765625,
+     1226.5030517578125,
+     1746.100830078125
+    ],
+    "conf": 0.8693968653678894
+   },
+   {
+    "cls": "tie",
+    "box": [
+     654.7874145507812,
+     866.8017578125,
+     828.2153930664062,
+     880.1007080078125
+    ],
+    "conf": 0.8676033020019531
+   },
+   {
+    "cls": "tie",
+    "box": [
+     598.8333129882812,
+     572.256591796875,
+     679.9310913085938,
+     584.280029296875
+    ],
+    "conf": 0.8659918904304504
+   },
+   {
+    "cls": "dyn_sfz",
+    "box": [
+     1715.6654052734375,
+     504.8970031738281,
+     1765.7508544921875,
+     551.7644653320312
+    ],
+    "conf": 0.8617405891418457
+   },
+   {
+    "cls": "slur",
+    "box": [
+     1788.0445556640625,
+     504.0870361328125,
+     2029.2850341796875,
+     543.7854614257812
+    ],
+    "conf": 0.861461877822876
+   },
+   {
+    "cls": "tie",
+    "box": [
+     330.178955078125,
+     1558.813232421875,
+     358.77911376953125,
+     1570.7757568359375
+    ],
+    "conf": 0.8606475591659546
+   },
+   {
+    "cls": "dyn_ppp",
+    "box": [
+     1423.6878662109375,
+     1683.830810546875,
+     1494.248046875,
+     1714.987548828125
+    ],
+    "conf": 0.8527634739875793
+   },
+   {
+    "cls": "accent",
+    "box": [
+     1867.2100830078125,
+     1569.6114501953125,
+     1891.83642578125,
+     1586.0684814453125
+    ],
+    "conf": 0.8455638289451599
+   },
+   {
+    "cls": "staccato",
+    "box": [
+     900.963134765625,
+     1427.533935546875,
+     907.47119140625,
+     1434.0960693359375
+    ],
+    "conf": 0.8403471112251282
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     1681.1038818359375,
+     1508.2420654296875,
+     1705.9678955078125,
+     1510.85986328125
+    ],
+    "conf": 0.8234487771987915
+   },
+   {
+    "cls": "staccato",
+    "box": [
+     1639.15966796875,
+     346.0233459472656,
+     1646.711669921875,
+     352.9429626464844
+    ],
+    "conf": 0.8037937879562378
+   },
+   {
+    "cls": "accent",
+    "box": [
+     1539.7698974609375,
+     510.8179931640625,
+     1564.1444091796875,
+     527.3657836914062
+    ],
+    "conf": 0.7954319715499878
+   },
+   {
+    "cls": "staccato",
+    "box": [
+     1986.501220703125,
+     1235.6727294921875,
+     1992.8798828125,
+     1242.03955078125
+    ],
+    "conf": 0.7932146787643433
+   },
+   {
+    "cls": "crescendoHairpin",
+    "box": [
+     1193.62109375,
+     1846.8233642578125,
+     1428.3675537109375,
+     1875.651123046875
+    ],
+    "conf": 0.7870153784751892
+   },
+   {
+    "cls": "fermata",
+    "box": [
+     521.899658203125,
+     1742.2001953125,
+     564.92431640625,
+     1765.1024169921875
+    ],
+    "conf": 0.7844520211219788
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     392.97705078125,
+     1097.989990234375,
+     417.9386901855469,
+     1101.1080322265625
+    ],
+    "conf": 0.7507938742637634
+   },
+   {
+    "cls": "crescendoHairpin",
+    "box": [
+     1680.806640625,
+     2046.5992431640625,
+     1868.65087890625,
+     2076.501220703125
+    ],
+    "conf": 0.7427045106887817
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     922.7261352539062,
+     2018.35888671875,
+     947.6775512695312,
+     2020.740478515625
+    ],
+    "conf": 0.7198178768157959
+   },
+   {
+    "cls": "accent",
+    "box": [
+     1179.491943359375,
+     496.7824401855469,
+     1203.66650390625,
+     513.2452392578125
+    ],
+    "conf": 0.7184425592422485
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     622.6580200195312,
+     1112.3997802734375,
+     647.835693359375,
+     1116.5194091796875
+    ],
+    "conf": 0.677381694316864
+   },
+   {
+    "cls": "staccatissimo",
+    "box": [
+     820.9300537109375,
+     1710.9193115234375,
+     832.2221069335938,
+     1726.948974609375
+    ],
+    "conf": 0.6723024845123291
+   },
+   {
+    "cls": "staccatissimo",
+    "box": [
+     728.432861328125,
+     2027.9376220703125,
+     739.0225830078125,
+     2044.36962890625
+    ],
+    "conf": 0.6195744276046753
+   },
+   {
+    "cls": "tie",
+    "box": [
+     1797.90625,
+     1906.75927734375,
+     1833.3388671875,
+     1918.1536865234375
+    ],
+    "conf": 0.6169432401657104
+   },
+   {
+    "cls": "slur",
+    "box": [
+     1207.8795166015625,
+     1719.3541259765625,
+     1537.267822265625,
+     1757.2099609375
+    ],
+    "conf": 0.6133068799972534
+   },
+   {
+    "cls": "dyn_f",
+    "box": [
+     1858.0015869140625,
+     1845.9482421875,
+     1890.868896484375,
+     1894.1746826171875
+    ],
+    "conf": 0.605915904045105
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     1681.2138671875,
+     1227.5986328125,
+     1705.6092529296875,
+     1230.845703125
+    ],
+    "conf": 0.5945540070533752
+   },
+   {
+    "cls": "accent",
+    "box": [
+     720.9991455078125,
+     1710.5048828125,
+     746.3411254882812,
+     1727.5595703125
+    ],
+    "conf": 0.5869885683059692
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     1774.272705078125,
+     1227.5980224609375,
+     1798.9569091796875,
+     1230.787353515625
+    ],
+    "conf": 0.5734493732452393
+   },
+   {
+    "cls": "accent",
+    "box": [
+     1727.569091796875,
+     1746.563232421875,
+     1752.9302978515625,
+     1763.093994140625
+    ],
+    "conf": 0.5651325583457947
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     1459.4930419921875,
+     504.5859375,
+     1485.4569091796875,
+     507.60870361328125
+    ],
+    "conf": 0.565062940120697
+   },
+   {
+    "cls": "tie",
+    "box": [
+     1895.97119140625,
+     1933.1080322265625,
+     2043.3914794921875,
+     1945.075927734375
+    ],
+    "conf": 0.5603179931640625
+   },
+   {
+    "cls": "tie",
+    "box": [
+     330.11700439453125,
+     1924.4901123046875,
+     358.1966857910156,
+     1936.47998046875
+    ],
+    "conf": 0.5287845730781555
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     1290.607177734375,
+     504.76068115234375,
+     1315.792724609375,
+     507.6099853515625
+    ],
+    "conf": 0.5181109309196472
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     1773.97509765625,
+     1903.273193359375,
+     1799.57275390625,
+     1906.2974853515625
+    ],
+    "conf": 0.48678848147392273
+   },
+   {
+    "cls": "tenuto",
+    "box": [
+     720.939208984375,
+     1357.1982421875,
+     745.7225952148438,
+     1361.52734375
+    ],
+    "conf": 0.4225027561187744
+   },
+   {
+    "cls": "dyn_fff",
+    "box": [
+     1765.1583251953125,
+     1994.7169189453125,
+     1830.484375,
+     2043.4969482421875
+    ],
+    "conf": 0.4033958613872528
+   }
+  ]
+ ]
+}

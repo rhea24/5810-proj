@@ -1,0 +1,506 @@
+{
+ "candidate": "extent_vote",
+ "development": {
+  "synth_clean": {
+   "base": {
+    "staff_recall": 1.0,
+    "SER_pct": 2.899,
+    "NLA_pct": 96.219,
+    "PA_pct": 97.603,
+    "RA_pct": 98.186,
+    "exact_pct": 59.38,
+    "sec_per_page": 1.54,
+    "staves": 1226,
+    "tokens": 31357,
+    "errors": 909,
+    "note_pitch": 373,
+    "acc_only": 294,
+    "fermata_missed": 50,
+    "fermata_invented": 10,
+    "duration": 201,
+    "exact": 728,
+    "wrong_opening_key": 14,
+    "wrong_opening_clef": 3
+   },
+   "new": {
+    "staff_recall": 1.0,
+    "SER_pct": 2.43,
+    "NLA_pct": 96.807,
+    "PA_pct": 98.221,
+    "RA_pct": 98.354,
+    "exact_pct": 59.46,
+    "sec_per_page": 1.78,
+    "staves": 1226,
+    "tokens": 31357,
+    "errors": 762,
+    "note_pitch": 280,
+    "acc_only": 245,
+    "fermata_missed": 51,
+    "fermata_invented": 11,
+    "duration": 204,
+    "exact": 729,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 136,
+    "diff": -0.4688,
+    "ci95": [
+     -1.3904,
+     0.0862
+    ],
+    "share_not_better": 0.1299
+   },
+   "note_pitch_change": {
+    "pages": 136,
+    "diff": -93,
+    "ci95": [
+     -274,
+     15
+    ],
+    "share_not_better": 0.1219
+   }
+  },
+  "synth_photo": {
+   "base": {
+    "staff_recall": 0.9918,
+    "SER_pct": 2.924,
+    "NLA_pct": 96.105,
+    "PA_pct": 97.506,
+    "RA_pct": 98.165,
+    "exact_pct": 59.13,
+    "sec_per_page": 2.23,
+    "staves": 1216,
+    "tokens": 31056,
+    "errors": 908,
+    "note_pitch": 383,
+    "acc_only": 258,
+    "fermata_missed": 50,
+    "fermata_invented": 12,
+    "duration": 202,
+    "exact": 719,
+    "wrong_opening_key": 5,
+    "wrong_opening_clef": 7
+   },
+   "new": {
+    "staff_recall": 0.9918,
+    "SER_pct": 2.531,
+    "NLA_pct": 96.673,
+    "PA_pct": 98.105,
+    "RA_pct": 98.359,
+    "exact_pct": 59.05,
+    "sec_per_page": 2.58,
+    "staves": 1216,
+    "tokens": 31056,
+    "errors": 786,
+    "note_pitch": 308,
+    "acc_only": 255,
+    "fermata_missed": 50,
+    "fermata_invented": 12,
+    "duration": 208,
+    "exact": 718,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 3
+   },
+   "SER_change_points": {
+    "pages": 135,
+    "diff": -0.3928,
+    "ci95": [
+     -1.3057,
+     0.0617
+    ],
+    "share_not_better": 0.3205
+   },
+   "note_pitch_change": {
+    "pages": 135,
+    "diff": -75,
+    "ci95": [
+     -251,
+     19
+    ],
+    "share_not_better": 0.3482
+   }
+  },
+  "real_clean": {
+   "base": {
+    "staff_recall": 0.9789,
+    "SER_pct": 1.729,
+    "NLA_pct": 97.754,
+    "PA_pct": 98.258,
+    "RA_pct": 99.199,
+    "exact_pct": 79.17,
+    "sec_per_page": 2.33,
+    "staves": 696,
+    "tokens": 17182,
+    "errors": 297,
+    "note_pitch": 179,
+    "acc_only": 70,
+    "fermata_missed": 31,
+    "fermata_invented": 2,
+    "duration": 27,
+    "exact": 551,
+    "wrong_opening_key": 11,
+    "wrong_opening_clef": 4
+   },
+   "new": {
+    "staff_recall": 0.9789,
+    "SER_pct": 1.053,
+    "NLA_pct": 98.605,
+    "PA_pct": 99.166,
+    "RA_pct": 99.29,
+    "exact_pct": 80.89,
+    "sec_per_page": 2.03,
+    "staves": 696,
+    "tokens": 17182,
+    "errors": 181,
+    "note_pitch": 87,
+    "acc_only": 42,
+    "fermata_missed": 34,
+    "fermata_invented": 3,
+    "duration": 30,
+    "exact": 563,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 60,
+    "diff": -0.6751,
+    "ci95": [
+     -1.6159,
+     0.0
+    ],
+    "share_not_better": 0.0281
+   },
+   "note_pitch_change": {
+    "pages": 60,
+    "diff": -92,
+    "ci95": [
+     -216,
+     -4
+    ],
+    "share_not_better": 0.005
+   }
+  },
+  "real_photo": {
+   "base": {
+    "staff_recall": 0.955,
+    "SER_pct": 1.76,
+    "NLA_pct": 97.816,
+    "PA_pct": 98.297,
+    "RA_pct": 99.418,
+    "exact_pct": 78.94,
+    "sec_per_page": 2.01,
+    "staves": 679,
+    "tokens": 16818,
+    "errors": 296,
+    "note_pitch": 189,
+    "acc_only": 89,
+    "fermata_missed": 33,
+    "fermata_invented": 1,
+    "duration": 23,
+    "exact": 536,
+    "wrong_opening_key": 12,
+    "wrong_opening_clef": 5
+   },
+   "new": {
+    "staff_recall": 0.955,
+    "SER_pct": 0.993,
+    "NLA_pct": 98.685,
+    "PA_pct": 99.157,
+    "RA_pct": 99.477,
+    "exact_pct": 80.56,
+    "sec_per_page": 2.61,
+    "staves": 679,
+    "tokens": 16818,
+    "errors": 167,
+    "note_pitch": 94,
+    "acc_only": 50,
+    "fermata_missed": 33,
+    "fermata_invented": 1,
+    "duration": 22,
+    "exact": 547,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 57,
+    "diff": -0.767,
+    "ci95": [
+     -2.2325,
+     0.0
+    ],
+    "share_not_better": 0.0293
+   },
+   "note_pitch_change": {
+    "pages": 57,
+    "diff": -95,
+    "ci95": [
+     -271,
+     1
+    ],
+    "share_not_better": 0.0416
+   }
+  }
+ },
+ "test": {
+  "pages_clean": {
+   "base": {
+    "staff_recall": 1.0,
+    "SER_pct": 2.89,
+    "NLA_pct": 96.256,
+    "PA_pct": 97.623,
+    "RA_pct": 98.195,
+    "exact_pct": 58.59,
+    "sec_per_page": 2.51,
+    "staves": 669,
+    "tokens": 17233,
+    "errors": 498,
+    "note_pitch": 219,
+    "acc_only": 129,
+    "fermata_missed": 25,
+    "fermata_invented": 6,
+    "duration": 112,
+    "exact": 392,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 2
+   },
+   "new": {
+    "staff_recall": 1.0,
+    "SER_pct": 2.408,
+    "NLA_pct": 96.953,
+    "PA_pct": 98.302,
+    "RA_pct": 98.499,
+    "exact_pct": 59.94,
+    "sec_per_page": 1.76,
+    "staves": 669,
+    "tokens": 17233,
+    "errors": 415,
+    "note_pitch": 162,
+    "acc_only": 132,
+    "fermata_missed": 25,
+    "fermata_invented": 6,
+    "duration": 110,
+    "exact": 401,
+    "wrong_opening_key": 1,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 80,
+    "diff": -0.4816,
+    "ci95": [
+     -1.6215,
+     0.0814
+    ],
+    "share_not_better": 0.3004
+   },
+   "note_pitch_change": {
+    "pages": 80,
+    "diff": -57,
+    "ci95": [
+     -187,
+     11
+    ],
+    "share_not_better": 0.3417
+   }
+  },
+  "pages_photo": {
+   "base": {
+    "staff_recall": 0.991,
+    "SER_pct": 3.931,
+    "NLA_pct": 94.831,
+    "PA_pct": 96.198,
+    "RA_pct": 97.873,
+    "exact_pct": 57.16,
+    "sec_per_page": 2.31,
+    "staves": 663,
+    "tokens": 17020,
+    "errors": 669,
+    "note_pitch": 344,
+    "acc_only": 216,
+    "fermata_missed": 28,
+    "fermata_invented": 9,
+    "duration": 104,
+    "exact": 379,
+    "wrong_opening_key": 16,
+    "wrong_opening_clef": 12
+   },
+   "new": {
+    "staff_recall": 0.991,
+    "SER_pct": 2.421,
+    "NLA_pct": 96.832,
+    "PA_pct": 98.235,
+    "RA_pct": 98.407,
+    "exact_pct": 58.82,
+    "sec_per_page": 2.45,
+    "staves": 663,
+    "tokens": 17020,
+    "errors": 412,
+    "note_pitch": 163,
+    "acc_only": 141,
+    "fermata_missed": 29,
+    "fermata_invented": 10,
+    "duration": 106,
+    "exact": 390,
+    "wrong_opening_key": 1,
+    "wrong_opening_clef": 1
+   },
+   "SER_change_points": {
+    "pages": 79,
+    "diff": -1.51,
+    "ci95": [
+     -3.8538,
+     -0.0566
+    ],
+    "share_not_better": 0.0019
+   },
+   "note_pitch_change": {
+    "pages": 79,
+    "diff": -181,
+    "ci95": [
+     -451,
+     -9
+    ],
+    "share_not_better": 0.0001
+   }
+  },
+  "corpus_clean": {
+   "base": {
+    "staff_recall": 0.9912,
+    "SER_pct": 2.383,
+    "NLA_pct": 97.148,
+    "PA_pct": 97.978,
+    "RA_pct": 98.371,
+    "exact_pct": 75.91,
+    "sec_per_page": 2.14,
+    "staves": 905,
+    "tokens": 22996,
+    "errors": 548,
+    "note_pitch": 188,
+    "acc_only": 78,
+    "fermata_missed": 57,
+    "fermata_invented": 10,
+    "duration": 71,
+    "exact": 687,
+    "wrong_opening_key": 8,
+    "wrong_opening_clef": 1
+   },
+   "new": {
+    "staff_recall": 0.9912,
+    "SER_pct": 2.009,
+    "NLA_pct": 97.573,
+    "PA_pct": 98.409,
+    "RA_pct": 98.416,
+    "exact_pct": 76.8,
+    "sec_per_page": 2.07,
+    "staves": 905,
+    "tokens": 22996,
+    "errors": 462,
+    "note_pitch": 129,
+    "acc_only": 52,
+    "fermata_missed": 57,
+    "fermata_invented": 11,
+    "duration": 71,
+    "exact": 695,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 80,
+    "diff": -0.374,
+    "ci95": [
+     -1.2385,
+     0.0677
+    ],
+    "share_not_better": 0.3457
+   },
+   "note_pitch_change": {
+    "pages": 80,
+    "diff": -59,
+    "ci95": [
+     -184,
+     6
+    ],
+    "share_not_better": 0.2957
+   }
+  },
+  "corpus_photo": {
+   "base": {
+    "staff_recall": 0.9507,
+    "SER_pct": 2.541,
+    "NLA_pct": 97.026,
+    "PA_pct": 97.664,
+    "RA_pct": 98.855,
+    "exact_pct": 76.5,
+    "sec_per_page": 2.63,
+    "staves": 868,
+    "tokens": 22154,
+    "errors": 563,
+    "note_pitch": 274,
+    "acc_only": 124,
+    "fermata_missed": 47,
+    "fermata_invented": 13,
+    "duration": 37,
+    "exact": 664,
+    "wrong_opening_key": 18,
+    "wrong_opening_clef": 11
+   },
+   "new": {
+    "staff_recall": 0.9507,
+    "SER_pct": 1.462,
+    "NLA_pct": 98.329,
+    "PA_pct": 98.993,
+    "RA_pct": 99.092,
+    "exact_pct": 78.11,
+    "sec_per_page": 2.61,
+    "staves": 868,
+    "tokens": 22154,
+    "errors": 324,
+    "note_pitch": 115,
+    "acc_only": 58,
+    "fermata_missed": 50,
+    "fermata_invented": 12,
+    "duration": 37,
+    "exact": 678,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 76,
+    "diff": -1.0788,
+    "ci95": [
+     -2.7272,
+     0.0134
+    ],
+    "share_not_better": 0.0723
+   },
+   "note_pitch_change": {
+    "pages": 76,
+    "diff": -159,
+    "ci95": [
+     -403,
+     -1
+    ],
+    "share_not_better": 0.0205
+   }
+  }
+ },
+ "E1": {
+  "base": {
+   "on_time": 48,
+   "onset_f1": 0.9313,
+   "bar_pitch_f1": 0.9724
+  },
+  "new": {
+   "on_time": 48,
+   "onset_f1": 0.9313,
+   "bar_pitch_f1": 0.9724
+  }
+ },
+ "clauses": {
+  "P2 clean note pitch errors fall >= 10 %": true,
+  "no SER rise on P1 / P2, clean or photo": true,
+  "staff recall falls <= 0.2 points on every set": true,
+  "E1 48 on time, onset F1 >= base - 0.01": true
+ },
+ "verdict": "ADOPT"
+}

@@ -1,0 +1,36 @@
+{
+ "pages": 40,
+ "start": 0,
+ "photo": 0.0,
+ "normalize": false,
+ "meta": "data/corpus_pages/meta.json",
+ "weights": "runs/detect/runs/yolo_dyn_v2/weights/best.pt",
+ "conf": 0.3,
+ "class_conf": {
+  "fermata": 0.45,
+  "slur": 0.45,
+  "tie": 0.6
+ },
+ "ignore_classes": [
+  "repeatDot"
+ ],
+ "stitch": true,
+ "tp": 825,
+ "fp": 9,
+ "fn": 12,
+ "precision": 0.9892086330935251,
+ "recall": 0.985663082437276,
+ "sec_per_page": 0.4293264865875244,
+ "per_class": {
+  "fermata": {
+   "tp": 759,
+   "fp": 0,
+   "fn": 0
+  },
+  "tie": {
+   "tp": 66,
+   "fp": 9,
+   "fn": 12
+  }
+ }
+}

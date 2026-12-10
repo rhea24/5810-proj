@@ -1,0 +1,28 @@
+{
+ "pages": 40,
+ "photo": 0.0,
+ "staff_recall": 0.9838709677419355,
+ "staff_precision": 1.0,
+ "system_count_acc": 0.95,
+ "part_count_acc": 1.0,
+ "staff_level": {
+  "SER": 1.0,
+  "SeqER": 1.0,
+  "n_seqs": 488,
+  "PA": 0.0,
+  "RA": 0.0,
+  "NLA": 0.0,
+  "n_notes": 8980
+ },
+ "part_level": {
+  "SER": 1.0,
+  "SeqER": 1.0,
+  "n_seqs": 159,
+  "PA": 0.0,
+  "RA": 0.0,
+  "NLA": 0.0,
+  "n_notes": 8988
+ },
+ "sec_per_page": 3.4845327913761137,
+ "skew_abs_err_deg": null
+}

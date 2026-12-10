@@ -1,0 +1,46 @@
+{
+ "signal": "min_conf",
+ "calibrated_on": "output/postproc/v3_primus_val_ties.json",
+ "applied_to": "output/postproc/v3_primus_test_ties.json",
+ "validation": {
+  "n": 8768,
+  "wrong": 729
+ },
+ "test": {
+  "n": 8768,
+  "wrong": 771,
+  "auc": {
+   "min_conf": 0.8060229135861097,
+   "mean_log_conf": 0.8166738759200718
+  }
+ },
+ "operating_points": [
+  {
+   "load": 0.05,
+   "threshold": 0.5294,
+   "flagged": 464,
+   "flagged_frac": 0.05291970802919708,
+   "caught": 260,
+   "caught_frac": 0.33722438391699094,
+   "precision": 0.5603448275862069
+  },
+  {
+   "load": 0.1,
+   "threshold": 0.5868,
+   "flagged": 900,
+   "flagged_frac": 0.10264598540145986,
+   "caught": 355,
+   "caught_frac": 0.4604409857328145,
+   "precision": 0.39444444444444443
+  },
+  {
+   "load": 0.2,
+   "threshold": 0.7249,
+   "flagged": 1820,
+   "flagged_frac": 0.20757299270072993,
+   "caught": 475,
+   "caught_frac": 0.6160830090791181,
+   "precision": 0.260989010989011
+  }
+ ]
+}

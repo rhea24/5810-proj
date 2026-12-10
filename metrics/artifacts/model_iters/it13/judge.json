@@ -1,0 +1,622 @@
+{
+ "chosen_on_validation": {
+  "weight": 0.1,
+  "length_bonus": 0.0
+ },
+ "val": {
+  "tokens": 209290,
+  "errors": {
+   "CTC (reader v8)": 955,
+   "attention decoder alone": 27857,
+   "combined": 952,
+   "the better of the two per staff (oracle)": 931
+  },
+  "staves_where_they_differ": 6578,
+  "combined_scores": {
+   "SER_pct": 0.4549,
+   "errors": 952,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8114,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     112,
+     143
+    ],
+    "10-99": [
+     58,
+     825
+    ],
+    "100-999": [
+     24,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    194,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "ctc_scores": {
+   "SER_pct": 0.4563,
+   "errors": 955,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 8112,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     112,
+     143
+    ],
+    "10-99": [
+     58,
+     825
+    ],
+    "100-999": [
+     24,
+     5591
+    ],
+    "1,000-9,999": [
+     26,
+     46934
+    ],
+    "10,000+": [
+     7,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    194,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    0,
+    19
+   ]
+  },
+  "attention_scores": {
+   "SER_pct": 13.3102,
+   "errors": 27857,
+   "tokens": 209290,
+   "staves": 8768,
+   "staves_exact": 2152,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     142,
+     143
+    ],
+    "10-99": [
+     476,
+     825
+    ],
+    "100-999": [
+     1566,
+     5591
+    ],
+    "1,000-9,999": [
+     5137,
+     46934
+    ],
+    "10,000+": [
+     5924,
+     80261
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    642,
+    992
+   ],
+   "wrong_notes_100_or_more": [
+    12627,
+    132786
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    3,
+    19
+   ]
+  },
+  "review_flag": {
+   "staves": 8768,
+   "wrong_staves": 656,
+   "flagged": 6578,
+   "flagged_pct": 75.02,
+   "wrong_caught_by_disagreement": 602,
+   "wrong_caught_by_lowest_confidence_same_load": 596,
+   "caught_by_either": 648
+  }
+ },
+ "dev": {
+  "tokens": 13743,
+  "errors": {
+   "CTC (reader v8)": 211,
+   "attention decoder alone": 2211,
+   "combined": 211,
+   "the better of the two per staff (oracle)": 203
+  },
+  "staves_where_they_differ": 478,
+  "combined_scores": {
+   "SER_pct": 1.5353,
+   "errors": 211,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 405,
+   "wrong_notes": {
+    "never": [
+     2,
+     2
+    ],
+    "1-9": [
+     80,
+     80
+    ],
+    "10-99": [
+     66,
+     289
+    ],
+    "100-999": [
+     28,
+     733
+    ],
+    "1,000-9,999": [
+     19,
+     4352
+    ],
+    "10,000+": [
+     10,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    148,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    91,
+    165
+   ]
+  },
+  "ctc_scores": {
+   "SER_pct": 1.5353,
+   "errors": 211,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 405,
+   "wrong_notes": {
+    "never": [
+     2,
+     2
+    ],
+    "1-9": [
+     80,
+     80
+    ],
+    "10-99": [
+     66,
+     289
+    ],
+    "100-999": [
+     28,
+     733
+    ],
+    "1,000-9,999": [
+     19,
+     4352
+    ],
+    "10,000+": [
+     10,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    148,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    57,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    91,
+    165
+   ]
+  },
+  "attention_scores": {
+   "SER_pct": 16.0882,
+   "errors": 2211,
+   "tokens": 13743,
+   "staves": 573,
+   "staves_exact": 96,
+   "wrong_notes": {
+    "never": [
+     2,
+     2
+    ],
+    "1-9": [
+     70,
+     80
+    ],
+    "10-99": [
+     143,
+     289
+    ],
+    "100-999": [
+     169,
+     733
+    ],
+    "1,000-9,999": [
+     447,
+     4352
+    ],
+    "10,000+": [
+     338,
+     3957
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    215,
+    371
+   ],
+   "wrong_notes_100_or_more": [
+    954,
+    9042
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    56,
+    165
+   ]
+  },
+  "review_flag": {
+   "staves": 573,
+   "wrong_staves": 168,
+   "flagged": 478,
+   "flagged_pct": 83.42,
+   "wrong_caught_by_disagreement": 161,
+   "wrong_caught_by_lowest_confidence_same_load": 163,
+   "caught_by_either": 167
+  }
+ },
+ "test": {
+  "tokens": 209345,
+  "errors": {
+   "CTC (reader v8)": 1026,
+   "attention decoder alone": 28246,
+   "combined": 1028,
+   "the better of the two per staff (oracle)": 1006
+  },
+  "staves_where_they_differ": 6674,
+  "combined_scores": {
+   "SER_pct": 0.4911,
+   "errors": 1028,
+   "tokens": 209345,
+   "staves": 8768,
+   "staves_exact": 8081,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     142,
+     168
+    ],
+    "10-99": [
+     83,
+     931
+    ],
+    "100-999": [
+     13,
+     5858
+    ],
+    "1,000-9,999": [
+     27,
+     47638
+    ],
+    "10,000+": [
+     13,
+     78930
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    249,
+    1123
+   ],
+   "wrong_notes_100_or_more": [
+    53,
+    132426
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    1,
+    14
+   ]
+  },
+  "ctc_scores": {
+   "SER_pct": 0.4901,
+   "errors": 1026,
+   "tokens": 209345,
+   "staves": 8768,
+   "staves_exact": 8082,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     142,
+     168
+    ],
+    "10-99": [
+     83,
+     931
+    ],
+    "100-999": [
+     13,
+     5858
+    ],
+    "1,000-9,999": [
+     27,
+     47638
+    ],
+    "10,000+": [
+     13,
+     78930
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    249,
+    1123
+   ],
+   "wrong_notes_100_or_more": [
+    53,
+    132426
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    1,
+    14
+   ]
+  },
+  "attention_scores": {
+   "SER_pct": 13.4926,
+   "errors": 28246,
+   "tokens": 209345,
+   "staves": 8768,
+   "staves_exact": 2058,
+   "wrong_notes": {
+    "never": [
+     24,
+     24
+    ],
+    "1-9": [
+     168,
+     168
+    ],
+    "10-99": [
+     517,
+     931
+    ],
+    "100-999": [
+     1688,
+     5858
+    ],
+    "1,000-9,999": [
+     5170,
+     47638
+    ],
+    "10,000+": [
+     5978,
+     78930
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    709,
+    1123
+   ],
+   "wrong_notes_100_or_more": [
+    12836,
+    132426
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    5,
+    14
+   ]
+  },
+  "review_flag": {
+   "staves": 8768,
+   "wrong_staves": 686,
+   "flagged": 6674,
+   "flagged_pct": 76.12,
+   "wrong_caught_by_disagreement": 638,
+   "wrong_caught_by_lowest_confidence_same_load": 623,
+   "caught_by_either": 676
+  }
+ },
+ "p2c": {
+  "tokens": 18103,
+  "errors": {
+   "CTC (reader v8)": 311,
+   "attention decoder alone": 3362,
+   "combined": 311,
+   "the better of the two per staff (oracle)": 296
+  },
+  "staves_where_they_differ": 647,
+  "combined_scores": {
+   "SER_pct": 1.7179,
+   "errors": 311,
+   "tokens": 18103,
+   "staves": 738,
+   "staves_exact": 552,
+   "wrong_notes": {
+    "never": [
+     3,
+     3
+    ],
+    "1-9": [
+     60,
+     60
+    ],
+    "10-99": [
+     37,
+     325
+    ],
+    "100-999": [
+     39,
+     1131
+    ],
+    "1,000-9,999": [
+     69,
+     5749
+    ],
+    "10,000+": [
+     16,
+     4903
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    100,
+    388
+   ],
+   "wrong_notes_100_or_more": [
+    124,
+    11783
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    56,
+    110
+   ]
+  },
+  "ctc_scores": {
+   "SER_pct": 1.7179,
+   "errors": 311,
+   "tokens": 18103,
+   "staves": 738,
+   "staves_exact": 552,
+   "wrong_notes": {
+    "never": [
+     3,
+     3
+    ],
+    "1-9": [
+     60,
+     60
+    ],
+    "10-99": [
+     37,
+     325
+    ],
+    "100-999": [
+     39,
+     1131
+    ],
+    "1,000-9,999": [
+     69,
+     5749
+    ],
+    "10,000+": [
+     16,
+     4903
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    100,
+    388
+   ],
+   "wrong_notes_100_or_more": [
+    124,
+    11783
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    56,
+    110
+   ]
+  },
+  "attention_scores": {
+   "SER_pct": 18.5715,
+   "errors": 3362,
+   "tokens": 18103,
+   "staves": 738,
+   "staves_exact": 100,
+   "wrong_notes": {
+    "never": [
+     3,
+     3
+    ],
+    "1-9": [
+     48,
+     60
+    ],
+    "10-99": [
+     173,
+     325
+    ],
+    "100-999": [
+     323,
+     1131
+    ],
+    "1,000-9,999": [
+     722,
+     5749
+    ],
+    "10,000+": [
+     451,
+     4903
+    ]
+   },
+   "wrong_notes_under_100_examples": [
+    224,
+    388
+   ],
+   "wrong_notes_100_or_more": [
+    1496,
+    11783
+   ],
+   "dotted_half_under_a_fermata_value_wrong": [
+    35,
+    110
+   ]
+  },
+  "review_flag": {
+   "staves": 738,
+   "wrong_staves": 186,
+   "flagged": 647,
+   "flagged_pct": 87.67,
+   "wrong_caught_by_disagreement": 182,
+   "wrong_caught_by_lowest_confidence_same_load": 180,
+   "caught_by_either": 184
+  }
+ }
+}

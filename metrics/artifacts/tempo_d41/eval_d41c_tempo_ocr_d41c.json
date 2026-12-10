@@ -1,0 +1,696 @@
+{
+ "n": 40,
+ "seed": 21,
+ "photo": 0.6,
+ "meter_unit": false,
+ "glyph_unit": true,
+ "clean_correct": 37,
+ "photo_correct": 37,
+ "words_correct_clean": 22,
+ "words_total": 24,
+ "metronome_correct_clean": 15,
+ "metronome_total": 16,
+ "seconds": 682.3493165969849,
+ "rows": [
+  {
+   "text": "q = 112",
+   "expected": 112,
+   "meter": "timeSignature-3/8",
+   "clean": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "S=1 e2ee. # | Q A\na=1 e2ee. # | ato=ipeeeeL | = #2\nrd\nf#\nes\n=\nom ra | =1 2. | 2=",
+    "correct": false
+   },
+   "photo": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "S=1 ene. # | Q on\nS=1 ene. # | a =1ceeyOM .# | 2\nfw\n\nf#\n\n=p\n\na= | =1 2. 2 | 4 =1 .",
+    "correct": false
+   }
+  },
+  {
+   "text": "Moderato",
+   "expected": 108,
+   "meter": "timeSignature-4/4",
+   "clean": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "iModerato",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "Mloderato",
+    "correct": true
+   }
+  },
+  {
+   "text": "Largo",
+   "expected": 50,
+   "meter": "timeSignature-12/8",
+   "clean": {
+    "bpm": 50,
+    "source": "largo",
+    "ocr": "aLargo#f##oef#2",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 50,
+    "source": "largo",
+    "ocr": "aLargo#f##oef#2",
+    "correct": true
+   }
+  },
+  {
+   "text": "Adagio",
+   "expected": 66,
+   "meter": "timeSignature-5/4",
+   "clean": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "a.uAdagio ae of",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "auAdagio a# s",
+    "correct": true
+   }
+  },
+  {
+   "text": "Allegro",
+   "expected": 132,
+   "meter": "timeSignature-9/8",
+   "clean": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "Allegro a",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "Allegro a",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 66",
+   "expected": 66,
+   "meter": "timeSignature-4/4",
+   "clean": {
+    "bpm": 66,
+    "source": "metronome",
+    "ocr": "unLle=66tatebe ee#",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 66,
+    "source": "metronome",
+    "ocr": "unLe66tntebe ee2#",
+    "correct": true
+   }
+  },
+  {
+   "text": "Andante",
+   "expected": 84,
+   "meter": "timeSignature-5/4",
+   "clean": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "Andante oN L 2",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "Andante oN L 2",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 108",
+   "expected": 108,
+   "meter": "timeSignature-C/",
+   "clean": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "7\nrosy =108\nA u f a",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "7\n=108\nA u fN a",
+    "correct": true
+   }
+  },
+  {
+   "text": "Moderato",
+   "expected": 108,
+   "meter": "timeSignature-5/4",
+   "clean": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "aModerato",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "aModerato",
+    "correct": true
+   }
+  },
+  {
+   "text": "Andante",
+   "expected": 84,
+   "meter": "timeSignature-12/8",
+   "clean": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "Andante",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "Andante",
+    "correct": true
+   }
+  },
+  {
+   "text": "Allegro",
+   "expected": 132,
+   "meter": "timeSignature-C",
+   "clean": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": ".a.Allegro",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "ya.Allegro",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 132",
+   "expected": 132,
+   "meter": "timeSignature-4/4",
+   "clean": {
+    "bpm": 132,
+    "source": "metronome",
+    "ocr": "2\ncan =132",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 132,
+    "source": "metronome",
+    "ocr": "2\ncao =132",
+    "correct": true
+   }
+  },
+  {
+   "text": "Moderato",
+   "expected": 108,
+   "meter": "timeSignature-3/2",
+   "clean": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "aA Moderate #f# oN",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "Moderato",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 72",
+   "expected": 72,
+   "meter": "timeSignature-6/8",
+   "clean": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "A ES =72 S",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "ae=72 a",
+    "correct": true
+   }
+  },
+  {
+   "text": "Adagio",
+   "expected": 66,
+   "meter": "timeSignature-C/",
+   "clean": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": ".Adagio .2220022.#",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": ".Adagio .2220022.#",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 160",
+   "expected": 160,
+   "meter": "timeSignature-2/4",
+   "clean": {
+    "bpm": 160,
+    "source": "metronome",
+    "ocr": "D S=160 Poe",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 160,
+    "source": "metronome",
+    "ocr": "D S=160 Poa",
+    "correct": true
+   }
+  },
+  {
+   "text": "Adagio",
+   "expected": 66,
+   "meter": "timeSignature-C",
+   "clean": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "ue H Adagio h LN i",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "ue H Adagio LN i",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 100",
+   "expected": 100,
+   "meter": "timeSignature-C",
+   "clean": {
+    "bpm": 100,
+    "source": "metronome",
+    "ocr": "a=100",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 100,
+    "source": "metronome",
+    "ocr": "at==100\nI ate.",
+    "correct": true
+   }
+  },
+  {
+   "text": "Adagio",
+   "expected": 66,
+   "meter": "timeSignature-2/4",
+   "clean": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "Adagio\nY\n4 offre fef# #",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "Adagio\nv\n4 ofele fef# #",
+    "correct": true
+   }
+  },
+  {
+   "text": "Moderato",
+   "expected": 108,
+   "meter": "timeSignature-9/8",
+   "clean": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "a Moderato",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "a Moderato",
+    "correct": true
+   }
+  },
+  {
+   "text": "Allegretto",
+   "expected": 112,
+   "meter": "timeSignature-3/2",
+   "clean": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "Allegretto\nwAl a Pa a .",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "Allegretto\nwYAli A Pa a .",
+    "correct": true
+   }
+  },
+  {
+   "text": "Largo",
+   "expected": 50,
+   "meter": "timeSignature-2/4",
+   "clean": {
+    "bpm": 50,
+    "source": "largo",
+    "ocr": "auvt.Largo . 2",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 50,
+    "source": "largo",
+    "ocr": "auvt.Largo . 2",
+    "correct": true
+   }
+  },
+  {
+   "text": "Grave",
+   "expected": 42,
+   "meter": "timeSignature-C",
+   "clean": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "ynuyCTAVEwe. f##6 | ynuyCTAVEwe. f##6 | ynuyCTAVEwe. f##6 | ynuyCTAVEwe. f##6 | 4. 26 | 4. 26",
+    "correct": false
+   },
+   "photo": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "vnweCTCwe. 2##6 | vnweCTCwe. 2##6 | vnaeCTACwe. 2##6 | vnaeCTACwe. 2##6 | . 26 | . 26",
+    "correct": false
+   }
+  },
+  {
+   "text": "Lento",
+   "expected": 56,
+   "meter": "timeSignature-2/2",
+   "clean": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "Lento 4 . ee f",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "Lento 4 . f",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 108",
+   "expected": 108,
+   "meter": "timeSignature-C/",
+   "clean": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "S=108",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "oy\n=108",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 72",
+   "expected": 72,
+   "meter": "timeSignature-6/8",
+   "clean": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "A Sy =72 A",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "A Sy =72 A",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 88",
+   "expected": 88,
+   "meter": "timeSignature-3/8",
+   "clean": {
+    "bpm": 88,
+    "source": "metronome",
+    "ocr": "wyAl S =88",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 58,
+    "source": "metronome",
+    "ocr": "yA 3S =58",
+    "correct": false
+   }
+  },
+  {
+   "text": "Andantino",
+   "expected": 90,
+   "meter": "timeSignature-2/4",
+   "clean": {
+    "bpm": 90,
+    "source": "andantino",
+    "ocr": "s Andantino",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 90,
+    "source": "andantino",
+    "ocr": "s Andantino",
+    "correct": true
+   }
+  },
+  {
+   "text": "Allegro",
+   "expected": 132,
+   "meter": "timeSignature-9/8",
+   "clean": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "Y Allegro o.. o.",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "Y Allegro e.. o.",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 72",
+   "expected": 72,
+   "meter": "timeSignature-6/8",
+   "clean": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "2\nyAuH a.=72 iN fN I",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "YALH. =72 h fN",
+    "correct": true
+   }
+  },
+  {
+   "text": "Andante",
+   "expected": 84,
+   "meter": "timeSignature-C/",
+   "clean": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "D Andante",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "Andante\naw . Lo t iN",
+    "correct": true
+   }
+  },
+  {
+   "text": "Presto",
+   "expected": 176,
+   "meter": "timeSignature-2/2",
+   "clean": {
+    "bpm": 176,
+    "source": "presto",
+    "ocr": "aPresto=. e .A",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 176,
+    "source": "presto",
+    "ocr": "aPresto4. e eaA",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 80",
+   "expected": 80,
+   "meter": "timeSignature-C/",
+   "clean": {
+    "bpm": 80,
+    "source": "metronome",
+    "ocr": ". S 80",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 80,
+    "source": "metronome",
+    "ocr": "80",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 96",
+   "expected": 96,
+   "meter": "timeSignature-C",
+   "clean": {
+    "bpm": 96,
+    "source": "metronome",
+    "ocr": "2\no =96pame A",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 96,
+    "source": "metronome",
+    "ocr": "S =96pmowe Nn",
+    "correct": true
+   }
+  },
+  {
+   "text": "Andante",
+   "expected": 84,
+   "meter": "timeSignature-2/2",
+   "clean": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": "Andante\niitsy . nn A I",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 84,
+    "source": "andante",
+    "ocr": ". . Andante .",
+    "correct": true
+   }
+  },
+  {
+   "text": "Lento",
+   "expected": 56,
+   "meter": "timeSignature-2/4",
+   "clean": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "",
+    "correct": false
+   },
+   "photo": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "naLento lo",
+    "correct": true
+   }
+  },
+  {
+   "text": "Allegro",
+   "expected": 132,
+   "meter": "timeSignature-C",
+   "clean": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "D Allegro",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "D Allegro n",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 144",
+   "expected": 144,
+   "meter": "timeSignature-5/4",
+   "clean": {
+    "bpm": 144,
+    "source": "metronome",
+    "ocr": "S=144 =\nS 7 . 1 L222 ae a",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 144,
+    "source": "metronome",
+    "ocr": "2 =144 =\nS 7 . L222 ae2 a",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 60",
+   "expected": 60,
+   "meter": "timeSignature-6/8",
+   "clean": {
+    "bpm": 60,
+    "source": "metronome",
+    "ocr": "Aut ES =60 . = om",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 60,
+    "source": "metronome",
+    "ocr": "auf ES =60 = aN",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 112",
+   "expected": 112,
+   "meter": "timeSignature-2/2",
+   "clean": {
+    "bpm": 112,
+    "source": "metronome",
+    "ocr": "=112",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 112,
+    "source": "metronome",
+    "ocr": "=112",
+    "correct": true
+   }
+  }
+ ]
+}

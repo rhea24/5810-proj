@@ -1,0 +1,269 @@
+{
+ "design_iteration": "D41",
+ "created": "2026-11-03",
+ "rule": "Adopt D41 only if, with T1 run by scripts/eval_tempo_marks.py on pages 1-40 with the metre the truth names, once\nwith OMR_TEMPO_D41=0 (the base) and once without:\n  (a) the defect: the score's heading (page 1, system 0) reads 132 (the printed half = 66) - page 1 is where the defect\n      was found and is disclosed as such;\n  (b) held-out pages 25-40, read once: D41's marks hit at least the base's PLUS every held-out mark the base reads at\n      its place with the printed figure taken as a quarter (bpm equal to the figure); D41's wrong-bpm readings and false\n      absolute events not more than the base's;\n  (c) guard: the synthetic tempo headings of scripts/check_tempo_ocr.py (seed 21, 40 pages, the archived protocol), read\n      with --meter-unit (the piece's metre applied as the pipeline would) and without: correct clean and photo each at\n      most 2 pages below the run without (the generator's marks are quarter marks; a cut-time or 6/8 page whose 'q' is lost\n      comes out wrong - the cost the rule bounds).\nReported, not part of the rule: the development pages 2-24 (p21's garbled 'Piu vivo (half = 80)' read 60 -> 120; p13's\nbare '41' -> 82), the words, and the playing time of the demo read once the GPU is free.",
+ "adopted": false,
+ "clauses": {
+  "a_heading": {
+   "heading_bpm": {
+    "base": [
+     66
+    ],
+    "d41": [
+     132
+    ],
+    "need": 132
+   },
+   "ok": true
+  },
+  "b_T1_held_out": {
+   "marks": 3,
+   "hit": {
+    "base": 0,
+    "d41": 1,
+    "need_at_least": 1
+   },
+   "base_unit_lost_readings": 1,
+   "wrong_bpm": {
+    "base": 1,
+    "d41": 0
+   },
+   "false_absolute": {
+    "base": 0,
+    "d41": 0
+   },
+   "rows_d41": [
+    {
+     "page": 28,
+     "system": 0,
+     "text": "Allegro (half = 96)",
+     "truth_quarter_bpm": 192,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 34,
+     "system": 0,
+     "text": "[11] Meno mosso (half = 76)",
+     "truth_quarter_bpm": 152,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 38,
+     "system": 0,
+     "text": "[13] Moderato (half = 69)",
+     "truth_quarter_bpm": 138,
+     "read": [
+      [
+       138,
+       "system-start",
+       "wes Uera069 ll I"
+      ]
+     ],
+     "hit": true
+    }
+   ],
+   "false_d41": [],
+   "rows_base": [
+    {
+     "page": 28,
+     "system": 0,
+     "text": "Allegro (half = 96)",
+     "truth_quarter_bpm": 192,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 34,
+     "system": 0,
+     "text": "[11] Meno mosso (half = 76)",
+     "truth_quarter_bpm": 152,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 38,
+     "system": 0,
+     "text": "[13] Moderato (half = 69)",
+     "truth_quarter_bpm": 138,
+     "read": [
+      [
+       69,
+       "system-start",
+       "wes Uera069 ll I"
+      ]
+     ],
+     "hit": false
+    }
+   ],
+   "false_base": [],
+   "ok": true
+  },
+  "c_synthetic_headings_guard": {
+   "clean_correct": {
+    "base": 37,
+    "d41": 29,
+    "need_at_least": 35
+   },
+   "photo_correct": {
+    "base": 37,
+    "d41": 28,
+    "need_at_least": 35
+   },
+   "n": 40,
+   "meter_unit": {
+    "base": false,
+    "d41": true
+   },
+   "changed_rows": [
+    {
+     "text": "q = 108",
+     "meter": "timeSignature-C/",
+     "expected": 108,
+     "base": 108,
+     "d41": 216
+    },
+    {
+     "text": "q = 72",
+     "meter": "timeSignature-6/8",
+     "expected": 72,
+     "base": 72,
+     "d41": 108
+    },
+    {
+     "text": "q = 108",
+     "meter": "timeSignature-C/",
+     "expected": 108,
+     "base": 108,
+     "d41": 216
+    },
+    {
+     "text": "q = 72",
+     "meter": "timeSignature-6/8",
+     "expected": 72,
+     "base": 72,
+     "d41": 108
+    },
+    {
+     "text": "q = 72",
+     "meter": "timeSignature-6/8",
+     "expected": 72,
+     "base": 72,
+     "d41": 108
+    },
+    {
+     "text": "q = 80",
+     "meter": "timeSignature-C/",
+     "expected": 80,
+     "base": 80,
+     "d41": 160
+    },
+    {
+     "text": "q = 60",
+     "meter": "timeSignature-6/8",
+     "expected": 60,
+     "base": 60,
+     "d41": 90
+    },
+    {
+     "text": "q = 112",
+     "meter": "timeSignature-2/2",
+     "expected": 112,
+     "base": 112,
+     "d41": 224
+    }
+   ],
+   "ok": false
+  }
+ },
+ "also_reported": {
+  "T1_development": {
+   "base": {
+    "marks": 5,
+    "marks_hit": 0,
+    "marks_read_wrong_bpm": 2,
+    "false_absolute": 1,
+    "words_hit": 8,
+    "words": 10
+   },
+   "d41": {
+    "marks": 5,
+    "marks_hit": 1,
+    "marks_read_wrong_bpm": 1,
+    "false_absolute": 1,
+    "words_hit": 8,
+    "words": 10
+   },
+   "rows_d41": [
+    {
+     "page": 1,
+     "system": 0,
+     "text": "Moderato (half = 66)",
+     "truth_quarter_bpm": 132,
+     "read": [
+      [
+       132,
+       "heading",
+       "JA . WeUUTAALYV19=66"
+      ]
+     ],
+     "hit": true
+    },
+    {
+     "page": 14,
+     "system": 1,
+     "text": "Un poco più mosso (half = 72)",
+     "truth_quarter_bpm": 144,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 17,
+     "system": 0,
+     "text": "Moto precedente (half = 72)",
+     "truth_quarter_bpm": 144,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 19,
+     "system": 0,
+     "text": "[8] Più vivo (half = 76)",
+     "truth_quarter_bpm": 152,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 21,
+     "system": 1,
+     "text": "Più vivo (half = 80)",
+     "truth_quarter_bpm": 160,
+     "read": [
+      [
+       120,
+       "system-start",
+       "i Vivods60 = ="
+      ]
+     ],
+     "hit": false
+    }
+   ],
+   "false_d41": [
+    {
+     "page": 13,
+     "system": 0,
+     "bpm": 82,
+     "path": "system-start",
+     "ocr": "41"
+    }
+   ]
+  }
+ },
+ "inputs": {
+  "t1_base": "output/eval_d41/t1_base.json",
+  "t1_d41": "output/eval_d41/t1_d41.json",
+  "guard_base": "output/eval_d41/tempo_ocr_base.json",
+  "guard_d41": "output/eval_d41/tempo_ocr_d41.json"
+ }
+}

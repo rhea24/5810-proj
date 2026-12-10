@@ -1,0 +1,996 @@
+{
+ "iteration": "D28",
+ "benchmark": "S1 (PRIMUS test, 8,768 staves)",
+ "setaside_rule": "every 'note-P tie barline note-P' (same pitch P, exactly one barline) removed from prediction and truth",
+ "rows": [
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 43,
+    "ins": 87,
+    "errors": 133,
+    "error_pct": 10.606
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 28,
+    "ins": 34,
+    "errors": 63,
+    "error_pct": 9.545
+   },
+   "setaside_class": {
+    "removed_pred": 632,
+    "removed_gt": 594,
+    "pred_right": 573,
+    "pred_wrong": 59,
+    "gt_found": 577,
+    "gt_missed": 17
+   },
+   "errors_removed_by_setaside": 70,
+   "SER": {
+    "official": 0.006864267118870763,
+    "setaside": 0.006538890831660687
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 19,
+     "barline-same": 57,
+     "adjacent-diff": 10,
+     "barline-diff": 1
+    },
+    "del": {
+     "adjacent-same": 16,
+     "barline-same": 17,
+     "adjacent-diff": 9,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v1_primus_test_preds.json",
+   "ckpt": "runs/crnn_v1/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v1"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 56,
+    "ins": 75,
+    "errors": 134,
+    "error_pct": 10.686
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 35,
+    "ins": 29,
+    "errors": 65,
+    "error_pct": 9.848
+   },
+   "setaside_class": {
+    "removed_pred": 618,
+    "removed_gt": 594,
+    "pred_right": 569,
+    "pred_wrong": 49,
+    "gt_found": 571,
+    "gt_missed": 23
+   },
+   "errors_removed_by_setaside": 69,
+   "SER": {
+    "official": 0.00563662853184934,
+    "setaside": 0.005317339797174624
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 20,
+     "barline-same": 47,
+     "adjacent-diff": 8
+    },
+    "del": {
+     "adjacent-same": 20,
+     "barline-same": 23,
+     "adjacent-diff": 12,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v2_primus_test_preds.json",
+   "ckpt": "runs/crnn_v2/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v2"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 2,
+    "del": 66,
+    "ins": 72,
+    "errors": 140,
+    "error_pct": 11.164
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 33,
+    "ins": 28,
+    "errors": 62,
+    "error_pct": 9.394
+   },
+   "setaside_class": {
+    "removed_pred": 605,
+    "removed_gt": 594,
+    "pred_right": 559,
+    "pred_wrong": 46,
+    "gt_found": 560,
+    "gt_missed": 34
+   },
+   "errors_removed_by_setaside": 78,
+   "SER": {
+    "official": 0.005426449162865127,
+    "setaside": 0.00506344879785007
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 18,
+     "barline-same": 45,
+     "adjacent-diff": 9
+    },
+    "del": {
+     "barline-same": 34,
+     "adjacent-diff": 12,
+     "adjacent-same": 19,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 2
+    }
+   },
+   "dump": "output/postproc/v3_primus_test_ties.json",
+   "ckpt": "runs/crnn_v3/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v3 greedy"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 16,
+    "ins": 101,
+    "errors": 120,
+    "error_pct": 9.569
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 18,
+    "ins": 35,
+    "errors": 54,
+    "error_pct": 8.182
+   },
+   "setaside_class": {
+    "removed_pred": 662,
+    "removed_gt": 594,
+    "pred_right": 593,
+    "pred_wrong": 69,
+    "gt_found": 594,
+    "gt_missed": 0
+   },
+   "errors_removed_by_setaside": 66,
+   "SER": {
+    "official": 0.005335689889894671,
+    "setaside": 0.005025125628140704
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 29,
+     "barline-same": 67,
+     "adjacent-diff": 5
+    },
+    "del": {
+     "adjacent-diff": 12,
+     "adjacent-same": 3,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v3_primus_test_ties.json",
+   "ckpt": "runs/crnn_v3/best.pt",
+   "split": "test",
+   "tie_params": {
+    "t_ins": 0.05,
+    "t_del": 0.7,
+    "t_del_same": null
+   },
+   "ignore": [],
+   "label": "v3 + tie rescoring"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 72,
+    "ins": 64,
+    "errors": 139,
+    "error_pct": 11.085
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 2,
+    "del": 35,
+    "ins": 24,
+    "errors": 61,
+    "error_pct": 9.242
+   },
+   "setaside_class": {
+    "removed_pred": 597,
+    "removed_gt": 594,
+    "pred_right": 555,
+    "pred_wrong": 42,
+    "gt_found": 556,
+    "gt_missed": 38
+   },
+   "errors_removed_by_setaside": 78,
+   "SER": {
+    "official": 0.005364350712937973,
+    "setaside": 0.005001173647072349
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 16,
+     "barline-same": 41,
+     "adjacent-diff": 7
+    },
+    "del": {
+     "barline-same": 38,
+     "adjacent-diff": 11,
+     "adjacent-same": 22,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v4_primus_test_ties.json",
+   "ckpt": "runs/crnn_v4/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v4 greedy"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 18,
+    "ins": 103,
+    "errors": 124,
+    "error_pct": 9.888
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 20,
+    "ins": 37,
+    "errors": 58,
+    "error_pct": 8.788
+   },
+   "setaside_class": {
+    "removed_pred": 662,
+    "removed_gt": 594,
+    "pred_right": 593,
+    "pred_wrong": 69,
+    "gt_found": 594,
+    "gt_missed": 0
+   },
+   "errors_removed_by_setaside": 66,
+   "SER": {
+    "official": 0.005292698655329719,
+    "setaside": 0.004982012062217666
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 30,
+     "barline-same": 67,
+     "adjacent-diff": 6
+    },
+    "del": {
+     "adjacent-diff": 13,
+     "adjacent-same": 4,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v4_primus_test_ties.json",
+   "ckpt": "runs/crnn_v4/best.pt",
+   "split": "test",
+   "tie_params": {
+    "t_ins": 0.05,
+    "t_del": 0.7,
+    "t_del_same": null
+   },
+   "ignore": [],
+   "label": "v4 + tie rescoring"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 70,
+    "ins": 60,
+    "errors": 133,
+    "error_pct": 10.606
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 2,
+    "del": 33,
+    "ins": 26,
+    "errors": 61,
+    "error_pct": 9.242
+   },
+   "setaside_class": {
+    "removed_pred": 590,
+    "removed_gt": 594,
+    "pred_right": 553,
+    "pred_wrong": 37,
+    "gt_found": 556,
+    "gt_missed": 38
+   },
+   "errors_removed_by_setaside": 72,
+   "SER": {
+    "official": 0.005249707420764766,
+    "setaside": 0.004914946515226275
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 17,
+     "barline-same": 36,
+     "adjacent-diff": 7
+    },
+    "del": {
+     "barline-same": 38,
+     "adjacent-diff": 10,
+     "adjacent-same": 21,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v5_primus_test_ties.json",
+   "ckpt": "runs/crnn_v5/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v5 greedy"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 19,
+    "ins": 103,
+    "errors": 125,
+    "error_pct": 9.968
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 20,
+    "ins": 37,
+    "errors": 58,
+    "error_pct": 8.788
+   },
+   "setaside_class": {
+    "removed_pred": 660,
+    "removed_gt": 594,
+    "pred_right": 591,
+    "pred_wrong": 69,
+    "gt_found": 593,
+    "gt_missed": 1
+   },
+   "errors_removed_by_setaside": 67,
+   "SER": {
+    "official": 0.005211492990040364,
+    "setaside": 0.004895784930371591
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 30,
+     "barline-same": 67,
+     "adjacent-diff": 6
+    },
+    "del": {
+     "adjacent-diff": 13,
+     "adjacent-same": 4,
+     "barline-diff": 1,
+     "barline-same": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v5_primus_test_ties.json",
+   "ckpt": "runs/crnn_v5/best.pt",
+   "split": "test",
+   "tie_params": {
+    "t_ins": 0.05,
+    "t_del": 0.7,
+    "t_del_same": null
+   },
+   "ignore": [],
+   "label": "v5 + tie rescoring"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 2,
+    "del": 66,
+    "ins": 72,
+    "errors": 140,
+    "error_pct": 11.164
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 33,
+    "ins": 28,
+    "errors": 62,
+    "error_pct": 9.394
+   },
+   "setaside_class": {
+    "removed_pred": 605,
+    "removed_gt": 594,
+    "pred_right": 559,
+    "pred_wrong": 46,
+    "gt_found": 560,
+    "gt_missed": 34
+   },
+   "errors_removed_by_setaside": 78,
+   "SER": {
+    "official": 0.005426449162865127,
+    "setaside": 0.00506344879785007
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 18,
+     "barline-same": 45,
+     "adjacent-diff": 9
+    },
+    "del": {
+     "barline-same": 34,
+     "adjacent-diff": 12,
+     "adjacent-same": 19,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 2
+    }
+   },
+   "dump": "output/postproc/v3_primus_test_preds.json",
+   "ckpt": "runs/crnn_v3/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v3 greedy (evaluator dump)"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 16,
+    "ins": 102,
+    "errors": 121,
+    "error_pct": 9.649
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 18,
+    "ins": 36,
+    "errors": 55,
+    "error_pct": 8.333
+   },
+   "setaside_class": {
+    "removed_pred": 662,
+    "removed_gt": 594,
+    "pred_right": 593,
+    "pred_wrong": 69,
+    "gt_found": 594,
+    "gt_missed": 0
+   },
+   "errors_removed_by_setaside": 66,
+   "SER": {
+    "official": 0.0053404666937352215,
+    "setaside": 0.005029916024354374
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 29,
+     "barline-same": 67,
+     "adjacent-diff": 6
+    },
+    "del": {
+     "adjacent-diff": 12,
+     "adjacent-same": 3,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v3tie_primus_test_preds.json",
+   "ckpt": "runs/crnn_v3/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v3 + tie rescoring (evaluator dump)"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 18,
+    "ins": 103,
+    "errors": 124,
+    "error_pct": 9.888
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 20,
+    "ins": 37,
+    "errors": 58,
+    "error_pct": 8.788
+   },
+   "setaside_class": {
+    "removed_pred": 662,
+    "removed_gt": 594,
+    "pred_right": 593,
+    "pred_wrong": 69,
+    "gt_found": 594,
+    "gt_missed": 0
+   },
+   "errors_removed_by_setaside": 66,
+   "SER": {
+    "official": 0.005292698655329719,
+    "setaside": 0.004982012062217666
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 30,
+     "barline-same": 67,
+     "adjacent-diff": 6
+    },
+    "del": {
+     "adjacent-diff": 13,
+     "adjacent-same": 4,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/eval_v5/v4_primus_test_preds.json",
+   "ckpt": "runs/crnn_v4/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v4 + tie rescoring (evaluator dump)"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 19,
+    "ins": 103,
+    "errors": 125,
+    "error_pct": 9.968
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 20,
+    "ins": 37,
+    "errors": 58,
+    "error_pct": 8.788
+   },
+   "setaside_class": {
+    "removed_pred": 660,
+    "removed_gt": 594,
+    "pred_right": 591,
+    "pred_wrong": 69,
+    "gt_found": 593,
+    "gt_missed": 1
+   },
+   "errors_removed_by_setaside": 67,
+   "SER": {
+    "official": 0.005211492990040364,
+    "setaside": 0.004895784930371591
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 30,
+     "barline-same": 67,
+     "adjacent-diff": 6
+    },
+    "del": {
+     "adjacent-diff": 13,
+     "adjacent-same": 4,
+     "barline-diff": 1,
+     "barline-same": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/eval_v5/primus_test_preds.json",
+   "ckpt": "runs/crnn_v5/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v5 + tie rescoring (evaluator dump)"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 60,
+    "ins": 63,
+    "errors": 126,
+    "error_pct": 10.048
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 2,
+    "del": 30,
+    "ins": 27,
+    "errors": 59,
+    "error_pct": 8.939
+   },
+   "setaside_class": {
+    "removed_pred": 600,
+    "removed_gt": 594,
+    "pred_right": 562,
+    "pred_wrong": 38,
+    "gt_found": 563,
+    "gt_missed": 31
+   },
+   "errors_removed_by_setaside": 67,
+   "SER": {
+    "official": 0.00514461773627266,
+    "setaside": 0.00483350977959387
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 18,
+     "barline-same": 37,
+     "adjacent-diff": 8
+    },
+    "del": {
+     "barline-same": 31,
+     "adjacent-diff": 10,
+     "adjacent-same": 18,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v6_primus_test_ties.json",
+   "ckpt": "runs/crnn_v6/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v6 greedy"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 53,
+    "ins": 69,
+    "errors": 125,
+    "error_pct": 9.968
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 2,
+    "del": 31,
+    "ins": 25,
+    "errors": 58,
+    "error_pct": 8.788
+   },
+   "setaside_class": {
+    "removed_pred": 616,
+    "removed_gt": 594,
+    "pred_right": 571,
+    "pred_wrong": 45,
+    "gt_found": 571,
+    "gt_missed": 23
+   },
+   "errors_removed_by_setaside": 67,
+   "SER": {
+    "official": 0.0051398409324321095,
+    "setaside": 0.0048287193833801995
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 20,
+     "barline-same": 44,
+     "adjacent-diff": 5
+    },
+    "del": {
+     "barline-same": 23,
+     "adjacent-diff": 14,
+     "adjacent-same": 15,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v6_primus_test_ties.json",
+   "ckpt": "runs/crnn_v6/best.pt",
+   "split": "test",
+   "tie_params": {
+    "t_ins": 0.4,
+    "t_del": 0.7,
+    "t_del_same": null
+   },
+   "ignore": [],
+   "label": "v6 + tie rescoring"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 65,
+    "ins": 66,
+    "errors": 134,
+    "error_pct": 10.686
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 2,
+    "del": 32,
+    "ins": 27,
+    "errors": 61,
+    "error_pct": 9.242
+   },
+   "setaside_class": {
+    "removed_pred": 599,
+    "removed_gt": 594,
+    "pred_right": 558,
+    "pred_wrong": 41,
+    "gt_found": 560,
+    "gt_missed": 34
+   },
+   "errors_removed_by_setaside": 73,
+   "SER": {
+    "official": 0.004996536817215601,
+    "setaside": 0.004656265119688049
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 18,
+     "barline-same": 40,
+     "adjacent-diff": 8
+    },
+    "del": {
+     "adjacent-same": 19,
+     "barline-same": 34,
+     "adjacent-diff": 11,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/postproc/v7_primus_test_ties.json",
+   "ckpt": "runs/crnn_v7/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v7 greedy"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 2,
+    "del": 53,
+    "ins": 70,
+    "errors": 125,
+    "error_pct": 9.968
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 32,
+    "ins": 26,
+    "errors": 59,
+    "error_pct": 8.939
+   },
+   "setaside_class": {
+    "removed_pred": 616,
+    "removed_gt": 594,
+    "pred_right": 570,
+    "pred_wrong": 46,
+    "gt_found": 572,
+    "gt_missed": 22
+   },
+   "errors_removed_by_setaside": 66,
+   "SER": {
+    "official": 0.004948768778810098,
+    "setaside": 0.004641893931047037
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 19,
+     "barline-same": 45,
+     "adjacent-diff": 6
+    },
+    "del": {
+     "barline-same": 22,
+     "adjacent-diff": 14,
+     "adjacent-same": 16,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 2
+    }
+   },
+   "dump": "output/postproc/v7_primus_test_ties.json",
+   "ckpt": "runs/crnn_v7/best.pt",
+   "split": "test",
+   "tie_params": {
+    "t_ins": 0.4,
+    "t_del": 0.7,
+    "t_del_same": null
+   },
+   "ignore": [],
+   "label": "v7 + tie rescoring"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 3,
+    "del": 53,
+    "ins": 69,
+    "errors": 125,
+    "error_pct": 9.968
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 2,
+    "del": 31,
+    "ins": 25,
+    "errors": 58,
+    "error_pct": 8.788
+   },
+   "setaside_class": {
+    "removed_pred": 616,
+    "removed_gt": 594,
+    "pred_right": 571,
+    "pred_wrong": 45,
+    "gt_found": 571,
+    "gt_missed": 23
+   },
+   "errors_removed_by_setaside": 67,
+   "SER": {
+    "official": 0.0051398409324321095,
+    "setaside": 0.0048287193833801995
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 20,
+     "barline-same": 44,
+     "adjacent-diff": 5
+    },
+    "del": {
+     "barline-same": 23,
+     "adjacent-diff": 14,
+     "adjacent-same": 15,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 3
+    }
+   },
+   "dump": "output/eval_v6/primus_test_preds.json",
+   "ckpt": "runs/crnn_v6/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v6 + tie rescoring (evaluator dump)"
+  },
+  {
+   "n": 8768,
+   "official": {
+    "total": 1254,
+    "sub": 2,
+    "del": 53,
+    "ins": 70,
+    "errors": 125,
+    "error_pct": 9.968
+   },
+   "setaside": {
+    "total": 660,
+    "sub": 1,
+    "del": 32,
+    "ins": 26,
+    "errors": 59,
+    "error_pct": 8.939
+   },
+   "setaside_class": {
+    "removed_pred": 616,
+    "removed_gt": 594,
+    "pred_right": 570,
+    "pred_wrong": 46,
+    "gt_found": 572,
+    "gt_missed": 22
+   },
+   "errors_removed_by_setaside": 66,
+   "SER": {
+    "official": 0.004948768778810098,
+    "setaside": 0.004641893931047037
+   },
+   "errors_by_context": {
+    "ins": {
+     "adjacent-same": 19,
+     "barline-same": 45,
+     "adjacent-diff": 6
+    },
+    "del": {
+     "barline-same": 22,
+     "adjacent-diff": 14,
+     "adjacent-same": 16,
+     "barline-diff": 1
+    },
+    "sub": {
+     "adjacent-diff": 2
+    }
+   },
+   "dump": "output/eval_v7/primus_test_preds.json",
+   "ckpt": "runs/crnn_v7/best.pt",
+   "split": "test",
+   "tie_params": null,
+   "ignore": [],
+   "label": "v7 + tie rescoring (evaluator dump)"
+  }
+ ]
+}

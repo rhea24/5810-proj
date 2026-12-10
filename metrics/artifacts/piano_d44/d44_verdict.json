@@ -1,0 +1,173 @@
+{
+ "design_iteration": "D44",
+ "created": "2026-11-03",
+ "rule": "Adopt v10p as the piano reader only if, on the held-out test pages 20, 55 and 74 (the highest-ranked unused page\nof each movement in D37's census; typed twice independently under T2, reconciled, frozen by hash before any score of them\nis read; scored as C2 onsets by scripts/eval_chords.py c2 against assets/benchmarks/rach2_piano_c2c.json), each read once\nby the page pipeline at 200 dpi:\n  (a) the mean bar pitch F1 over the three pages is at least the base's + 0.08, the base being the better (on that mean) of\n      v8 and of v9 with the chord snap (D43);\n  (b) every test page's bar pitch F1 is at least that page's base;\n  (c) the mean top-note accuracy is not below the base's.",
+ "adopted": true,
+ "clauses": {
+  "a_mean_bar_pitch_f1": {
+   "base": "v9_snap",
+   "base_mean_f1": 0.5716,
+   "v10p_mean_f1": 0.6561333333333333,
+   "need_at_least": 0.6516,
+   "v8_mean_f1": 0.44939999999999997,
+   "v9_snap_mean_f1": 0.5716,
+   "ok": true
+  },
+  "b_every_page": {
+   "20": {
+    "base": 0.8142,
+    "v10p": 0.8616
+   },
+   "55": {
+    "base": 0.4251,
+    "v10p": 0.6022
+   },
+   "74": {
+    "base": 0.4755,
+    "v10p": 0.5046
+   },
+   "ok": true
+  },
+  "c_top_note": {
+   "base": 0.5674333333333333,
+   "v10p": 0.7083666666666666,
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "v8": {
+   "20": {
+    "bar_pitch_f1": 0.7666,
+    "top_note_acc": 0.8052,
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   },
+   "55": {
+    "bar_pitch_f1": 0.3497,
+    "top_note_acc": 0.3072,
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   },
+   "74": {
+    "bar_pitch_f1": 0.2319,
+    "top_note_acc": 0.2578,
+    "chord_recall": 0.0,
+    "chord_precision": null,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   }
+  },
+  "v9_snap": {
+   "20": {
+    "bar_pitch_f1": 0.8142,
+    "top_note_acc": 0.8701,
+    "chord_recall": 0.3784,
+    "chord_precision": 0.7368,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   },
+   "55": {
+    "bar_pitch_f1": 0.4251,
+    "top_note_acc": 0.3791,
+    "chord_recall": 0.2951,
+    "chord_precision": 0.2368,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   },
+   "74": {
+    "bar_pitch_f1": 0.4755,
+    "top_note_acc": 0.4531,
+    "chord_recall": 0.3058,
+    "chord_precision": 0.4737,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   }
+  },
+  "v10p": {
+   "20": {
+    "bar_pitch_f1": 0.8616,
+    "top_note_acc": 0.9026,
+    "chord_recall": 0.6757,
+    "chord_precision": 0.6757,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   },
+   "55": {
+    "bar_pitch_f1": 0.6022,
+    "top_note_acc": 0.6209,
+    "chord_recall": 0.4262,
+    "chord_precision": 0.3291,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   },
+   "74": {
+    "bar_pitch_f1": 0.5046,
+    "top_note_acc": 0.6016,
+    "chord_recall": 0.4223,
+    "chord_precision": 0.4372,
+    "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+   }
+  }
+ },
+ "choice": {
+  "rule": "the epoch and the snap with the highest mean bar pitch F1 on the development pages 1, 5, 41, 47, 50",
+  "epoch": "epoch_2",
+  "snap": true,
+  "dev_mean_bar_pitch_f1": 0.7622199999999999,
+  "all": [
+   [
+    0.7622,
+    "dev_v10p_epoch_2_snap.json"
+   ],
+   [
+    0.7611,
+    "dev_v10p_epoch_4_snap.json"
+   ],
+   [
+    0.7611,
+    "dev_v10p_epoch_3_snap.json"
+   ],
+   [
+    0.7519,
+    "dev_v10p_epoch_5_snap.json"
+   ],
+   [
+    0.7454,
+    "dev_v10p_epoch_1_snap.json"
+   ],
+   [
+    0.733,
+    "dev_v10p_epoch_0_snap.json"
+   ],
+   [
+    0.7165,
+    "dev_v10p_epoch_2.json"
+   ],
+   [
+    0.7121,
+    "dev_v10p_epoch_4.json"
+   ],
+   [
+    0.7116,
+    "dev_v10p_epoch_3.json"
+   ],
+   [
+    0.7106,
+    "dev_v10p_epoch_1.json"
+   ],
+   [
+    0.7087,
+    "dev_v10p_epoch_5.json"
+   ],
+   [
+    0.7019,
+    "dev_v10p_epoch_0.json"
+   ]
+  ],
+  "v9": 0.6761,
+  "v9_snap": 0.694
+ },
+ "inputs": {
+  "v8": "output/d44/test_v8.json",
+  "v9_snap": "output/d44/test_v9_snap.json",
+  "v10p": "output/d44/test_v10p.json",
+  "choice": "output/d44/choice.json"
+ },
+ "truth_sha256": "3297fa2cc05b574040e281f2c040a6a1299453c0661f90fe2cbd6bf9836f6703"
+}

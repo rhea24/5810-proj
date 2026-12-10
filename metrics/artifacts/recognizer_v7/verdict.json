@@ -1,0 +1,720 @@
+{
+ "design_iteration": "D30",
+ "created": "2026-11-01",
+ "base": "v5",
+ "base_reason": "output/eval_v7/base.json, recorded by the chain (output/eval_v6/verdict.json: adopted false; -> base v5)",
+ "base_checkpoint": "runs/crnn_v5/best.pt",
+ "v7_init": "runs/crnn_v5/best.pt",
+ "rule": "Adopt v7 as the default reader only if, on S1 test against the base reader (v6 if output/eval_v6/verdict.json says adopted, else v5):\n (a) the ORDER-FREE grace-note error (grace runs sorted by pitch in both prediction and truth before alignment; `grace_run_order.py score`)\n     falls by at least 25 % (relative);\n (b) the official grace-note error (sub+del+ins over true grace tokens, the row of every report so far) does not rise by more than 5 % (relative);\n (c) S1 SER with the final barline set aside rises by at most 0.005 points, and staves with an audible error rise by at most 5;\n (d) grace-note substitutions rise by at most 4 on S3, 3 on S4 and 3 on P1 clean (their labels are rendered in encoded order, so they\n     are the out-of-distribution guard for the relabelling);\n (e) P1 and P2 clean staff-level SER are within +0.2 points of the base;\n (f) E1 keeps 48 of 48 parts on time and its onset F1 is at least the base's \u2212 0.01.\nAlso reported, not part of the rule: S2 (camera) grace and tie rows, the official and order-free rows on validation (\"chosen on\"),\nthe review queue's catch at the shipped threshold on validation under v7 (scripts/review_queue_v2.py --calibrate/--apply on the v7 dumps).",
+ "units": "SER and staff-level SER are fractions; 'points' are percentage points (0.005 points = 0.00005, 0.2 points = 0.002), as in scripts/v5_verdict.py; relative changes are v7 / base - 1",
+ "thresholds": {
+  "a_min_order_free_fall": 0.25,
+  "b_max_official_rise": 0.05,
+  "c_max_S1_SER_rise": 5e-05,
+  "c_max_audible_staves_rise": 5,
+  "d_max_grace_sub_rise": {
+   "S3": 4,
+   "S4": 3,
+   "P1_clean": 3
+  },
+  "e_max_page_SER_rise": 0.002,
+  "f_parts": 48,
+  "f_max_onset_f1_drop": 0.01
+ },
+ "inputs": {
+  "base_preds": "output/eval_v5/primus_test_preds.json",
+  "v7_preds": "output/eval_v7/primus_test_preds.json",
+  "base_metrics": "output/eval_v5/primus_test.json",
+  "v7_metrics": "output/eval_v7/primus_test.json",
+  "grace_base": "output/eval_v7/grace_order_v5_test.json",
+  "grace_v7": "output/eval_v7/grace_order_v7_test.json",
+  "grace_base_val": "output/eval_v7/grace_order_v5_val.json",
+  "grace_v7_val": "output/eval_v7/grace_order_v7_val.json",
+  "tie_base": "output/eval_v7/tie_audit_v5_test.json",
+  "tie_v7": "output/eval_v7/tie_audit_v7_test.json",
+  "S3": [
+   "output/eval_v5/synth_incipits.json",
+   "output/eval_v7/synth_incipits.json"
+  ],
+  "S4": [
+   "output/eval_v5/synth_incipits_cont.json",
+   "output/eval_v7/synth_incipits_cont.json"
+  ],
+  "P1": [
+   "output/eval_v5/pages_clean.json",
+   "output/eval_v7/pages_clean.json"
+  ],
+  "P2": [
+   "output/eval_v5/corpus_clean.json",
+   "output/eval_v7/corpus_clean.json"
+  ],
+  "S2": [
+   "output/eval_v5/camera_test.json",
+   "output/eval_v7/camera_test.json"
+  ],
+  "E1": [
+   "output/addons/symphony_final_versions/v5.json",
+   "output/addons/symphony_final_versions/v7.json"
+  ],
+  "review": "output/eval_v7/review_queue_v7.json",
+  "base_val_ties": "output/postproc/v5_primus_val_ties.json",
+  "v7_val_ties": "output/postproc/v7_primus_val_ties.json",
+  "base_tie_params": "assets/recognizer/tie_rescoring_v5.json",
+  "v7_tie_params": "assets/recognizer/tie_rescoring_v7.json"
+ },
+ "S1": {
+  "base": {
+   "dump": "output/eval_v5/primus_test_preds.json",
+   "n": 8768,
+   "SER": 0.005211492990040364,
+   "SER_final_barline_set_aside": 0.0038843774735422593,
+   "staves_exact": 8022,
+   "staves_audible": 376,
+   "grace_official": {
+    "total": 2478,
+    "sub": 294,
+    "del": 10,
+    "ins": 11,
+    "errors": 315,
+    "rate": 0.1271186440677966
+   },
+   "tie": {
+    "total": 1254,
+    "sub": 3,
+    "del": 19,
+    "ins": 103,
+    "errors": 125,
+    "rate": 0.09968102073365231
+   },
+   "note": {
+    "total": 133549,
+    "sub": 301,
+    "del": 15,
+    "ins": 2,
+    "errors": 318,
+    "rate": 0.0023811484923136825
+   },
+   "barline": {
+    "total": 32674,
+    "sub": 3,
+    "del": 91,
+    "ins": 205,
+    "errors": 299,
+    "rate": 0.009151006916814593
+   },
+   "archived": "output/eval_v5/primus_test.json",
+   "archived_SER": 0.005211492990040364,
+   "archived_grace_official": {
+    "total": 2478,
+    "sub": 294,
+    "del": 10,
+    "ins": 11,
+    "errors": 315,
+    "rate": 0.1271186440677966
+   },
+   "archived_staves_audible": 376,
+   "consistent_with_archive": true
+  },
+  "v7": {
+   "dump": "output/eval_v7/primus_test_preds.json",
+   "n": 8768,
+   "SER": 0.004948768778810098,
+   "SER_final_barline_set_aside": 0.003659621041110883,
+   "staves_exact": 8068,
+   "staves_audible": 342,
+   "grace_official": {
+    "total": 2478,
+    "sub": 216,
+    "del": 27,
+    "ins": 25,
+    "errors": 268,
+    "rate": 0.10815173527037934
+   },
+   "tie": {
+    "total": 1254,
+    "sub": 2,
+    "del": 53,
+    "ins": 70,
+    "errors": 125,
+    "rate": 0.09968102073365231
+   },
+   "note": {
+    "total": 133549,
+    "sub": 297,
+    "del": 17,
+    "ins": 2,
+    "errors": 316,
+    "rate": 0.0023661727156324645
+   },
+   "barline": {
+    "total": 32674,
+    "sub": 4,
+    "del": 89,
+    "ins": 199,
+    "errors": 292,
+    "rate": 0.008936769296688499
+   },
+   "archived": "output/eval_v7/primus_test.json",
+   "archived_SER": 0.004948768778810098,
+   "archived_grace_official": {
+    "total": 2478,
+    "sub": 216,
+    "del": 27,
+    "ins": 25,
+    "errors": 268,
+    "rate": 0.10815173527037934
+   },
+   "archived_staves_audible": 342,
+   "consistent_with_archive": true
+  }
+ },
+ "clauses": {
+  "a_order_free_grace_min_effect": {
+   "base": {
+    "total": 2478,
+    "sub": 162,
+    "del": 1,
+    "ins": 1,
+    "errors": 164,
+    "rate": 0.06618240516545601
+   },
+   "v7": {
+    "total": 2478,
+    "sub": 28,
+    "del": 3,
+    "ins": 2,
+    "errors": 33,
+    "rate": 0.013317191283292978
+   },
+   "min_relative_fall": 0.25,
+   "need_rate_at_most": 0.04963680387409201,
+   "relative_fall": 0.7987804878048781,
+   "score_files": {
+    "base": "output/eval_v7/grace_order_v5_test.json",
+    "v7": "output/eval_v7/grace_order_v7_test.json"
+   },
+   "official_row_as_scored_by_grace_run_order": {
+    "base": {
+     "total": 2478,
+     "sub": 294,
+     "del": 10,
+     "ins": 11,
+     "errors": 315,
+     "rate": 0.1271186440677966
+    },
+    "v7": {
+     "total": 2478,
+     "sub": 216,
+     "del": 27,
+     "ins": 25,
+     "errors": 268,
+     "rate": 0.10815173527037934
+    }
+   },
+   "ok": true
+  },
+  "b_official_grace_guard": {
+   "base": {
+    "total": 2478,
+    "sub": 294,
+    "del": 10,
+    "ins": 11,
+    "errors": 315,
+    "rate": 0.1271186440677966
+   },
+   "v7": {
+    "total": 2478,
+    "sub": 216,
+    "del": 27,
+    "ins": 25,
+    "errors": 268,
+    "rate": 0.10815173527037934
+   },
+   "max_relative_rise": 0.05,
+   "need_rate_at_most": 0.13347457627118645,
+   "relative_change": -0.14920634920634912,
+   "ok": true
+  },
+  "c_S1_guard": {
+   "SER_final_barline_set_aside": {
+    "base": 0.0038843774735422593,
+    "v7": 0.003659621041110883,
+    "max_rise": 5e-05,
+    "need_at_most": 0.003934377473542259,
+    "ok": true
+   },
+   "staves_audible": {
+    "base": 376,
+    "v7": 342,
+    "max_rise": 5,
+    "need_at_most": 381,
+    "ok": true
+   },
+   "S1_SER": {
+    "base": 0.005211492990040364,
+    "v7": 0.004948768778810098
+   },
+   "staves_exact": {
+    "base": 8022,
+    "v7": 8068
+   },
+   "ok": true
+  },
+  "d_grace_substitution_guards": {
+   "S3": {
+    "base": {
+     "total": 1614,
+     "sub": 133,
+     "del": 7,
+     "ins": 3,
+     "errors": 143,
+     "rate": 0.0885997521685254
+    },
+    "v7": {
+     "total": 1614,
+     "sub": 108,
+     "del": 6,
+     "ins": 1,
+     "errors": 115,
+     "rate": 0.07125154894671623
+    },
+    "max_rise": 4,
+    "need_sub_at_most": 137,
+    "ok": true
+   },
+   "S4": {
+    "base": {
+     "total": 605,
+     "sub": 54,
+     "del": 4,
+     "ins": 0,
+     "errors": 58,
+     "rate": 0.09586776859504133
+    },
+    "v7": {
+     "total": 605,
+     "sub": 47,
+     "del": 4,
+     "ins": 0,
+     "errors": 51,
+     "rate": 0.08429752066115702
+    },
+    "max_rise": 3,
+    "need_sub_at_most": 57,
+    "ok": true
+   },
+   "P1_clean": {
+    "base": {
+     "total": 376,
+     "sub": 31,
+     "del": 1,
+     "ins": 0,
+     "errors": 32,
+     "rate": 0.0851063829787234
+    },
+    "v7": {
+     "total": 376,
+     "sub": 30,
+     "del": 0,
+     "ins": 0,
+     "errors": 30,
+     "rate": 0.0797872340425532
+    },
+    "max_rise": 3,
+    "need_sub_at_most": 34,
+    "ok": true
+   },
+   "ok": true
+  },
+  "e_page_guards": {
+   "P1": {
+    "base": 0.03708002089015262,
+    "v7": 0.03307607497243661,
+    "max_rise": 0.002,
+    "need_at_most": 0.03908002089015262,
+    "ok": true
+   },
+   "P2": {
+    "base": 0.05265685718028206,
+    "v7": 0.0541413788586648,
+    "max_rise": 0.002,
+    "need_at_most": 0.05465685718028206,
+    "ok": true
+   },
+   "ok": true
+  },
+  "f_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "v7": 48,
+    "need": 48,
+    "parts_gt": 48,
+    "ok": true
+   },
+   "mean_onset_f1": {
+    "base": 0.8989,
+    "v7": 0.8921,
+    "max_drop": 0.01,
+    "need_at_least": 0.8889,
+    "ok": true
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9511,
+    "v7": 0.9542
+   },
+   "assign_acc": {
+    "base": 0.9963,
+    "v7": 0.9963
+   },
+   "ok": true
+  }
+ },
+ "adopted": true,
+ "missing_inputs": [],
+ "also_reported": {
+  "S2_camera": {
+   "base": {
+    "file": "output/eval_v5/camera_test.json",
+    "SER": 0.011903795170651318,
+    "staves_audible": 1032,
+    "grace": {
+     "total": 2478,
+     "sub": 370,
+     "del": 19,
+     "ins": 11,
+     "errors": 400,
+     "rate": 0.16142050040355124
+    },
+    "tie": {
+     "total": 1254,
+     "sub": 9,
+     "del": 35,
+     "ins": 104,
+     "errors": 148,
+     "rate": 0.11802232854864433
+    }
+   },
+   "v7": {
+    "file": "output/eval_v7/camera_test.json",
+    "SER": 0.011430891590436839,
+    "staves_audible": 990,
+    "grace": {
+     "total": 2478,
+     "sub": 292,
+     "del": 32,
+     "ins": 24,
+     "errors": 348,
+     "rate": 0.14043583535108958
+    },
+    "tie": {
+     "total": 1254,
+     "sub": 12,
+     "del": 84,
+     "ins": 68,
+     "errors": 164,
+     "rate": 0.13078149920255183
+    }
+   }
+  },
+  "validation_chosen_on": {
+   "base": {
+    "dump": "output/postproc/v5_primus_val_ties.json",
+    "n": 8768,
+    "grace_official": {
+     "total": 2270,
+     "sub": 278,
+     "del": 10,
+     "ins": 11,
+     "errors": 299,
+     "rate": 0.13171806167400882
+    },
+    "shipped_review_queue": {
+     "model": "assets/recognizer/review_queue_v2.json",
+     "threshold": 0.03348519972556414,
+     "tie_params": {
+      "t_ins": 0.05,
+      "t_del": 0.7,
+      "t_del_same": null
+     },
+     "n": 8768,
+     "flagged": 396,
+     "flagged_frac": 0.045164233576642336,
+     "audible": 330,
+     "audible_caught": 297,
+     "audible_caught_frac": 0.9,
+     "inaudible": 374,
+     "inaudible_flagged": 10,
+     "inaudible_flagged_frac": 0.026737967914438502,
+     "audible_escaped_per_1000": 3.7636861313868613
+    },
+    "score_file": "output/eval_v7/grace_order_v5_val.json",
+    "grace_order_free": {
+     "total": 2270,
+     "sub": 163,
+     "del": 0,
+     "ins": 0,
+     "errors": 163,
+     "rate": 0.07180616740088105
+    }
+   },
+   "v7": {
+    "dump": "output/postproc/v7_primus_val_ties.json",
+    "n": 8768,
+    "grace_official": {
+     "total": 2270,
+     "sub": 207,
+     "del": 26,
+     "ins": 24,
+     "errors": 257,
+     "rate": 0.113215859030837
+    },
+    "shipped_review_queue": {
+     "model": "assets/recognizer/review_queue_v2.json",
+     "threshold": 0.03348519972556414,
+     "tie_params": {
+      "t_ins": 0.4,
+      "t_del": 0.7,
+      "t_del_same": null
+     },
+     "n": 8768,
+     "flagged": 305,
+     "flagged_frac": 0.03478558394160584,
+     "audible": 300,
+     "audible_caught": 219,
+     "audible_caught_frac": 0.73,
+     "inaudible": 365,
+     "inaudible_flagged": 10,
+     "inaudible_flagged_frac": 0.0273972602739726,
+     "audible_escaped_per_1000": 9.238138686131387
+    },
+    "score_file": "output/eval_v7/grace_order_v7_val.json",
+    "grace_order_free": {
+     "total": 2270,
+     "sub": 35,
+     "del": 1,
+     "ins": 0,
+     "errors": 36,
+     "rate": 0.015859030837004406
+    }
+   }
+  },
+  "S1_tie_set_aside": {
+   "base": {
+    "file": "output/eval_v7/tie_audit_v5_test.json",
+    "official": {
+     "total": 1254,
+     "sub": 3,
+     "del": 19,
+     "ins": 103,
+     "errors": 125,
+     "rate": 0.09968102073365231
+    },
+    "set_aside": {
+     "total": 660,
+     "sub": 1,
+     "del": 20,
+     "ins": 37,
+     "errors": 58,
+     "rate": 0.08787878787878788
+    }
+   },
+   "v7": {
+    "file": "output/eval_v7/tie_audit_v7_test.json",
+    "official": {
+     "total": 1254,
+     "sub": 2,
+     "del": 53,
+     "ins": 70,
+     "errors": 125,
+     "rate": 0.09968102073365231
+    },
+    "set_aside": {
+     "total": 660,
+     "sub": 1,
+     "del": 32,
+     "ins": 26,
+     "errors": 59,
+     "rate": 0.0893939393939394
+    }
+   }
+  },
+  "review_queue_under_v7": {
+   "report": "output/eval_v7/review_queue_v7.json",
+   "candidate_chosen_on_validation": "logistic",
+   "validation_at_10pct_load": {
+    "min_conf": {
+     "threshold": 0.08420000000000005,
+     "flagged": 876,
+     "flagged_frac": 0.09990875912408759,
+     "wrong": 665,
+     "wrong_caught": 399,
+     "wrong_caught_frac": 0.6,
+     "audible": 300,
+     "audible_caught": 242,
+     "audible_caught_frac": 0.8066666666666666,
+     "inaudible": 365,
+     "inaudible_caught": 157,
+     "inaudible_caught_frac": 0.4301369863013699,
+     "precision_audible": 0.2762557077625571,
+     "audible_escaped": 58,
+     "audible_escaped_per_1000": 6.614963503649635,
+     "staves_right_after_review": 0.9933850364963503
+    },
+    "audible_min_conf": {
+     "threshold": 0.007900000000000018,
+     "flagged": 877,
+     "flagged_frac": 0.1000228102189781,
+     "wrong": 665,
+     "wrong_caught": 308,
+     "wrong_caught_frac": 0.4631578947368421,
+     "audible": 300,
+     "audible_caught": 269,
+     "audible_caught_frac": 0.8966666666666666,
+     "inaudible": 365,
+     "inaudible_caught": 39,
+     "inaudible_caught_frac": 0.10684931506849316,
+     "precision_audible": 0.30672748004561,
+     "audible_escaped": 31,
+     "audible_escaped_per_1000": 3.5355839416058394,
+     "staves_right_after_review": 0.9964644160583942
+    },
+    "logistic": {
+     "threshold": 0.021989384017265124,
+     "flagged": 876,
+     "flagged_frac": 0.09990875912408759,
+     "wrong": 665,
+     "wrong_caught": 355,
+     "wrong_caught_frac": 0.5338345864661654,
+     "audible": 300,
+     "audible_caught": 284,
+     "audible_caught_frac": 0.9466666666666667,
+     "inaudible": 365,
+     "inaudible_caught": 71,
+     "inaudible_caught_frac": 0.19452054794520549,
+     "precision_audible": 0.3242009132420091,
+     "audible_escaped": 16,
+     "audible_escaped_per_1000": 1.8248175182481752,
+     "staves_right_after_review": 0.9981751824817519
+    }
+   },
+   "test_at_10pct_load": {
+    "min_conf": {
+     "threshold": 0.08420000000000005,
+     "flagged": 911,
+     "flagged_frac": 0.10390054744525548,
+     "wrong": 700,
+     "wrong_caught": 430,
+     "wrong_caught_frac": 0.6142857142857143,
+     "audible": 342,
+     "audible_caught": 271,
+     "audible_caught_frac": 0.7923976608187134,
+     "inaudible": 358,
+     "inaudible_caught": 159,
+     "inaudible_caught_frac": 0.4441340782122905,
+     "precision_audible": 0.29747530186608123,
+     "audible_escaped": 71,
+     "audible_escaped_per_1000": 8.097627737226277,
+     "staves_right_after_review": 0.9919023722627737
+    },
+    "audible_min_conf": {
+     "threshold": 0.007900000000000018,
+     "flagged": 958,
+     "flagged_frac": 0.10926094890510948,
+     "wrong": 700,
+     "wrong_caught": 351,
+     "wrong_caught_frac": 0.5014285714285714,
+     "audible": 342,
+     "audible_caught": 310,
+     "audible_caught_frac": 0.9064327485380117,
+     "inaudible": 358,
+     "inaudible_caught": 41,
+     "inaudible_caught_frac": 0.11452513966480447,
+     "precision_audible": 0.3235908141962422,
+     "audible_escaped": 32,
+     "audible_escaped_per_1000": 3.6496350364963503,
+     "staves_right_after_review": 0.9963503649635036
+    },
+    "logistic": {
+     "threshold": 0.022214412729991532,
+     "flagged": 953,
+     "flagged_frac": 0.10869069343065693,
+     "wrong": 700,
+     "wrong_caught": 382,
+     "wrong_caught_frac": 0.5457142857142857,
+     "audible": 342,
+     "audible_caught": 319,
+     "audible_caught_frac": 0.9327485380116959,
+     "inaudible": 358,
+     "inaudible_caught": 63,
+     "inaudible_caught_frac": 0.17597765363128492,
+     "precision_audible": 0.33473242392444913,
+     "audible_escaped": 23,
+     "audible_escaped_per_1000": 2.6231751824817517,
+     "staves_right_after_review": 0.9973768248175182
+    }
+   },
+   "verdict": {
+    "rule": "adopt the validation-chosen shippable method if, on the test split at the 10 % load, it catches more audibly wrong staves than v1 and flags no more inaudibly wrong ones",
+    "candidate": "logistic",
+    "v1_audible_caught": 271,
+    "candidate_audible_caught": 319,
+    "v1_inaudible_caught": 159,
+    "candidate_inaudible_caught": 63,
+    "adopted": true
+   }
+  },
+  "E1": {
+   "base": {
+    "seed": 61,
+    "n": 4,
+    "measures": 16,
+    "seconds": 225.2,
+    "position": {
+     "assign_acc": 0.5597,
+     "mean_onset_f1": 0.5615,
+     "mean_bar_pitch_f1": 0.6147,
+     "parts_ending_on_time": 48,
+     "staves": 268,
+     "parts_found": 48,
+     "parts_gt": 48
+    },
+    "symphony": {
+     "assign_acc": 0.9963,
+     "mean_onset_f1": 0.8989,
+     "mean_bar_pitch_f1": 0.9511,
+     "parts_ending_on_time": 48,
+     "staves": 268,
+     "parts_found": 48,
+     "parts_gt": 48
+    }
+   },
+   "v7": {
+    "seed": 61,
+    "n": 4,
+    "measures": 16,
+    "seconds": 82.4,
+    "ckpt": "runs/crnn_v7/best.pt",
+    "tie_rescoring": "assets/recognizer/tie_rescoring_v7.json",
+    "position": {
+     "assign_acc": 0.5597,
+     "mean_onset_f1": 0.5832,
+     "mean_bar_pitch_f1": 0.6204,
+     "parts_ending_on_time": 48,
+     "staves": 268,
+     "parts_found": 48,
+     "parts_gt": 48
+    },
+    "symphony": {
+     "assign_acc": 0.9963,
+     "mean_onset_f1": 0.8921,
+     "mean_bar_pitch_f1": 0.9542,
+     "parts_ending_on_time": 48,
+     "staves": 268,
+     "parts_found": 48,
+     "parts_gt": 48
+    }
+   }
+  },
+  "error": null
+ }
+}

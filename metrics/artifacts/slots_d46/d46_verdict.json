@@ -1,0 +1,77 @@
+{
+ "design_iteration": "D46",
+ "created": "2026-11-03",
+ "rule": "Adopt the three switches as the default only if:\n  (a) T5-S held-out pages 9-16 (typed before any code read them, 402f35d), with the three switches: every system's staff\n      count right on at least 7 of the 8 pages;\n  (b) the same read: the instrument family right for at least 0.95 of the truth's staves, the slot right for at least\n      0.90, and the family share above the default pipeline's on the same pages;\n  (c) guards: R1 (the concerto's pages 1-8, scripts/eval_real_score_pages.py) layout exact 8 of 8 with the page switches;\n      P1 and P2 clean (80 pages each, --analysis-only) staff recall and precision with the page switches at least the\n      default's; E1 (scripts/eval_symphony.py, 16 measures) with the three switches: 48 of 48 parts on time, mean onset\n      F1 and staff -> instrument accuracy each at least the default's - 0.01.",
+ "adopted": false,
+ "clauses": {
+  "a_heldout_layout": {
+   "layout_exact_pages": 6,
+   "need_at_least": 7,
+   "base": 5,
+   "ok": false
+  },
+  "b_heldout_assignment": {
+   "family": {
+    "base": 0.0,
+    "slots": 0.6712328767123288
+   },
+   "slot": 0.6506849315068494,
+   "staves": 146,
+   "ok": false
+  },
+  "c_guards": {
+   "R1_layout_exact": 8,
+   "P": {
+    "p1": {
+     "recall": [
+      1.0,
+      1.0
+     ],
+     "precision": [
+      1.0,
+      1.0
+     ],
+     "ok": true
+    },
+    "p2": {
+     "recall": [
+      0.9912376779846659,
+      0.9912376779846659
+     ],
+     "precision": [
+      0.984766050054407,
+      0.984766050054407
+     ],
+     "ok": true
+    }
+   },
+   "E1": {
+    "on_time": [
+     52,
+     48
+    ],
+    "onset_f1": [
+     0.9215,
+     0.4253
+    ],
+    "assign_acc": [
+     1.0,
+     0.4142
+    ],
+    "ok": false
+   },
+   "ok": false
+  }
+ },
+ "inputs": {
+  "held_slots": "output/d46/heldout_slots.json",
+  "held_base": "output/d46/heldout_base.json",
+  "r1": "output/d46/r1_switches.json",
+  "p1_base": "output/d46/p1_base.json",
+  "p1_sw": "output/d46/p1_switches.json",
+  "p2_base": "output/d46/p2_base.json",
+  "p2_sw": "output/d46/p2_switches.json",
+  "e1_base": "output/d46/e1_base.json",
+  "e1_sw": "output/d46/e1_switches.json"
+ }
+}

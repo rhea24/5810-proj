@@ -1,0 +1,246 @@
+{
+ "base": "output/final_iters/testbase",
+ "new": "output/model_iters/final_system",
+ "sets": {
+  "pages_clean": {
+   "base": {
+    "staff_recall": 1.0,
+    "SER_pct": 2.89,
+    "NLA_pct": 96.256,
+    "PA_pct": 97.623,
+    "RA_pct": 98.195,
+    "exact_pct": 58.59,
+    "sec_per_page": 2.51,
+    "staves": 669,
+    "tokens": 17233,
+    "errors": 498,
+    "note_pitch": 219,
+    "acc_only": 129,
+    "fermata_missed": 25,
+    "fermata_invented": 6,
+    "duration": 112,
+    "exact": 392,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 2
+   },
+   "new": {
+    "staff_recall": 1.0,
+    "SER_pct": 1.718,
+    "NLA_pct": 97.793,
+    "PA_pct": 98.606,
+    "RA_pct": 99.115,
+    "exact_pct": 69.81,
+    "sec_per_page": 0.97,
+    "staves": 669,
+    "tokens": 17233,
+    "errors": 296,
+    "note_pitch": 141,
+    "acc_only": 117,
+    "fermata_missed": 1,
+    "fermata_invented": 0,
+    "duration": 81,
+    "exact": 467,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 80,
+    "diff": -1.1722,
+    "ci95": [
+     -2.3579,
+     -0.5425
+    ],
+    "share_not_better": 0.0
+   },
+   "note_pitch_change": {
+    "pages": 80,
+    "diff": -78,
+    "ci95": [
+     -214,
+     -4
+    ],
+    "share_not_better": 0.0129
+   }
+  },
+  "pages_photo": {
+   "base": {
+    "staff_recall": 0.991,
+    "SER_pct": 3.931,
+    "NLA_pct": 94.831,
+    "PA_pct": 96.198,
+    "RA_pct": 97.873,
+    "exact_pct": 57.16,
+    "sec_per_page": 2.31,
+    "staves": 663,
+    "tokens": 17020,
+    "errors": 669,
+    "note_pitch": 344,
+    "acc_only": 216,
+    "fermata_missed": 28,
+    "fermata_invented": 9,
+    "duration": 104,
+    "exact": 379,
+    "wrong_opening_key": 16,
+    "wrong_opening_clef": 12
+   },
+   "new": {
+    "staff_recall": 0.991,
+    "SER_pct": 1.798,
+    "NLA_pct": 97.701,
+    "PA_pct": 98.543,
+    "RA_pct": 99.068,
+    "exact_pct": 69.38,
+    "sec_per_page": 1.94,
+    "staves": 663,
+    "tokens": 17020,
+    "errors": 306,
+    "note_pitch": 143,
+    "acc_only": 118,
+    "fermata_missed": 1,
+    "fermata_invented": 0,
+    "duration": 82,
+    "exact": 460,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 1
+   },
+   "SER_change_points": {
+    "pages": 79,
+    "diff": -2.1328,
+    "ci95": [
+     -4.5255,
+     -0.6256
+    ],
+    "share_not_better": 0.0
+   },
+   "note_pitch_change": {
+    "pages": 79,
+    "diff": -201,
+    "ci95": [
+     -474,
+     -25
+    ],
+    "share_not_better": 0.0
+   }
+  },
+  "corpus_clean": {
+   "base": {
+    "staff_recall": 0.9912,
+    "SER_pct": 2.383,
+    "NLA_pct": 97.148,
+    "PA_pct": 97.978,
+    "RA_pct": 98.371,
+    "exact_pct": 75.91,
+    "sec_per_page": 2.14,
+    "staves": 905,
+    "tokens": 22996,
+    "errors": 548,
+    "note_pitch": 188,
+    "acc_only": 78,
+    "fermata_missed": 57,
+    "fermata_invented": 10,
+    "duration": 71,
+    "exact": 687,
+    "wrong_opening_key": 8,
+    "wrong_opening_clef": 1
+   },
+   "new": {
+    "staff_recall": 0.9912,
+    "SER_pct": 1.496,
+    "NLA_pct": 98.258,
+    "PA_pct": 98.6,
+    "RA_pct": 98.923,
+    "exact_pct": 84.75,
+    "sec_per_page": 3.54,
+    "staves": 905,
+    "tokens": 22996,
+    "errors": 344,
+    "note_pitch": 103,
+    "acc_only": 28,
+    "fermata_missed": 0,
+    "fermata_invented": 0,
+    "duration": 64,
+    "exact": 767,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 80,
+    "diff": -0.8871,
+    "ci95": [
+     -1.7597,
+     -0.3973
+    ],
+    "share_not_better": 0.0
+   },
+   "note_pitch_change": {
+    "pages": 80,
+    "diff": -85,
+    "ci95": [
+     -216,
+     -12
+    ],
+    "share_not_better": 0.0012
+   }
+  },
+  "corpus_photo": {
+   "base": {
+    "staff_recall": 0.9507,
+    "SER_pct": 2.541,
+    "NLA_pct": 97.026,
+    "PA_pct": 97.664,
+    "RA_pct": 98.855,
+    "exact_pct": 76.5,
+    "sec_per_page": 2.63,
+    "staves": 868,
+    "tokens": 22154,
+    "errors": 563,
+    "note_pitch": 274,
+    "acc_only": 124,
+    "fermata_missed": 47,
+    "fermata_invented": 13,
+    "duration": 37,
+    "exact": 664,
+    "wrong_opening_key": 18,
+    "wrong_opening_clef": 11
+   },
+   "new": {
+    "staff_recall": 0.9507,
+    "SER_pct": 1.043,
+    "NLA_pct": 98.928,
+    "PA_pct": 99.171,
+    "RA_pct": 99.487,
+    "exact_pct": 85.25,
+    "sec_per_page": 4.24,
+    "staves": 868,
+    "tokens": 22154,
+    "errors": 231,
+    "note_pitch": 87,
+    "acc_only": 36,
+    "fermata_missed": 0,
+    "fermata_invented": 0,
+    "duration": 32,
+    "exact": 740,
+    "wrong_opening_key": 0,
+    "wrong_opening_clef": 0
+   },
+   "SER_change_points": {
+    "pages": 76,
+    "diff": -1.4986,
+    "ci95": [
+     -3.0945,
+     -0.3989
+    ],
+    "share_not_better": 0.0
+   },
+   "note_pitch_change": {
+    "pages": 76,
+    "diff": -187,
+    "ci95": [
+     -429,
+     -24
+    ],
+    "share_not_better": 0.0
+   }
+  }
+ }
+}

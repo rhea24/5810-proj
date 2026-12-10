@@ -1,0 +1,5451 @@
+{
+ "name": "C2 - the piano staves of the Rachmaninoff concerto (Op. 18, Gutheil 1901) typed by hand (D37)",
+ "pages_dir": "data/scores/rach2/pages",
+ "split": {
+  "development": [
+   "p001"
+  ],
+  "held_out": [
+   "p005",
+   "p050"
+  ]
+ },
+ "split_note": "page 1 (bars 1-9, the opening chords) is development and never used for choices; pages 5 and 50 are held out (page 50 picked mechanically by scripts/d37_pick_page.py: the most >= 3-head columns on the piano staves of pages 9-51)",
+ "protocol": "One entry per ONSET of a piano staff: every time at which at least one notehead of that staff starts to sound. 'beat' = the onset's position in the bar in QUARTER notes from the barline (0, 0.5, 1, 1.5, ... ; triplet eighths 0, 0.333, 0.667), 'dur' = the written value of the onset's longest new note (whole, half, quarter, eighth, sixteenth, thirty_second; a dot as '.', e.g. 'quarter.'), 'spelled' = every notehead that starts at this onset, top-down, as written: letter, accidental in force ('b', '#', 'bb', '##' or nothing for a natural / no accidental - apply the key signature and earlier accidentals of the bar on the same line or space), octave (scientific pitch, middle C = C4), 'midi' = the same notes as MIDI numbers in the same order. Rules: the WRITTEN pitch (an 8va / 8vb line is NOT applied; note it in 'ottava'); two voices on one staff are UNIONED per onset (a stem-up and a stem-down note starting together are one onset); a TIED continuation is not a new onset (the note sounds from its first onset; a tie into the next bar adds nothing there); grace notes are EXCLUDED; rests are not onsets; a note written on the other staff (cross-staff beaming) belongs to the staff whose lines it is drawn on. 'clef' on a bar = the clef in force at its start (G2 treble, F4 bass); a clef change inside the bar goes on the first onset after it as 'clef'. Mark anything unsure in 'note' (free text) rather than guessing silently.",
+ "typing": {
+  "typist": "typist 2 (AI agent)",
+  "typed_at": "2026-11-03T01:08:57-05:00",
+  "reconciled_by": null,
+  "note": "two independent typings (rach2_piano_chords.typing1.json / typing2.json) from the same skeleton; the reconciled file carries reconciled_by and its SHA-256 is committed in rach2_piano_chords.sha256"
+ },
+ "geometry_source": "output/d37/c2_geometry.json",
+ "pages": {
+  "p001": {
+   "file": "data/scores/rach2/pages/p001.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      10,
+      11
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        1435,
+        1444,
+        1454,
+        1464,
+        1474
+       ],
+       "spacing": 9.75,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 361,
+         "x1": 576,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "Ab4",
+            "F4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            68,
+            65,
+            60
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b1-1.png",
+          "output/d37/c2_crops/p001_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 576,
+         "x1": 674,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "Ab4",
+            "F4",
+            "Db4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            68,
+            65,
+            61,
+            60
+           ],
+           "note": "flat printed on D4 (heads Db4/C4 a second apart)"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b2-2.png",
+          "output/d37/c2_crops/p001_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 674,
+         "x1": 774,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "Ab4",
+            "F4",
+            "D4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            68,
+            65,
+            62,
+            60
+           ],
+           "note": "natural printed on D4"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b3-3.png",
+          "output/d37/c2_crops/p001_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 774,
+         "x1": 858,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "Ab4",
+            "F4",
+            "Eb4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            68,
+            65,
+            63,
+            60
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b4-4.png",
+          "output/d37/c2_crops/p001_s0_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 858,
+         "x1": 943,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "A4",
+            "F4",
+            "Eb4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            69,
+            65,
+            63,
+            60
+           ],
+           "note": "natural printed on A4"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b5-5.png",
+          "output/d37/c2_crops/p001_s0_b5-5_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 943,
+         "x1": 1033,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "Ab4",
+            "F4",
+            "Eb4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            68,
+            65,
+            63,
+            60
+           ],
+           "note": "flat printed on A4 (after the natural of bar 5)"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b6-6.png",
+          "output/d37/c2_crops/p001_s0_b6-6_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 7,
+         "x0": 1033,
+         "x1": 1115,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "Ab4",
+            "F4",
+            "D4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            68,
+            65,
+            62,
+            60
+           ],
+           "note": "no accidental printed on D4"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b7-7.png",
+          "output/d37/c2_crops/p001_s0_b7-7_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 8,
+         "x0": 1115,
+         "x1": 1256,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "Ab4",
+            "F4",
+            "Db4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            68,
+            65,
+            61,
+            60
+           ],
+           "note": "flat printed on D4; lower voice quarter rest at beat 0"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "head hangs below the A3 ledger (G3), doubled two octaves lower in the left hand"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b8-8.png",
+          "output/d37/c2_crops/p001_s0_b8-8_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 9,
+         "x0": 1256,
+         "x1": 1582,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "C5",
+            "G4",
+            "Eb4",
+            "C4"
+           ],
+           "midi": [
+            72,
+            67,
+            63,
+            60
+           ]
+          },
+          {
+           "beat": 0.75,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ],
+           "note": "UNSURE timing: each half of the bar has ONE single-beamed group of 8 eighths crossing the staves (3 on the lower staff, 5 here) - 16 eighths in a cut-time bar; spaced as 8 per half note; Eb3 hangs below the 3rd ledger"
+          },
+          {
+           "beat": 1.0,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ],
+           "note": "head on the A3 ledger"
+          },
+          {
+           "beat": 1.25,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 1.75,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 2.75,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 3.0,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 3.25,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.75,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b9-9.png",
+          "output/d37/c2_crops/p001_s0_b9-9_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1568,
+        1578,
+        1588,
+        1598,
+        1608
+       ],
+       "spacing": 10.0,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 361,
+         "x1": 576,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "Ab3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            56,
+            48,
+            41
+           ],
+           "note": "lower voice: half rest at beat 0"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ],
+           "note": "stem-up half note on the 4th ledger below"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b1-1.png",
+          "output/d37/c2_crops/p001_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 576,
+         "x1": 674,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "Ab3",
+            "Db3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            56,
+            49,
+            48,
+            41
+           ],
+           "note": "flat printed on D3"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b2-2.png",
+          "output/d37/c2_crops/p001_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 674,
+         "x1": 774,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "Ab3",
+            "D3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            56,
+            50,
+            48,
+            41
+           ],
+           "note": "natural printed on D3"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b3-3.png",
+          "output/d37/c2_crops/p001_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 774,
+         "x1": 858,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "Ab3",
+            "Eb3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            56,
+            51,
+            48,
+            41
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b4-4.png",
+          "output/d37/c2_crops/p001_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 858,
+         "x1": 943,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "A3",
+            "Eb3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            57,
+            51,
+            48,
+            41
+           ],
+           "note": "natural printed on A3"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b5-5.png",
+          "output/d37/c2_crops/p001_s0_b5-5_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 943,
+         "x1": 1033,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "Ab3",
+            "Eb3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            56,
+            51,
+            48,
+            41
+           ],
+           "note": "flat printed on A3"
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b6-6.png",
+          "output/d37/c2_crops/p001_s0_b6-6_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 7,
+         "x0": 1033,
+         "x1": 1115,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "Ab3",
+            "D3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            56,
+            50,
+            48,
+            41
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "half",
+           "spelled": [
+            "F1"
+           ],
+           "midi": [
+            29
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b7-7.png",
+          "output/d37/c2_crops/p001_s0_b7-7_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 8,
+         "x0": 1115,
+         "x1": 1256,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "Ab3",
+            "Db3",
+            "C3",
+            "F2"
+           ],
+           "midi": [
+            56,
+            49,
+            48,
+            41
+           ],
+           "note": "flat printed on D3; lower voice quarter rest at beat 0"
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "Ab2",
+            "Ab1"
+           ],
+           "midi": [
+            44,
+            32
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter",
+           "spelled": [
+            "F2",
+            "F1"
+           ],
+           "midi": [
+            41,
+            29
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "G2",
+            "G1"
+           ],
+           "midi": [
+            43,
+            31
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b8-8.png",
+          "output/d37/c2_crops/p001_s0_b8-8_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 9,
+         "x0": 1256,
+         "x1": 1582,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "C2",
+            "C1"
+           ],
+           "midi": [
+            36,
+            24
+           ],
+           "note": "UNSURE timing (see upper staff); a slashed grace-note chord with an arpeggio line before it is excluded; C1 hangs below the 5th ledger"
+          },
+          {
+           "beat": 0.25,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 2.0,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 2.25,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p001_s0_b9-9.png",
+          "output/d37/c2_crops/p001_s0_b9-9_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "p005": {
+   "file": "data/scores/rach2/pages/p005.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      2,
+      3
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        356,
+        366,
+        376,
+        385,
+        395
+       ],
+       "spacing": 9.75,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 185,
+         "x1": 574,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ],
+           "note": "eighth rest at beat 0"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F4",
+            "B3"
+           ],
+           "midi": [
+            65,
+            59
+           ],
+           "note": "natural printed on B3"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "F4",
+            "B3"
+           ],
+           "midi": [
+            65,
+            59
+           ],
+           "note": "B3 natural carried"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "F5",
+            "B4"
+           ],
+           "midi": [
+            77,
+            71
+           ],
+           "note": "natural printed on B4"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b1-1.png",
+          "output/d37/c2_crops/p005_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 574,
+         "x1": 889,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F5",
+            "B4"
+           ],
+           "midi": [
+            77,
+            71
+           ],
+           "note": "natural printed on B4"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F4",
+            "B3"
+           ],
+           "midi": [
+            65,
+            59
+           ],
+           "note": "natural printed on B3"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G4",
+            "B3"
+           ],
+           "midi": [
+            67,
+            59
+           ],
+           "note": "B3 natural carried"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "G3 hangs below the A3 ledger (no third ledger) - not F3"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G3",
+            "F3"
+           ],
+           "midi": [
+            55,
+            53
+           ],
+           "clef": "F4",
+           "note": "bass clef printed on the upper staff before this chord (heads a second apart)"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "B2"
+           ],
+           "midi": [
+            47
+           ],
+           "note": "natural printed; treble clef follows at the end of the bar"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b2-2.png",
+          "output/d37/c2_crops/p005_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 889,
+         "x1": 1198,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "eighth rest at beat 0; G3 hangs below the A3 ledger (no third ledger)"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G4",
+            "Db4"
+           ],
+           "midi": [
+            67,
+            61
+           ],
+           "note": "flat printed"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G4",
+            "Db4"
+           ],
+           "midi": [
+            67,
+            61
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G5",
+            "Db5"
+           ],
+           "midi": [
+            79,
+            73
+           ],
+           "note": "flat printed on D5"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b3-3.png",
+          "output/d37/c2_crops/p005_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1198,
+         "x1": 1563,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "G5",
+            "C5"
+           ],
+           "midi": [
+            79,
+            72
+           ]
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G4",
+            "C4"
+           ],
+           "midi": [
+            67,
+            60
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C5",
+            "G4"
+           ],
+           "midi": [
+            72,
+            67
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C4",
+            "Bb3"
+           ],
+           "midi": [
+            60,
+            58
+           ],
+           "clef": "F4",
+           "note": "bass clef printed before this chord (heads a second apart; no accidental printed, B flat by key)"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ],
+           "note": "natural printed; treble clef follows at the end of the bar"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b4-4.png",
+          "output/d37/c2_crops/p005_s0_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        479,
+        489,
+        499,
+        509,
+        518
+       ],
+       "spacing": 9.75,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 185,
+         "x1": 574,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "dur": "eighth",
+           "spelled": [
+            "Db2",
+            "Db1"
+           ],
+           "midi": [
+            37,
+            25
+           ],
+           "note": "flats printed on both heads (Db1 on the 5th ledger line below); lower staff: 12 eighths per bar beamed in sixes (two per half note) = triplet eighths, no tuplet number printed; upper staff: plain eighths"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "Ab2"
+           ],
+           "midi": [
+            44
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "Db3"
+           ],
+           "midi": [
+            49
+           ],
+           "note": "flat printed"
+          },
+          {
+           "beat": 1.0,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "Ab2"
+           ],
+           "midi": [
+            44
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "Db3"
+           ],
+           "midi": [
+            49
+           ]
+          },
+          {
+           "beat": 2.0,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ],
+           "clef": "G2",
+           "note": "treble clef printed before this note"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "Db4"
+           ],
+           "midi": [
+            61
+           ],
+           "note": "flat printed"
+          },
+          {
+           "beat": 3.0,
+           "dur": "eighth",
+           "spelled": [
+            "Ab4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "Db4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b1-1.png",
+          "output/d37/c2_crops/p005_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 574,
+         "x1": 889,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "G3 below the A3 ledger, no third ledger"
+          },
+          {
+           "beat": 1.0,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "clef": "F4",
+           "note": "bass clef printed before this note"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ],
+           "note": "no accidental printed (D natural by key)"
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 2.0,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 3.0,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "Eb2"
+           ],
+           "midi": [
+            39
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "D2"
+           ],
+           "midi": [
+            38
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b2-2.png",
+          "output/d37/c2_crops/p005_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 889,
+         "x1": 1198,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "dur": "eighth",
+           "spelled": [
+            "Eb2",
+            "Eb1"
+           ],
+           "midi": [
+            39,
+            27
+           ],
+           "note": "no accidentals printed; Eb1 hangs below the 4th ledger line"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 1.0,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 2.0,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ],
+           "clef": "G2",
+           "note": "treble clef printed before this note"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.0,
+           "dur": "eighth",
+           "spelled": [
+            "Bb4"
+           ],
+           "midi": [
+            70
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b3-3.png",
+          "output/d37/c2_crops/p005_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1198,
+         "x1": 1563,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "dur": "eighth",
+           "spelled": [
+            "Bb4"
+           ],
+           "midi": [
+            70
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 1.0,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ],
+           "clef": "F4",
+           "note": "bass clef printed before this note"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 2.0,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 3.0,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "Ab2"
+           ],
+           "midi": [
+            44
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s0_b4-4.png",
+          "output/d37/c2_crops/p005_s0_b4-4_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      13,
+      14
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        1536,
+        1546,
+        1556,
+        1566,
+        1576
+       ],
+       "spacing": 10.0,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 184,
+         "x1": 576,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ],
+           "note": "eighth rest at beat 0"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Ab4",
+            "F4"
+           ],
+           "midi": [
+            68,
+            65
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Ab4",
+            "F4"
+           ],
+           "midi": [
+            68,
+            65
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "Ab5",
+            "Eb5"
+           ],
+           "midi": [
+            80,
+            75
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab4"
+           ],
+           "midi": [
+            68
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b1-1.png",
+          "output/d37/c2_crops/p005_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 576,
+         "x1": 831,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ],
+           "note": "eighth rest at beat 0"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "Ab4",
+            "Db4"
+           ],
+           "midi": [
+            68,
+            61
+           ],
+           "note": "flat printed on D4"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "eighth rest at beat 2"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G4",
+            "Db4"
+           ],
+           "midi": [
+            67,
+            61
+           ],
+           "note": "D4 flat carried"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b2-2.png",
+          "output/d37/c2_crops/p005_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 831,
+         "x1": 1209,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.889,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "UNSURE timing: one beam spans both staves with 9 eighths in the first half of the bar (4 drawn on the lower staff, 5 here) and 8 in the second half (3 lower, 5 here); no tuplet numbers printed; spaced evenly over each half note"
+          },
+          {
+           "beat": 1.111,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ],
+           "note": "this head is lower than the previous one (E4 line)"
+          },
+          {
+           "beat": 1.556,
+           "dur": "eighth",
+           "spelled": [
+            "Ab4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 1.778,
+           "dur": "eighth",
+           "spelled": [
+            "C5"
+           ],
+           "midi": [
+            72
+           ]
+          },
+          {
+           "beat": 2.75,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          },
+          {
+           "beat": 3.25,
+           "dur": "eighth",
+           "spelled": [
+            "Eb4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "G4"
+           ],
+           "midi": [
+            67
+           ]
+          },
+          {
+           "beat": 3.75,
+           "dur": "eighth",
+           "spelled": [
+            "C5"
+           ],
+           "midi": [
+            72
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b3-3.png",
+          "output/d37/c2_crops/p005_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1209,
+         "x1": 1558,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 1.143,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "UNSURE timing: first half = one cross-staff beam of 7 eighths (4 lower, 3 here), no tuplet number; spaced evenly over the half note"
+          },
+          {
+           "beat": 1.429,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 1.714,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "D5"
+           ],
+           "midi": [
+            74
+           ],
+           "note": "second half: 6 eighths beamed together = triplet eighths, no number printed"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "sharp carried"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "UNSURE pitch: this head sits ~1 step below the D4 heads of the bar; read C4 - could be D4"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "UNSURE pitch: head one step below the previous one, ledger through its upper half; read B3 (flat by key, no accidental printed) - could be C4"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b4-4.png",
+          "output/d37/c2_crops/p005_s1_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1648,
+        1658,
+        1668,
+        1678,
+        1688
+       ],
+       "spacing": 10.0,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 184,
+         "x1": 576,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "dur": "eighth",
+           "spelled": [
+            "F2",
+            "F1"
+           ],
+           "midi": [
+            41,
+            29
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 1.0,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "head on its ledger line (C4)"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "C3"
+           ],
+           "midi": [
+            48
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "F3"
+           ],
+           "midi": [
+            53
+           ]
+          },
+          {
+           "beat": 2.0,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ],
+           "clef": "G2",
+           "note": "treble clef printed before this note; bass clef printed again at the end of the bar"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          },
+          {
+           "beat": 3.0,
+           "dur": "eighth",
+           "spelled": [
+            "C5"
+           ],
+           "midi": [
+            72
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "F4"
+           ],
+           "midi": [
+            65
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b1-1.png",
+          "output/d37/c2_crops/p005_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 576,
+         "x1": 831,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "dur": "eighth",
+           "spelled": [
+            "Fb2",
+            "Fb1"
+           ],
+           "midi": [
+            40,
+            28
+           ],
+           "note": "flats printed before both heads (F-flat: F2 space below the staff, F1 on the 4th ledger)"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "Db3"
+           ],
+           "midi": [
+            49
+           ],
+           "note": "flat printed"
+          },
+          {
+           "beat": 1.0,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "Db3"
+           ],
+           "midi": [
+            49
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 2.0,
+           "dur": "eighth",
+           "spelled": [
+            "Eb2",
+            "Eb1"
+           ],
+           "midi": [
+            39,
+            27
+           ],
+           "note": "no accidentals printed; Eb1 hangs below the 4th ledger"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 3.0,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "Bb2"
+           ],
+           "midi": [
+            46
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b2-2.png",
+          "output/d37/c2_crops/p005_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 831,
+         "x1": 1209,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "Ab1"
+           ],
+           "midi": [
+            32
+           ],
+           "note": "UNSURE timing: 9-note and 8-note groups under one cross-staff beam each (see upper staff); Ab1 on the 3rd ledger below"
+          },
+          {
+           "beat": 0.222,
+           "dur": "eighth",
+           "spelled": [
+            "Ab2"
+           ],
+           "midi": [
+            44
+           ]
+          },
+          {
+           "beat": 0.444,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "Ab3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "Eb3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 2.25,
+           "dur": "eighth",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "C4"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "head on its ledger line"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b3-3.png",
+          "output/d37/c2_crops/p005_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1209,
+         "x1": 1558,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "D1"
+           ],
+           "midi": [
+            26
+           ],
+           "note": "UNSURE timing: 7-note cross-staff group over the first half note; D1 on the 5th ledger below"
+          },
+          {
+           "beat": 0.286,
+           "dur": "eighth",
+           "spelled": [
+            "D2"
+           ],
+           "midi": [
+            38
+           ]
+          },
+          {
+           "beat": 0.571,
+           "dur": "eighth",
+           "spelled": [
+            "A2"
+           ],
+           "midi": [
+            45
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 0.857,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ],
+           "note": "eighth rest at beat 2, then plain eighths; sharp carried"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "A2"
+           ],
+           "midi": [
+            45
+           ],
+           "note": "natural carried (head drawn slightly low, between A2 and G2)"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D2"
+           ],
+           "midi": [
+            38
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p005_s1_b4-4.png",
+          "output/d37/c2_crops/p005_s1_b4-4_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "p050": {
+   "file": "data/scores/rach2/pages/p050.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      2,
+      3
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        307,
+        315,
+        324,
+        332,
+        341
+       ],
+       "spacing": 8.5,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 111,
+         "x1": 472,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "F#5"
+           ],
+           "midi": [
+            78
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "F#5"
+           ],
+           "midi": [
+            78
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G#5"
+           ],
+           "midi": [
+            80
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "E5"
+           ],
+           "midi": [
+            76
+           ],
+           "note": "courtesy natural printed on E5 (E is natural in the key)"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D#5"
+           ],
+           "midi": [
+            75
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b1-1.png",
+          "output/d37/c2_crops/p050_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 472,
+         "x1": 729,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "E5"
+           ],
+           "midi": [
+            76
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "B5"
+           ],
+           "midi": [
+            83
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "A#5"
+           ],
+           "midi": [
+            82
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G#5"
+           ],
+           "midi": [
+            80
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G#5"
+           ],
+           "midi": [
+            80
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "A#5"
+           ],
+           "midi": [
+            82
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b2-2.png",
+          "output/d37/c2_crops/p050_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 729,
+         "x1": 1008,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "F#5"
+           ],
+           "midi": [
+            78
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "G#5"
+           ],
+           "midi": [
+            80
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter.",
+           "spelled": [
+            "E5"
+           ],
+           "midi": [
+            76
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D#5"
+           ],
+           "midi": [
+            75
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b3-3.png",
+          "output/d37/c2_crops/p050_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1008,
+         "x1": 1277,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "D#5",
+            "B4",
+            "D#4"
+           ],
+           "midi": [
+            75,
+            71,
+            63
+           ],
+           "note": "flagged eighth chord in TREBLE clef right after the barline, under an arpeggio line spanning both staves; the bass clef follows it"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ],
+           "clef": "F4",
+           "note": "bass clef printed on the upper staff after the beat-0 chord; triplet eighths from here (no 3 printed, 12 per bar)"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ],
+           "note": "UNSURE: this head sits ~2 px lower than the other D4 heads of the bar (between the C4 and D4 positions); read D#4 (ledger line under the head, same shape as the other D4 heads) - could be C#4"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "sharp printed; shared head: stem-down triplet eighth + stem-up quarter"
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "quarter",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ],
+           "note": "natural printed; shared head stem-down eighth + stem-up quarter"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B#3"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "sharp printed before B3"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b4-4.png",
+          "output/d37/c2_crops/p050_s0_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1277,
+         "x1": 1500,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "G#3"
+           ],
+           "midi": [
+            56
+           ],
+           "note": "shared head: stem-down triplet eighth + stem-up quarter"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B#3"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "G#3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "B#3"
+           ],
+           "midi": [
+            60
+           ],
+           "note": "sharp carried from the earlier B3 in the bar"
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "quarter",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b5-5.png",
+          "output/d37/c2_crops/p050_s0_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        382,
+        390,
+        399,
+        407,
+        416
+       ],
+       "spacing": 8.5,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 111,
+         "x1": 472,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "the lower piano staff carries a TREBLE clef at the start of this system (printed), bars 1-3"
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ],
+           "note": "courtesy natural printed on E4"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b1-1.png",
+          "output/d37/c2_crops/p050_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 472,
+         "x1": 729,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "A#4"
+           ],
+           "midi": [
+            70
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "A#4"
+           ],
+           "midi": [
+            70
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b2-2.png",
+          "output/d37/c2_crops/p050_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 729,
+         "x1": 1008,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "quarter",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "quarter.",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ],
+           "note": "bass clef printed after this note at the end of the bar (in force from bar 4)"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b3-3.png",
+          "output/d37/c2_crops/p050_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1008,
+         "x1": 1277,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "F#3",
+            "B1"
+           ],
+           "midi": [
+            54,
+            35
+           ],
+           "note": "F#3 = eighth beamed up to the upper staff (cross-staff, drawn on the lower staff's 2nd line); B1 whole note below two ledger lines; arpeggio line"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b4-4.png",
+          "output/d37/c2_crops/p050_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1277,
+         "x1": 1500,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "B1"
+           ],
+           "midi": [
+            35
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s0_b5-5.png",
+          "output/d37/c2_crops/p050_s0_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      9,
+      10
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        997,
+        1006,
+        1015,
+        1024,
+        1032
+       ],
+       "spacing": 8.75,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 114,
+         "x1": 451,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ],
+           "note": "upper staff in BASS clef at this system start; triplet eighths with stem-up quarters at 0, 4/3, 8/3"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "quarter",
+           "spelled": [
+            "E#3"
+           ],
+           "midi": [
+            53
+           ],
+           "note": "sharp printed before E3"
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G#3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b1-1.png",
+          "output/d37/c2_crops/p050_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 451,
+         "x1": 717,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ],
+           "note": "courtesy natural printed on E3"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "G#3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "quarter",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "G3"
+           ],
+           "midi": [
+            55
+           ],
+           "note": "natural printed; stem-up quarter + stem-down eighth on one head"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b2-2.png",
+          "output/d37/c2_crops/p050_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 717,
+         "x1": 961,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "D#3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "quarter",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "head sits above the E4 ledger (F4), not on it"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b3-3.png",
+          "output/d37/c2_crops/p050_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 961,
+         "x1": 1225,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "quarter",
+           "spelled": [
+            "D#3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "E4"
+           ],
+           "midi": [
+            64
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "quarter",
+           "spelled": [
+            "E3"
+           ],
+           "midi": [
+            52
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "A#3"
+           ],
+           "midi": [
+            58
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "head sits above the E4 ledger (F4)"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b4-4.png",
+          "output/d37/c2_crops/p050_s1_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1225,
+         "x1": 1501,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "D#3"
+           ],
+           "midi": [
+            51
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "treble clef printed after this note at the end of the bar (for the next system)"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b5-5.png",
+          "output/d37/c2_crops/p050_s1_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1081,
+        1089,
+        1098,
+        1107,
+        1115
+       ],
+       "spacing": 8.5,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 114,
+         "x1": 451,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "B1"
+           ],
+           "midi": [
+            35
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b1-1.png",
+          "output/d37/c2_crops/p050_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 451,
+         "x1": 717,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "B1"
+           ],
+           "midi": [
+            35
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b2-2.png",
+          "output/d37/c2_crops/p050_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 717,
+         "x1": 961,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "F#2",
+            "B1"
+           ],
+           "midi": [
+            42,
+            35
+           ],
+           "note": "F#2 quarter (stem up) tied to the triplet eighth at beat 1; B1 whole"
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ],
+           "note": "natural printed; tied to the quarter at beat 2 (bracketed 3s)"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "tied to the quarter at beat 3"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b3-3.png",
+          "output/d37/c2_crops/p050_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 961,
+         "x1": 1225,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "whole",
+           "spelled": [
+            "F#2",
+            "B1"
+           ],
+           "midi": [
+            42,
+            35
+           ],
+           "note": "as bar 3: F#2 quarter tied to the triplet eighth at beat 1; B1 whole"
+          },
+          {
+           "beat": 1.333,
+           "dur": "quarter",
+           "spelled": [
+            "G2"
+           ],
+           "midi": [
+            43
+           ],
+           "note": "natural printed; tied to the quarter at beat 2"
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "tied to the quarter at beat 3"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b4-4.png",
+          "output/d37/c2_crops/p050_s1_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1225,
+         "x1": 1501,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half",
+           "spelled": [
+            "F#2",
+            "B1"
+           ],
+           "midi": [
+            42,
+            35
+           ],
+           "note": "half-note chord tied to an eighth chord at beat 2, then eighth and quarter rests"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s1_b5-5.png",
+          "output/d37/c2_crops/p050_s1_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 2,
+     "page_staff_indices": [
+      17,
+      18
+     ],
+     "staves": {
+      "upper": {
+       "lines": [
+        1706,
+        1715,
+        1723,
+        1732,
+        1740
+       ],
+       "spacing": 8.5,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 127,
+         "x1": 469,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b1-1.png",
+          "output/d37/c2_crops/p050_s2_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 469,
+         "x1": 725,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "B5"
+           ],
+           "midi": [
+            83
+           ],
+           "note": "Un poco piu mosso: plain eighths in the upper staff (8 per bar) against triplets below; eighth rest at beat 0; lower voice half rest + quarter rest"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "A5"
+           ],
+           "midi": [
+            81
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "B5"
+           ],
+           "midi": [
+            83
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "B5"
+           ],
+           "midi": [
+            83
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "C#6"
+           ],
+           "midi": [
+            85
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "A5",
+            "D5"
+           ],
+           "midi": [
+            81,
+            74
+           ],
+           "note": "D5 natural printed; lower-voice quarter D5 tied into the next bar"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "G#5"
+           ],
+           "midi": [
+            80
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b2-2.png",
+          "output/d37/c2_crops/p050_s2_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 725,
+         "x1": 989,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "A5"
+           ],
+           "midi": [
+            81
+           ],
+           "note": "the lower-voice D5 dotted half here is tied from bar 2 - not an onset"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "B5"
+           ],
+           "midi": [
+            83
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "G#5"
+           ],
+           "midi": [
+            80
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "F#5"
+           ],
+           "midi": [
+            78
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G#5"
+           ],
+           "midi": [
+            80
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "A5"
+           ],
+           "midi": [
+            81
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "F#5",
+            "B4"
+           ],
+           "midi": [
+            78,
+            71
+           ],
+           "note": "B4 = lower-voice quarter, tied into the next bar"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "E#5"
+           ],
+           "midi": [
+            77
+           ],
+           "note": "sharp printed before E5"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b3-3.png",
+          "output/d37/c2_crops/p050_s2_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 989,
+         "x1": 1239,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "half.",
+           "spelled": [
+            "F#5"
+           ],
+           "midi": [
+            78
+           ],
+           "note": "the lower-voice B4 eighth at beat 0 is tied from bar 3 - not an onset"
+          },
+          {
+           "beat": 0.5,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C#5"
+           ],
+           "midi": [
+            73
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "D5"
+           ],
+           "midi": [
+            74
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 3,
+           "dur": "quarter",
+           "spelled": [
+            "E#5",
+            "B4"
+           ],
+           "midi": [
+            77,
+            71
+           ],
+           "note": "sharp printed before E5 (upper-voice quarter)"
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ],
+           "note": "tied into the next bar"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b4-4.png",
+          "output/d37/c2_crops/p050_s2_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1239,
+         "x1": 1505,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F#5"
+           ],
+           "midi": [
+            78
+           ],
+           "note": "A4 on the same stem is tied from bar 4 - not an onset; triplet eighths in this bar"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ],
+           "note": "slashed grace note before this group excluded"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "E#4"
+           ],
+           "midi": [
+            65
+           ],
+           "note": "sharp printed"
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "B4"
+           ],
+           "midi": [
+            71
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b5-5.png",
+          "output/d37/c2_crops/p050_s2_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1817,
+        1826,
+        1834,
+        1843,
+        1851
+       ],
+       "spacing": 8.5,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 127,
+         "x1": 469,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "D#4"
+           ],
+           "midi": [
+            63
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural carried from beat 2"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b1-1.png",
+          "output/d37/c2_crops/p050_s2_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 469,
+         "x1": 725,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ],
+           "note": "triplet eighths beamed in sixes"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "A4"
+           ],
+           "midi": [
+            69
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b2-2.png",
+          "output/d37/c2_crops/p050_s2_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 725,
+         "x1": 989,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "G#3"
+           ],
+           "midi": [
+            56
+           ]
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ],
+           "note": "natural printed (the sign sits slightly high; the head is on the D3 line)"
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "C#3"
+           ],
+           "midi": [
+            49
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b3-3.png",
+          "output/d37/c2_crops/p050_s2_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 989,
+         "x1": 1239,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F#2"
+           ],
+           "midi": [
+            42
+           ]
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#3"
+           ],
+           "midi": [
+            49
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural printed"
+          },
+          {
+           "beat": 1.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 1.667,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "G#4"
+           ],
+           "midi": [
+            68
+           ]
+          },
+          {
+           "beat": 2.333,
+           "dur": "eighth",
+           "spelled": [
+            "F#4"
+           ],
+           "midi": [
+            66
+           ]
+          },
+          {
+           "beat": 2.667,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural carried"
+          },
+          {
+           "beat": 3.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 3.667,
+           "dur": "eighth",
+           "spelled": [
+            "C#3"
+           ],
+           "midi": [
+            49
+           ]
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b4-4.png",
+          "output/d37/c2_crops/p050_s2_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1239,
+         "x1": 1505,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "dur": "eighth",
+           "spelled": [
+            "F#2"
+           ],
+           "midi": [
+            42
+           ],
+           "note": "one triplet group (F#2 C#3 A3), then eighths beamed in pairs from beat 1"
+          },
+          {
+           "beat": 0.333,
+           "dur": "eighth",
+           "spelled": [
+            "C#3"
+           ],
+           "midi": [
+            49
+           ]
+          },
+          {
+           "beat": 0.667,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 1,
+           "dur": "eighth",
+           "spelled": [
+            "D4"
+           ],
+           "midi": [
+            62
+           ],
+           "note": "natural printed; eighths beamed in pairs = plain (duple) eighths, no tuplet number"
+          },
+          {
+           "beat": 1.5,
+           "dur": "eighth",
+           "spelled": [
+            "A3"
+           ],
+           "midi": [
+            57
+           ]
+          },
+          {
+           "beat": 2,
+           "dur": "eighth",
+           "spelled": [
+            "C#4"
+           ],
+           "midi": [
+            61
+           ]
+          },
+          {
+           "beat": 2.5,
+           "dur": "eighth",
+           "spelled": [
+            "F#3"
+           ],
+           "midi": [
+            54
+           ]
+          },
+          {
+           "beat": 3,
+           "dur": "eighth",
+           "spelled": [
+            "B3"
+           ],
+           "midi": [
+            59
+           ]
+          },
+          {
+           "beat": 3.5,
+           "dur": "eighth",
+           "spelled": [
+            "D3"
+           ],
+           "midi": [
+            50
+           ],
+           "note": "natural printed"
+          }
+         ],
+         "crops": [
+          "output/d37/c2_crops/p050_s2_b5-5.png",
+          "output/d37/c2_crops/p050_s2_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ }
+}

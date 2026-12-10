@@ -1,0 +1,3064 @@
+{
+ "generated_by": "scripts/collect_metrics.py",
+ "recognizer": {
+  "v1": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.006864267118870763,
+    "SeqER": 0.10184762773722628,
+    "PA": 0.9942732799623609,
+    "RA": 0.9984709142903352,
+    "NLA": 0.9933176013938204,
+    "source": "output/eval_v1/primus_test.json"
+   },
+   "primus_test_beam_lm": {
+    "n": 1000,
+    "SER": 0.013759391690051598,
+    "SeqER": 0.202,
+    "PA": 0.9904083503773186,
+    "RA": 0.997390507087947,
+    "NLA": 0.9893504478454052,
+    "source": "output/eval_v1/primus_test_beam_lm.json"
+   },
+   "primus_test_aug06": {
+    "n": 8768,
+    "SER": 0.013895722372160788,
+    "SeqER": 0.19844890510948904,
+    "PA": 0.9908116611046589,
+    "RA": 0.9959424295438174,
+    "NLA": 0.9881580688316843,
+    "source": "output/eval_v1/primus_test_aug06.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.1547445604146266,
+    "SeqER": 0.5512089416058394,
+    "PA": 0.8402701061549379,
+    "RA": 0.9322247177858904,
+    "NLA": 0.8185562635802965,
+    "source": "output/eval_v1/camera_test.json"
+   },
+   "camera_test_norm": {
+    "n": 8768,
+    "SER": 0.1450285414029473,
+    "SeqER": 0.5555428832116789,
+    "PA": 0.8457272866935396,
+    "RA": 0.938672792315627,
+    "NLA": 0.8259530480712253,
+    "source": "output/eval_v1/camera_test_norm.json"
+   },
+   "synth_incipits": {
+    "n": 2710,
+    "SER": 0.3139827265770198,
+    "SeqER": 0.9638376383763838,
+    "PA": 0.6811976804530788,
+    "RA": 0.7714072970960536,
+    "NLA": 0.5832712831968231,
+    "source": "output/eval_v1/synth_incipits.json"
+   },
+   "synth_incipits_heldout": {
+    "n": 598,
+    "SER": 0.41121374588204895,
+    "SeqER": 0.9732441471571907,
+    "PA": 0.5301550222977277,
+    "RA": 0.6976003397748991,
+    "NLA": 0.45052028031429175,
+    "source": "output/eval_heldout/v1_synth_incipits.json"
+   },
+   "synth_incipits_cont_heldout": {
+    "n": 193,
+    "SER": 0.5502742230347349,
+    "SeqER": 1.0,
+    "PA": 0.35688816855753647,
+    "RA": 0.6658022690437602,
+    "NLA": 0.2991896272285251,
+    "source": "output/eval_heldout/v1_synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [
+    {
+     "epoch": 0,
+     "SER": 0.10121840508385493,
+     "PA": 0.8793421468411732,
+     "RA": 0.9806068533719383,
+     "NLA": 0.8678341257651805
+    },
+    {
+     "epoch": 1,
+     "SER": 0.013354675330880597,
+     "PA": 0.9871960720900832,
+     "RA": 0.9963837356304942,
+     "NLA": 0.9847999294387441
+    },
+    {
+     "epoch": 2,
+     "SER": 0.007578001815662478,
+     "PA": 0.9939362312023168,
+     "RA": 0.9981477942581622,
+     "NLA": 0.9926573272377144
+    },
+    {
+     "epoch": 3,
+     "SER": 0.0069520760667017055,
+     "PA": 0.9943844587691381,
+     "RA": 0.998522612843713,
+     "NLA": 0.9934730358468515
+    }
+   ]
+  },
+  "v2": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.00563662853184934,
+    "SeqER": 0.09010036496350365,
+    "PA": 0.9958758490898932,
+    "RA": 0.9987502572999677,
+    "NLA": 0.9950598406210486,
+    "source": "output/eval_v2/primus_test.json"
+   },
+   "primus_test_beam_lm": {
+    "n": 1000,
+    "SER": 0.01013849914003802,
+    "SeqER": 0.165,
+    "PA": 0.9942873263276677,
+    "RA": 0.9990126243035475,
+    "NLA": 0.9935115311375978,
+    "source": "output/eval_v2/primus_test_beam_lm.json"
+   },
+   "primus_test_aug06": {
+    "n": 8768,
+    "SER": 0.007714538202488715,
+    "SeqER": 0.13001824817518248,
+    "PA": 0.9955891758375053,
+    "RA": 0.9983826978070852,
+    "NLA": 0.9944497129288608,
+    "source": "output/eval_v2/primus_test_aug06.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.012691967804342114,
+    "SeqER": 0.16902372262773724,
+    "PA": 0.9894843588104318,
+    "RA": 0.9940771440958827,
+    "NLA": 0.9864200524679791,
+    "source": "output/eval_v2/camera_test.json"
+   },
+   "camera_test_norm": {
+    "n": 8768,
+    "SER": 0.012677637392820464,
+    "SeqER": 0.1707344890510949,
+    "PA": 0.9895797355986508,
+    "RA": 0.9939815257089527,
+    "NLA": 0.9864125043172817,
+    "source": "output/eval_v2/camera_test_norm.json"
+   },
+   "synth_incipits_heldout": {
+    "n": 2941,
+    "SER": 0.06190774078450453,
+    "SeqER": 0.7198231893913635,
+    "PA": 0.9295236302014687,
+    "RA": 0.9667859160233477,
+    "NLA": 0.910751270947091,
+    "source": "output/eval_heldout/v2_synth_incipits.json"
+   },
+   "synth_incipits_cont_heldout": {
+    "n": 1000,
+    "SER": 0.10090502444606263,
+    "SeqER": 1.0,
+    "PA": 0.9201740076128331,
+    "RA": 0.9604132680804786,
+    "NLA": 0.9015225666122892,
+    "source": "output/eval_heldout/v2_synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [
+    {
+     "epoch": 0,
+     "SER": 0.006956854125854078,
+     "PA": 0.995023888276369,
+     "RA": 0.998228592429254,
+     "NLA": 0.9936934950385887
+    },
+    {
+     "epoch": 1,
+     "SER": 0.00627836972621721,
+     "PA": 0.9955531381614248,
+     "RA": 0.9985299630285702,
+     "NLA": 0.9944726609874238
+    },
+    {
+     "epoch": 2,
+     "SER": 0.005748005160303884,
+     "PA": 0.9959427277805545,
+     "RA": 0.9987357774968394,
+     "NLA": 0.9950680622115073
+    },
+    {
+     "epoch": 3,
+     "SER": 0.005566438912513737,
+     "PA": 0.9962440555379968,
+     "RA": 0.998816620237999,
+     "NLA": 0.9954134846491389
+    },
+    {
+     "epoch": 4,
+     "SER": 0.005399206842180706,
+     "PA": 0.9963028026666862,
+     "RA": 0.9989415578210792,
+     "NLA": 0.9955677733757691
+    },
+    {
+     "epoch": 5,
+     "SER": 0.005360982368961728,
+     "PA": 0.9963175303197354,
+     "RA": 0.9989195148842337,
+     "NLA": 0.9955825064314591
+    }
+   ]
+  },
+  "v3": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.005426449162865127,
+    "SeqER": 0.08793339416058395,
+    "PA": 0.9961405572300228,
+    "RA": 0.9987723296331692,
+    "NLA": 0.9952878041608468,
+    "source": "output/eval_v3/primus_test.json"
+   },
+   "primus_test_beam_lm": {
+    "n": 1000,
+    "SER": 0.01000271566941251,
+    "SeqER": 0.16,
+    "PA": 0.9941462726567459,
+    "RA": 0.9990126243035475,
+    "NLA": 0.9933704774666761,
+    "source": "output/eval_v3/primus_test_beam_lm.json"
+   },
+   "primus_test_aug06": {
+    "n": 8768,
+    "SER": 0.0068833743342329645,
+    "SeqER": 0.11530565693430657,
+    "PA": 0.9958244811844359,
+    "RA": 0.998404775382082,
+    "NLA": 0.9946850350287803,
+    "source": "output/eval_v3/primus_test_aug06.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.012061429697389476,
+    "SeqER": 0.166514598540146,
+    "PA": 0.9898373834385357,
+    "RA": 0.9944079890070323,
+    "NLA": 0.9870083108599645,
+    "source": "output/eval_v3/camera_test.json"
+   },
+   "camera_test_norm": {
+    "n": 8768,
+    "SER": 0.012190403401084335,
+    "SeqER": 0.16662864963503649,
+    "PA": 0.9898082900412224,
+    "RA": 0.9943420211476145,
+    "NLA": 0.9869205164191607,
+    "source": "output/eval_v3/camera_test_norm.json"
+   },
+   "synth_incipits": {
+    "n": 2941,
+    "SER": 0.034846273255948655,
+    "SeqER": 0.5212512750765046,
+    "PA": 0.9561547302771655,
+    "RA": 0.9866033576394777,
+    "NLA": 0.9474874229834379,
+    "source": "output/eval_v3/synth_incipits.json"
+   },
+   "synth_incipits_cont": {
+    "n": 1000,
+    "SER": 0.03779604008460765,
+    "SeqER": 0.547,
+    "PA": 0.9543525571273123,
+    "RA": 0.9857997823721436,
+    "NLA": 0.9453210010881393,
+    "source": "output/eval_v3/synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [
+    {
+     "epoch": 0,
+     "SER": 0.0052988675999808875,
+     "PA": 0.9964277576461422,
+     "RA": 0.9988827554778058,
+     "NLA": 0.9956706774764974
+    },
+    {
+     "epoch": 1,
+     "SER": 0.005193750298628697,
+     "PA": 0.996376278960367,
+     "RA": 0.998963601081971,
+     "NLA": 0.9957073973891568
+    },
+    {
+     "epoch": 2,
+     "SER": 0.005136413588800229,
+     "PA": 0.9964350817358579,
+     "RA": 0.9989709514289075,
+     "NLA": 0.9957882512054569
+    }
+   ]
+  },
+  "v4": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.005292698655329719,
+    "SeqER": 0.08565237226277372,
+    "PA": 0.9961699061957833,
+    "RA": 0.9988458258593819,
+    "NLA": 0.9953612491545858,
+    "source": "output/eval_v4/primus_test.json"
+   },
+   "primus_test_greedy": {
+    "n": 8768,
+    "SER": 0.005364350712937973,
+    "SeqER": 0.08633667883211679,
+    "PA": 0.9961699061957833,
+    "RA": 0.9988458258593819,
+    "NLA": 0.9953612491545858,
+    "source": "output/eval_v4/primus_test_greedy.json"
+   },
+   "primus_val": {
+    "n": 8768,
+    "SER": 0.004945291222705337,
+    "SeqER": 0.08074817518248176,
+    "PA": 0.9965233114539614,
+    "RA": 0.9989930098714433,
+    "NLA": 0.9958911862637726,
+    "source": "output/eval_v4/primus_val.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.011870357543767465,
+    "SeqER": 0.16172445255474452,
+    "PA": 0.9900945718547693,
+    "RA": 0.9944814714116704,
+    "NLA": 0.9871993651120239,
+    "source": "output/eval_v4/camera_test.json"
+   },
+   "synth_incipits": {
+    "n": 2941,
+    "SER": 0.030328305646301058,
+    "SeqER": 0.47398843930635837,
+    "PA": 0.9612036478745855,
+    "RA": 0.9893164003617727,
+    "NLA": 0.9539681941513416,
+    "source": "output/eval_v4/synth_incipits.json"
+   },
+   "synth_incipits_cont": {
+    "n": 1000,
+    "SER": 0.031901244842054165,
+    "SeqER": 0.478,
+    "PA": 0.9606616246803417,
+    "RA": 0.9893356548234398,
+    "NLA": 0.9533706948147342,
+    "source": "output/eval_v4/synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [
+    {
+     "epoch": 1,
+     "SER": 0.004945291222705337,
+     "PA": 0.9965233114539614,
+     "RA": 0.9989930098714433,
+     "NLA": 0.9958911862637726
+    }
+   ],
+   "validation_SER": {
+    "SER": 0.004945291222705337,
+    "source": "output/eval_v4/primus_val.json",
+    "note": "standalone evaluator on the validation split (greedy decode, the metric the trainer logs per epoch)"
+   },
+   "verdict": {
+    "adopted": true,
+    "design_iteration": null,
+    "source": "output/eval_v4/verdict.json"
+   }
+  },
+  "v5": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.005211492990040364,
+    "SeqER": 0.08508211678832117,
+    "PA": 0.9962728261828447,
+    "RA": 0.9988458258593819,
+    "NLA": 0.9954494662863528,
+    "source": "output/eval_v5/primus_test.json"
+   },
+   "primus_test_greedy": {
+    "n": 8768,
+    "SER": 0.005249707420764766,
+    "SeqER": 0.08519616788321167,
+    "PA": 0.9962728261828447,
+    "RA": 0.9988458258593819,
+    "NLA": 0.9954494662863528,
+    "source": "output/eval_v5/primus_test_greedy.json"
+   },
+   "primus_val": {
+    "n": 8768,
+    "SER": 0.0049835156959243156,
+    "SeqER": 0.08086222627737226,
+    "PA": 0.9965012605752339,
+    "RA": 0.9990077104572618,
+    "NLA": 0.9958544347992268,
+    "source": "output/eval_v5/primus_val.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.011903795170651318,
+    "SeqER": 0.16218065693430658,
+    "PA": 0.9899473854384057,
+    "RA": 0.9945548337791364,
+    "NLA": 0.9871843861144587,
+    "source": "output/eval_v5/camera_test.json"
+   },
+   "synth_incipits": {
+    "n": 2941,
+    "SER": 0.027513264289520632,
+    "SeqER": 0.449166950017001,
+    "PA": 0.9647870075550615,
+    "RA": 0.9902029127494019,
+    "NLA": 0.9581551331085028,
+    "source": "output/eval_v5/synth_incipits.json"
+   },
+   "synth_incipits_cont": {
+    "n": 1000,
+    "SER": 0.02850306876105274,
+    "SeqER": 0.439,
+    "PA": 0.9650125149635433,
+    "RA": 0.990858635324845,
+    "NLA": 0.9583741429970617,
+    "source": "output/eval_v5/synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [
+    {
+     "epoch": 0,
+     "SER": 0.0050551865832099,
+     "PA": 0.9964865599894156,
+     "RA": 0.9989562584068975,
+     "NLA": 0.9958103330417717
+    },
+    {
+     "epoch": 1,
+     "SER": 0.004988293755076688,
+     "PA": 0.9965012605752339,
+     "RA": 0.9990077104572618,
+     "NLA": 0.9958544347992268
+    }
+   ],
+   "validation_SER": {
+    "SER": 0.0049835156959243156,
+    "source": "output/eval_v5/primus_val.json",
+    "note": "standalone evaluator on the validation split (greedy decode, the metric the trainer logs per epoch)"
+   },
+   "verdict": {
+    "adopted": true,
+    "design_iteration": null,
+    "source": "output/eval_v5/verdict.json"
+   }
+  },
+  "v6": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.0051398409324321095,
+    "SeqER": 0.08131843065693431,
+    "PA": 0.9962360413741389,
+    "RA": 0.9988384658928007,
+    "NLA": 0.9954567843148787,
+    "source": "output/eval_v6/primus_test.json"
+   },
+   "primus_test_greedy": {
+    "n": 8768,
+    "SER": 0.00514461773627266,
+    "SeqER": 0.08177463503649635,
+    "PA": 0.9962360413741389,
+    "RA": 0.9988384658928007,
+    "NLA": 0.9954567843148787,
+    "source": "output/eval_v6/primus_test_greedy.json"
+   },
+   "primus_val": {
+    "n": 8768,
+    "SER": 0.0049022886903339865,
+    "SeqER": 0.07994981751824817,
+    "PA": 0.9965306872473355,
+    "RA": 0.9989562660786475,
+    "NLA": 0.995891216464535,
+    "source": "output/eval_v6/primus_val.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.011731830232391507,
+    "SeqER": 0.15989963503649635,
+    "PA": 0.9902634382922438,
+    "RA": 0.9946430539736194,
+    "NLA": 0.9874269757871919,
+    "source": "output/eval_v6/camera_test.json"
+   },
+   "synth_incipits": {
+    "n": 2941,
+    "SER": 0.02359769236115938,
+    "SeqER": 0.41686501190071407,
+    "PA": 0.9692562730766333,
+    "RA": 0.9920880114535453,
+    "NLA": 0.9640004521136313,
+    "source": "output/eval_v6/synth_incipits.json"
+   },
+   "synth_incipits_cont": {
+    "n": 1000,
+    "SER": 0.02552099587364333,
+    "SeqER": 0.404,
+    "PA": 0.9686615886833515,
+    "RA": 0.9921109902067464,
+    "NLA": 0.9627856365614799,
+    "source": "output/eval_v6/synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [
+    {
+     "epoch": 0,
+     "SER": 0.00493095704524822,
+     "PA": 0.9965454131171398,
+     "RA": 0.9989489235654276,
+     "NLA": 0.9959132972194251
+    },
+    {
+     "epoch": 1,
+     "SER": 0.004907066749486358,
+     "PA": 0.9965233370084527,
+     "RA": 0.9989562660786475,
+     "NLA": 0.995891216464535
+    }
+   ],
+   "validation_SER": {
+    "SER": 0.0049022886903339865,
+    "source": "output/eval_v6/primus_val.json",
+    "note": "standalone evaluator on the validation split (greedy decode, the metric the trainer logs per epoch)"
+   },
+   "verdict": {
+    "adopted": false,
+    "design_iteration": null,
+    "source": "output/eval_v6/verdict.json"
+   }
+  },
+  "v7": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.004948768778810098,
+    "SeqER": 0.07983576642335767,
+    "PA": 0.9967359421291361,
+    "RA": 0.9986620303322135,
+    "NLA": 0.9959125761797291,
+    "source": "output/eval_v7/primus_test.json"
+   },
+   "primus_test_greedy": {
+    "n": 8768,
+    "SER": 0.004996536817215601,
+    "SeqER": 0.08063412408759124,
+    "PA": 0.9967359421291361,
+    "RA": 0.9986620303322135,
+    "NLA": 0.9959125761797291,
+    "source": "output/eval_v7/primus_test_greedy.json"
+   },
+   "primus_val": {
+    "n": 8768,
+    "SER": 0.004644273496105882,
+    "SeqER": 0.07687043795620438,
+    "PA": 0.9969349278568751,
+    "RA": 0.9989562584068975,
+    "NLA": 0.9963689553028688,
+    "source": "output/eval_v7/primus_val.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.011430891590436839,
+    "SeqER": 0.15864507299270073,
+    "PA": 0.9908649959579628,
+    "RA": 0.9944807819504666,
+    "NLA": 0.9880796648783714,
+    "source": "output/eval_v7/camera_test.json"
+   },
+   "synth_incipits": {
+    "n": 2941,
+    "SER": 0.02458237760941591,
+    "SeqER": 0.42604556273376404,
+    "PA": 0.9684226392343055,
+    "RA": 0.992049137086442,
+    "NLA": 0.9625442761323385,
+    "source": "output/eval_v7/synth_incipits.json"
+   },
+   "synth_incipits_cont": {
+    "n": 1000,
+    "SER": 0.025312944276847323,
+    "SeqER": 0.407,
+    "PA": 0.9687670040265535,
+    "RA": 0.9924366089890087,
+    "NLA": 0.9629992382196104,
+    "source": "output/eval_v7/synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [],
+   "validation_SER": {
+    "SER": 0.004644273496105882,
+    "source": "output/eval_v7/primus_val.json",
+    "note": "standalone evaluator on the validation split (greedy decode, the metric the trainer logs per epoch)"
+   },
+   "verdict": {
+    "adopted": true,
+    "design_iteration": "D30",
+    "source": "output/eval_v7/verdict.json"
+   },
+   "best_pt_provenance": {
+    "packaged_from": "runs/crnn_v7/last.pt",
+    "epoch": 1,
+    "epochs": 2,
+    "has_ema": true,
+    "why": "trainer validation crashed twice with torch.AcceleratorError: CUDA error: out of memory (runs/crnn_v7/train.log, train_resume1.log); an Ollama llama-server was resident on the GPU; no epoch selection took place",
+    "source": "runs/crnn_v7/best_pt_provenance.json"
+   }
+  },
+  "v8": {
+   "primus_test": {
+    "n": 8768,
+    "SER": 0.004901000740404595,
+    "SeqER": 0.07823905109489052,
+    "PA": 0.9967359661246215,
+    "RA": 0.9988090687211456,
+    "NLA": 0.9960008233598965,
+    "source": "output/eval_v8/primus_test.json"
+   },
+   "primus_test_greedy": {
+    "n": 8768,
+    "SER": 0.0049057775442451455,
+    "SeqER": 0.07835310218978102,
+    "PA": 0.9967359661246215,
+    "RA": 0.9988090687211456,
+    "NLA": 0.9960008233598965,
+    "source": "output/eval_v8/primus_test_greedy.json"
+   },
+   "primus_val": {
+    "n": 8768,
+    "SER": 0.004563046490515553,
+    "SeqER": 0.07481751824817519,
+    "PA": 0.9970599044468945,
+    "RA": 0.9989268651231165,
+    "NLA": 0.9964718853362734,
+    "source": "output/eval_v8/primus_val.json"
+   },
+   "camera_test": {
+    "n": 8768,
+    "SER": 0.011254149848336477,
+    "SeqER": 0.1539689781021898,
+    "PA": 0.9909760954711463,
+    "RA": 0.9946650206124203,
+    "NLA": 0.9882645150386161,
+    "source": "output/eval_v8/camera_test.json"
+   },
+   "synth_incipits": {
+    "n": 2941,
+    "SER": 0.02223071754593267,
+    "SeqER": 0.3998639918395104,
+    "PA": 0.9713042167539662,
+    "RA": 0.9931604928967103,
+    "NLA": 0.9661981384482043,
+    "source": "output/eval_v8/synth_incipits.json"
+   },
+   "synth_incipits_cont": {
+    "n": 1000,
+    "SER": 0.024168660494469293,
+    "SeqER": 0.39,
+    "PA": 0.9697480820501659,
+    "RA": 0.9939060884705371,
+    "NLA": 0.9650688285543283,
+    "source": "output/eval_v8/synth_incipits_cont.json"
+   },
+   "validation_per_epoch": [
+    {
+     "epoch": 0,
+     "SER": 0.004615605141191648,
+     "PA": 0.9969496284426934,
+     "RA": 0.9988680548919875,
+     "NLA": 0.9963469044241413
+    },
+    {
+     "epoch": 1,
+     "SER": 0.004567824549667925,
+     "PA": 0.9970599044468945,
+     "RA": 0.9989268651231165,
+     "NLA": 0.9964718853362734
+    }
+   ],
+   "validation_SER": {
+    "SER": 0.004563046490515553,
+    "source": "output/eval_v8/primus_val.json",
+    "note": "standalone evaluator on the validation split (greedy decode, the metric the trainer logs per epoch)"
+   },
+   "verdict": {
+    "adopted": true,
+    "design_iteration": "D35",
+    "source": "output/eval_v8/verdict.json"
+   },
+   "run": {
+    "epochs_validated": 2,
+    "val_SER_per_epoch": [
+     0.004615605141191648,
+     0.004567824549667925
+    ],
+    "best_epoch_kept_by_the_trainer": 1,
+    "best_pt_provenance_file": "none written - the trainer kept the better of its two validations itself; the D30 recovery was not needed",
+    "incident": {
+     "crash": {
+      "error": "RuntimeError: cuDNN error: CUDNN_STATUS_INTERNAL_ERROR",
+      "log": "train.log"
+     },
+     "last_iteration_logged_before_crash": {
+      "epoch": 1,
+      "iteration": 4200,
+      "of": 5324,
+      "log": "train.log"
+     },
+     "ms_per_it": {
+      "train.log:epoch 0": [
+       421,
+       523
+      ],
+      "train.log:epoch 1": [
+       697,
+       965
+      ],
+      "train_resume1.log:epoch 1": [
+       348,
+       442
+      ]
+     },
+     "resumed": {
+      "from": "runs/crnn_v8/last.pt",
+      "epoch": 1,
+      "log": "train_resume1.log"
+     },
+     "saved_best": [
+      {
+       "val_SER_pct": 0.462,
+       "log": "train.log"
+      },
+      {
+       "val_SER_pct": 0.457,
+       "log": "train_resume1.log"
+      }
+     ],
+     "epochs_logged": [
+      {
+       "epoch": 0,
+       "val_SER_pct": 0.462,
+       "log": "train.log"
+      },
+      {
+       "epoch": 1,
+       "val_SER_pct": 0.457,
+       "log": "train_resume1.log"
+      }
+     ],
+     "save_every": 1000,
+     "epochs": 2,
+     "init": "runs/crnn_v7/best.pt",
+     "resume": "runs/crnn_v8/last.pt"
+    },
+    "source": [
+     "runs/crnn_v8/log.csv",
+     "runs/crnn_v8/train.log",
+     "runs/crnn_v8/train_resume1.log"
+    ]
+   }
+  }
+ },
+ "detector": {
+  "detector_synth_heldout": {
+   "pages": 40,
+   "photo": 0.0,
+   "precision": 0.9875187219171243,
+   "recall": 0.9821251241310824,
+   "tp": 1978,
+   "fp": 25,
+   "fn": 36,
+   "source": "output/eval_heldout/detector_synth.json"
+  },
+  "detector_synth_photo04_heldout": {
+   "pages": 40,
+   "photo": 0.4,
+   "precision": 0.9860349127182045,
+   "recall": 0.9816285998013903,
+   "tp": 1977,
+   "fp": 28,
+   "fn": 37,
+   "source": "output/eval_heldout/detector_synth_photo04.json"
+  },
+  "detector_synth_photo_heldout": {
+   "pages": 40,
+   "photo": 0.8,
+   "precision": 0.9901859504132231,
+   "recall": 0.951837140019861,
+   "tp": 1917,
+   "fp": 19,
+   "fn": 97,
+   "source": "output/eval_heldout/detector_synth_photo.json"
+  },
+  "detector_corpus_photo_heldout": {
+   "pages": 40,
+   "photo": 0.8,
+   "precision": 0.986857825567503,
+   "recall": 0.986857825567503,
+   "tp": 826,
+   "fp": 11,
+   "fn": 11,
+   "source": "output/eval_heldout/detector_corpus_photo.json"
+  },
+  "detector_corpus_heldout": {
+   "pages": 40,
+   "photo": 0.0,
+   "precision": 0.9856801909307876,
+   "recall": 0.986857825567503,
+   "tp": 826,
+   "fp": 12,
+   "fn": 11,
+   "source": "output/eval_v3/detector_corpus.json"
+  },
+  "v1_validation": {
+   "epochs": 12,
+   "mAP50": 0.9519,
+   "mAP50_95": 0.87784,
+   "precision": 0.93371,
+   "recall": 0.94151
+  },
+  "v2_validation_cancelled": [
+   {
+    "epoch": 1,
+    "mAP50": 0.94792,
+    "mAP50_95": 0.85581
+   },
+   {
+    "epoch": 2,
+    "mAP50": 0.94396,
+    "mAP50_95": 0.85954
+   },
+   {
+    "epoch": 3,
+    "mAP50": 0.95022,
+    "mAP50_95": 0.86584
+   },
+   {
+    "epoch": 4,
+    "mAP50": 0.95773,
+    "mAP50_95": 0.87691
+   },
+   {
+    "epoch": 5,
+    "mAP50": 0.95575,
+    "mAP50_95": 0.87947
+   }
+  ]
+ },
+ "page_analysis": {
+  "before_fixes": {
+   "synth_clean": {
+    "pages": 40,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis/synth_clean.json",
+    "staves": 321,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "synth_photo": {
+    "pages": 40,
+    "photo": 0.8,
+    "staff_recall": 0.881619937694704,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.85,
+    "part_count_acc": 0.85,
+    "source": "output/eval_page_analysis/synth_photo.json",
+    "staves": 283,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "corpus_clean": {
+    "pages": 40,
+    "photo": 0.0,
+    "staff_recall": 0.9838709677419355,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.95,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis/corpus_clean.json",
+    "staves": 488,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "corpus_photo": {
+    "pages": 40,
+    "photo": 0.8,
+    "staff_recall": 0.8669354838709677,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.875,
+    "part_count_acc": 0.95,
+    "source": "output/eval_page_analysis/corpus_photo.json",
+    "staves": 430,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   }
+  },
+  "final_pipeline": {
+   "synth_clean": {
+    "pages": 40,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis_v2/synth_clean.json",
+    "staves": 321,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "synth_photo": {
+    "pages": 40,
+    "photo": 0.8,
+    "staff_recall": 0.9626168224299065,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.975,
+    "part_count_acc": 0.975,
+    "source": "output/eval_page_analysis_v2/synth_photo.json",
+    "staves": 309,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "corpus_clean": {
+    "pages": 40,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis_v2/corpus_clean.json",
+    "staves": 496,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "corpus_photo": {
+    "pages": 40,
+    "photo": 0.8,
+    "staff_recall": 0.9758064516129032,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis_v2/corpus_photo.json",
+    "staves": 484,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   }
+  },
+  "final_pipeline_v4": {
+   "synth_clean": {
+    "pages": 40,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis_v4/synth_clean.json",
+    "staves": 321,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "synth_photo": {
+    "pages": 40,
+    "photo": 0.8,
+    "staff_recall": 0.9626168224299065,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.975,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis_v4/synth_photo.json",
+    "staves": 309,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   },
+   "corpus_clean": {
+    "pages": 40,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_page_analysis_v4/corpus_clean.json",
+    "staves": 496,
+    "staff_SER": 1.0,
+    "staff_PA": 0.0,
+    "staff_RA": 0.0,
+    "staff_NLA": 0.0,
+    "part_SER": 1.0
+   }
+  }
+ },
+ "page_recognition": {
+  "v1_old_pipeline": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_v1/pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.47463976945244957,
+    "staff_PA": 0.5387450636243967,
+    "staff_RA": 0.7230364194822291,
+    "staff_NLA": 0.45686704695041686,
+    "part_SER": 0.4817589378159449
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8714499252615845,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.875,
+    "part_count_acc": 0.925,
+    "source": "output/eval_v1/pages_photo.json",
+    "staves": 583,
+    "staff_SER": 0.54821699294707,
+    "staff_PA": 0.4259148170365927,
+    "staff_RA": 0.6784643071385723,
+    "staff_NLA": 0.35962807438512295,
+    "part_SER": 0.5958949996954748
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9791894852135816,
+    "staff_precision": 0.9813391877058177,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_v1/corpus_clean.json",
+    "staves": 894,
+    "staff_SER": 0.19639913232104123,
+    "staff_PA": 0.8396835443037974,
+    "staff_RA": 0.915126582278481,
+    "staff_NLA": 0.8082278481012658,
+    "part_SER": 0.1963898916967509
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8981380065717415,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.9,
+    "part_count_acc": 0.95,
+    "source": "output/eval_v1/corpus_photo.json",
+    "staves": 820,
+    "staff_SER": 0.27683106279963926,
+    "staff_PA": 0.7292618750865532,
+    "staff_RA": 0.8716244287494807,
+    "staff_NLA": 0.6996953330563633,
+    "part_SER": 0.31958483754512634
+   }
+  },
+  "v2_old_pipeline": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_v2/pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.21406340057636888,
+    "staff_PA": 0.85741037988229,
+    "staff_RA": 0.8618690922061708,
+    "staff_NLA": 0.7537899054752988,
+    "part_SER": 0.21371581704123271
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8056801195814649,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.8375,
+    "part_count_acc": 0.9125,
+    "source": "output/eval_v2/pages_photo.json",
+    "staves": 539,
+    "staff_SER": 0.2274221206058874,
+    "staff_PA": 0.8415294507680406,
+    "staff_RA": 0.8525803956238258,
+    "staff_NLA": 0.7390871919549121,
+    "part_SER": 0.4094646446190389
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9791894852135816,
+    "staff_precision": 0.9813391877058177,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_v2/corpus_clean.json",
+    "staves": 894,
+    "staff_SER": 0.16303687635574837,
+    "staff_PA": 0.8826320784561847,
+    "staff_RA": 0.9226826953495729,
+    "staff_NLA": 0.8434672571970895,
+    "part_SER": 0.16074007220216607
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8444687842278203,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.85,
+    "part_count_acc": 0.925,
+    "source": "output/eval_v2/corpus_photo.json",
+    "staves": 771,
+    "staff_SER": 0.1426773397774757,
+    "staff_PA": 0.9066015393724097,
+    "staff_RA": 0.9362048549437537,
+    "staff_NLA": 0.8712255772646537,
+    "part_SER": 0.21638086642599277
+   }
+  },
+  "v3": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_v3/pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.11901584169906575,
+    "staff_PA": 0.9490406068719321,
+    "staff_RA": 0.8823739402052655,
+    "staff_NLA": 0.8476572958500669,
+    "part_SER": 0.12413035518125229
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8729446935724963,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.85,
+    "part_count_acc": 0.9125,
+    "source": "output/eval_v3/pages_photo.json",
+    "staves": 584,
+    "staff_SER": 0.11555911395783293,
+    "staff_PA": 0.9573726816272159,
+    "staff_RA": 0.8875909416948458,
+    "staff_NLA": 0.8553130443693001,
+    "part_SER": 0.2209202978152081
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9791894852135816,
+    "staff_precision": 0.9813391877058177,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_v3/corpus_clean.json",
+    "staves": 894,
+    "staff_SER": 0.0935682742337458,
+    "staff_PA": 0.9316844835220444,
+    "staff_RA": 0.9326333101397938,
+    "staff_NLA": 0.8959453475868177,
+    "part_SER": 0.10149712786647971
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8105147864184009,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.85,
+    "part_count_acc": 0.8875,
+    "source": "output/eval_v3/corpus_photo.json",
+    "staves": 740,
+    "staff_SER": 0.09562364396465048,
+    "staff_PA": 0.9352977381135559,
+    "staff_RA": 0.9297584243729805,
+    "staff_NLA": 0.9033697491921834,
+    "part_SER": 0.21434709846668779
+   }
+  },
+  "v3_final_pipeline": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_v3_pages2/pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.11907386990077178,
+    "staff_PA": 0.9490406068719321,
+    "staff_RA": 0.8822846943328871,
+    "staff_NLA": 0.8475680499776885,
+    "part_SER": 0.12419138288783108
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9671150971599403,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.975,
+    "part_count_acc": 0.975,
+    "source": "output/eval_v3_pages2/pages_photo.json",
+    "staves": 647,
+    "staff_SER": 0.1257266135314916,
+    "staff_PA": 0.939268651231165,
+    "staff_RA": 0.8812936420433664,
+    "staff_NLA": 0.8422454979786843,
+    "part_SER": 0.15806176003905772
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9879518072289156,
+    "staff_precision": 0.9815016322089227,
+    "system_count_acc": 0.9875,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_v3_pages2/corpus_clean.json",
+    "staves": 902,
+    "staff_SER": 0.09387416495655591,
+    "staff_PA": 0.9315925902509957,
+    "staff_RA": 0.9324144907378138,
+    "staff_NLA": 0.8957450844028577,
+    "part_SER": 0.10104482337509611
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9069003285870756,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.95,
+    "part_count_acc": 0.95,
+    "source": "output/eval_v3_pages2/corpus_photo.json",
+    "staves": 828,
+    "staff_SER": 0.08263800499693584,
+    "staff_PA": 0.9449749261523666,
+    "staff_RA": 0.9442192759497149,
+    "staff_NLA": 0.9125506629113141,
+    "part_SER": 0.1294043149848478
+   }
+  },
+  "v7_page_analysis_D33": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_d33/pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.03307607497243661,
+    "staff_PA": 0.9683702644746247,
+    "staff_RA": 0.9816833452466047,
+    "staff_NLA": 0.9552358827734095,
+    "part_SER": 0.03441962651043574
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9910313901345291,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.9875,
+    "part_count_acc": 1.0,
+    "source": "output/eval_d33/pages_photo.json",
+    "staves": 663,
+    "staff_SER": 0.04200940070505288,
+    "staff_PA": 0.9577260794785915,
+    "staff_RA": 0.9792703901511722,
+    "staff_NLA": 0.9442382547297908,
+    "part_SER": 0.04876113755645063
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9912376779846659,
+    "staff_precision": 0.984766050054407,
+    "system_count_acc": 0.9875,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_d33/corpus_clean.json",
+    "staves": 905,
+    "staff_SER": 0.05427030787963124,
+    "staff_PA": 0.9492616433169254,
+    "staff_RA": 0.9574024990533889,
+    "staff_NLA": 0.9295090243594598,
+    "part_SER": 0.06562938169976028
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9507119386637459,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_d33/corpus_photo.json",
+    "staves": 868,
+    "staff_SER": 0.05421142908729801,
+    "staff_PA": 0.9447872899159664,
+    "staff_RA": 0.9637605042016807,
+    "staff_NLA": 0.9289653361344538,
+    "part_SER": 0.06933827852910579
+   }
+  },
+  "v7_page_analysis_D34": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_d34/pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.03307607497243661,
+    "staff_PA": 0.9683702644746247,
+    "staff_RA": 0.9816833452466047,
+    "staff_NLA": 0.9552358827734095,
+    "part_SER": 0.03441962651043574
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9910313901345291,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.9875,
+    "part_count_acc": 1.0,
+    "source": "output/eval_d34/pages_photo.json",
+    "staves": 663,
+    "staff_SER": 0.04200940070505288,
+    "staff_PA": 0.9577260794785915,
+    "staff_RA": 0.9792703901511722,
+    "staff_NLA": 0.9442382547297908,
+    "part_SER": 0.04876113755645063
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9912376779846659,
+    "staff_precision": 0.984766050054407,
+    "system_count_acc": 0.9875,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_d34/corpus_clean.json",
+    "staves": 905,
+    "staff_SER": 0.05427030787963124,
+    "staff_PA": 0.9492616433169254,
+    "staff_RA": 0.9574024990533889,
+    "staff_NLA": 0.9295090243594598,
+    "part_SER": 0.06562938169976028
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9507119386637459,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_d34/corpus_photo.json",
+    "staves": 868,
+    "staff_SER": 0.05421142908729801,
+    "staff_PA": 0.9447872899159664,
+    "staff_RA": 0.9637605042016807,
+    "staff_NLA": 0.9289653361344538,
+    "part_SER": 0.06933827852910579
+   }
+  },
+  "v8_final_reader_D35": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_v8/pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.03278593396390646,
+    "staff_PA": 0.9702439460280583,
+    "staff_RA": 0.9819497810740774,
+    "staff_NLA": 0.9565722455544634,
+    "part_SER": 0.034297571097278164
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9910313901345291,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.9875,
+    "part_count_acc": 1.0,
+    "source": "output/eval_v8/pages_photo.json",
+    "staves": 663,
+    "staff_SER": 0.04259694477085781,
+    "staff_PA": 0.9570924232823391,
+    "staff_RA": 0.9787272562686702,
+    "staff_NLA": 0.9434235539060378,
+    "part_SER": 0.04949347003539607
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9912376779846659,
+    "staff_precision": 0.984766050054407,
+    "system_count_acc": 0.9875,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_v8/corpus_clean.json",
+    "staves": 905,
+    "staff_SER": 0.026787267350843625,
+    "staff_PA": 0.9754103555358388,
+    "staff_RA": 0.9836491539387794,
+    "staff_NLA": 0.9671715571328982,
+    "part_SER": 0.03749604233570039
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.9507119386637459,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_v8/corpus_photo.json",
+    "staves": 868,
+    "staff_SER": 0.027895639613613795,
+    "staff_PA": 0.9731508291655699,
+    "staff_RA": 0.9885496183206107,
+    "staff_NLA": 0.9668991839957883,
+    "part_SER": 0.04007417793658691
+   }
+  },
+  "v1_current_pipeline_cm_unified": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_heldout/v1_pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.4350374281901004,
+    "staff_PA": 0.5819477434679335,
+    "staff_RA": 0.7250813759127298,
+    "staff_NLA": 0.4947655493973784,
+    "part_SER": 0.4496521420725009
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8505231689088192,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.875,
+    "part_count_acc": 0.9125,
+    "source": "output/eval_heldout/v1_pages_photo.json",
+    "staves": 569,
+    "staff_SER": 0.5090096192927788,
+    "staff_PA": 0.46587415453986475,
+    "staff_RA": 0.6729862676778028,
+    "staff_NLA": 0.39516294322607093,
+    "part_SER": 0.5682900036616624
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9791894852135816,
+    "staff_precision": 0.9813391877058177,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_heldout/v1_corpus_clean.json",
+    "staves": 894,
+    "staff_SER": 0.17222683747977788,
+    "staff_PA": 0.8501587301587301,
+    "staff_RA": 0.9163809523809524,
+    "staff_NLA": 0.816,
+    "part_SER": 0.17961011352842735
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8466593647316539,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.8375,
+    "part_count_acc": 0.9,
+    "source": "output/eval_heldout/v1_corpus_photo.json",
+    "staves": 773,
+    "staff_SER": 0.22416654095640368,
+    "staff_PA": 0.7807980231121447,
+    "staff_RA": 0.897230903408678,
+    "staff_NLA": 0.7471473217530343,
+    "part_SER": 0.2901985616717174
+   }
+  },
+  "v2_current_pipeline_cm_unified": {
+   "pages_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 1.0,
+    "staff_precision": 1.0,
+    "system_count_acc": 1.0,
+    "part_count_acc": 1.0,
+    "source": "output/eval_heldout/v2_pages_clean.json",
+    "staves": 669,
+    "staff_SER": 0.16822375674577844,
+    "staff_PA": 0.9227613271494827,
+    "staff_RA": 0.8685337138779878,
+    "staff_NLA": 0.8154655726007849,
+    "part_SER": 0.16752105455876967
+   },
+   "pages_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.852017937219731,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.85,
+    "part_count_acc": 0.925,
+    "source": "output/eval_heldout/v2_pages_photo.json",
+    "staves": 570,
+    "staff_SER": 0.173933713664765,
+    "staff_PA": 0.9142946512355333,
+    "staff_RA": 0.8659159628818685,
+    "staff_NLA": 0.8109686164112189,
+    "part_SER": 0.27840839741242523
+   },
+   "corpus_clean": {
+    "pages": 80,
+    "photo": 0.0,
+    "staff_recall": 0.9791894852135816,
+    "staff_precision": 0.9813391877058177,
+    "system_count_acc": 0.9625,
+    "part_count_acc": 0.9875,
+    "source": "output/eval_heldout/v2_corpus_clean.json",
+    "staves": 894,
+    "staff_SER": 0.12242577937125618,
+    "staff_PA": 0.9274015050907481,
+    "staff_RA": 0.9278441788401948,
+    "staff_NLA": 0.8903433883513565,
+    "part_SER": 0.12393143063910625
+   },
+   "corpus_photo": {
+    "pages": 80,
+    "photo": 0.8,
+    "staff_recall": 0.8652792990142387,
+    "staff_precision": 1.0,
+    "system_count_acc": 0.875,
+    "part_count_acc": 0.9,
+    "source": "output/eval_heldout/v2_corpus_photo.json",
+    "staves": 790,
+    "staff_SER": 0.11643187814226691,
+    "staff_PA": 0.9321400330673568,
+    "staff_RA": 0.9353029976277766,
+    "staff_NLA": 0.8964847962044425,
+    "part_SER": 0.2000995069881044
+   }
+  }
+ },
+ "addons": {
+  "tempo_ocr": {
+   "n": 40,
+   "seed": 21,
+   "photo": 0.6,
+   "clean_correct": 35,
+   "photo_correct": 34,
+   "words_correct_clean": 18,
+   "words_total": 18,
+   "metronome_correct_clean": 17,
+   "metronome_total": 22,
+   "seconds": 966.8867449760437,
+   "source": "output/addons/tempo_ocr.json"
+  },
+  "tempo_ocr_v2": {
+   "n": 40,
+   "seed": 21,
+   "photo": 0.6,
+   "clean_correct": 36,
+   "photo_correct": 35,
+   "words_correct_clean": 18,
+   "words_total": 18,
+   "metronome_correct_clean": 18,
+   "metronome_total": 22,
+   "seconds": 487.58155250549316,
+   "source": "output/addons/tempo_ocr_v2.json"
+  },
+  "part_sheets": {
+   "seed": 31,
+   "photo": 0.8,
+   "markings": false,
+   "ckpt": "runs/crnn_v3/best.pt",
+   "by_mode": {
+    "clean": {
+     "pieces": 10,
+     "parts": 36,
+     "SER_mean": 0.03529225695832338,
+     "PA_mean": 0.9750990575973212,
+     "instruments_correct": 0.9722222222222222,
+     "bar_count_correct": 0.6
+    },
+    "photo": {
+     "pieces": 10,
+     "parts": 36,
+     "SER_mean": 0.1215843471003865,
+     "PA_mean": 0.8854700225533693,
+     "instruments_correct": 0.7777777777777778,
+     "bar_count_correct": 0.6
+    }
+   },
+   "seconds": 7567.537771224976,
+   "source": "output/addons/part_sheets.json"
+  },
+  "grand_staff": {
+   "seed": 41,
+   "photo": 0.8,
+   "markings": false,
+   "ckpt": "runs/crnn_v3/best.pt",
+   "by_mode": {
+    "clean": {
+     "pieces": 12,
+     "brace_detected": 1.0,
+     "piano_identified": 1.0,
+     "instrument_count_correct": 1.0,
+     "SER_mean": 0.1423197046698749,
+     "PA_mean": 0.9323390911304722,
+     "bars_agree": 1.0
+    },
+    "photo": {
+     "pieces": 12,
+     "brace_detected": 0.4166666666666667,
+     "piano_identified": 0.4166666666666667,
+     "instrument_count_correct": 0.4166666666666667,
+     "SER_mean": 0.24398732126349906,
+     "PA_mean": 0.8381976256929479,
+     "bars_agree": 0.9166666666666666
+    }
+   },
+   "seconds": 470.1470594406128,
+   "source": "output/addons/grand_staff.json"
+  },
+  "width_at_192px": {
+   "index": "data/primus_index.json",
+   "n_staves": 87678,
+   "max_width": 2400,
+   "method": "width * h_in / height per entry (the index's own width/height fields), counted when above max_width",
+   "native_height": {
+    "median": 144.0,
+    "min": 74,
+    "max": 228
+   },
+   "native_width": {
+    "median": 1274.0,
+    "min": 308,
+    "max": 2003
+   },
+   "above_max_width": {
+    "128": {
+     "staves": 159,
+     "share": 0.0018134537740368164,
+     "scaled_width_median": 1142.5185185185185,
+     "scaled_width_p99": 2153.4117647058824
+    },
+    "160": {
+     "staves": 4033,
+     "share": 0.04599785579050617,
+     "scaled_width_median": 1428.148148148148,
+     "scaled_width_p99": 2691.764705882353
+    },
+    "192": {
+     "staves": 11624,
+     "share": 0.13257601678870412,
+     "scaled_width_median": 1713.7777777777778,
+     "scaled_width_p99": 3230.1176470588234
+    }
+   },
+   "source": "output/addons/width_at_192px.json"
+  }
+ },
+ "baseline": {
+  "heuristic_iter0": {
+   "n": 1000,
+   "PA": 0.22947711892905356,
+   "RA": 0.2524379939255791,
+   "NLA": 0.08840411873001588,
+   "SER": 0.8929394830044984
+  },
+  "heuristic_iter1": {
+   "n": 1000,
+   "PA": 0.10104963803936849,
+   "RA": 0.25047918473480224,
+   "NLA": 0.028821928379859127,
+   "SER": 0.9405171073365881
+  }
+ },
+ "music_ai": {
+  "symphony": {
+   "seed": 61,
+   "n": 4,
+   "measures": 16,
+   "seconds": 99.9,
+   "position": {
+    "assign_acc": 0.5597,
+    "mean_onset_f1": 0.3689,
+    "mean_bar_pitch_f1": 0.4991,
+    "parts_ending_on_time": 36,
+    "staves": 268,
+    "parts_found": 48,
+    "parts_gt": 48
+   },
+   "symphony": {
+    "assign_acc": 0.9963,
+    "mean_onset_f1": 0.5257,
+    "mean_bar_pitch_f1": 0.6861,
+    "parts_ending_on_time": 36,
+    "staves": 268,
+    "parts_found": 48,
+    "parts_gt": 48
+   },
+   "source": "output/addons/symphony.json"
+  },
+  "symphony_vs_previous_pipeline": {
+   "seed": 61,
+   "n": 4,
+   "measures": 16,
+   "seconds": 87.6,
+   "position": {
+    "assign_acc": 0.5597,
+    "mean_onset_f1": 0.1619,
+    "mean_bar_pitch_f1": 0.281,
+    "parts_ending_on_time": 0,
+    "staves": 268,
+    "parts_found": 48,
+    "parts_gt": 48
+   },
+   "symphony": {
+    "assign_acc": 0.9963,
+    "mean_onset_f1": 0.5257,
+    "mean_bar_pitch_f1": 0.6861,
+    "parts_ending_on_time": 36,
+    "staves": 268,
+    "parts_found": 48,
+    "parts_gt": 48
+   },
+   "note": "measured 2026-10-15 before the score layout was routed through per-system synchronisation: 'position' = the previous pipeline (staff position -> part, whole-part bar synchronisation); 'symphony' = roster alignment + per-system synchronisation. The current ablation (both modes with per-system sync) is output/addons/symphony.json.",
+   "source": "output/addons/symphony_vs_previous_pipeline.json"
+  },
+  "harmony_dev": {
+   "split": "dev",
+   "pieces": 10,
+   "beats": 586,
+   "global_key_acc": 1.0,
+   "local_key_acc": 0.7713,
+   "baseline_key_signature_key_acc": 0.4778,
+   "baseline_tonic_root_acc": 0.2338,
+   "root_acc": 0.8908,
+   "root_quality_acc": 0.8891,
+   "roman_acc": 0.6775,
+   "bass_acc_given_root": 0.8927,
+   "phrase_precision": 0.619,
+   "phrase_recall": 0.7222,
+   "phrase_f1": 0.6667,
+   "transposed_annotations": 0,
+   "excluding_mismatched_annotations": {
+    "pieces": 10,
+    "beats": 586,
+    "global_key_acc": 1.0,
+    "local_key_acc": 0.7713,
+    "baseline_key_signature_key_acc": 0.4778,
+    "baseline_tonic_root_acc": 0.2338,
+    "root_acc": 0.8908,
+    "root_quality_acc": 0.8891,
+    "roman_acc": 0.6775,
+    "bass_acc_given_root": 0.8927,
+    "phrase_precision": 0.619,
+    "phrase_recall": 0.7222,
+    "phrase_f1": 0.6667,
+    "transposed_annotations": 0
+   },
+   "mismatched_annotations": [],
+   "seconds": 21.4,
+   "source": "output/addons/harmony_dev.json"
+  },
+  "harmony_test": {
+   "split": "test",
+   "pieces": 10,
+   "beats": 586,
+   "global_key_acc": 1.0,
+   "local_key_acc": 0.6792,
+   "baseline_key_signature_key_acc": 0.3942,
+   "baseline_tonic_root_acc": 0.198,
+   "root_acc": 0.7406,
+   "root_quality_acc": 0.7321,
+   "roman_acc": 0.5324,
+   "bass_acc_given_root": 0.8664,
+   "phrase_precision": 0.5085,
+   "phrase_recall": 0.6522,
+   "phrase_f1": 0.5714,
+   "transposed_annotations": 2,
+   "excluding_mismatched_annotations": {
+    "pieces": 9,
+    "beats": 474,
+    "global_key_acc": 1.0,
+    "local_key_acc": 0.7363,
+    "baseline_key_signature_key_acc": 0.3586,
+    "baseline_tonic_root_acc": 0.1751,
+    "root_acc": 0.8523,
+    "root_quality_acc": 0.8481,
+    "roman_acc": 0.6203,
+    "bass_acc_given_root": 0.8861,
+    "phrase_precision": 0.6383,
+    "phrase_recall": 0.6667,
+    "phrase_f1": 0.6522,
+    "transposed_annotations": 2
+   },
+   "mismatched_annotations": [
+    11
+   ],
+   "seconds": 15.0,
+   "source": "output/addons/harmony_test.json"
+  },
+  "music_ai": {
+   "pieces": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "harmonisation": {
+    "pieces": 20,
+    "root_agreement_with_bach": 0.4563,
+    "function_agreement_with_bach": 0.6142,
+    "parallels_total": {
+     "ours": 0,
+     "bach": 4
+    },
+    "final_chord_tonic": 1.0,
+    "penultimate_dominant": 0.95,
+    "bar_grid_aligned": 1.0,
+    "voices_in_satb_range": 1.0
+   },
+   "embellishment": {
+    "baroque": {
+     "embellishments_per_bar": 0.422,
+     "rhythm_preserved": 1.0,
+     "added_notes_in_key": 1.0,
+     "kinds": {
+      "trill": 49,
+      "passing": 39,
+      "neighbor": 14,
+      "anticipation": 3,
+      "appoggiatura": 1
+     }
+    },
+    "classical": {
+     "embellishments_per_bar": 0.45,
+     "rhythm_preserved": 1.0,
+     "added_notes_in_key": 1.0,
+     "kinds": {
+      "anticipation": 48,
+      "passing": 38,
+      "trill": 17,
+      "neighbor": 7,
+      "appoggiatura": 2,
+      "turn": 1
+     }
+    },
+    "romantic": {
+     "embellishments_per_bar": 0.458,
+     "rhythm_preserved": 1.0,
+     "added_notes_in_key": 1.0,
+     "kinds": {
+      "anticipation": 50,
+      "passing": 41,
+      "slide": 10,
+      "neighbor": 10,
+      "turn": 2,
+      "appoggiatura": 2
+     }
+    },
+    "folk": {
+     "embellishments_per_bar": 0.371,
+     "rhythm_preserved": 1.0,
+     "added_notes_in_key": 1.0,
+     "kinds": {
+      "neighbor": 44,
+      "passing": 41,
+      "slide": 7,
+      "anticipation": 1
+     }
+    },
+    "jazz": {
+     "embellishments_per_bar": 0.355,
+     "rhythm_preserved": 1.0,
+     "added_notes_in_key": 1.0,
+     "kinds": {
+      "anticipation": 65,
+      "passing": 12,
+      "chromatic approach": 9,
+      "neighbor": 3
+     }
+    }
+   },
+   "style_learning": {
+    "clean": {
+     "runs": 36,
+     "matched_notes": 1.0,
+     "tempo_r2": 0.9881,
+     "velocity_r2": 0.9686,
+     "mean_abs_param_error": {
+      "tempo_scale": 0.0016,
+      "phrase_rubato": 0.0034,
+      "final_ritard": 0.1187,
+      "cadence_ritard": 0.0134,
+      "tension_tempo": 0.0052,
+      "phrase_dynamics": 0.0783,
+      "tension_dynamics": 1.1193,
+      "metric_accent": 0.0666,
+      "melody_lead": 0.2793,
+      "legato": 0.0349
+     },
+     "reperformance_onset_ms": {
+      "learned": 32.1,
+      "default_natural": 1193.1
+     },
+     "reperformance_velocity": {
+      "learned": 0.27,
+      "default_natural": 2.85
+     }
+    },
+    "human": {
+     "runs": 36,
+     "matched_notes": 0.9976,
+     "tempo_r2": 0.5635,
+     "velocity_r2": 0.7519,
+     "mean_abs_param_error": {
+      "tempo_scale": 0.002,
+      "phrase_rubato": 0.0065,
+      "final_ritard": 0.1822,
+      "cadence_ritard": 0.0113,
+      "tension_tempo": 0.0154,
+      "phrase_dynamics": 0.7421,
+      "tension_dynamics": 1.9861,
+      "metric_accent": 0.4863,
+      "melody_lead": 0.4119,
+      "legato": 0.0415
+     },
+     "reperformance_onset_ms": {
+      "learned": 41.0,
+      "default_natural": 1193.8
+     },
+     "reperformance_velocity": {
+      "learned": 3.16,
+      "default_natural": 4.34
+     }
+    }
+   },
+   "seconds": 11.7,
+   "source": "output/addons/music_ai.json"
+  }
+ },
+ "review_queue": {
+  "D21": {
+   "candidate": "logistic",
+   "adopted": true,
+   "load": 0.1,
+   "test_audible_caught": 343,
+   "test_audible": 385,
+   "test_audible_caught_frac": 0.8909090909090909,
+   "test_flagged_frac": 0.10447080291970803,
+   "test_inaudible_caught": 20,
+   "test_audible_escaped_per_1000": 4.79014598540146,
+   "v1_audible_caught": 288,
+   "v1_inaudible_caught": 59,
+   "shipped_threshold": 0.03348519972556414,
+   "C": 1.0,
+   "fitted_on": "output/postproc/v3_primus_val_ties.json",
+   "created": "2026-10-30",
+   "design_iteration": "D21",
+   "calibrated_on": "output/postproc/v3_primus_val_ties.json",
+   "applied_to": "output/postproc/v3_primus_test_ties.json",
+   "source": "output/addons/review_queue_v2.json"
+  },
+  "D31": {
+   "candidate": "logistic",
+   "adopted": true,
+   "load": 0.1,
+   "test_audible_caught": 319,
+   "test_audible": 342,
+   "test_audible_caught_frac": 0.9327485380116959,
+   "test_flagged_frac": 0.10869069343065693,
+   "test_inaudible_caught": 63,
+   "test_audible_escaped_per_1000": 2.6231751824817517,
+   "v1_audible_caught": 271,
+   "v1_inaudible_caught": 159,
+   "shipped_threshold": 0.022214412729991532,
+   "C": 0.1,
+   "fitted_on": "output/postproc/v7_primus_val_ties.json",
+   "created": "2026-11-01",
+   "design_iteration": "D31",
+   "calibrated_on": "output/postproc/v7_primus_val_ties.json",
+   "applied_to": "output/postproc/v7_primus_test_ties.json",
+   "source": "output/addons/review_queue_v2_v7.json"
+  },
+  "D35": {
+   "candidate": "logistic",
+   "adopted": true,
+   "load": 0.1,
+   "test_audible_caught": 311,
+   "test_audible": 335,
+   "test_audible_caught_frac": 0.9283582089552239,
+   "test_flagged_frac": 0.11256843065693431,
+   "test_inaudible_caught": 68,
+   "test_audible_escaped_per_1000": 2.7372262773722627,
+   "v1_audible_caught": 262,
+   "v1_inaudible_caught": 156,
+   "shipped_threshold": 0.020035065393094676,
+   "C": 1.0,
+   "fitted_on": "output/postproc/v8_primus_val_ties.json",
+   "created": "2026-11-02",
+   "design_iteration": "D35",
+   "calibrated_on": "output/postproc/v8_primus_val_ties.json",
+   "applied_to": "output/postproc/v8_primus_test_ties.json",
+   "source": "output/addons/review_queue_v2_v8.json"
+  },
+  "shipped_model": {
+   "method": "logistic",
+   "C": 1.0,
+   "load": 0.1,
+   "threshold": 0.020035065393094676,
+   "fitted_on": "output/postproc/v8_primus_val_ties.json",
+   "created": "2026-11-02",
+   "design_iteration": "D35",
+   "source": "assets/recognizer/review_queue_v2.json"
+  }
+ },
+ "final_reader": {
+  "version": "v8",
+  "verdict": "output/eval_v8/verdict.json",
+  "design_iteration": "D35",
+  "checkpoint": "runs/crnn_v8/best.pt",
+  "tie_rescoring": "assets/recognizer/tie_rescoring_v8.json",
+  "review_queue_model": {
+   "method": "logistic",
+   "C": 1.0,
+   "load": 0.1,
+   "threshold": 0.020035065393094676,
+   "fitted_on": "output/postproc/v8_primus_val_ties.json",
+   "created": "2026-11-02",
+   "design_iteration": "D35",
+   "source": "assets/recognizer/review_queue_v2.json"
+  },
+  "note": "the --ckpt default of omr/inference/full.py, omr/eval/evaluate_pages.py, omr/app/demo.py and scripts/eval_symphony.py / eval_grand_staff.py / eval_part_sheets.py",
+  "tests_latest": {
+   "passed": 97,
+   "exit": 0,
+   "source": "output/pytest_full_2026-11-02.log",
+   "ran_before_the_final_reader_was_adopted": true
+  }
+ },
+ "error_analysis_v7": {
+  "record": "D32",
+  "benchmarks": {
+   "s1_test": {
+    "label": "S1 PRIMUS test (v7 + tie rescoring, as scored by the verdict)",
+    "staves": 8768,
+    "tokens": 209345,
+    "errors": 1036,
+    "SER_pct": 0.4949,
+    "audible_errors": 616,
+    "grace_order_only": 235,
+    "remaining_audible_errors": 381,
+    "staves_exact": 8068,
+    "staves_audible": 342,
+    "largest_class": {
+     "class": "grace: order only (label order vs drawn order; official - order-free)",
+     "count": 235,
+     "share_of_all_errors": 0.2268
+    }
+   },
+   "s1_val": {
+    "label": "S1 PRIMUS validation (greedy dump + v7 tie thresholds; the 'chosen on' split)",
+    "staves": 8768,
+    "tokens": 209290,
+    "errors": 964,
+    "SER_pct": 0.4606,
+    "audible_errors": 555,
+    "grace_order_only": 221,
+    "remaining_audible_errors": 334,
+    "staves_exact": 8103,
+    "staves_audible": 300,
+    "largest_class": {
+     "class": "grace: order only (label order vs drawn order; official - order-free)",
+     "count": 221,
+     "share_of_all_errors": 0.2293
+    }
+   },
+   "s2_camera": {
+    "label": "S2 Camera-PrIMuS test (photographed staves)",
+    "staves": 8768,
+    "tokens": 209345,
+    "errors": 2393,
+    "SER_pct": 1.1431,
+    "audible_errors": 1840,
+    "grace_order_only": 207,
+    "remaining_audible_errors": 1633,
+    "staves_exact": 7377,
+    "staves_audible": 990,
+    "largest_class": {
+     "class": "note substitution: pitch only",
+     "count": 654,
+     "share_of_all_errors": 0.2733
+    }
+   },
+   "p1_pages": {
+    "label": "P1 synthetic pages, clean (staves the page pipeline cut; keySignature-CM ignored)",
+    "staves": 669,
+    "tokens": 17233,
+    "errors": 570,
+    "SER_pct": 3.3076,
+    "audible_errors": 516,
+    "grace_order_only": 0,
+    "remaining_audible_errors": 516,
+    "staves_exact": 370,
+    "staves_audible": 278,
+    "largest_class": {
+     "class": "note substitution: pitch only",
+     "count": 296,
+     "share_of_all_errors": 0.5193
+    }
+   },
+   "p2_pages": {
+    "label": "P2 real-music pages (Bach chorales, Monteverdi), clean (keySignature-CM ignored)",
+    "staves": 902,
+    "tokens": 22903,
+    "errors": 1240,
+    "SER_pct": 5.4141,
+    "audible_errors": 1180,
+    "grace_order_only": 0,
+    "remaining_audible_errors": 1180,
+    "staves_exact": 439,
+    "staves_audible": 450,
+    "largest_class": {
+     "class": "note substitution: pitch only",
+     "count": 437,
+     "share_of_all_errors": 0.3524
+    }
+   }
+  },
+  "pooled_remaining_audible": 3194,
+  "recommendations": [
+   {
+    "benchmark": "s1_test",
+    "class": "note substitution: pitch only",
+    "count": 165,
+    "share_of_remaining_audible": 0.4331
+   },
+   {
+    "benchmark": "s2_camera",
+    "class": "note substitution: pitch only",
+    "count": 654,
+    "share_of_remaining_audible": 0.4005
+   },
+   {
+    "benchmark": "p2_pages",
+    "class": "note substitution: pitch only",
+    "count": 437,
+    "share_of_remaining_audible": 0.3703
+   }
+  ],
+  "source": "output/error_analysis_v7/summary.json"
+ },
+ "error_analysis_v8": {
+  "s1_test": {
+   "dump": "output/eval_v8/primus_test_preds.json",
+   "totals": {
+    "staves": 8768,
+    "tokens": 209345,
+    "errors": 1026,
+    "audible_errors": 605,
+    "SER": 0.004901000740404595,
+    "SER_pct": 0.4901,
+    "SER_final_barline_set_aside": 0.0036205329659054265,
+    "staves_exact": 8082,
+    "staves_audible": 335
+   },
+   "staff_level": {
+    "staves": 8768,
+    "exact": 8082,
+    "wrong": 686,
+    "audible": 335,
+    "tie_only": 83,
+    "notation_only": 255,
+    "audible_staves_with_one_error": 169
+   },
+   "top8": [
+    {
+     "class": "grace: order only (label order vs drawn order; official - order-free)",
+     "count": 237,
+     "share_of_all_errors": 0.231,
+     "audible_count": 237
+    },
+    {
+     "class": "barline insertion: final position",
+     "count": 204,
+     "share_of_all_errors": 0.1988,
+     "audible_count": 0
+    },
+    {
+     "class": "note substitution: pitch only",
+     "count": 171,
+     "share_of_all_errors": 0.1667,
+     "audible_count": 171
+    },
+    {
+     "class": "note substitution: duration only",
+     "count": 95,
+     "share_of_all_errors": 0.0926,
+     "audible_count": 95
+    },
+    {
+     "class": "barline deletion: final position",
+     "count": 77,
+     "share_of_all_errors": 0.075,
+     "audible_count": 0
+    },
+    {
+     "class": "tie deletion",
+     "count": 70,
+     "share_of_all_errors": 0.0682,
+     "audible_count": 0
+    },
+    {
+     "class": "tie insertion: same pitch across one barline (set-aside class)",
+     "count": 37,
+     "share_of_all_errors": 0.0361,
+     "audible_count": 0
+    },
+    {
+     "class": "grace residual substitution (order-free)",
+     "count": 26,
+     "share_of_all_errors": 0.0253,
+     "audible_count": 26
+    }
+   ],
+   "substitutions": {
+    "total": 288,
+    "pitch_only": 171,
+    "duration_only": 95,
+    "pitch_and_duration": 11,
+    "class_change": {
+     "note->barline": 3,
+     "note->tie": 2,
+     "note->rest": 1,
+     "note->clef": 1,
+     "note->gracenote": 1,
+     "note->keySignature": 1,
+     "note->timeSignature": 2
+    }
+   },
+   "pitch_errors": {
+    "n": 182,
+    "true_at_or_beyond_second_ledger_line": 55,
+    "true_at_or_beyond_second_ledger_line_third_off": 30,
+    "population": {
+     "notes": 133549,
+     "with_accidental": 27682,
+     "rare_spelling": 98,
+     "at_or_beyond_second_ledger_line": 2368,
+     "outside_staff": 24843
+    },
+    "wrong_share_of_population": {
+     "all_notes": 0.00136,
+     "with_accidental": 0.00379,
+     "rare_spelling": 0.40816,
+     "at_or_beyond_second_ledger_line": 0.02323,
+     "outside_staff": 0.0031
+    }
+   },
+   "source": "output/error_analysis_v8/s1_test.json"
+  },
+  "p2_pages": {
+   "dump": "output/eval_v8/corpus_clean_staves.json",
+   "totals": {
+    "staves": 905,
+    "tokens": 22996,
+    "errors": 616,
+    "audible_errors": 553,
+    "SER": 0.026787267350843625,
+    "SER_pct": 2.6787,
+    "SER_final_barline_set_aside": 0.02759732986873348,
+    "staves_exact": 648,
+    "staves_audible": 235
+   },
+   "staff_level": {
+    "staves": 905,
+    "exact": 648,
+    "wrong": 257,
+    "audible": 235,
+    "tie_only": 22,
+    "notation_only": 0,
+    "audible_staves_with_one_error": 136
+   },
+   "top8": [
+    {
+     "class": "note substitution: pitch only",
+     "count": 255,
+     "share_of_all_errors": 0.414,
+     "audible_count": 255
+    },
+    {
+     "class": "note substitution: duration only",
+     "count": 135,
+     "share_of_all_errors": 0.2192,
+     "audible_count": 135
+    },
+    {
+     "class": "tie deletion",
+     "count": 52,
+     "share_of_all_errors": 0.0844,
+     "audible_count": 0
+    },
+    {
+     "class": "note insertion",
+     "count": 35,
+     "share_of_all_errors": 0.0568,
+     "audible_count": 35
+    },
+    {
+     "class": "note deletion",
+     "count": 32,
+     "share_of_all_errors": 0.0519,
+     "audible_count": 32
+    },
+    {
+     "class": "note substitution: pitch+duration",
+     "count": 32,
+     "share_of_all_errors": 0.0519,
+     "audible_count": 32
+    },
+    {
+     "class": "tie substitution",
+     "count": 25,
+     "share_of_all_errors": 0.0406,
+     "audible_count": 25
+    },
+    {
+     "class": "barline substitution",
+     "count": 10,
+     "share_of_all_errors": 0.0162,
+     "audible_count": 2
+    }
+   ],
+   "substitutions": {
+    "total": 429,
+    "pitch_only": 255,
+    "duration_only": 135,
+    "pitch_and_duration": 32,
+    "class_change": {
+     "note->rest": 4,
+     "note->keySignature": 2,
+     "note->multirest": 1
+    }
+   },
+   "pitch_errors": {
+    "n": 287,
+    "true_at_or_beyond_second_ledger_line": 79,
+    "true_at_or_beyond_second_ledger_line_third_off": 25,
+    "population": {
+     "notes": 15721,
+     "with_accidental": 3319,
+     "rare_spelling": 27,
+     "at_or_beyond_second_ledger_line": 955,
+     "outside_staff": 4563
+    },
+    "wrong_share_of_population": {
+     "all_notes": 0.01826,
+     "with_accidental": 0.04037,
+     "rare_spelling": 0.44444,
+     "at_or_beyond_second_ledger_line": 0.08272,
+     "outside_staff": 0.02411
+    }
+   },
+   "source": "output/error_analysis_v8/p2_pages.json"
+  }
+ },
+ "p2_overlap_free": {
+  "overlapping_pieces": [
+   "bwv281",
+   "madrigal.3.1",
+   "madrigal.3.13",
+   "madrigal.3.8"
+  ],
+  "overlapping_p2_pages": [
+   "bach_bwv281_1.png",
+   "monteverdi_madrigal.3.13_1.png",
+   "monteverdi_madrigal.3.13_2.png",
+   "monteverdi_madrigal.3.1_1.png",
+   "monteverdi_madrigal.3.8_1.png",
+   "monteverdi_madrigal.3.8_2.png"
+  ],
+  "readers": {
+   "v7": {
+    "all_evaluated_pages": {
+     "pages": 80,
+     "staves": 902,
+     "tokens": 22903,
+     "errors": 1240,
+     "staff_SER": 0.0541413788586648,
+     "note_pitch_errors": 525,
+     "pitch_errors_second_ledger": 216,
+     "notes_second_ledger": 955,
+     "staves_exact": 439
+    },
+    "overlap_free": {
+     "pages": 76,
+     "staves": 858,
+     "tokens": 21873,
+     "errors": 1158,
+     "staff_SER": 0.05294198326704156,
+     "note_pitch_errors": 498,
+     "pitch_errors_second_ledger": 198,
+     "notes_second_ledger": 869,
+     "staves_exact": 418
+    },
+    "overlapping_only": {
+     "pages": 4,
+     "staves": 44,
+     "tokens": 1030,
+     "errors": 82,
+     "staff_SER": 0.07961165048543689,
+     "note_pitch_errors": 27,
+     "pitch_errors_second_ledger": 18,
+     "notes_second_ledger": 86,
+     "staves_exact": 21
+    }
+   },
+   "v8": {
+    "all_evaluated_pages": {
+     "pages": 80,
+     "staves": 905,
+     "tokens": 22996,
+     "errors": 616,
+     "staff_SER": 0.026787267350843625,
+     "note_pitch_errors": 287,
+     "pitch_errors_second_ledger": 79,
+     "notes_second_ledger": 955,
+     "staves_exact": 648
+    },
+    "overlap_free": {
+     "pages": 76,
+     "staves": 861,
+     "tokens": 21966,
+     "errors": 561,
+     "staff_SER": 0.025539470090139307,
+     "note_pitch_errors": 266,
+     "pitch_errors_second_ledger": 63,
+     "notes_second_ledger": 869,
+     "staves_exact": 621
+    },
+    "overlapping_only": {
+     "pages": 4,
+     "staves": 44,
+     "tokens": 1030,
+     "errors": 55,
+     "staff_SER": 0.05339805825242718,
+     "note_pitch_errors": 21,
+     "pitch_errors_second_ledger": 16,
+     "notes_second_ledger": 86,
+     "staves_exact": 27
+    }
+   }
+  },
+  "note": "the pages counted under overlapping_only are those of overlapping_p2_pages among the evaluated pages (pages.by_page of the error analysis)",
+  "source": "output/eval_v8/p2_overlap_free.json"
+ },
+ "real_score_pages": {
+  "layout_before_D33": {
+   "n_pages": 8,
+   "systems_exact": 6,
+   "staves_exact": 6,
+   "layout_exact": 4,
+   "spurious_staves": 2,
+   "missing_staves": 0,
+   "found_systems_per_page": {
+    "1": [
+     10,
+     2,
+     5
+    ],
+    "2": [
+     8,
+     9
+    ],
+    "3": [
+     9,
+     11
+    ],
+    "4": [
+     11,
+     7
+    ],
+    "5": [
+     9,
+     11
+    ],
+    "6": [
+     11,
+     11
+    ],
+    "7": [
+     4,
+     7,
+     9
+    ],
+    "8": [
+     9,
+     10
+    ]
+   },
+   "source": "output/real_score_pages/rach2_before.json"
+  },
+  "layout_after_D33": {
+   "n_pages": 8,
+   "systems_exact": 7,
+   "staves_exact": 8,
+   "layout_exact": 7,
+   "spurious_staves": 0,
+   "missing_staves": 0,
+   "found_systems_per_page": {
+    "1": [
+     17
+    ],
+    "2": [
+     8,
+     9
+    ],
+    "3": [
+     9,
+     10
+    ],
+    "4": [
+     10,
+     7
+    ],
+    "5": [
+     9,
+     11
+    ],
+    "6": [
+     11,
+     11
+    ],
+    "7": [
+     4,
+     7,
+     9
+    ],
+    "8": [
+     9,
+     10
+    ]
+   },
+   "source": "output/real_score_pages/rach2_after.json"
+  },
+  "layout_after_D34": {
+   "n_pages": 8,
+   "systems_exact": 8,
+   "staves_exact": 8,
+   "layout_exact": 8,
+   "spurious_staves": 0,
+   "missing_staves": 0,
+   "found_systems_per_page": {
+    "1": [
+     17
+    ],
+    "2": [
+     8,
+     9
+    ],
+    "3": [
+     9,
+     10
+    ],
+    "4": [
+     10,
+     7
+    ],
+    "5": [
+     9,
+     11
+    ],
+    "6": [
+     11,
+     11
+    ],
+    "7": [
+     11,
+     9
+    ],
+    "8": [
+     9,
+     10
+    ]
+   },
+   "source": "output/real_score_pages/rach2_after_d34.json"
+  },
+  "instruments_before_D34": {
+   "page": 1,
+   "correct": 12,
+   "of": 17,
+   "braces": [],
+   "rows_by_source": {
+    "ocr": 12,
+    "clef": 5
+   },
+   "wrong": [
+    [
+     "Horn",
+     "Violin",
+     "clef"
+    ],
+    [
+     "Horn",
+     "Violin",
+     "clef"
+    ],
+    [
+     "Trombone",
+     "Violin",
+     "clef"
+    ],
+    [
+     "Piano",
+     "Violin",
+     "clef"
+    ],
+    [
+     "Piano",
+     "Violin",
+     "clef"
+    ]
+   ],
+   "source": "output/real_score_pages/instruments_before.json"
+  },
+  "instruments_after_D34": {
+   "page": 1,
+   "correct": 16,
+   "of": 17,
+   "braces": [
+    [
+     10,
+     11
+    ]
+   ],
+   "rows_by_source": {
+    "ocr": 14,
+    "group-label": 2,
+    "clef": 1
+   },
+   "wrong": [
+    [
+     "Trombone",
+     "Violin",
+     "clef"
+    ]
+   ],
+   "source": "output/real_score_pages/instruments_after.json"
+  }
+ },
+ "page_analysis_real_score": {
+  "D33": {
+   "adopted": true,
+   "design_iteration": "D33",
+   "created": "2026-11-02",
+   "clauses_ok": {
+    "a_R1": true,
+    "b_page_guards": true,
+    "c_E1_guard": true
+   },
+   "source": "output/eval_d33/verdict.json"
+  },
+  "D34": {
+   "adopted": true,
+   "design_iteration": "D34",
+   "created": "2026-11-02",
+   "clauses_ok": {
+    "a_R1_instruments": true,
+    "b_R1_layout": true,
+    "c_page_guards": true,
+    "d_E1_guard": true
+   },
+   "source": "output/eval_d34/verdict.json"
+  },
+  "D34_first_attempt_median_extents_withdrawn": {
+   "adopted": false,
+   "design_iteration": "D34",
+   "created": "2026-11-02",
+   "clauses_ok": {
+    "a_R1_instruments": true,
+    "b_R1_layout": true,
+    "c_page_guards": false,
+    "d_E1_guard": true
+   },
+   "source": "output/eval_d34/verdict_first_attempt_median_extents.json"
+  }
+ },
+ "design_verdicts": {
+  "D36": {
+   "adopted": false,
+   "design_iteration": "D36",
+   "created": "2026-11-02",
+   "clauses_ok": {
+    "a_tempo": true,
+    "b_continuity": false,
+    "b_prime_continuity_after_entry": false,
+    "c_tokens_untouched": true,
+    "d_E1_guard": false,
+    "e_page_guards": true
+   },
+   "post_run_note": null,
+   "source": "output/eval_d36/verdict.json"
+  },
+  "D36b": {
+   "adopted": true,
+   "design_iteration": "D36b",
+   "created": "2026-11-02",
+   "clauses_ok": {
+    "a_tempo": true,
+    "b_continuity_no_regression": true,
+    "c_tokens_untouched": true,
+    "d_E1_guard": true,
+    "e_page_guards": true
+   },
+   "post_run_note": null,
+   "source": "output/eval_d36b/verdict.json"
+  },
+  "D38": {
+   "adopted": true,
+   "design_iteration": "D38",
+   "created": "2026-11-02",
+   "clauses_ok": {
+    "a_R1A_assignment": true,
+    "b_playback": true,
+    "c_E1_guard": true,
+    "d_page_guards": true,
+    "e_R1_layout": true
+   },
+   "post_run_note": "clause (e)'s parser read the layout file's per-page rows as the page count and reported KEEP on the first run (runs/d38_eval.log 22:49); fixed after the run with no threshold or clause changed and re-run on the same files",
+   "source": "output/eval_d38/verdict.json"
+  },
+  "D39": {
+   "adopted": true,
+   "design_iteration": "D39",
+   "created": "2026-11-02",
+   "clauses_ok": {
+    "a_development": true,
+    "b_held_out": true,
+    "c_E1_guard": true,
+    "d_page_guards": true,
+    "e_R1_names": true,
+    "f_smoothness_reported": null
+   },
+   "post_run_note": null,
+   "source": "output/eval_d39/verdict.json"
+  },
+  "D40": {
+   "adopted": false,
+   "design_iteration": "D40",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_tempo": true,
+    "b_otherwise_D39": false,
+    "c_E1_guard": true
+   },
+   "post_run_note": null,
+   "source": "output/eval_d40/verdict.json"
+  },
+  "D40b": {
+   "adopted": false,
+   "design_iteration": "D40b",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_tempo": false,
+    "b_otherwise_base_on_the_music": true,
+    "c_E1_guard_cited": true
+   },
+   "post_run_note": null,
+   "source": "output/eval_d40b/verdict.json"
+  },
+  "D41": {
+   "adopted": false,
+   "design_iteration": "D41",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_heading": true,
+    "b_T1_held_out": true,
+    "c_synthetic_headings_guard": false
+   },
+   "post_run_note": null,
+   "source": "output/eval_d41/verdict.json"
+  },
+  "D41b": {
+   "adopted": false,
+   "design_iteration": "D41b",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_heading": false,
+    "b_T1_held_out_41_60": true,
+    "c_synthetic_headings_guard": true
+   },
+   "post_run_note": null,
+   "source": "output/eval_d41b/verdict.json"
+  },
+  "D41c": {
+   "adopted": true,
+   "design_iteration": "D41c",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_heading": true,
+    "b_T1_held_out_61_80": true,
+    "c_synthetic_headings_guard": true
+   },
+   "post_run_note": null,
+   "source": "output/eval_d41c/verdict.json"
+  },
+  "D37": {
+   "adopted": false,
+   "design_iteration": "D37",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_C1": false,
+    "b_C2_held_out": false,
+    "c_P1_P2": true,
+    "d_S1_guards": true,
+    "e_S3_S4_grace": true,
+    "f_E1": false
+   },
+   "post_run_note": null,
+   "source": "output/eval_v9/verdict.json"
+  },
+  "D42": {
+   "adopted": false,
+   "design_iteration": "D42",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_development_false_readings": true,
+    "b_T1_held_out_81_100": true,
+    "c_synthetic_headings_unchanged": false
+   },
+   "post_run_note": null,
+   "source": "output/eval_d42/verdict.json"
+  },
+  "D42b": {
+   "adopted": true,
+   "design_iteration": "D42b",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_development_false_readings": true,
+    "b_T1_held_out_101_114": true,
+    "c_synthetic_headings_unchanged": true
+   },
+   "post_run_note": null,
+   "source": "output/eval_d42b/verdict.json"
+  },
+  "D43": {
+   "adopted": false,
+   "design_iteration": "D43",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_C1_synth_b": true,
+    "b_C2b_held_out": false,
+    "c_guards": false
+   },
+   "post_run_note": null,
+   "source": "output/eval_d43/verdict.json"
+  },
+  "D44": {
+   "adopted": true,
+   "design_iteration": "D44",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_mean_bar_pitch_f1": true,
+    "b_every_page": true,
+    "c_top_note": true
+   },
+   "post_run_note": null,
+   "source": "output/d44/verdict.json"
+  },
+  "D45": {
+   "adopted": false,
+   "design_iteration": "D45",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_mean_bar_pitch_f1": false,
+    "b_every_page": true,
+    "c_top_note": true
+   },
+   "post_run_note": null,
+   "source": "output/d45/verdict.json"
+  },
+  "D46": {
+   "adopted": false,
+   "design_iteration": "D46",
+   "created": "2026-11-03",
+   "clauses_ok": {
+    "a_heldout_layout": false,
+    "b_heldout_assignment": false,
+    "c_guards": false
+   },
+   "post_run_note": null,
+   "source": "output/d46/verdict.json"
+  },
+  "D46b": {
+   "adopted": {
+    "page_switches": false,
+    "slots": false
+   },
+   "design_iteration": "D46b",
+   "created": "2026-11-04",
+   "clauses_ok": {
+    "a_heldout_layout": true,
+    "b_heldout_assignment": true,
+    "c_page_guards": false,
+    "d_e1_slots": true
+   },
+   "post_run_note": null,
+   "source": "output/d46b/verdict.json"
+  },
+  "D48": {
+   "adopted": false,
+   "design_iteration": "D48",
+   "created": "2026-11-04",
+   "clauses_ok": {
+    "a_test_bar_f1": false,
+    "b_head_classes": true,
+    "c_guards": true
+   },
+   "post_run_note": null,
+   "source": "output/d48/verdict.json"
+  },
+  "D49": {
+   "adopted": false,
+   "design_iteration": "D49",
+   "created": "2026-11-04",
+   "clauses_ok": {
+    "a_note_f1": false,
+    "b_written_value": false,
+    "c_high_notes": false,
+    "d_every_page": true,
+    "e_p1_guard": false
+   },
+   "post_run_note": null,
+   "source": "output/violin_eval/d49_verdict.json"
+  },
+  "D50": {
+   "adopted": false,
+   "design_iteration": "D50",
+   "created": "2026-11-04",
+   "clauses_ok": {
+    "a_recall_f1": true,
+    "b_every_page": true,
+    "c_guards": false
+   },
+   "post_run_note": null,
+   "source": "output/violin_eval/d50_verdict.json"
+  },
+  "D51": {
+   "adopted": false,
+   "design_iteration": "D51",
+   "created": "2026-11-04",
+   "clauses_ok": {
+    "a_keys": false,
+    "b_pitch_f1": true,
+    "c_p1_guard": false
+   },
+   "post_run_note": null,
+   "source": "output/violin_eval/d51_verdict.json"
+  },
+  "D52": {
+   "adopted": false,
+   "design_iteration": "D52",
+   "created": "2026-11-04",
+   "clauses_ok": {
+    "a_onsets_v8": true,
+    "b_f1_v8": false,
+    "c_values_v8": false,
+    "d_pages_v8": true,
+    "a_onsets_stack": true,
+    "b_f1_stack": false,
+    "c_values_stack": false,
+    "d_pages_stack": true,
+    "e_guards": false
+   },
+   "post_run_note": null,
+   "source": "output/bar_check/test/verdict.json"
+  },
+  "D52b": {
+   "adopted": true,
+   "design_iteration": "D52b",
+   "created": "2026-11-04",
+   "clauses_ok": {
+    "a_onsets_v8": true,
+    "b_values_f1_v8": true,
+    "c_precision_v8": true,
+    "d_pages_v8": true,
+    "a_onsets_stack": true,
+    "b_values_f1_stack": true,
+    "c_precision_stack": true,
+    "d_pages_stack": true,
+    "e_guards": true
+   },
+   "post_run_note": null,
+   "source": "output/bar_check/test52b/verdict.json"
+  }
+ }
+}

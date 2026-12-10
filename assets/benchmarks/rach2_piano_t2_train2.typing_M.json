@@ -1,0 +1,4036 @@
+{
+ "name": "D44 - the concerto's piano staves typed under protocol T2 (training)",
+ "pages_dir": "data/scores/rach2/pages",
+ "role": "training",
+ "protocol": "Per page / system / staff ('upper' = the piano's treble staff, 'lower' = its bass staff), fill 'key' (the key signature printed at this system's start on this staff: +n sharps or -n flats, 0 for none) and 'time' (the time signature printed at this system's start, e.g. 'C', 'C/', '3/4', '6/8', or null when none is printed there; a change printed inside the system goes on the entry after it as 'time'). Per bar, 'onsets' lists in time order one ENTRY per time at which at least one notehead of this staff starts (two voices unioned) and one entry per FULL-STAFF REST (a time at which no note of this staff sounds - a rest in one voice while another voice sounds is NOT entered). Entry fields: 'beat' = position in the bar in QUARTER notes from the barline (0, 0.5, 1, ...; triplet eighths 0, 0.333, 0.667; quintuplets 0, 0.4, 0.8 ...); 'heads' = every head that starts at this beat on this staff, TOP-DOWN, each {'p': the pitch as written with the accidental in force (key signature + an earlier accidental of the same line or space in the bar; e.g. 'Eb4', 'F#3', 'C5'), 'd': the WRITTEN value of that head ('whole', 'half', 'quarter', 'eighth', 'sixteenth', 'thirty_second', 'sixty_fourth'; a dot as 'quarter.', two as 'quarter..'), 'tie': true when this head is tied to the next head of the same pitch, 'tuplet': 3 / 5 / 6 / 7 when the head belongs to a tuplet (its written value stays the drawn one: a triplet eighth is 'eighth' with tuplet 3)}; 'rest' = the written value of a full-staff rest (an entry with 'rest' has no 'heads'); 'grace': true on an entry of grace notes (small notes, give them the beat of the note they precede and put them BEFORE that note's entry); 'clef': 'G2' / 'F4' on the first entry after a clef change; 'ottava': '8va' / '8vb' on entries under an ottava line (the WRITTEN pitch, the line not applied); 'note': free text for anything unsure (say which reading you chose). A TIED CONTINUATION IS ENTERED: the continuation head appears at its own beat and the head it continues carries 'tie': true. A note drawn on this staff belongs to it even if its beam crosses to the other staff. Arpeggio signs, fingerings, dynamics, slurs and articulations are not entered.",
+ "typing": {
+  "typist": "typist M (AI agent)",
+  "typed_at": "2026-11-03T17:47:28-05:00",
+  "pages": [
+   "p065",
+   "p071"
+  ]
+ },
+ "geometry_source": "output/piano_train2/geometry.json",
+ "pages": {
+  "p065": {
+   "file": "p065.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      4,
+      5
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        563,
+        573,
+        583,
+        593,
+        603
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        514,
+        523,
+        1554,
+        640
+       ],
+       "key": 4,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 508,
+         "x1": 672,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "B4",
+             "d": "quarter"
+            },
+            {
+             "p": "G#4",
+             "d": "quarter"
+            }
+           ],
+           "note": "SKELETON MISMATCH: skeleton x0=508 cuts this printed bar - printed bar 1 starts at the system start (raw x~178, clef+key, first chord x~290); the skeleton bar 1 (508-672) shows only beat 3. Typed the WHOLE printed bar 1 (4 quarter beats) here."
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "B5",
+             "d": "quarter"
+            },
+            {
+             "p": "G#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "B4",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "G#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "C#5",
+             "d": "quarter"
+            },
+            {
+             "p": "G#4",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "C#6",
+             "d": "quarter"
+            },
+            {
+             "p": "G#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "C#5",
+             "d": "quarter"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s0_b1-1.png",
+          "output/piano_train2/crops/p065_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 672,
+         "x1": 1134,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "F#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "C#5",
+             "d": "quarter"
+            },
+            {
+             "p": "A#4",
+             "d": "quarter"
+            },
+            {
+             "p": "F#4",
+             "d": "quarter"
+            }
+           ],
+           "note": "one sharp printed (on A4); E5 displaced left of the stem"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "C#6",
+             "d": "quarter"
+            },
+            {
+             "p": "F#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "C#5",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "quarter"
+            },
+            {
+             "p": "D5",
+             "d": "quarter"
+            },
+            {
+             "p": "C5",
+             "d": "quarter"
+            },
+            {
+             "p": "A4",
+             "d": "quarter"
+            },
+            {
+             "p": "G4",
+             "d": "quarter"
+            }
+           ],
+           "note": "four naturals printed (G5, G4, D5, C5); C5 and G4 displaced left of the stem"
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "quarter"
+            },
+            {
+             "p": "G5",
+             "d": "quarter"
+            },
+            {
+             "p": "D5",
+             "d": "quarter"
+            },
+            {
+             "p": "C5",
+             "d": "quarter"
+            }
+           ],
+           "note": "natural printed on C6; G5, D5, C5 naturals in force from beat 2"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s0_b2-2.png",
+          "output/piano_train2/crops/p065_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 1134,
+         "x1": 1547,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "B4",
+             "d": "quarter"
+            },
+            {
+             "p": "G#4",
+             "d": "quarter"
+            }
+           ],
+           "note": "courtesy sharps printed on G5 and G4 (G naturals in the previous bar)"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "B5",
+             "d": "quarter"
+            },
+            {
+             "p": "G#5",
+             "d": "quarter"
+            },
+            {
+             "p": "E5",
+             "d": "quarter"
+            },
+            {
+             "p": "B4",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "G#4",
+             "d": "quarter"
+            },
+            {
+             "p": "E4",
+             "d": "quarter"
+            },
+            {
+             "p": "C#4",
+             "d": "quarter"
+            },
+            {
+             "p": "G#3",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "C#5",
+             "d": "quarter"
+            },
+            {
+             "p": "G#4",
+             "d": "quarter"
+            },
+            {
+             "p": "E4",
+             "d": "quarter"
+            },
+            {
+             "p": "C#4",
+             "d": "quarter"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s0_b3-3.png",
+          "output/piano_train2/crops/p065_s0_b3-3_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        678,
+        689,
+        699,
+        708,
+        718
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        514,
+        640,
+        1554,
+        758
+       ],
+       "key": 4,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 508,
+         "x1": 672,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ],
+           "note": "unprinted quintuplet: five sixteenths under one quarter (no 5 printed; beaming and bar fill require it)"
+          },
+          {
+           "beat": 0.2,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.4,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.6,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.8,
+           "heads": [
+            {
+             "p": "B3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "E4",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.2,
+           "heads": [
+            {
+             "p": "B3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.4,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.6,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.8,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.2,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.4,
+           "heads": [
+            {
+             "p": "C#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.6,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.8,
+           "heads": [
+            {
+             "p": "C#4",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "E4",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.2,
+           "heads": [
+            {
+             "p": "C#4",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.4,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.6,
+           "heads": [
+            {
+             "p": "C#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.8,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s0_b1-1.png",
+          "output/piano_train2/crops/p065_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 672,
+         "x1": 1134,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ],
+           "note": "sharp printed on A3 (A#3 here and at beat 1)"
+          },
+          {
+           "beat": 0.2,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.4,
+           "heads": [
+            {
+             "p": "C#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.6,
+           "heads": [
+            {
+             "p": "F#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.8,
+           "heads": [
+            {
+             "p": "A#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "E4",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.2,
+           "heads": [
+            {
+             "p": "A#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.4,
+           "heads": [
+            {
+             "p": "F#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.6,
+           "heads": [
+            {
+             "p": "C#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.8,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ],
+           "note": "naturals printed on C3, G3 and A3"
+          },
+          {
+           "beat": 2.2,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.4,
+           "heads": [
+            {
+             "p": "C3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.6,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.8,
+           "heads": [
+            {
+             "p": "A3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "D#4",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ],
+           "note": "no accidental printed on this D4 (sits on the first ledger above the staff): typed D#4 by the key signature, although the right hand has D-natural here - D-natural probably intended"
+          },
+          {
+           "beat": 3.2,
+           "heads": [
+            {
+             "p": "A3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.4,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.6,
+           "heads": [
+            {
+             "p": "C3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 3.8,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s0_b2-2.png",
+          "output/piano_train2/crops/p065_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 1134,
+         "x1": 1547,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ],
+           "note": "courtesy sharp printed on G3"
+          },
+          {
+           "beat": 0.2,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.4,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.6,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 0.8,
+           "heads": [
+            {
+             "p": "B3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "E4",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.2,
+           "heads": [
+            {
+             "p": "B3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.4,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.6,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 1.8,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth",
+             "tuplet": 5
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth"
+            }
+           ],
+           "note": "four plain sixteenths from here (two beams, four notes per beat)"
+          },
+          {
+           "beat": 2.25,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.5,
+           "heads": [
+            {
+             "p": "C#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.75,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tie": true
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.25,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.5,
+           "heads": [
+            {
+             "p": "C#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.75,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s0_b3-3.png",
+          "output/piano_train2/crops/p065_s0_b3-3_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      14,
+      15
+     ],
+     "pair_method": "lowest brace with >= 4 staves below",
+     "staves": {
+      "upper": {
+       "lines": [
+        1563,
+        1573,
+        1583,
+        1593,
+        1603
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        178,
+        1526,
+        1531,
+        1640
+       ],
+       "key": 4,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 180,
+         "x1": 574,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "F#4",
+             "d": "quarter"
+            },
+            {
+             "p": "E4",
+             "d": "quarter"
+            },
+            {
+             "p": "C4",
+             "d": "quarter"
+            },
+            {
+             "p": "A3",
+             "d": "quarter"
+            },
+            {
+             "p": "F#3",
+             "d": "quarter"
+            }
+           ],
+           "note": "natural printed on C4; F#4 displaced right of the stem"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "quarter"
+            },
+            {
+             "p": "A4",
+             "d": "quarter"
+            },
+            {
+             "p": "E4",
+             "d": "quarter"
+            },
+            {
+             "p": "C4",
+             "d": "quarter"
+            }
+           ],
+           "note": "natural printed on C5; C4 natural in force from beat 0"
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "F##4",
+             "d": "quarter"
+            },
+            {
+             "p": "D#4",
+             "d": "quarter"
+            },
+            {
+             "p": "B3",
+             "d": "quarter"
+            },
+            {
+             "p": "A3",
+             "d": "quarter"
+            },
+            {
+             "p": "F##3",
+             "d": "quarter"
+            }
+           ],
+           "note": "double sharps printed on F4 and F3; B3 right / A3 left of the stem (a second)"
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "quarter"
+            },
+            {
+             "p": "F##4",
+             "d": "quarter"
+            },
+            {
+             "p": "D#4",
+             "d": "quarter"
+            },
+            {
+             "p": "B3",
+             "d": "quarter"
+            }
+           ],
+           "note": "no accidental printed on F4 here: the double sharp of beat 2 stays in force"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b1-1.png",
+          "output/piano_train2/crops/p065_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 574,
+         "x1": 855,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G#4",
+             "d": "quarter"
+            },
+            {
+             "p": "E4",
+             "d": "quarter"
+            },
+            {
+             "p": "B3",
+             "d": "quarter"
+            },
+            {
+             "p": "G#3",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "quarter"
+            },
+            {
+             "p": "G#4",
+             "d": "quarter"
+            },
+            {
+             "p": "E4",
+             "d": "quarter"
+            },
+            {
+             "p": "B3",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "B3",
+             "d": "quarter"
+            },
+            {
+             "p": "G#3",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "E4",
+             "d": "quarter"
+            },
+            {
+             "p": "B3",
+             "d": "quarter"
+            },
+            {
+             "p": "E3",
+             "d": "quarter"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b2-2.png",
+          "output/piano_train2/crops/p065_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 855,
+         "x1": 1132,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "quarter"
+            },
+            {
+             "p": "E3",
+             "d": "quarter"
+            }
+           ],
+           "clef": "F4",
+           "note": "bass clef printed at the end of the previous bar; the arc from beat 0 to beat 1 is drawn high above the chords - read as a slur, not a tie on E3"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "B3",
+             "d": "half."
+            },
+            {
+             "p": "E3",
+             "d": "half."
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b3-3.png",
+          "output/piano_train2/crops/p065_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1132,
+         "x1": 1297,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 2.5,
+           "heads": [
+            {
+             "p": "B3",
+             "d": "eighth"
+            }
+           ],
+           "clef": "G2",
+           "note": "treble clef printed at the end of the previous bar; the eighth arpeggio starts in the lower staff (beats 0-2) and crosses to this staff for its last three notes; no rests printed before it"
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "E4",
+             "d": "eighth"
+            }
+           ]
+          },
+          {
+           "beat": 3.5,
+           "heads": [
+            {
+             "p": "F#4",
+             "d": "eighth"
+            }
+           ],
+           "note": "top note of the arpeggio sits in the F4 space (F#4 by key), not on the G4 line"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b4-4.png",
+          "output/piano_train2/crops/p065_s1_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1297,
+         "x1": 1443,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G#4",
+             "d": "half"
+            }
+           ],
+           "note": "a quarter rest in the lower voice under this half note (not entered)"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "D#4",
+             "d": "half."
+            },
+            {
+             "p": "B3",
+             "d": "half."
+            },
+            {
+             "p": "A3",
+             "d": "half."
+            }
+           ],
+           "note": "lower-voice chord (stem down), A3 displaced left of the stem (second with B3); three dots"
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "A4",
+             "d": "quarter.."
+            }
+           ]
+          },
+          {
+           "beat": 3.75,
+           "heads": [
+            {
+             "p": "G#4",
+             "d": "sixteenth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b5-5.png",
+          "output/piano_train2/crops/p065_s1_b5-5_upper_guided.png"
+         ]
+        }
+       ],
+       "printed_bars_outside_skeleton": [
+        {
+         "printed_bar": 6,
+         "x0": 1443,
+         "x1": 1554,
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G#4",
+             "d": "whole"
+            },
+            {
+             "p": "E4",
+             "d": "whole"
+            },
+            {
+             "p": "B3",
+             "d": "whole"
+            },
+            {
+             "p": "G#3",
+             "d": "whole"
+            }
+           ],
+           "note": "final fermata bar after skeleton bar 5 (arpeggiated whole-note chord under a fermata, double barline before, final barline after); x in the skeleton frame estimated from raw barlines 1434-1545 (+9)"
+          }
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1677,
+        1686,
+        1696,
+        1706,
+        1716
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        177,
+        1640,
+        1531,
+        1755
+       ],
+       "key": 4,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 180,
+         "x1": 574,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth"
+            }
+           ],
+           "note": "natural printed on C3"
+          },
+          {
+           "beat": 0.25,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.5,
+           "heads": [
+            {
+             "p": "C3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.75,
+           "heads": [
+            {
+             "p": "A3",
+             "d": "sixteenth",
+             "tie": true
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "A3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.25,
+           "heads": [
+            {
+             "p": "A3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.5,
+           "heads": [
+            {
+             "p": "C3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.75,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.25,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.75,
+           "heads": [
+            {
+             "p": "F##3",
+             "d": "sixteenth",
+             "tie": true
+            }
+           ],
+           "note": "double sharp printed on F3"
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "F##3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.25,
+           "heads": [
+            {
+             "p": "F##3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.75,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b1-1.png",
+          "output/piano_train2/crops/p065_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 574,
+         "x1": 855,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.25,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.75,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tie": true
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.25,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.75,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.25,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.75,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tie": true
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.25,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.75,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b2-2.png",
+          "output/piano_train2/crops/p065_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 855,
+         "x1": 1132,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.25,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 0.75,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tie": true
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.25,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 1.75,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.25,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 2.75,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth",
+             "tie": true
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.25,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.5,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "sixteenth"
+            }
+           ]
+          },
+          {
+           "beat": 3.75,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "sixteenth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b3-3.png",
+          "output/piano_train2/crops/p065_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1132,
+         "x1": 1297,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "E1",
+             "d": "eighth"
+            }
+           ],
+           "note": "eighth arpeggio (one beam) whose last three notes are drawn in the upper staff: this staff has no notes and no rests after beat 2.5"
+          },
+          {
+           "beat": 0.5,
+           "heads": [
+            {
+             "p": "E2",
+             "d": "eighth"
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "eighth"
+            }
+           ]
+          },
+          {
+           "beat": 1.5,
+           "heads": [
+            {
+             "p": "E3",
+             "d": "eighth"
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "G#3",
+             "d": "eighth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b4-4.png",
+          "output/piano_train2/crops/p065_s1_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1297,
+         "x1": 1443,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "rest": "quarter",
+           "note": "full-staff quarter rest"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "B1",
+             "d": "half."
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p065_s1_b5-5.png",
+          "output/piano_train2/crops/p065_s1_b5-5_lower_guided.png"
+         ]
+        }
+       ],
+       "printed_bars_outside_skeleton": [
+        {
+         "printed_bar": 6,
+         "x0": 1443,
+         "x1": 1554,
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "B2",
+             "d": "whole"
+            },
+            {
+             "p": "E2",
+             "d": "whole"
+            },
+            {
+             "p": "E1",
+             "d": "whole"
+            }
+           ],
+           "note": "final fermata bar (arpeggiated whole notes under a fermata)"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "p071": {
+   "file": "p071.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      6,
+      7
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        731,
+        741,
+        750,
+        760,
+        770
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        167,
+        692,
+        1582,
+        790
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 169,
+         "x1": 515,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G6",
+             "d": "quarter"
+            },
+            {
+             "p": "D6",
+             "d": "quarter"
+            },
+            {
+             "p": "G5",
+             "d": "quarter"
+            }
+           ],
+           "note": "a tie arrives at this chord from the previous page (not entered here)"
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "Bb4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it); flat, natural, flat printed"
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "Bb4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "lower voice (stems down); natural printed on the first B4"
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "upper voice; B natural in force"
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b1-1.png",
+          "output/piano_train2/crops/p071_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 515,
+         "x1": 791,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "Db5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "Db5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "C#5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "sharp on C5 and natural on D5 printed"
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "D5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "C#5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "C#5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "D5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "C#5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b2-2.png",
+          "output/piano_train2/crops/p071_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 791,
+         "x1": 1076,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "D5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "Eb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "D5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b3-3.png",
+          "output/piano_train2/crops/p071_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1076,
+         "x1": 1314,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "rest": "quarter"
+          },
+          {
+           "beat": 2,
+           "rest": "half",
+           "note": "half rest drawn under beat 2 (on the middle line); no rest printed for beat 1"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b4-4.png",
+          "output/piano_train2/crops/p071_s0_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1314,
+         "x1": 1576,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "rest": "quarter"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "Ab6",
+             "d": "quarter"
+            },
+            {
+             "p": "C6",
+             "d": "quarter"
+            },
+            {
+             "p": "Ab5",
+             "d": "quarter"
+            }
+           ],
+           "note": "top head sits on the G6 ledger (A6, Ab by key)"
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "G6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Eb6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)"
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "Eb6",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "Ab6",
+             "d": "quarter"
+            },
+            {
+             "p": "C6",
+             "d": "quarter"
+            },
+            {
+             "p": "Ab5",
+             "d": "quarter"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b5-5.png",
+          "output/piano_train2/crops/p071_s0_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        810,
+        820,
+        829,
+        838,
+        848
+       ],
+       "spacing": 9.5,
+       "crop_box": [
+        167,
+        790,
+        1582,
+        878
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 169,
+         "x1": 515,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "B4",
+             "d": "quarter"
+            },
+            {
+             "p": "D4",
+             "d": "quarter"
+            },
+            {
+             "p": "G3",
+             "d": "quarter"
+            }
+           ],
+           "clef": "G2",
+           "note": "treble clef printed at the system start on this staff (skeleton default F4); natural printed on B4; lowest head hangs below the A3 ledger with no ledger of its own - read G3 (it sits low, F3 possible); a tie arrives from the previous page"
+          },
+          {
+           "beat": 1,
+           "rest": "quarter",
+           "note": "nothing printed on this staff after this rest (beats 2-3 empty)"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b1-1.png",
+          "output/piano_train2/crops/p071_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 515,
+         "x1": 791,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b2-2.png",
+          "output/piano_train2/crops/p071_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 791,
+         "x1": 1076,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b3-3.png",
+          "output/piano_train2/crops/p071_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1076,
+         "x1": 1314,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "bass clef printed at the end of the previous bar; unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)",
+           "clef": "F4"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "G2",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "rest": "quarter"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b4-4.png",
+          "output/piano_train2/crops/p071_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1314,
+         "x1": 1576,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "rest": "quarter",
+           "note": "rest printed before the treble clef change"
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "Eb5",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Ab4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "treble clef printed after the beat-0 rest; unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)",
+           "clef": "G2"
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "F5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "Eb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "quarter"
+            },
+            {
+             "p": "Eb4",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "Eb5",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Ab4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "F5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "Eb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s0_b5-5.png",
+          "output/piano_train2/crops/p071_s0_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      15,
+      16
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        1656,
+        1666,
+        1675,
+        1685,
+        1695
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        163,
+        1617,
+        1582,
+        1719
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 169,
+         "x1": 495,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "G6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Eb6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "Eb6",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "F6",
+             "d": "eighth"
+            },
+            {
+             "p": "C6",
+             "d": "eighth"
+            },
+            {
+             "p": "Ab5",
+             "d": "eighth"
+            }
+           ],
+           "note": "F6 sits on the E6 ledger"
+          },
+          {
+           "beat": 1.5,
+           "heads": [
+            {
+             "p": "G6",
+             "d": "eighth"
+            },
+            {
+             "p": "C6",
+             "d": "eighth"
+            },
+            {
+             "p": "Bb5",
+             "d": "eighth"
+            }
+           ],
+           "note": "Bb5 displaced left of the stem (second with C6)"
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "F6",
+             "d": "quarter"
+            },
+            {
+             "p": "C6",
+             "d": "quarter"
+            },
+            {
+             "p": "Ab5",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "Eb6",
+             "d": "eighth"
+            },
+            {
+             "p": "C6",
+             "d": "eighth"
+            },
+            {
+             "p": "G5",
+             "d": "eighth"
+            }
+           ]
+          },
+          {
+           "beat": 3.5,
+           "heads": [
+            {
+             "p": "F6",
+             "d": "eighth"
+            },
+            {
+             "p": "C6",
+             "d": "eighth"
+            },
+            {
+             "p": "Ab5",
+             "d": "eighth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b1-1.png",
+          "output/piano_train2/crops/p071_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 495,
+         "x1": 752,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "Eb6",
+             "d": "quarter"
+            },
+            {
+             "p": "C6",
+             "d": "quarter"
+            },
+            {
+             "p": "G5",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "third note of a cross-staff triplet that starts in the lower staff (C5, C4 there)"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "F6",
+             "d": "quarter"
+            },
+            {
+             "p": "Ab5",
+             "d": "quarter"
+            },
+            {
+             "p": "F5",
+             "d": "quarter"
+            }
+           ],
+           "note": "C6 ledger only, no C6 head"
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "Eb6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "C6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Ab5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "flat printed on the last G5"
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "Gb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "F6",
+             "d": "quarter"
+            },
+            {
+             "p": "Ab5",
+             "d": "quarter"
+            },
+            {
+             "p": "F5",
+             "d": "quarter"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b2-2.png",
+          "output/piano_train2/crops/p071_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 752,
+         "x1": 1009,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "Eb6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "C6",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Ab5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it); sharp printed on F5"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "F#5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "D6",
+             "d": "eighth"
+            },
+            {
+             "p": "G5",
+             "d": "eighth"
+            },
+            {
+             "p": "F5",
+             "d": "eighth"
+            }
+           ],
+           "note": "natural printed on F5 (displaced left of the stem, second with G5)"
+          },
+          {
+           "beat": 1.5,
+           "heads": [
+            {
+             "p": "Eb6",
+             "d": "eighth"
+            },
+            {
+             "p": "G5",
+             "d": "eighth"
+            },
+            {
+             "p": "F5",
+             "d": "eighth"
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "D6",
+             "d": "quarter"
+            },
+            {
+             "p": "G5",
+             "d": "quarter"
+            },
+            {
+             "p": "F5",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "eighth"
+            },
+            {
+             "p": "G5",
+             "d": "eighth"
+            },
+            {
+             "p": "Eb5",
+             "d": "eighth"
+            }
+           ]
+          },
+          {
+           "beat": 3.5,
+           "heads": [
+            {
+             "p": "D6",
+             "d": "eighth"
+            },
+            {
+             "p": "G5",
+             "d": "eighth"
+            },
+            {
+             "p": "F5",
+             "d": "eighth"
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b3-3.png",
+          "output/piano_train2/crops/p071_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1009,
+         "x1": 1292,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "quarter"
+            },
+            {
+             "p": "G5",
+             "d": "quarter"
+            },
+            {
+             "p": "Eb5",
+             "d": "quarter"
+            }
+           ],
+           "note": "two voices: C6 stem up, G5/Eb5 stem down"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "A5",
+             "d": "half"
+            },
+            {
+             "p": "G5",
+             "d": "half"
+            },
+            {
+             "p": "C5",
+             "d": "half"
+            }
+           ],
+           "note": "natural printed on A5; G5 left / A5 right of the stem; lower voice has a quarter rest (not entered)"
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "lower voice, A natural in force"
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "A5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "B5",
+             "d": "quarter"
+            },
+            {
+             "p": "F5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "natural printed on B5 (upper voice quarter, stem up); F5 G5 F5 lower-voice triplet"
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "F5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b4-4.png",
+          "output/piano_train2/crops/p071_s1_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1292,
+         "x1": 1576,
+         "clef": "G2",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "quarter"
+            },
+            {
+             "p": "Eb5",
+             "d": "quarter"
+            }
+           ],
+           "note": "two voices"
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "half"
+            },
+            {
+             "p": "Bb5",
+             "d": "half"
+            },
+            {
+             "p": "Eb5",
+             "d": "half"
+            }
+           ],
+           "note": "Bb5 left / C6 right of the stem; lower voice has a quarter rest (not entered)"
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "Eb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "lower voice"
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "Bb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "C6",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "D6",
+             "d": "quarter"
+            },
+            {
+             "p": "Ab5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "D6 upper-voice quarter (stem up, sits on the C6 ledger); Ab5 Bb5 Ab5 lower-voice triplet"
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "Bb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "Ab5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b5-5.png",
+          "output/piano_train2/crops/p071_s1_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1743,
+        1752,
+        1762,
+        1771,
+        1781
+       ],
+       "spacing": 9.5,
+       "crop_box": [
+        163,
+        1719,
+        1582,
+        1819
+       ],
+       "key": -3,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 169,
+         "x1": 495,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "quarter"
+            },
+            {
+             "p": "Eb4",
+             "d": "quarter"
+            }
+           ],
+           "clef": "G2",
+           "note": "treble clef printed at the system start on this staff (skeleton default F4); the arc arriving from the previous system is read as a slur"
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "F4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)"
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "G5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "F5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "F4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "F5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "Eb5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b1-1.png",
+          "output/piano_train2/crops/p071_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 495,
+         "x1": 752,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "cross-staff triplet: C5, C4 here, the third note (C6) is drawn in the upper staff"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "C4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "rest": "eighth",
+           "tuplet": 3,
+           "note": "eighth rest under the cross-staff third note"
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Ab4",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "F4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "flat printed on D5"
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "Db5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "quarter"
+            },
+            {
+             "p": "C4",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Ab4",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "F4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "Db5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b2-2.png",
+          "output/piano_train2/crops/p071_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 752,
+         "x1": 1009,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "quarter"
+            },
+            {
+             "p": "C4",
+             "d": "quarter"
+            }
+           ]
+          },
+          {
+           "beat": 1.0,
+           "heads": [
+            {
+             "p": "G3",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it)"
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "D4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "F4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.0,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.333,
+           "heads": [
+            {
+             "p": "Ab4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 2.667,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.0,
+           "heads": [
+            {
+             "p": "Bb4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.333,
+           "heads": [
+            {
+             "p": "Ab4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3.667,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b3-3.png",
+          "output/piano_train2/crops/p071_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1009,
+         "x1": 1292,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "C4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it); flat then natural printed on D4; lower voice has a quarter rest (not entered)"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "Db4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "D4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "Eb4",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "Eb4",
+             "d": "half"
+            }
+           ],
+           "note": "two heads on Eb4: filled triplet eighth (stem up) and hollow half (stem down, lower voice)"
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "quarter"
+            },
+            {
+             "p": "D4",
+             "d": "quarter"
+            }
+           ],
+           "note": "two voices (G4 stem up, D4 stem down); D natural in force; upper-voice quarter rest at beat 2 not entered"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b4-4.png",
+          "output/piano_train2/crops/p071_s1_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1292,
+         "x1": 1576,
+         "clef": "F4",
+         "onsets": [
+          {
+           "beat": 0.0,
+           "heads": [
+            {
+             "p": "Eb4",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "C4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ],
+           "note": "unprinted triplet: three eighths beamed in one beat (beaming and the bar fill require it); sharp printed on the last F4"
+          },
+          {
+           "beat": 0.333,
+           "heads": [
+            {
+             "p": "F4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 0.667,
+           "heads": [
+            {
+             "p": "F#4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1,
+           "heads": [
+            {
+             "p": "G4",
+             "d": "eighth",
+             "tuplet": 3
+            },
+            {
+             "p": "G4",
+             "d": "half"
+            }
+           ],
+           "note": "two heads on G4: filled triplet eighth (stem up) and hollow half (stem down, lower voice)"
+          },
+          {
+           "beat": 1.333,
+           "heads": [
+            {
+             "p": "Bb4",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 1.667,
+           "heads": [
+            {
+             "p": "C5",
+             "d": "eighth",
+             "tuplet": 3
+            }
+           ]
+          },
+          {
+           "beat": 3,
+           "heads": [
+            {
+             "p": "Bb4",
+             "d": "quarter"
+            },
+            {
+             "p": "F4",
+             "d": "quarter"
+            }
+           ],
+           "note": "natural printed on F4; two voices"
+          }
+         ],
+         "crops": [
+          "output/piano_train2/crops/p071_s1_b5-5.png",
+          "output/piano_train2/crops/p071_s1_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ }
+}

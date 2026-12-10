@@ -1,0 +1,145 @@
+{
+ "design_iteration": "D36b",
+ "created": "2026-11-02",
+ "rule": "Adopt D36b only if, on the Rachmaninoff pages 1-8 re-read with the baseline's reader, thresholds, page analysis\nand flags (output/rach2/final_p1_8: runs/crnn_v7/best.pt, tie_rescoring_v7.json, --tempo 66 --condensed on):\n  (a) tempo changes 25 -> at most 3 and the share of playing time below 0.8 x the base tempo 17.7 % -> at most 2 %;\n  (b) continuity does not regress against the baseline (the repair policy is the baseline's): global silences of at\n      least 0.5 s at most 10 and at most 26.7 s in all, part gaps of at least 1 s at most 122, piano gaps after the\n      orchestra's first entry at most 16, the synchroniser's repairs at most 293 (all reported, none expected to move);\n  (c) the exported part_tokens equal the baseline's token for token;\n  (d) guard on E1 with the same reader and page analysis (base output/eval_d34/symphony.json): 48 of 48 parts end on\n      time, mean onset F1 and mean bar-level pitch F1 each fall by at most 0.01;\n  (e) guard on P1 and P2 clean (base output/eval_d34): staff-level SER identical, part-level SER rises by at most 0.1 pt.",
+ "adopted": true,
+ "clauses": {
+  "a_tempo": {
+   "tempo_changes": {
+    "before": 25,
+    "after": 3,
+    "need_at_most": 3
+   },
+   "share_below_0_8x": {
+    "before": 0.1769,
+    "after": 0.0,
+    "need_at_most": 0.02
+   },
+   "fermatas": {
+    "read": 19,
+    "applied": 0
+   },
+   "ok": true
+  },
+  "b_continuity_no_regression": {
+   "global_silences": {
+    "before": 10,
+    "after": 10,
+    "need_at_most": 10
+   },
+   "global_silence_seconds": {
+    "before": 26.2,
+    "after": 26.6,
+    "need_at_most": 26.7
+   },
+   "part_gaps_ge_1s": {
+    "before": 122,
+    "after": 116,
+    "need_at_most": 122
+   },
+   "piano_gaps_after_entry": {
+    "before": 16,
+    "after": 15,
+    "need_at_most": 16
+   },
+   "system_repairs": {
+    "before": 293,
+    "after": 293,
+    "need_at_most": 293
+   },
+   "ok": true
+  },
+  "c_tokens_untouched": {
+   "part_tokens_identical": true,
+   "ok": true
+  },
+  "d_E1_guard": {
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "mean_onset_f1": {
+    "base": 0.8906,
+    "after": 0.8906,
+    "need_at_least": 0.8805999999999999
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9538,
+    "after": 0.9538,
+    "need_at_least": 0.9438
+   },
+   "ok": true
+  },
+  "e_page_guards": {
+   "P1": {
+    "staff_SER": {
+     "base": 0.03307607497243661,
+     "after": 0.03307607497243661
+    },
+    "part_SER": {
+     "base": 0.03441962651043574,
+     "after": 0.03441962651043574
+    },
+    "ok": true
+   },
+   "P2": {
+    "staff_SER": {
+     "base": 0.05427030787963124,
+     "after": 0.05427030787963124
+    },
+    "part_SER": {
+     "base": 0.06562938169976028,
+     "after": 0.06562938169976028
+    },
+    "ok": true
+   },
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "performance_profile_wav": "natural",
+  "tempo_words": [
+   {
+    "page": 0,
+    "system": 0,
+    "staff": 0,
+    "bar": 7,
+    "word": "rit.",
+    "kind": "rit",
+    "factor": 0.75,
+    "bpm": null,
+    "x": 1146,
+    "ocr": "rit."
+   },
+   {
+    "page": 0,
+    "system": 0,
+    "staff": 0,
+    "bar": 8,
+    "word": "tempo",
+    "kind": "a_tempo",
+    "factor": null,
+    "bpm": null,
+    "x": 1313,
+    "ocr": "tempo"
+   }
+  ],
+  "articulation_short_share": {
+   "before": 0.1397,
+   "after": 0.1466
+  }
+ },
+ "inputs": {
+  "before": "output/rach2/final_p1_8/smoothness_before.json",
+  "after": "output/eval_d36b/rach2/smoothness_after.json",
+  "before_json": "output/rach2/final_p1_8/score.json",
+  "after_json": "output/eval_d36b/rach2/score.json",
+  "base_e1": "output/eval_d34/symphony.json",
+  "after_e1": "output/eval_d36b/symphony.json",
+  "base_P1": "output/eval_d34/pages_clean.json",
+  "after_P1": "output/eval_d36b/pages_clean.json",
+  "base_P2": "output/eval_d34/corpus_clean.json",
+  "after_P2": "output/eval_d36b/corpus_clean.json"
+ }
+}

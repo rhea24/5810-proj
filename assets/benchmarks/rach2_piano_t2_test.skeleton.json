@@ -1,0 +1,997 @@
+{
+ "name": "D44 - the concerto's piano staves typed under protocol T2 (test)",
+ "pages_dir": "data/scores/rach2/pages",
+ "role": "test",
+ "protocol": "Per page / system / staff ('upper' = the piano's treble staff, 'lower' = its bass staff), fill 'key' (the key signature printed at this system's start on this staff: +n sharps or -n flats, 0 for none) and 'time' (the time signature printed at this system's start, e.g. 'C', 'C/', '3/4', '6/8', or null when none is printed there; a change printed inside the system goes on the entry after it as 'time'). Per bar, 'onsets' lists in time order one ENTRY per time at which at least one notehead of this staff starts (two voices unioned) and one entry per FULL-STAFF REST (a time at which no note of this staff sounds - a rest in one voice while another voice sounds is NOT entered). Entry fields: 'beat' = position in the bar in QUARTER notes from the barline (0, 0.5, 1, ...; triplet eighths 0, 0.333, 0.667; quintuplets 0, 0.4, 0.8 ...); 'heads' = every head that starts at this beat on this staff, TOP-DOWN, each {'p': the pitch as written with the accidental in force (key signature + an earlier accidental of the same line or space in the bar; e.g. 'Eb4', 'F#3', 'C5'), 'd': the WRITTEN value of that head ('whole', 'half', 'quarter', 'eighth', 'sixteenth', 'thirty_second', 'sixty_fourth'; a dot as 'quarter.', two as 'quarter..'), 'tie': true when this head is tied to the next head of the same pitch, 'tuplet': 3 / 5 / 6 / 7 when the head belongs to a tuplet (its written value stays the drawn one: a triplet eighth is 'eighth' with tuplet 3)}; 'rest' = the written value of a full-staff rest (an entry with 'rest' has no 'heads'); 'grace': true on an entry of grace notes (small notes, give them the beat of the note they precede and put them BEFORE that note's entry); 'clef': 'G2' / 'F4' on the first entry after a clef change; 'ottava': '8va' / '8vb' on entries under an ottava line (the WRITTEN pitch, the line not applied); 'note': free text for anything unsure (say which reading you chose). A TIED CONTINUATION IS ENTERED: the continuation head appears at its own beat and the head it continues carries 'tie': true. A note drawn on this staff belongs to it even if its beam crosses to the other staff. Arpeggio signs, fingerings, dynamics, slurs and articulations are not entered.",
+ "typing": {},
+ "geometry_source": "output/piano_test/geometry.json",
+ "pages": {
+  "p020": {
+   "file": "p020.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      4,
+      5
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        588,
+        598,
+        608,
+        618,
+        628
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        155,
+        548,
+        1558,
+        649
+       ],
+       "key": null,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 159,
+         "x1": 538,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b1-1.png",
+          "output/piano_test/crops/p020_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 538,
+         "x1": 850,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b2-2.png",
+          "output/piano_test/crops/p020_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 850,
+         "x1": 1177,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b3-3.png",
+          "output/piano_test/crops/p020_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1177,
+         "x1": 1551,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b4-4.png",
+          "output/piano_test/crops/p020_s0_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        671,
+        681,
+        691,
+        701,
+        711
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        155,
+        649,
+        1558,
+        751
+       ],
+       "key": null,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 159,
+         "x1": 538,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b1-1.png",
+          "output/piano_test/crops/p020_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 538,
+         "x1": 850,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b2-2.png",
+          "output/piano_test/crops/p020_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 850,
+         "x1": 1177,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b3-3.png",
+          "output/piano_test/crops/p020_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1177,
+         "x1": 1551,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s0_b4-4.png",
+          "output/piano_test/crops/p020_s0_b4-4_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      15,
+      16
+     ],
+     "pair_method": "lowest brace with >= 4 staves below",
+     "staves": {
+      "upper": {
+       "lines": [
+        1667,
+        1677,
+        1687,
+        1697,
+        1707
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        182,
+        1627,
+        1552,
+        1728
+       ],
+       "key": null,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 176,
+         "x1": 500,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b1-1.png",
+          "output/piano_test/crops/p020_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 500,
+         "x1": 740,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b2-2.png",
+          "output/piano_test/crops/p020_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 740,
+         "x1": 997,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b3-3.png",
+          "output/piano_test/crops/p020_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 997,
+         "x1": 1262,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b4-4.png",
+          "output/piano_test/crops/p020_s1_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1262,
+         "x1": 1545,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b5-5.png",
+          "output/piano_test/crops/p020_s1_b5-5_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1750,
+        1760,
+        1770,
+        1780,
+        1789
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        181,
+        1728,
+        1552,
+        1820
+       ],
+       "key": null,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 176,
+         "x1": 500,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b1-1.png",
+          "output/piano_test/crops/p020_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 500,
+         "x1": 740,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b2-2.png",
+          "output/piano_test/crops/p020_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 740,
+         "x1": 997,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b3-3.png",
+          "output/piano_test/crops/p020_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 997,
+         "x1": 1262,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b4-4.png",
+          "output/piano_test/crops/p020_s1_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1262,
+         "x1": 1545,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p020_s1_b5-5.png",
+          "output/piano_test/crops/p020_s1_b5-5_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "p055": {
+   "file": "p055.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      4,
+      5
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        488,
+        496,
+        505,
+        514,
+        522
+       ],
+       "spacing": 8.5,
+       "crop_box": [
+        181,
+        454,
+        1571,
+        546
+       ],
+       "key": null,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 186,
+         "x1": 631,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b1-1.png",
+          "output/piano_test/crops/p055_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 631,
+         "x1": 1000,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b2-2.png",
+          "output/piano_test/crops/p055_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 1000,
+         "x1": 1283,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b3-3.png",
+          "output/piano_test/crops/p055_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1283,
+         "x1": 1565,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b4-4.png",
+          "output/piano_test/crops/p055_s0_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        570,
+        579,
+        588,
+        596,
+        604
+       ],
+       "spacing": 8.5,
+       "crop_box": [
+        181,
+        546,
+        1571,
+        628
+       ],
+       "key": null,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 186,
+         "x1": 631,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b1-1.png",
+          "output/piano_test/crops/p055_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 631,
+         "x1": 1000,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b2-2.png",
+          "output/piano_test/crops/p055_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 1000,
+         "x1": 1283,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b3-3.png",
+          "output/piano_test/crops/p055_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1283,
+         "x1": 1565,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s0_b4-4.png",
+          "output/piano_test/crops/p055_s0_b4-4_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      17,
+      18
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        1704,
+        1713,
+        1721,
+        1730,
+        1738
+       ],
+       "spacing": 8.5,
+       "crop_box": [
+        189,
+        1670,
+        1577,
+        1764
+       ],
+       "key": null,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 192,
+         "x1": 574,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b1-1.png",
+          "output/piano_test/crops/p055_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 574,
+         "x1": 872,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b2-2.png",
+          "output/piano_test/crops/p055_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 872,
+         "x1": 1199,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b3-3.png",
+          "output/piano_test/crops/p055_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1199,
+         "x1": 1569,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b4-4.png",
+          "output/piano_test/crops/p055_s1_b4-4_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1790,
+        1798,
+        1807,
+        1816,
+        1824
+       ],
+       "spacing": 8.5,
+       "crop_box": [
+        189,
+        1764,
+        1577,
+        1855
+       ],
+       "key": null,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 192,
+         "x1": 574,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b1-1.png",
+          "output/piano_test/crops/p055_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 574,
+         "x1": 872,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b2-2.png",
+          "output/piano_test/crops/p055_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 872,
+         "x1": 1199,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b3-3.png",
+          "output/piano_test/crops/p055_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 1199,
+         "x1": 1569,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p055_s1_b4-4.png",
+          "output/piano_test/crops/p055_s1_b4-4_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "p074": {
+   "file": "p074.png",
+   "systems": [
+    {
+     "system": 0,
+     "page_staff_indices": [
+      4,
+      5
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        564,
+        574,
+        584,
+        594,
+        604
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        230,
+        529,
+        1580,
+        629
+       ],
+       "key": null,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 224,
+         "x1": 457,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b1-1.png",
+          "output/piano_test/crops/p074_s0_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 457,
+         "x1": 674,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b2-2.png",
+          "output/piano_test/crops/p074_s0_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 674,
+         "x1": 886,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b3-3.png",
+          "output/piano_test/crops/p074_s0_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 886,
+         "x1": 1122,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b4-4.png",
+          "output/piano_test/crops/p074_s0_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1122,
+         "x1": 1360,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b5-5.png",
+          "output/piano_test/crops/p074_s0_b5-5_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1360,
+         "x1": 1573,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b6-6.png",
+          "output/piano_test/crops/p074_s0_b6-6_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        655,
+        665,
+        674,
+        684,
+        694
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        229,
+        629,
+        1580,
+        708
+       ],
+       "key": null,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 224,
+         "x1": 457,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b1-1.png",
+          "output/piano_test/crops/p074_s0_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 457,
+         "x1": 674,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b2-2.png",
+          "output/piano_test/crops/p074_s0_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 674,
+         "x1": 886,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b3-3.png",
+          "output/piano_test/crops/p074_s0_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 886,
+         "x1": 1122,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b4-4.png",
+          "output/piano_test/crops/p074_s0_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1122,
+         "x1": 1360,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b5-5.png",
+          "output/piano_test/crops/p074_s0_b5-5_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1360,
+         "x1": 1573,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s0_b6-6.png",
+          "output/piano_test/crops/p074_s0_b6-6_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "system": 1,
+     "page_staff_indices": [
+      17,
+      18
+     ],
+     "pair_method": "no brace with >= 4 staves below: the two staves above the five string staves",
+     "staves": {
+      "upper": {
+       "lines": [
+        1635,
+        1644,
+        1654,
+        1664,
+        1674
+       ],
+       "spacing": 9.75,
+       "crop_box": [
+        150,
+        1598,
+        1576,
+        1702
+       ],
+       "key": null,
+       "time": null,
+       "clef": "G2",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 152,
+         "x1": 434,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b1-1.png",
+          "output/piano_test/crops/p074_s1_b1-1_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 434,
+         "x1": 613,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b2-2.png",
+          "output/piano_test/crops/p074_s1_b2-2_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 613,
+         "x1": 816,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b3-3.png",
+          "output/piano_test/crops/p074_s1_b3-3_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 816,
+         "x1": 1010,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b4-4.png",
+          "output/piano_test/crops/p074_s1_b4-4_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1010,
+         "x1": 1187,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b5-5.png",
+          "output/piano_test/crops/p074_s1_b5-5_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1187,
+         "x1": 1366,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b6-6.png",
+          "output/piano_test/crops/p074_s1_b6-6_upper_guided.png"
+         ]
+        },
+        {
+         "bar": 7,
+         "x0": 1366,
+         "x1": 1569,
+         "clef": "G2",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b7-7.png",
+          "output/piano_test/crops/p074_s1_b7-7_upper_guided.png"
+         ]
+        }
+       ]
+      },
+      "lower": {
+       "lines": [
+        1731,
+        1741,
+        1751,
+        1761,
+        1771
+       ],
+       "spacing": 10.0,
+       "crop_box": [
+        151,
+        1702,
+        1576,
+        1800
+       ],
+       "key": null,
+       "time": null,
+       "clef": "F4",
+       "bars": [
+        {
+         "bar": 1,
+         "x0": 152,
+         "x1": 434,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b1-1.png",
+          "output/piano_test/crops/p074_s1_b1-1_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 2,
+         "x0": 434,
+         "x1": 613,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b2-2.png",
+          "output/piano_test/crops/p074_s1_b2-2_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 3,
+         "x0": 613,
+         "x1": 816,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b3-3.png",
+          "output/piano_test/crops/p074_s1_b3-3_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 4,
+         "x0": 816,
+         "x1": 1010,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b4-4.png",
+          "output/piano_test/crops/p074_s1_b4-4_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 5,
+         "x0": 1010,
+         "x1": 1187,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b5-5.png",
+          "output/piano_test/crops/p074_s1_b5-5_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 6,
+         "x0": 1187,
+         "x1": 1366,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b6-6.png",
+          "output/piano_test/crops/p074_s1_b6-6_lower_guided.png"
+         ]
+        },
+        {
+         "bar": 7,
+         "x0": 1366,
+         "x1": 1569,
+         "clef": "F4",
+         "onsets": [],
+         "crops": [
+          "output/piano_test/crops/p074_s1_b7-7.png",
+          "output/piano_test/crops/p074_s1_b7-7_lower_guided.png"
+         ]
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ }
+}

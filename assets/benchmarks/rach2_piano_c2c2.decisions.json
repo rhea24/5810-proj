@@ -1,0 +1,484 @@
+{
+ "about": "Reconciliation of the two independent C2 typings of the held-out test truth for D45 (the piano staves of pages 37, 63 and 77 of the Gutheil 1901 full score; typings 1 and 2 under protocol T2, converted to C2 onsets). The diff (output/d45/c2c2_disagreements.json) agreed on 357 of 562 onsets; 24 of 66 staff-bars disagreed. Each disputed bar was decided by the reconciler from the printed page only: 4-12x zoomed crops of the 200-dpi scans (data/scores/rach2/pages) with pixel rulers, binary pixel maps and per-column dark-run listings, plus the per-bar crops in output/piano_test2/crops. Pitches from the staff position of each head against the raw staff lines and ledgers, hollow vs filled heads, heads displaced to the other side of a stem (seconds), accidentals and their carries within the bar; ties vs slurs from where each arc's ends sit; rhythm from the printed beams - every three-note figure on page 63 carries ONE beam 5-7 px thick (no secondary beam), so triplet eighths, not 16-16-8. A head carrying two stems (two voices) is entered once per voice, as both typists do in agreed bars. Page 77 system 1 judged on the real piano staves (raw y ~1488-1528 / ~1613-1655). No reader output and no remembered knowledge of the piece were used. 24 of 24 bars decided: 4 as typing 1, 16 as typing 2, 4 as an explicit full onset list (p063 s0 upper 3, p077 s0 upper 3 and 5, p077 s1 upper x0 - where each typing was right in part).",
+ "reconciled_by": "reconciler (AI agent), 2026-11-03",
+ "decisions": [
+  {
+   "page": "p037",
+   "system": 0,
+   "role": "upper",
+   "bar": 3,
+   "onsets": "typing1",
+   "note": "Beat 3: the Eb4 under G4 (stem down, beamed to the Ab3 eighth) is the end of a short arc from the beat-2 Eb4 on the same space - a tie, so it is a tied continuation and starts nothing; only G4 starts on beat 3 (typing 1). The long slur below is separate."
+  },
+  {
+   "page": "p037",
+   "system": 0,
+   "role": "upper",
+   "bar": 5,
+   "onsets": "typing1",
+   "note": "Beat 0: the G4 is the end of a short, flat arc that leaves the hollow G4 half of bar 4 beat 2 and ends just above-left of this G4 (same space) - a tie; the long phrase slur from bar 3 ends separately above it. So the G4 is a tied continuation and only D4 (hollow half, stem down) starts on beat 0 (typing 1)."
+  },
+  {
+   "page": "p037",
+   "system": 1,
+   "role": "lower",
+   "bar": 1,
+   "onsets": "typing1",
+   "note": "Beat 3.333 (second head of the last triplet, after the Eb3): the head spans y 1549-1561 on the raw scan, centred on the middle line (1554-55) - D3; the following head spans 1553-1563, centred in the space below (C3). So D3 then C3 (typing 1), not C3 C3."
+  },
+  {
+   "page": "p037",
+   "system": 1,
+   "role": "lower",
+   "bar": 4,
+   "onsets": "typing1",
+   "note": "Beat 3.333: the head hangs in the space below the bottom line (F2) with no accidental printed before it (8x zoom: clean staff between the B2 natural head and it); the sharp printed before the F2 at beat 1.667 on the same space carries within the bar - F#2 (typing 1)."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "upper",
+   "bar": 1,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). Each of the four three-note groups is joined by ONE beam (pixel runs: 5-7 px thick, e.g. x 338 rows 376-379, x 412-422 rows 357-359, x 502-522 rows 347-353; the rows inside the primary beam toward the heads are clear apart from staff lines) - no secondary beam on any pair; the apparent extra thickness at low zoom is the beam merging with a staff line. Three eighths under one beam per quarter = triplet eighths on 0/.333/.667 (typing 2), 4 groups filling the C bar."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "upper",
+   "bar": 2,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). Both three-note groups (B3/G#3-E4-G#4 and B4-E4-G#4) carry a single beam (5-7 px: x 572 rows 362-366, x 606-622 rows 347-353, the rows inside it clear apart from staff lines) - no secondary beam on any pair; three eighths per quarter under one beam = triplet eighths (typing 2); then the eighth rest and D5-E5-D5 eighths both typings agree on."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "upper",
+   "bar": 3,
+   "onsets": [
+    {
+     "beat": 0,
+     "dur": "eighth",
+     "spelled": [
+      "C#5"
+     ],
+     "midi": [
+      73
+     ]
+    },
+    {
+     "beat": 0.5,
+     "dur": "eighth",
+     "spelled": [
+      "D5"
+     ],
+     "midi": [
+      74
+     ]
+    },
+    {
+     "beat": 1,
+     "dur": "quarter",
+     "spelled": [
+      "E5"
+     ],
+     "midi": [
+      76
+     ]
+    },
+    {
+     "beat": 2,
+     "dur": "half",
+     "spelled": [
+      "C#4",
+      "C#4"
+     ],
+     "midi": [
+      61,
+      61
+     ]
+    },
+    {
+     "beat": 2.333,
+     "dur": "eighth",
+     "spelled": [
+      "E4"
+     ],
+     "midi": [
+      64
+     ]
+    },
+    {
+     "beat": 2.667,
+     "dur": "eighth",
+     "spelled": [
+      "A4"
+     ],
+     "midi": [
+      69
+     ]
+    },
+    {
+     "beat": 3,
+     "dur": "eighth",
+     "spelled": [
+      "A4"
+     ],
+     "midi": [
+      69
+     ]
+    },
+    {
+     "beat": 3.333,
+     "dur": "eighth",
+     "spelled": [
+      "E4"
+     ],
+     "midi": [
+      64
+     ]
+    },
+    {
+     "beat": 3.667,
+     "dur": "eighth",
+     "spelled": [
+      "A4"
+     ],
+     "midi": [
+      69
+     ]
+    },
+    {
+     "beat": 4,
+     "dur": "half",
+     "spelled": [
+      "D4",
+      "D4"
+     ],
+     "midi": [
+      62,
+      62
+     ]
+    },
+    {
+     "beat": 4.333,
+     "dur": "eighth",
+     "spelled": [
+      "F4"
+     ],
+     "midi": [
+      65
+     ]
+    },
+    {
+     "beat": 4.667,
+     "dur": "eighth",
+     "spelled": [
+      "G#4"
+     ],
+     "midi": [
+      68
+     ]
+    },
+    {
+     "beat": 5,
+     "dur": "eighth",
+     "spelled": [
+      "D5"
+     ],
+     "midi": [
+      74
+     ]
+    },
+    {
+     "beat": 5.333,
+     "dur": "eighth",
+     "spelled": [
+      "E4"
+     ],
+     "midi": [
+      64
+     ]
+    },
+    {
+     "beat": 5.667,
+     "dur": "eighth",
+     "spelled": [
+      "G#4"
+     ],
+     "midi": [
+      68
+     ]
+    }
+   ],
+   "note": "Typing 2's rhythm with typing 1's pitch at one onset. Rhythm: all four three-note groups of the 3/2 bar carry ONE beam (5-7 px, e.g. x 872-878 rows 351-357, x 898-920 rows 349-354, x 984-992 rows 348-355, x 1012-1028 rows 340-348; rows inside the beam toward the heads clear) - triplet eighths. Pitch: the third head of the D4-F4 group (x 986-996) spans rows 386-396, centred on the G4 line (raw 391-392), not in the A4 space - G#4 by the key signature, as in the next group's last head on the same line."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "upper",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). All four three-note groups carry ONE beam (5-7 px: x 1108-1114 rows 350-358, x 1141-1153 rows 346-353, x 1195-1213 rows 355-366, x 1240-1258 rows 346-353; nothing inside the beam toward the heads but staff lines) - triplet eighths (typing 2)."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "upper",
+   "bar": 5,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). The opening G#3-C#4-E4 group carries ONE beam (x 1307-1341: a 5-6 px band from rows 368-375 rising to 364-370, no second band) - triplet eighths on 0/.333/.667 (typing 2); the rest of the bar (flagged eighths and four beamed eighths) both typings agree on."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "lower",
+   "bar": 2,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree: B3, G#4 on the third ledger, D4 natural, B3, D4, E3). Both three-note groups hang from ONE beam below (x 654-670 rows 531-538 incl. the staff line, x 700-706 rows 546-556; the rows just inside the beam toward the heads are clear) - no secondary beam; three eighths per quarter = triplet eighths on 2/2.333/2.667 and 3/3.333/3.667 (typing 2), matching the RH triplets above."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "lower",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). Both three-note groups (A3-A4-E4, C#4-E4-A3) hang from ONE beam below the staff (x 762-771 rows 541-545 above the bottom line, x 798-807 rows 537-543; the rows just inside the beam are clear apart from staff lines) - triplet eighths on 0/.333/.667 and 1/1.333/1.667 (typing 2), then the E2 whole note both typings agree on."
+  },
+  {
+   "page": "p063",
+   "system": 0,
+   "role": "lower",
+   "bar": 5,
+   "onsets": "typing2",
+   "note": "Rhythm: the eighth rest + E4-G#4 at beat 1 and both following three-note groups hang from ONE beam (x 1390-1402 rows 529-536, x 1422-1450 rows 525-537, x 1476-1506 rows 525-535, incl. the staff line; nothing inside it) - eighths, so with the rest each beat is a triplet (the upper voice: quarter rest + three triplet groups fills the C bar) - typing 2. Beat 2 C#4 and beat 3 C4 (natural) are each ONE head carrying two stems: an up-stem quarter (no beam, no flag) and the down-stem triplet eighth of the beamed group - entered once per voice with the quarter as the longest value, as both typists do for the same case on p077 s1 lower bar 5 (typing 2)."
+  },
+  {
+   "page": "p063",
+   "system": 1,
+   "role": "upper",
+   "bar": 1,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). All six three-note groups of the 3/2 bar carry ONE beam (5-8 px incl. a staff line where crossed: x 382-391 rows 1388-1397, x 421-430 rows 1381-1387, x 445-466 rows 1387-1398, x 484-508 rows 1372-1379, x 529-547 rows 1372-1385, x 568-589 rows 1366-1374; no second band inside any of them) - triplet eighths (typing 2)."
+  },
+  {
+   "page": "p063",
+   "system": 1,
+   "role": "upper",
+   "bar": 2,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). All six three-note groups carry ONE beam (5-7 px with staff lines removed: x 621-645 rows 1379-1394, x 666-687 rows 1371-1377, x 702-723 rows 1373-1385, x 747-765 rows 1374-1381, x 780-810 rows 1380-1395, x 834-861 rows 1370-1378; no second band inside) - triplet eighths (typing 2)."
+  },
+  {
+   "page": "p063",
+   "system": 1,
+   "role": "upper",
+   "bar": 3,
+   "onsets": "typing2",
+   "note": "Pitches and rhythm. The third head of each of the four groups (x 937-950, 980-993, 1041-1050, 1089-1101) fills rows ~1417-1425, the space between the G4 line (1415-17) and the E4 line (1425-27) - F#4 by the key signature; the A4 space above them (rows 1407-1413) holds only their stems. So F#4, not A4 (typing 2). Rhythm: each group carries ONE beam (x 909-930 rows ~1389-1403, x 966-987 rows 1371-1380, x 1014-1044 rows 1376-1389, x 1077-1095 rows 1368-1378) - triplet eighths (typing 2)."
+  },
+  {
+   "page": "p063",
+   "system": 1,
+   "role": "upper",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree). All four three-note groups carry ONE beam (5-7 px: x 1139-1157 rows 1382-1393, x 1178-1196 rows 1378-1384, x 1211-1256 rows 1385-1399, x 1277-1298 rows 1375-1385, incl. a staff line where crossed; no second band inside) - triplet eighths (typing 2)."
+  },
+  {
+   "page": "p063",
+   "system": 1,
+   "role": "upper",
+   "bar": "x0",
+   "onsets": "typing2",
+   "note": "Rhythm only (pitches agree; checked the last head: above the short A5 ledger at raw 1383 with the top line at 1393 - B5, after D#5 on the D5 line). All four three-note groups carry ONE beam (x 1358-1397 rows ~1383-1398, x 1424-1457 rows 1378-1393, x 1478-1502 rows 1384-1400, x 1523-1550 rows 1350-1372; 5-7 px, no second band) - triplet eighths (typing 2), as throughout the page."
+  },
+  {
+   "page": "p077",
+   "system": 0,
+   "role": "upper",
+   "bar": 3,
+   "onsets": [
+    {
+     "beat": 0,
+     "dur": "whole",
+     "spelled": [
+      "F#6",
+      "E6",
+      "A#5",
+      "F#5"
+     ],
+     "midi": [
+      90,
+      88,
+      82,
+      78
+     ]
+    },
+    {
+     "beat": 1,
+     "dur": "half",
+     "spelled": [
+      "G6",
+      "A#5",
+      "G5"
+     ],
+     "midi": [
+      91,
+      82,
+      79
+     ]
+    },
+    {
+     "beat": 3,
+     "dur": "quarter",
+     "spelled": [
+      "F#6",
+      "F#5"
+     ],
+     "midi": [
+      90,
+      78
+     ]
+    }
+   ],
+   "note": "Neither typing whole. Beat 1 (10x zoom): the up-stem (x 719-722) carries THREE hollow heads - G6 on its ledger (rows 439-450), a head LEFT of the stem in the G5 space (x 710-721, rows 475-484, own hollow interior at x 715-718) and a head displaced RIGHT of the stem as the upper note of a second (x 722-735, rows 467-478, centred on the A5 ledger at 472-474, own hollow interior) - so G6 + A5 + G5; the sharp printed before A5 on beat 0 carries on the A5 ledger: A#5 (typing 1 saw only the A#5, typing 2 only the G5). The arc leaving the A#5 head ends at the upper-left of beat 3 A#5 (same ledger) - a tie, so beat 3 starts only F#6 + F#5 (as typing 1)."
+  },
+  {
+   "page": "p077",
+   "system": 0,
+   "role": "upper",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "Beat 0, third head of the chord: between the two stems (x 867-879) row 461 is blank and the head fills rows ~462-472, widest at 466-471, i.e. the space between the C6 ledger (462-465) and the A5 ledger (473-476) - B5, Bb by the key signature; a C6 head would cover rows ~458-469, but 459-461 hold only the bottom of the Eb6 head and blank. So Gb6 Eb6 Bb5 Gb5 (typing 2); the lowest head and its flat belly sit in the G5 space below the A5 ledger (Gb5, both typings)."
+  },
+  {
+   "page": "p077",
+   "system": 0,
+   "role": "upper",
+   "bar": 5,
+   "onsets": [
+    {
+     "beat": 0,
+     "dur": "whole",
+     "spelled": [
+      "F6",
+      "Eb6",
+      "A5",
+      "F5"
+     ],
+     "midi": [
+      89,
+      87,
+      81,
+      77
+     ]
+    },
+    {
+     "beat": 1,
+     "dur": "half",
+     "spelled": [
+      "G6",
+      "A5",
+      "G5"
+     ],
+     "midi": [
+      91,
+      81,
+      79
+     ]
+    },
+    {
+     "beat": 3,
+     "dur": "quarter",
+     "spelled": [
+      "F6",
+      "Ab5",
+      "F5"
+     ],
+     "midi": [
+      89,
+      80,
+      77
+     ]
+    }
+   ],
+   "note": "Neither typing whole - the same layout as bar 3 beat 1. Beat 1 (9x zoom + pixel map): the up-stem (x 1124-1125) carries G6 on its ledger (hollow, rows 440-451), a hollow head LEFT of the stem in the G5 space (x 1114-1124, rows ~474-485, own interior) and a hollow head displaced RIGHT of the stem as the upper note of a second (x 1124-1137, rows 470-481, centred on the A5 ledger 474-477, own interior); the A5 ledger is drawn 25 px long (x 1116-1140) against 17-18 px for the G6/E6/C6 ledgers, extended for the right-hand head. The two printed naturals have their boxes on G6 and G5 (courtesy after bar 4 Gb); the A5 natural printed on beat 0 carries: A5. So G6 + A5 + G5 (typing 1 had G6+A5, typing 2 G6+G5). No arc from beat 1 to beat 3; beat 3 F6 Ab5 F5 as both typings."
+  },
+  {
+   "page": "p077",
+   "system": 1,
+   "role": "upper",
+   "bar": "x0",
+   "onsets": [
+    {
+     "beat": 2,
+     "dur": "half",
+     "spelled": [
+      "F5",
+      "A4"
+     ],
+     "midi": [
+      77,
+      69
+     ]
+    },
+    {
+     "beat": 2.5,
+     "dur": "eighth",
+     "spelled": [
+      "C5"
+     ],
+     "midi": [
+      72
+     ]
+    },
+    {
+     "beat": 3,
+     "dur": "eighth",
+     "spelled": [
+      "Eb5"
+     ],
+     "midi": [
+      75
+     ]
+    },
+    {
+     "beat": 3.5,
+     "dur": "eighth",
+     "spelled": [
+      "F5"
+     ],
+     "midi": [
+      77
+     ]
+    }
+   ],
+   "note": "Printed bar 7 of the system, on the real piano treble staff (raw lines F5 1493.5, D5 1502.5, B4 1512.5, G4 1522). Beat 0: all four heads of the Gb5-C5-Bb4-Gb4 chord are tied from bar 6, so nothing starts (as typing 1). Four arcs run from bar 6 beat 2 to this chord: two below end under bar 7 Bb4 (x 1368, y 1522) and Gb4 (x 1379, y 1531); the inner upper arc leaves the TOP of bar 6 C5 (a 3-px diagonal 1265,1498 -> 1279,1492 through the up-stem), peaks at y 1480 midway and ends on the upper-left tip of bar 7 C5 (1380,1499), symmetric C5-to-C5 - the C5 tie; the outer arc runs stem-tip to stem-tip (1286,1458 -> 1388,1462) above it - the Gb5 tie, confirmed by bar 7 printing NO flat before G5/G4 (bar 6 printed both; a re-struck G5 would need it). Eighths (typing 2): beat 2.5 head rows 1505-1511 centred 1508, the C5 space; beat 3 head rows 1496-1500 centred 1498, the E5 space (Eb5 by key); beat 3.5 head rows 1489-1500 on the F5 line - C5, Eb5, F5, not Bb4, D5, Eb5. Beat 2: hollow F5 (up-stem) + A4 with printed natural, both typings."
+  },
+  {
+   "page": "p077",
+   "system": 1,
+   "role": "lower",
+   "bar": 2,
+   "onsets": "typing2",
+   "note": "Beat 0 (real bass staff, raw lines 1615-1653): the down-stem at x ~470 carries TWO filled heads - one centred on the first ledger below the staff (rows ~1658-1669, ledger at 1663: E2 -> Eb2 by key) and one hanging below the fourth ledger (rows ~1693-1706, F1 ledger at 1692: Eb1). An octave Eb2+Eb1 (typing 2); typing 1 has only the Eb1."
+  },
+  {
+   "page": "p077",
+   "system": 1,
+   "role": "lower",
+   "bar": 4,
+   "onsets": "typing2",
+   "note": "Beats 2 and 3 (real bass staff): each lower head carries TWO stems - the up-stem through the upper octave (beat 2 x 883: solid from Gb4 down through rows 1595-1598 and 1605-1611 to the Gb3 head at 1615-1621, one blank pixel row at 1599 beside the C4 ledger; beat 3 x 916-918 unbroken from F4 to the F3 head) and the down-stem to the beam (x 872-874 / 906-908). So Gb4+Gb3 and F4+F3 are quarter-note octaves whose lower head is also the beamed eighth - entered once per voice (Gb3 twice, F3 twice), exactly as both typists enter the identical drawing at bar 5 beats 0 and 3 (typing 2)."
+  },
+  {
+   "page": "p077",
+   "system": 1,
+   "role": "lower",
+   "bar": 6,
+   "onsets": "typing2",
+   "note": "Beat 3.5 (real bass staff, raw lines A3 1615-1617, F3 1625-1627): the head fills rows ~1618-1624, wholly between the A3 line and the F3 line, centred ~1621 in the G3 space; rows 1610-1614 above the A3 line hold only its stem (an A3 head would cover ~1611-1621). The natural printed before it has its box centred ~1620.5 (G3 space) - a courtesy natural after the Gb3 of bar 5: G3 (typing 2), not A3."
+  }
+ ]
+}

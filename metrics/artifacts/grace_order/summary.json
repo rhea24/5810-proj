@@ -1,0 +1,357 @@
+{
+ "val": {
+  "runs": 196,
+  "resolved": 195,
+  "resolved_pct": 99.5,
+  "staves": 148,
+  "staves_resolved_all": 147,
+  "unresolved_reasons": {
+   "ambiguous_same_position": 1
+  },
+  "label_agrees_with_drawn": 83,
+  "label_agrees_pct_of_resolved": 42.6,
+  "drawn_order": {
+   "sorted_ascending": 124,
+   "sorted_descending": 53,
+   "other": 18,
+   "flat": 0
+  },
+  "by_label_direction": {
+   "asc": {
+    "runs": 73,
+    "resolved": 73,
+    "agree": 61,
+    "agree_pct_of_resolved": 83.6,
+    "drawn_dir": {
+     "asc": 61,
+     "desc": 12
+    }
+   },
+   "desc": {
+    "runs": 77,
+    "resolved": 76,
+    "agree": 21,
+    "agree_pct_of_resolved": 27.6,
+    "drawn_dir": {
+     "asc": 55,
+     "desc": 21
+    }
+   },
+   "mixed": {
+    "runs": 46,
+    "resolved": 46,
+    "agree": 1,
+    "agree_pct_of_resolved": 2.2,
+    "drawn_dir": {
+     "desc": 20,
+     "mixed": 18,
+     "asc": 8
+    }
+   }
+  },
+  "by_run_length": {
+   "2": {
+    "runs": 125,
+    "resolved": 125,
+    "agree": 68
+   },
+   "3+": {
+    "runs": 71,
+    "resolved": 70,
+    "agree": 15
+   }
+  },
+  "label_dir_x_drawn_dir": {
+   "asc->asc": 61,
+   "asc->desc": 12,
+   "desc->asc": 55,
+   "desc->desc": 21,
+   "mixed->asc": 8,
+   "mixed->desc": 20,
+   "mixed->mixed": 18
+  },
+  "head_gaps_in_staff_spaces": {
+   "within_run": {
+    "n": 288,
+    "min": 2.23,
+    "p05": 2.24,
+    "median": 2.31,
+    "p95": 3.06,
+    "max": 3.31
+   },
+   "between_groups": {
+    "n": 120,
+    "min": 3.73,
+    "p05": 4.09,
+    "median": 12.72,
+    "p95": 35.94,
+    "max": 62.85
+   }
+  },
+  "staves_scanned": 148
+ },
+ "params": {
+  "kernel_w": 0.5,
+  "kernel_h": 0.39,
+  "small_area": [
+   0.38,
+   0.68
+  ],
+  "small_major": [
+   0.83,
+   1.15
+  ],
+  "small_minor": [
+   0.57,
+   0.78
+  ],
+  "small_fill": [
+   0.62,
+   0.82
+  ],
+  "normal_w": [
+   1.05,
+   1.5
+  ],
+  "normal_h": [
+   0.88,
+   1.3
+  ],
+  "normal_area": [
+   0.72,
+   1.4
+  ],
+  "normal_fill": [
+   0.6,
+   0.95
+  ],
+  "stem_len": [
+   0.6,
+   2.0
+  ],
+  "stem_frac": 0.9,
+  "stem_width": 0.3,
+  "clear_len": [
+   0.6,
+   1.6
+  ],
+  "clear_frac": 0.3,
+  "clear_halfwidth": 0.2,
+  "gap_max": 3.5,
+  "y_tol": 0.3,
+  "min_x": 3.0
+ },
+ "record": "D29",
+ "test": {
+  "runs": 208,
+  "resolved": 207,
+  "resolved_pct": 99.5,
+  "staves": 162,
+  "staves_resolved_all": 161,
+  "unresolved_reasons": {
+   "group_count": 1
+  },
+  "label_agrees_with_drawn": 91,
+  "label_agrees_pct_of_resolved": 44.0,
+  "drawn_order": {
+   "sorted_ascending": 136,
+   "sorted_descending": 43,
+   "other": 28,
+   "flat": 0
+  },
+  "by_label_direction": {
+   "asc": {
+    "runs": 95,
+    "resolved": 95,
+    "agree": 73,
+    "agree_pct_of_resolved": 76.8,
+    "drawn_dir": {
+     "asc": 73,
+     "desc": 18,
+     "mixed": 4
+    }
+   },
+   "desc": {
+    "runs": 66,
+    "resolved": 66,
+    "agree": 16,
+    "agree_pct_of_resolved": 24.2,
+    "drawn_dir": {
+     "asc": 49,
+     "desc": 16,
+     "mixed": 1
+    }
+   },
+   "mixed": {
+    "runs": 47,
+    "resolved": 46,
+    "agree": 2,
+    "agree_pct_of_resolved": 4.3,
+    "drawn_dir": {
+     "asc": 14,
+     "mixed": 23,
+     "desc": 9
+    }
+   }
+  },
+  "by_run_length": {
+   "2": {
+    "runs": 138,
+    "resolved": 138,
+    "agree": 82
+   },
+   "3+": {
+    "runs": 70,
+    "resolved": 69,
+    "agree": 9
+   }
+  },
+  "label_dir_x_drawn_dir": {
+   "asc->asc": 73,
+   "asc->desc": 18,
+   "asc->mixed": 4,
+   "desc->asc": 49,
+   "desc->desc": 16,
+   "desc->mixed": 1,
+   "mixed->asc": 14,
+   "mixed->desc": 9,
+   "mixed->mixed": 23
+  },
+  "head_gaps_in_staff_spaces": {
+   "within_run": {
+    "n": 318,
+    "min": 2.23,
+    "p05": 2.23,
+    "median": 2.3,
+    "p95": 2.35,
+    "max": 4.04
+   },
+   "between_groups": {
+    "n": 120,
+    "min": 3.94,
+    "p05": 4.07,
+    "median": 13.12,
+    "p95": 36.17,
+    "max": 61.18
+   }
+  },
+  "staves_scanned": 162
+ },
+ "train": {
+  "runs": 1545,
+  "resolved": 1527,
+  "resolved_pct": 98.8,
+  "staves": 1194,
+  "staves_resolved_all": 1178,
+  "unresolved_reasons": {
+   "group_count": 5,
+   "ambiguous_same_position": 13
+  },
+  "label_agrees_with_drawn": 573,
+  "label_agrees_pct_of_resolved": 37.5,
+  "drawn_order": {
+   "sorted_ascending": 964,
+   "sorted_descending": 435,
+   "other": 123,
+   "flat": 5
+  },
+  "by_label_direction": {
+   "asc": {
+    "runs": 583,
+    "resolved": 576,
+    "agree": 431,
+    "agree_pct_of_resolved": 74.8,
+    "drawn_dir": {
+     "asc": 431,
+     "desc": 128,
+     "mixed": 17
+    }
+   },
+   "desc": {
+    "runs": 575,
+    "resolved": 570,
+    "agree": 126,
+    "agree_pct_of_resolved": 22.1,
+    "drawn_dir": {
+     "desc": 126,
+     "mixed": 14,
+     "asc": 430
+    }
+   },
+   "mixed": {
+    "runs": 382,
+    "resolved": 376,
+    "agree": 11,
+    "agree_pct_of_resolved": 2.9,
+    "drawn_dir": {
+     "desc": 181,
+     "mixed": 92,
+     "asc": 103
+    }
+   },
+   "flat": {
+    "runs": 5,
+    "resolved": 5,
+    "agree": 5,
+    "agree_pct_of_resolved": 100.0,
+    "drawn_dir": {
+     "flat": 5
+    }
+   }
+  },
+  "by_run_length": {
+   "2": {
+    "runs": 987,
+    "resolved": 982,
+    "agree": 501
+   },
+   "3+": {
+    "runs": 558,
+    "resolved": 545,
+    "agree": 72
+   }
+  },
+  "label_dir_x_drawn_dir": {
+   "asc->asc": 431,
+   "asc->desc": 128,
+   "asc->mixed": 17,
+   "desc->asc": 430,
+   "desc->desc": 126,
+   "desc->mixed": 14,
+   "flat->flat": 5,
+   "mixed->asc": 103,
+   "mixed->desc": 181,
+   "mixed->mixed": 92
+  },
+  "head_gaps_in_staff_spaces": {
+   "within_run": {
+    "n": 2260,
+    "min": 1.97,
+    "p05": 2.23,
+    "median": 2.31,
+    "p95": 2.36,
+    "max": 3.82
+   },
+   "between_groups": {
+    "n": 951,
+    "min": 3.52,
+    "p05": 4.09,
+    "median": 13.53,
+    "p95": 40.37,
+    "max": 82.07
+   }
+  },
+  "staves_scanned": 1194,
+  "audit": {
+   "n": 50,
+   "dir": "output/grace_order/audit",
+   "strata": {
+    "asc/2": 10,
+    "asc/3+": 10,
+    "desc/2": 10,
+    "desc/3+": 10,
+    "mixed/3+": 10
+   }
+  }
+ }
+}

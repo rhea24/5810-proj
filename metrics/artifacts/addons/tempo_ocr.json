@@ -1,0 +1,654 @@
+{
+ "n": 40,
+ "seed": 21,
+ "photo": 0.6,
+ "clean_correct": 35,
+ "photo_correct": 34,
+ "words_correct_clean": 18,
+ "words_total": 18,
+ "metronome_correct_clean": 17,
+ "metronome_total": 22,
+ "seconds": 966.8867449760437,
+ "rows": [
+  {
+   "text": "q = 112",
+   "expected": 112,
+   "clean": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "S=1 e2ee. # | Q A\na=1 e2ee. # | ato=ipeeeeL | = #2\nrd\nf#\nes\n=\nom ra",
+    "correct": false
+   },
+   "photo": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "S=1 e2ee. # | Q A\na=1 e2ee. # | ato=ipeeeeL | = #2\nrd\nf\noa\n=\noS",
+    "correct": false
+   }
+  },
+  {
+   "text": "Moderato",
+   "expected": 108,
+   "clean": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "iModerato",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "moderato",
+    "ocr": "iModerato",
+    "correct": true
+   }
+  },
+  {
+   "text": "Largo",
+   "expected": 50,
+   "clean": {
+    "bpm": 50,
+    "source": "largo",
+    "ocr": "aLargo#f##oef#2",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 50,
+    "source": "largo",
+    "ocr": "aLargofoef#",
+    "correct": true
+   }
+  },
+  {
+   "text": "Adagio",
+   "expected": 66,
+   "clean": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "Adagio\nwAd I .",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "wAo Adagio",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 66",
+   "expected": 66,
+   "clean": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "S a ee = | 7\nfn awee = | . a rotes = f | ZI\ndPieese = f",
+    "correct": false
+   },
+   "photo": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "S a ere = | 7\nfn awee = | . a rotee = f | ZI\ndPieese = f",
+    "correct": false
+   }
+  },
+  {
+   "text": "Lento",
+   "expected": 56,
+   "clean": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": ".Lento ..# ee ook",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "Lento .we oe Tt",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 60",
+   "expected": 60,
+   "clean": {
+    "bpm": 30,
+    "source": "metronome",
+    "ocr": "2\ne =60\nA Y A . a . a",
+    "correct": false
+   },
+   "photo": {
+    "bpm": 60,
+    "source": "metronome",
+    "ocr": "2\nca =60\nA Y A . a nm",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 80",
+   "expected": 80,
+   "clean": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "5 odd 7o un | 5 a\nao fN ae | 5 ou . Ao cS | N\n5 ou . fN cS",
+    "correct": false
+   },
+   "photo": {
+    "bpm": -1,
+    "source": "default",
+    "ocr": "5 odd 7o ue | 5 N\nou . LN ae | 5 oo . 7o ae | fN\n5 oo . fN ae",
+    "correct": false
+   }
+  },
+  {
+   "text": "Vivace",
+   "expected": 160,
+   "clean": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "a1Vivace ao Aae o",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "a.Vivace 2 Anas 2 a",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 126",
+   "expected": 126,
+   "clean": {
+    "bpm": 126,
+    "source": "metronome",
+    "ocr": "wA S=126 iv On",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 126,
+    "source": "metronome",
+    "ocr": "wAl. S=126 iY ep",
+    "correct": true
+   }
+  },
+  {
+   "text": "Grave",
+   "expected": 42,
+   "clean": {
+    "bpm": 42,
+    "source": "grave",
+    "ocr": "v Grave# 2",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 42,
+    "source": "grave",
+    "ocr": "V Grave# 2",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 126",
+   "expected": 126,
+   "clean": {
+    "bpm": 126,
+    "source": "metronome",
+    "ocr": "2\nc =126\n.ol I ee .",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 126,
+    "source": "metronome",
+    "ocr": "ri 7 =126 el",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 120",
+   "expected": 120,
+   "clean": {
+    "bpm": 120,
+    "source": "metronome",
+    "ocr": "S=120\nYau ad = fN a.",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 120,
+    "source": "metronome",
+    "ocr": "S=120\nYau ad = fN a.",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 72",
+   "expected": 72,
+   "clean": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "2\nro =72",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 72,
+    "source": "metronome",
+    "ocr": "2\nron =72",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 88",
+   "expected": 88,
+   "clean": {
+    "bpm": 88,
+    "source": "metronome",
+    "ocr": "2\nvA o=88 .#2#",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 88,
+    "source": "metronome",
+    "ocr": "2\nYA S=88 ..##",
+    "correct": true
+   }
+  },
+  {
+   "text": "Lento",
+   "expected": 56,
+   "clean": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "Lento\nwA bo. # #2 # 1 .",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "Lento\nwA bo. # # # 1 .",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 100",
+   "expected": 100,
+   "clean": {
+    "bpm": 100,
+    "source": "metronome",
+    "ocr": "aud o =100. .. mN",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 109,
+    "source": "metronome",
+    "ocr": "aut S =109F as la",
+    "correct": false
+   }
+  },
+  {
+   "text": "Allegretto",
+   "expected": 112,
+   "clean": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "Allegretto . n Lar",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "Allegretto . n Lar",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 108",
+   "expected": 108,
+   "clean": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "7\na=108\nwA lo fN ff a ee",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "7\na=108\nwA lo fN ff a ee",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 88",
+   "expected": 88,
+   "clean": {
+    "bpm": 88,
+    "source": "metronome",
+    "ocr": "2\nAut a=88 A Y f",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 88,
+    "source": "metronome",
+    "ocr": "2\nAut a=88 A Y f2",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 126",
+   "expected": 126,
+   "clean": {
+    "bpm": 126,
+    "source": "metronome",
+    "ocr": "2\nA S=1265.poMs.",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 120,
+    "source": "metronome",
+    "ocr": "A =1206.gwoMs.",
+    "correct": false
+   }
+  },
+  {
+   "text": "q = 120",
+   "expected": 120,
+   "clean": {
+    "bpm": 120,
+    "source": "metronome",
+    "ocr": "2 =120\nwALH. Oo. =",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 120,
+    "source": "metronome",
+    "ocr": "2 =120\nYALE. a = a",
+    "correct": true
+   }
+  },
+  {
+   "text": "Vivace",
+   "expected": 160,
+   "clean": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "aVivace u.. fy own",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "aVivace u.. fy own",
+    "correct": true
+   }
+  },
+  {
+   "text": "Allegretto",
+   "expected": 112,
+   "clean": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "aa Allegretto",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 112,
+    "source": "allegretto",
+    "ocr": "aa Allegretto .",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 120",
+   "expected": 120,
+   "clean": {
+    "bpm": 120,
+    "source": "metronome",
+    "ocr": "au=120. Des",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 120,
+    "source": "metronome",
+    "ocr": "au=120. Ges",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 100",
+   "expected": 100,
+   "clean": {
+    "bpm": 100,
+    "source": "metronome",
+    "ocr": "L S=100 A aatt26",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 100,
+    "source": "metronome",
+    "ocr": "y 4=100 aatstes",
+    "correct": true
+   }
+  },
+  {
+   "text": "Allegro",
+   "expected": 132,
+   "clean": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "aAllegro co .",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 132,
+    "source": "allegro",
+    "ocr": "a.Allegro rN .",
+    "correct": true
+   }
+  },
+  {
+   "text": "Lento",
+   "expected": 56,
+   "clean": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "aLento . = f2",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "aLento . f2",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 108",
+   "expected": 108,
+   "clean": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "wyaut 3S =108 Lt",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 108,
+    "source": "metronome",
+    "ocr": "wyaut 3S =108 Lt",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 126",
+   "expected": 126,
+   "clean": {
+    "bpm": 126,
+    "source": "metronome",
+    "ocr": "al=126\nY 2#e.# 5 Py",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 126,
+    "source": "metronome",
+    "ocr": "al=126\nY 2#e.# 5 Py",
+    "correct": true
+   }
+  },
+  {
+   "text": "Adagio",
+   "expected": 66,
+   "clean": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "a.Adagio. lo . o 2",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 66,
+    "source": "adagio",
+    "ocr": "a.Adagio. cN . . 2",
+    "correct": true
+   }
+  },
+  {
+   "text": "Lento",
+   "expected": 56,
+   "clean": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "a1.Lento",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 56,
+    "source": "lento",
+    "ocr": "a.Lento",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 96",
+   "expected": 96,
+   "clean": {
+    "bpm": 96,
+    "source": "metronome",
+    "ocr": "=96. on . ow",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 96,
+    "source": "metronome",
+    "ocr": "=96 of . ow",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 126",
+   "expected": 126,
+   "clean": {
+    "bpm": 222,
+    "source": "metronome",
+    "ocr": "222 ae .ff",
+    "correct": false
+   },
+   "photo": {
+    "bpm": 222,
+    "source": "metronome",
+    "ocr": "222 ae .ff#",
+    "correct": false
+   }
+  },
+  {
+   "text": "Vivace",
+   "expected": 160,
+   "clean": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "Y Vivace A",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "LU Vivace A",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 80",
+   "expected": 80,
+   "clean": {
+    "bpm": 80,
+    "source": "metronome",
+    "ocr": "2\narx80\nAu .",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 80,
+    "source": "metronome",
+    "ocr": "a ES r=80",
+    "correct": true
+   }
+  },
+  {
+   "text": "Vivace",
+   "expected": 160,
+   "clean": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "vA VivaceA ee.",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "vA Vivace ee.",
+    "correct": true
+   }
+  },
+  {
+   "text": "Vivace",
+   "expected": 160,
+   "clean": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "au#Vivaco e222",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 160,
+    "source": "vivace",
+    "ocr": "au#Vivaco e222",
+    "correct": true
+   }
+  },
+  {
+   "text": "q = 160",
+   "expected": 160,
+   "clean": {
+    "bpm": 160,
+    "source": "metronome",
+    "ocr": "S=160. 20",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 160,
+    "source": "metronome",
+    "ocr": "S=160. 20",
+    "correct": true
+   }
+  },
+  {
+   "text": "Andantino",
+   "expected": 90,
+   "clean": {
+    "bpm": 90,
+    "source": "andantino",
+    "ocr": "Andantino A",
+    "correct": true
+   },
+   "photo": {
+    "bpm": 90,
+    "source": "andantino",
+    "ocr": "Andantino A",
+    "correct": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "0": {
+  "Mendelssohn violin development pages": {
+   "truth_notes": 1083,
+   "read_notes": 1215,
+   "recall": 0.9982,
+   "pitch_acc": 0.877,
+   "dur_acc": 0.6994,
+   "note_f1": 0.5814,
+   "key_right": 1.0
+  },
+  "real-music development pages, photo": {
+   "SER_pct": 1.0509,
+   "staff_recall": 0.9654,
+   "exact_pct": 81.19
+  },
+  "real-music development pages, clean": {
+   "SER_pct": 1.0165,
+   "staff_recall": 1.0,
+   "exact_pct": 81.27
+  }
+ },
+ "0.25": {
+  "Mendelssohn violin development pages": {
+   "truth_notes": 1083,
+   "read_notes": 1214,
+   "recall": 0.9972,
+   "pitch_acc": 0.8787,
+   "dur_acc": 0.6944,
+   "note_f1": 0.5738,
+   "key_right": 1.0
+  },
+  "real-music development pages, photo": {
+   "SER_pct": 1.0509,
+   "staff_recall": 0.9654,
+   "exact_pct": 81.49
+  },
+  "real-music development pages, clean": {
+   "SER_pct": 1.0165,
+   "staff_recall": 1.0,
+   "exact_pct": 81.56
+  }
+ },
+ "0.5": {
+  "Mendelssohn violin development pages": {
+   "truth_notes": 1083,
+   "read_notes": 1209,
+   "recall": 0.9963,
+   "pitch_acc": 0.8767,
+   "dur_acc": 0.6821,
+   "note_f1": 0.5602,
+   "key_right": 1.0
+  },
+  "real-music development pages, photo": {
+   "SER_pct": 1.0509,
+   "staff_recall": 0.9654,
+   "exact_pct": 81.19
+  },
+  "real-music development pages, clean": {
+   "SER_pct": 1.0282,
+   "staff_recall": 1.0,
+   "exact_pct": 80.98
+  }
+ },
+ "0.75": {
+  "Mendelssohn violin development pages": {
+   "truth_notes": 1083,
+   "read_notes": 1208,
+   "recall": 0.9963,
+   "pitch_acc": 0.8721,
+   "dur_acc": 0.6719,
+   "note_f1": 0.5483,
+   "key_right": 1.0
+  },
+  "real-music development pages, photo": {
+   "SER_pct": 1.0267,
+   "staff_recall": 0.9654,
+   "exact_pct": 81.19
+  },
+  "real-music development pages, clean": {
+   "SER_pct": 1.0165,
+   "staff_recall": 1.0,
+   "exact_pct": 80.69
+  }
+ },
+ "1.0": {
+  "Mendelssohn violin development pages": {
+   "truth_notes": 1083,
+   "read_notes": 1207,
+   "recall": 0.9963,
+   "pitch_acc": 0.8684,
+   "dur_acc": 0.6654,
+   "note_f1": 0.538,
+   "key_right": 1.0
+  },
+  "real-music development pages, photo": {
+   "SER_pct": 1.0388,
+   "staff_recall": 0.9654,
+   "exact_pct": 80.9
+  },
+  "real-music development pages, clean": {
+   "SER_pct": 1.0632,
+   "staff_recall": 1.0,
+   "exact_pct": 80.12
+  }
+ }
+}

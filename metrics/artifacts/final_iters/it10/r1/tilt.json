@@ -1,0 +1,156 @@
+{
+ "truth": "assets/benchmarks/real_score_pages.json",
+ "n_pages": 8,
+ "systems_exact": 8,
+ "staves_exact": 8,
+ "layout_exact": 8,
+ "systems_exact_frac": 1.0,
+ "layout_exact_frac": 1.0,
+ "spurious_staves": 0,
+ "missing_staves": 0,
+ "seconds": 12.1,
+ "pages": [
+  {
+   "page": 1,
+   "file": "data/scores/rach2/pages/p001.png",
+   "truth_systems": [
+    17
+   ],
+   "found_systems": [
+    17
+   ],
+   "truth_staves": 17,
+   "found_staves": 17,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": 0.2
+  },
+  {
+   "page": 2,
+   "file": "data/scores/rach2/pages/p002.png",
+   "truth_systems": [
+    8,
+    9
+   ],
+   "found_systems": [
+    8,
+    9
+   ],
+   "truth_staves": 17,
+   "found_staves": 17,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": 0.2
+  },
+  {
+   "page": 3,
+   "file": "data/scores/rach2/pages/p003.png",
+   "truth_systems": [
+    9,
+    10
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "truth_staves": 19,
+   "found_staves": 19,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": -0.20000000000000007
+  },
+  {
+   "page": 4,
+   "file": "data/scores/rach2/pages/p004.png",
+   "truth_systems": [
+    10,
+    7
+   ],
+   "found_systems": [
+    10,
+    7
+   ],
+   "truth_staves": 17,
+   "found_staves": 17,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": -0.2
+  },
+  {
+   "page": 5,
+   "file": "data/scores/rach2/pages/p005.png",
+   "truth_systems": [
+    9,
+    11
+   ],
+   "found_systems": [
+    9,
+    11
+   ],
+   "truth_staves": 20,
+   "found_staves": 20,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": 0.0
+  },
+  {
+   "page": 6,
+   "file": "data/scores/rach2/pages/p006.png",
+   "truth_systems": [
+    11,
+    11
+   ],
+   "found_systems": [
+    11,
+    11
+   ],
+   "truth_staves": 22,
+   "found_staves": 22,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": 0.4
+  },
+  {
+   "page": 7,
+   "file": "data/scores/rach2/pages/p007.png",
+   "truth_systems": [
+    11,
+    9
+   ],
+   "found_systems": [
+    11,
+    9
+   ],
+   "truth_staves": 20,
+   "found_staves": 20,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": 0.0
+  },
+  {
+   "page": 8,
+   "file": "data/scores/rach2/pages/p008.png",
+   "truth_systems": [
+    9,
+    10
+   ],
+   "found_systems": [
+    9,
+    10
+   ],
+   "truth_staves": 19,
+   "found_staves": 19,
+   "systems_exact": true,
+   "staves_exact": true,
+   "layout_exact": true,
+   "angle": 0.4
+  }
+ ]
+}

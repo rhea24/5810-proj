@@ -1,0 +1,22 @@
+{
+ "frequent_class_notes_wrong_only_with_the_new_layer": 41,
+ "read_instead_as_class_with_training_count": {
+  "10-99": 18,
+  "100-999": 7,
+  "1,000-9,999": 10,
+  "10,000+": 3,
+  "not read": 2,
+  "1-9": 1
+ },
+ "kind": {
+  "pitch differs": 34,
+  "value differs": 5,
+  "other": 2
+ },
+ "notes_right_only_with_the_new_layer": 198,
+ "what_v8_had_wrong": {
+  "v8 had the value wrong": 71,
+  "v8 had the pitch wrong": 118,
+  "v8 read no note": 9
+ }
+}

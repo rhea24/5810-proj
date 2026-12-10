@@ -1,0 +1,629 @@
+{
+ "mode": "slots",
+ "pages": [
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "env": {
+  "OMR_PAGE_TILT": "1",
+  "OMR_PAGE_TRUE_LEFT": "1",
+  "OMR_SLOTS": "1"
+ },
+ "layout": [
+  {
+   "page": 9,
+   "got": [
+    1,
+    1,
+    2
+   ],
+   "truth": [
+    15
+   ],
+   "exact": false
+  },
+  {
+   "page": 10,
+   "got": [
+    3,
+    11
+   ],
+   "truth": [
+    15
+   ],
+   "exact": false
+  },
+  {
+   "page": 11,
+   "got": [
+    15
+   ],
+   "truth": [
+    15
+   ],
+   "exact": true
+  },
+  {
+   "page": 12,
+   "got": [
+    15
+   ],
+   "truth": [
+    15
+   ],
+   "exact": true
+  },
+  {
+   "page": 13,
+   "got": [
+    15,
+    8
+   ],
+   "truth": [
+    15,
+    8
+   ],
+   "exact": true
+  },
+  {
+   "page": 14,
+   "got": [
+    12,
+    8
+   ],
+   "truth": [
+    12,
+    8
+   ],
+   "exact": true
+  },
+  {
+   "page": 15,
+   "got": [
+    10,
+    10
+   ],
+   "truth": [
+    10,
+    10
+   ],
+   "exact": true
+  },
+  {
+   "page": 16,
+   "got": [
+    11,
+    12
+   ],
+   "truth": [
+    11,
+    12
+   ],
+   "exact": true
+  }
+ ],
+ "layout_exact_pages": 6,
+ "staves": 146,
+ "slot_right": 95,
+ "family_right": 98,
+ "slot_frac": 0.6506849315068494,
+ "family_frac": 0.6712328767123288,
+ "systems": [
+  {
+   "page": 9,
+   "system": 0,
+   "truth": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": null
+  },
+  {
+   "page": 10,
+   "system": 0,
+   "truth": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": null
+  },
+  {
+   "page": 11,
+   "system": 0,
+   "truth": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Fg2",
+    "Trp",
+    "Trp2",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "flute",
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "trombone",
+    "trombone",
+    "timpani",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 12,
+   "system": 0,
+   "truth": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Fg2",
+    "Trp",
+    "Trp2",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "flute",
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "trombone",
+    "trombone",
+    "timpani",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 13,
+   "system": 0,
+   "truth": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Trp",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Fg2",
+    "Trp",
+    "Trp2",
+    "Pos1",
+    "Pos3",
+    "Pk",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "flute",
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "trombone",
+    "trombone",
+    "timpani",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 13,
+   "system": 1,
+   "truth": [
+    "Fl1",
+    "Kl",
+    "Fg",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fl1",
+    "Kl",
+    "Fg",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "flute",
+    "clarinet",
+    "bassoon",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 14,
+   "system": 0,
+   "truth": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Pos3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Trp",
+    "Trp2",
+    "Pos3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "flute",
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "trombone",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 14,
+   "system": 1,
+   "truth": [
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fg",
+    "Trp",
+    "Trp2",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 15,
+   "system": 0,
+   "truth": [
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Ob",
+    "Kl",
+    "Fg",
+    "Fg2",
+    "Trp",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "bassoon",
+    "trumpet",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 15,
+   "system": 1,
+   "truth": [
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Ob",
+    "Kl",
+    "Fg",
+    "Trp",
+    "Trp2",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 16,
+   "system": 0,
+   "truth": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fl1",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Trp",
+    "Trp2",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "flute",
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  },
+  {
+   "page": 16,
+   "system": 1,
+   "truth": [
+    "Fl1",
+    "Fl2",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Hr1",
+    "Hr3",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "got": [
+    "Fl1",
+    "Fl2",
+    "Ob",
+    "Kl",
+    "Fg",
+    "Trp",
+    "Trp2",
+    "Vl1",
+    "Vl2",
+    "Vla",
+    "Vc",
+    "Kb"
+   ],
+   "families": [
+    "flute",
+    "flute",
+    "oboe",
+    "clarinet",
+    "bassoon",
+    "trumpet",
+    "trumpet",
+    "violin",
+    "violin",
+    "viola",
+    "cello",
+    "contrabass"
+   ]
+  }
+ ],
+ "parts": [
+  "Flute I",
+  "Flute II",
+  "Oboe I",
+  "Clarinet I",
+  "Bassoon I",
+  "Bassoon II (in B-flat)",
+  "Trumpet I (in D)",
+  "Trumpet II (in D)",
+  "Trombone I-II",
+  "Trombone III",
+  "Timpani",
+  "Violin I",
+  "Violin II",
+  "Viola",
+  "Cello",
+  "Contrabass"
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "design_iteration": "D49",
+ "created": "2026-11-04",
+ "rule": "Adopt v12v with OMR_CROP_TALL=1 as the reader of single-staff parts (the --part layout) only if, on the test\npages (Tchaikovsky Op. 35, solo violin part, pages 52, 61, 70: two independent T2-V typings reconciled against the page,\nfrozen by assets/benchmarks/tchaik35_t2_test.sha256 before any recognizer read the pages), against v8 with the default\ncrop:\n  (a) strict note F1 (pitch and written value right, over the typed and the read notes) at least v8's + 0.15;\n  (b) the written value right for at least v8's share + 0.15 of the paired notes;\n  (c) the pitch right on notes standing on three or more ledger lines for at least v8's share + 0.15 (when the test pages\n      hold at least 20 such notes; otherwise reported only);\n  (d) every test page's strict note F1 above v8's;\n  (e) guard: P1 clean (80 pages, seed 0, keySignature-CM ignored) staff-level SER with v12v and the tall crop at most v8's\n      + 0.5 points.",
+ "adopted": false,
+ "clauses": {
+  "a_note_f1": {
+   "note_f1": [
+    0.5932,
+    0.6932
+   ],
+   "ok": false
+  },
+  "b_written_value": {
+   "dur_acc": [
+    0.9017,
+    0.9238
+   ],
+   "ok": false
+  },
+  "c_high_notes": {
+   "notes_on_3plus_ledger_lines": 81,
+   "pitch_acc": [
+    0.3561,
+    0.4626
+   ],
+   "applies": true,
+   "ok": false
+  },
+  "d_every_page": {
+   "pages": {
+    "p052": [
+     0.7007,
+     0.7579
+    ],
+    "p061": [
+     0.3904,
+     0.5752
+    ],
+    "p070": [
+     0.643,
+     0.7191
+    ]
+   },
+   "ok": true
+  },
+  "e_p1_guard": {
+   "p1_SER": [
+    0.03278593396390646,
+    0.062322288632275284
+   ],
+   "ok": false
+  }
+ },
+ "inputs": {
+  "base": "output/violin_eval/test_v8.json",
+  "new": "output/violin_eval/test_v12v.json",
+  "p1_base": "output/violin_eval/p1_v8.json",
+  "p1_new": "output/violin_eval/p1_v12v.json"
+ },
+ "choice": {
+  "rule": "the run (A: synthetic violin staves + squeeze; B: + the six typed Mendelssohn pages) and epoch with the highest strict note F1 on the development pages (Mendelssohn 1, 6, 12), read with OMR_CROP_TALL=1",
+  "ckpt": "runs/crnn_v12v_B/epoch_4.pt",
+  "dev_note_f1": 0.7819,
+  "all": [
+   [
+    0.7819,
+    "dev_v12v_B_epoch_4.json"
+   ],
+   [
+    0.7748,
+    "dev_v12v_B_epoch_3.json"
+   ],
+   [
+    0.7677,
+    "dev_v12v_B_epoch_2.json"
+   ],
+   [
+    0.7296,
+    "dev_v12v_B_epoch_1.json"
+   ],
+   [
+    0.6278,
+    "dev_v12v_B_epoch_0.json"
+   ],
+   [
+    0.5946,
+    "dev_v12v_A_epoch_4_dbl.json"
+   ],
+   [
+    0.5831,
+    "dev_v12v_A_epoch_4.json"
+   ],
+   [
+    0.5771,
+    "dev_v12v_A_epoch_3.json"
+   ],
+   [
+    0.5737,
+    "dev_v12v_A_epoch_2.json"
+   ],
+   [
+    0.5637,
+    "dev_v12v_A_epoch_1.json"
+   ],
+   [
+    0.5117,
+    "dev_v12v_A_epoch_0.json"
+   ]
+  ],
+  "v8_dev_note_f1": 0.48
+ }
+}

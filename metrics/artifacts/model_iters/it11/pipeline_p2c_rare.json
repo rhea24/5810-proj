@@ -1,0 +1,42 @@
+{
+ "v8": {
+  "dotted_half_under_a_fermata_value_wrong": [
+   71,
+   130
+  ],
+  "wrong_notes_of_classes_under_100_examples": [
+   135,
+   469
+  ]
+ },
+ "v8p": {
+  "dotted_half_under_a_fermata_value_wrong": [
+   3,
+   130
+  ],
+  "wrong_notes_of_classes_under_100_examples": [
+   33,
+   469
+  ]
+ },
+ "m11_full_parts": {
+  "dotted_half_under_a_fermata_value_wrong": [
+   4,
+   130
+  ],
+  "wrong_notes_of_classes_under_100_examples": [
+   32,
+   469
+  ]
+ },
+ "m11_full_flat": {
+  "dotted_half_under_a_fermata_value_wrong": [
+   60,
+   130
+  ],
+  "wrong_notes_of_classes_under_100_examples": [
+   118,
+   469
+  ]
+ }
+}

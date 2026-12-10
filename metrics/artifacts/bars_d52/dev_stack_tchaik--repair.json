@@ -1,0 +1,371 @@
+{
+ "tag": "d52_stack_tchaik",
+ "repair": true,
+ "tau": 4.0,
+ "max_changes": 3,
+ "steps": "barlines,tuplets,values",
+ "all": {
+  "truth_notes": 988,
+  "read_notes": 978,
+  "paired": 973,
+  "pitch_acc": 0.8839,
+  "dur_acc": 0.9291,
+  "onset_acc": 0.7009,
+  "note_f1": 0.8098
+ },
+ "pages": {
+  "p052": {
+   "truth_notes": 366,
+   "read_notes": 365,
+   "paired": 362,
+   "pitch_acc": 0.884,
+   "dur_acc": 0.9945,
+   "onset_acc": 0.6768,
+   "note_f1": 0.87
+  },
+  "p061": {
+   "truth_notes": 279,
+   "read_notes": 273,
+   "paired": 273,
+   "pitch_acc": 0.8168,
+   "dur_acc": 0.7656,
+   "onset_acc": 0.4396,
+   "note_f1": 0.5942
+  },
+  "p070": {
+   "truth_notes": 343,
+   "read_notes": 340,
+   "paired": 338,
+   "pitch_acc": 0.9379,
+   "dur_acc": 0.9911,
+   "onset_acc": 0.9379,
+   "note_f1": 0.9195
+  }
+ },
+ "bar_check": {
+  "before": {
+   "checked": 103,
+   "failing": 41
+  },
+  "after": {
+   "checked": 103,
+   "failing": 12
+  },
+  "pass_before": 0.6019,
+  "pass_after": 0.8835
+ },
+ "repairs": {
+  "p052": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 13,
+    "values": 0,
+    "none": 5
+   },
+   "actions": [
+    {
+     "bar": 5,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 6,
+     "action": "none",
+     "status": "long",
+     "length": "21/4",
+     "expected": "4"
+    },
+    {
+     "bar": 7,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 8,
+     "action": "none",
+     "status": "long",
+     "length": "21/4",
+     "expected": "4"
+    },
+    {
+     "bar": 11,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 12,
+     "action": "triplets",
+     "groups": 2
+    },
+    {
+     "bar": 13,
+     "action": "triplets",
+     "groups": 4
+    },
+    {
+     "bar": 14,
+     "action": "none",
+     "status": "long",
+     "length": "6",
+     "expected": "4"
+    },
+    {
+     "bar": 17,
+     "action": "none",
+     "status": "long",
+     "length": "5",
+     "expected": "4"
+    },
+    {
+     "bar": 18,
+     "action": "triplets",
+     "groups": 4
+    },
+    {
+     "bar": 19,
+     "action": "triplets",
+     "groups": 4
+    },
+    {
+     "bar": 20,
+     "action": "triplets",
+     "groups": 4
+    },
+    {
+     "bar": 21,
+     "action": "triplets",
+     "groups": 4
+    },
+    {
+     "bar": 22,
+     "action": "triplets",
+     "groups": 5
+    },
+    {
+     "bar": 23,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 24,
+     "action": "triplets",
+     "groups": 4
+    },
+    {
+     "bar": 30,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 31,
+     "action": "none",
+     "status": "long",
+     "length": "43/8",
+     "expected": "4"
+    }
+   ]
+  },
+  "p061": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 6,
+    "values": 1,
+    "none": 6
+   },
+   "actions": [
+    {
+     "bar": 0,
+     "action": "triplets",
+     "groups": 3
+    },
+    {
+     "bar": 1,
+     "action": "none",
+     "status": "long",
+     "length": "21/4",
+     "expected": "4"
+    },
+    {
+     "bar": 2,
+     "action": "triplets",
+     "groups": 10
+    },
+    {
+     "bar": 3,
+     "action": "none",
+     "status": "short",
+     "length": "15/8",
+     "expected": "4"
+    },
+    {
+     "bar": 4,
+     "action": "none",
+     "status": "short",
+     "length": "2",
+     "expected": "4"
+    },
+    {
+     "bar": 5,
+     "action": "values",
+     "cost": 2.485,
+     "changes": [
+      [
+       "note-B6_sixteenth",
+       "note-B6_half"
+      ],
+      [
+       "note-D6_sixteenth",
+       "note-D6_thirty_second"
+      ]
+     ]
+    },
+    {
+     "bar": 6,
+     "action": "none",
+     "status": "short",
+     "length": "17/8",
+     "expected": "4"
+    },
+    {
+     "bar": 7,
+     "action": "none",
+     "status": "long",
+     "length": "25/4",
+     "expected": "4"
+    },
+    {
+     "bar": 8,
+     "action": "none",
+     "status": "long",
+     "length": "11/2",
+     "expected": "4"
+    },
+    {
+     "bar": 9,
+     "action": "triplets",
+     "groups": 8
+    },
+    {
+     "bar": 10,
+     "action": "triplets",
+     "groups": 8
+    },
+    {
+     "bar": 11,
+     "action": "triplets",
+     "groups": 8
+    },
+    {
+     "bar": 12,
+     "action": "triplets",
+     "groups": 8
+    }
+   ]
+  },
+  "p070": {
+   "counts": {
+    "split": 0,
+    "merge": 0,
+    "triplets": 3,
+    "values": 6,
+    "none": 1
+   },
+   "actions": [
+    {
+     "bar": 1,
+     "action": "none",
+     "status": "long",
+     "length": "9/4",
+     "expected": "2"
+    },
+    {
+     "bar": 3,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 4,
+     "action": "values",
+     "cost": 1.631,
+     "changes": [
+      [
+       "note-C#4_eighth",
+       "note-C#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 6,
+     "action": "values",
+     "cost": 1.422,
+     "changes": [
+      [
+       "note-Bb3_sixteenth",
+       "note-Bb3_eighth"
+      ]
+     ]
+    },
+    {
+     "bar": 8,
+     "action": "values",
+     "cost": 3.032,
+     "changes": [
+      [
+       "note-A3_thirty_second",
+       "note-A3_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 10,
+     "action": "values",
+     "cost": 0.108,
+     "changes": [
+      [
+       "note-A3_thirty_second",
+       "note-A3_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 15,
+     "action": "values",
+     "cost": 1.049,
+     "changes": [
+      [
+       "note-A4_thirty_second",
+       "note-A4_sixteenth"
+      ],
+      [
+       "note-B4_thirty_second",
+       "note-B4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 21,
+     "action": "values",
+     "cost": 0.535,
+     "changes": [
+      [
+       "note-C#4_sixteenth.",
+       "note-C#4_sixteenth"
+      ]
+     ]
+    },
+    {
+     "bar": 39,
+     "action": "triplets",
+     "groups": 1
+    },
+    {
+     "bar": 48,
+     "action": "triplets",
+     "groups": 3
+    }
+   ]
+  }
+ }
+}

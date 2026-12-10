@@ -1,0 +1,431 @@
+{
+ "note": "diagnosis after the D49 / D50 / D51 verdicts; the test pages are spent",
+ "tags": {
+  "test_v8": {
+   "values": {
+    "paired_notes": 926,
+    "value_right": 0.9017,
+    "sixteenth_read_thirty_second": 60,
+    "of_which_on_p061_systems_2_3": 46,
+    "without_p061_systems_2_3": {
+     "paired_notes": 865,
+     "value_right": 0.9561
+    },
+    "confusions_by_system": [
+     [
+      "p061 system 2: sixteenth -> thirty_second",
+      30
+     ],
+     [
+      "p061 system 3: sixteenth -> thirty_second",
+      16
+     ],
+     [
+      "p061 system 3: sixteenth -> eighth",
+      7
+     ],
+     [
+      "p070 system 1: sixteenth -> thirty_second",
+      5
+     ],
+     [
+      "p061 system 5: sixteenth -> thirty_second",
+      4
+     ],
+     [
+      "p061 system 0: eighth -> sixteenth",
+      2
+     ],
+     [
+      "p061 system 0: thirty_second -> sixty_fourth",
+      2
+     ],
+     [
+      "p061 system 1: eighth -> sixteenth",
+      2
+     ],
+     [
+      "p061 system 4: sixteenth -> thirty_second",
+      2
+     ],
+     [
+      "p070 system 6: sixteenth -> thirty_second",
+      2
+     ],
+     [
+      "p070 system 10: sixteenth -> eighth",
+      2
+     ],
+     [
+      "p052 system 0: thirty_second -> sixty_fourth",
+      1
+     ]
+    ]
+   },
+   "three_plus_ledger_pitch_errors": {
+    "paired_notes": 73,
+    "errors": 47,
+    "classes": [
+     [
+      "steps -2",
+      26
+     ],
+     [
+      "accidental only",
+      9
+     ],
+     [
+      "steps -3",
+      5
+     ],
+     [
+      "steps -4",
+      4
+     ],
+     [
+      "steps -5",
+      1
+     ],
+     [
+      "steps -15",
+      1
+     ],
+     [
+      "steps -6",
+      1
+     ]
+    ]
+   }
+  },
+  "test_v12v": {
+   "values": {
+    "paired_notes": 919,
+    "value_right": 0.9238,
+    "sixteenth_read_thirty_second": 58,
+    "of_which_on_p061_systems_2_3": 53,
+    "without_p061_systems_2_3": {
+     "paired_notes": 861,
+     "value_right": 0.9803
+    },
+    "confusions_by_system": [
+     [
+      "p061 system 2: sixteenth -> thirty_second",
+      27
+     ],
+     [
+      "p061 system 3: sixteenth -> thirty_second",
+      26
+     ],
+     [
+      "p061 system 5: sixteenth -> thirty_second",
+      4
+     ],
+     [
+      "p070 system 0: sixteenth -> eighth",
+      3
+     ],
+     [
+      "p052 system 3: eighth -> thirty_second",
+      1
+     ],
+     [
+      "p052 system 4: eighth -> quarter",
+      1
+     ],
+     [
+      "p052 system 10: sixteenth -> eighth",
+      1
+     ],
+     [
+      "p061 system 0: thirty_second -> sixteenth",
+      1
+     ],
+     [
+      "p061 system 4: sixteenth -> eighth",
+      1
+     ],
+     [
+      "p070 system 0: eighth -> sixteenth",
+      1
+     ],
+     [
+      "p070 system 1: sixteenth -> thirty_second",
+      1
+     ],
+     [
+      "p070 system 2: eighth -> eighth.",
+      1
+     ]
+    ]
+   },
+   "three_plus_ledger_pitch_errors": {
+    "paired_notes": 67,
+    "errors": 36,
+    "classes": [
+     [
+      "accidental only",
+      13
+     ],
+     [
+      "steps -2",
+      10
+     ],
+     [
+      "steps -1",
+      6
+     ],
+     [
+      "steps +2",
+      4
+     ],
+     [
+      "steps -3",
+      2
+     ],
+     [
+      "steps +1",
+      1
+     ]
+    ]
+   }
+  },
+  "test_v8_d50": {
+   "values": {
+    "paired_notes": 983,
+    "value_right": 0.9074,
+    "sixteenth_read_thirty_second": 60,
+    "of_which_on_p061_systems_2_3": 50,
+    "without_p061_systems_2_3": {
+     "paired_notes": 919,
+     "value_right": 0.9641
+    },
+    "confusions_by_system": [
+     [
+      "p061 system 2: sixteenth -> thirty_second",
+      32
+     ],
+     [
+      "p061 system 3: sixteenth -> thirty_second",
+      18
+     ],
+     [
+      "p061 system 3: sixteenth -> eighth",
+      8
+     ],
+     [
+      "p061 system 5: sixteenth -> thirty_second",
+      4
+     ],
+     [
+      "p061 system 0: eighth -> sixteenth",
+      3
+     ],
+     [
+      "p052 system 3: eighth -> sixteenth",
+      2
+     ],
+     [
+      "p061 system 0: thirty_second -> sixty_fourth",
+      2
+     ],
+     [
+      "p061 system 4: sixteenth -> thirty_second",
+      2
+     ],
+     [
+      "p070 system 1: sixteenth -> thirty_second",
+      2
+     ],
+     [
+      "p070 system 10: sixteenth -> eighth",
+      2
+     ],
+     [
+      "p052 system 0: thirty_second -> sixty_fourth",
+      1
+     ],
+     [
+      "p052 system 1: eighth -> eighth.",
+      1
+     ]
+    ]
+   },
+   "three_plus_ledger_pitch_errors": {
+    "paired_notes": 81,
+    "errors": 55,
+    "classes": [
+     [
+      "steps -2",
+      34
+     ],
+     [
+      "accidental only",
+      8
+     ],
+     [
+      "steps -3",
+      7
+     ],
+     [
+      "steps -4",
+      3
+     ],
+     [
+      "steps -5",
+      2
+     ],
+     [
+      "steps -6",
+      1
+     ]
+    ]
+   }
+  },
+  "test_v12v_d50": {
+   "values": {
+    "paired_notes": 973,
+    "value_right": 0.926,
+    "sixteenth_read_thirty_second": 63,
+    "of_which_on_p061_systems_2_3": 55,
+    "without_p061_systems_2_3": {
+     "paired_notes": 912,
+     "value_right": 0.9814
+    },
+    "confusions_by_system": [
+     [
+      "p061 system 3: sixteenth -> thirty_second",
+      28
+     ],
+     [
+      "p061 system 2: sixteenth -> thirty_second",
+      27
+     ],
+     [
+      "p061 system 5: sixteenth -> thirty_second",
+      4
+     ],
+     [
+      "p061 system 0: thirty_second -> sixteenth",
+      2
+     ],
+     [
+      "p070 system 1: sixteenth -> thirty_second",
+      2
+     ],
+     [
+      "p070 system 2: sixteenth -> thirty_second",
+      2
+     ],
+     [
+      "p052 system 3: eighth -> sixteenth",
+      1
+     ],
+     [
+      "p052 system 10: sixteenth -> eighth",
+      1
+     ],
+     [
+      "p061 system 4: sixteenth -> eighth",
+      1
+     ],
+     [
+      "p070 system 0: sixteenth -> eighth",
+      1
+     ],
+     [
+      "p070 system 0: eighth -> sixteenth",
+      1
+     ],
+     [
+      "p070 system 3: sixteenth -> sixteenth.",
+      1
+     ]
+    ]
+   },
+   "three_plus_ledger_pitch_errors": {
+    "paired_notes": 72,
+    "errors": 35,
+    "classes": [
+     [
+      "accidental only",
+      13
+     ],
+     [
+      "steps -2",
+      8
+     ],
+     [
+      "steps -1",
+      8
+     ],
+     [
+      "steps +2",
+      4
+     ],
+     [
+      "steps -3",
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "guards": {
+  "p1_v8_default_crop": {
+   "SER": 0.032786,
+   "source": "output/violin_eval/p1_v8.json"
+  },
+  "p1_v8_tall_crop": {
+   "SER": 0.043463,
+   "source": "output/violin_eval/diag/p1_v8_tallcrop.json"
+  },
+  "p1_v12v_default_crop": {
+   "SER": 0.04857,
+   "source": "output/violin_eval/diag/p1_v12v_defaultcrop.json"
+  },
+  "p1_v12v_tall_crop": {
+   "SER": 0.062322,
+   "source": "output/violin_eval/p1_v12v.json"
+  },
+  "r1_tilt_and_track": {
+   "layout_exact": 7,
+   "pages": 8,
+   "wrong": [
+    [
+     1,
+     [
+      17
+     ],
+     [
+      10,
+      7
+     ]
+    ]
+   ],
+   "source": "output/violin_eval/r1_d50.json"
+  },
+  "r1_tilt_only": {
+   "layout_exact": 8,
+   "pages": 8,
+   "wrong": [],
+   "source": "output/violin_eval/diag/r1_tilt_only.json"
+  },
+  "r1_track_only": {
+   "layout_exact": 7,
+   "pages": 8,
+   "wrong": [
+    [
+     1,
+     [
+      17
+     ],
+     [
+      10,
+      7
+     ]
+    ]
+   ],
+   "source": "output/violin_eval/diag/r1_track_only.json"
+  }
+ }
+}

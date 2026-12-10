@@ -1,0 +1,157 @@
+{
+ "design_iteration": "D40b",
+ "created": "2026-11-03",
+ "rule": "Adopt D40b (= D40's change) only if, on pages 1-24 read with reader v8, tie_rescoring_v8.json, --tempo 66\n--condensed on:\n  (a) the D40b read has no bare-number metronome change (a tempo change of source \"metronome\" whose OCR text has no \"=\",\n      \":\", note-glyph letter or M.M.); every tempo change of the base read that the D40b read lacks is such a bare-number\n      reading; the share of the playing time below 0.8x the base tempo is not larger than the base read's (the tempo words\n      and both shares reported);\n  (b) the read is otherwise the base's: the staff -> instrument assignments identical on all 24 pages, and per part the\n      canonical token stream - tempo-N tokens set aside, a clef / key / time-signature token dropped when it repeats the\n      value in force - identical;\n  (c) guard on E1: D40's measurement with the same code path (output/eval_d40/symphony.json against\n      output/addons/symphony_final_versions/v8.json: 48 of 48, onset and bar-level pitch F1 within 0.01) - cited, not re-run.",
+ "adopted": false,
+ "clauses": {
+  "a_tempo": {
+   "tempo_changes_base": [
+    {
+     "page": 12,
+     "system": 0,
+     "bpm": 41,
+     "source": "metronome",
+     "ocr": "41"
+    },
+    {
+     "page": 20,
+     "system": 1,
+     "bpm": 60,
+     "source": "metronome",
+     "ocr": "i Vivods60 = ="
+    }
+   ],
+   "tempo_changes_after": [],
+   "dropped": [
+    {
+     "page": 12,
+     "system": 0,
+     "bpm": 41,
+     "source": "metronome",
+     "ocr": "41"
+    },
+    {
+     "page": 20,
+     "system": 1,
+     "bpm": 60,
+     "source": "metronome",
+     "ocr": "i Vivods60 = ="
+    }
+   ],
+   "dropped_all_bare": false,
+   "bare_after": [],
+   "share_below_0_8x": {
+    "base": 0.4598,
+    "after": 0.0064
+   },
+   "changes": {
+    "base": 12,
+    "after": 10
+   },
+   "duration_s": {
+    "base": 927.5,
+    "after": 762.0
+   },
+   "tempo_words_after": [
+    [
+     0,
+     7,
+     "rit."
+    ],
+    [
+     0,
+     8,
+     "tempo"
+    ],
+    [
+     9,
+     87,
+     "rit."
+    ],
+    [
+     9,
+     88,
+     "atempo"
+    ],
+    [
+     10,
+     101,
+     "a tempo"
+    ],
+    [
+     10,
+     100,
+     "rit."
+    ],
+    [
+     10,
+     112,
+     "rit."
+    ],
+    [
+     10,
+     112,
+     "tempo"
+    ]
+   ],
+   "ok": false
+  },
+  "b_otherwise_base_on_the_music": {
+   "pages": 24,
+   "assignments_identical": true,
+   "systems": 42,
+   "canonical_streams_identical": true,
+   "parts_identical": 17,
+   "of": 17,
+   "raw_streams_identical_without_tempo": 15,
+   "ok": true
+  },
+  "c_E1_guard_cited": {
+   "source": "output/eval_d40/symphony.json",
+   "parts_ending_on_time": {
+    "base": 48,
+    "after": 48,
+    "need": 48
+   },
+   "mean_onset_f1": {
+    "base": 0.9215,
+    "after": 0.9215
+   },
+   "mean_bar_pitch_f1": {
+    "base": 0.9631,
+    "after": 0.9631
+   },
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "repairs": {
+   "base": 1197,
+   "after": 1197
+  },
+  "global_silences": {
+   "base": 28,
+   "after": 26
+  },
+  "fermatas": {
+   "base": {
+    "read": 150,
+    "applied": 0,
+    "rejected": 115
+   },
+   "after": {
+    "read": 150,
+    "applied": 0,
+    "rejected": 115
+   }
+  }
+ },
+ "inputs": {
+  "after_json": "output/eval_d40b/rach2_d40/score.json",
+  "base_json": "output/eval_d40b/rach2_base/score.json",
+  "smooth_after": "output/eval_d40b/rach2_d40/smoothness.json",
+  "smooth_base": "output/eval_d40b/rach2_base/smoothness.json",
+  "e1_after": "output/eval_d40/symphony.json",
+  "e1_base": "output/addons/symphony_final_versions/v8.json"
+ }
+}

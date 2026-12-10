@@ -1,0 +1,839 @@
+{
+ "args": {
+  "ckpt": "runs/soups/v8-v8c_0.75/best.pt",
+  "index": "data/fonts/crops_Leipzig/index_dev.json",
+  "split_file": "data/primus_split.json",
+  "split": "all",
+  "data_root": "data",
+  "limit": 0,
+  "bs": 12,
+  "workers": 2,
+  "normalize": false,
+  "aug": 0.0,
+  "no_ema": false,
+  "beam": 0,
+  "lm": "",
+  "lm_weight": 0.1,
+  "len_bonus": 0.1,
+  "out": "output/model_iters/it14/v8-v8c_0.75_dev.json",
+  "seed": 0,
+  "device": "",
+  "ignore_tokens": "",
+  "dump_preds": "",
+  "tie_rescoring": "",
+  "dump_tie_scores": ""
+ },
+ "metrics": {
+  "SER": 0.01433457032671178,
+  "SeqER": 0.2792321116928447,
+  "n_seqs": 573,
+  "PA": 0.9912895687274272,
+  "RA": 0.9870405778627576,
+  "NLA": 0.9796048438495857,
+  "n_notes": 9414,
+  "n_chord_gt": 0,
+  "n_chord_pred": 0,
+  "chord_tp_recall": 0,
+  "chord_tp_precision": 0,
+  "chord_recall": null,
+  "chord_precision": null,
+  "SER_orderfree": 0.01433457032671178,
+  "chord_errors": 0,
+  "chord_errors_orderfree": 0,
+  "chord_order_errors": 0,
+  "bar_pitch_f1": 0.9886427163315032,
+  "bars_realigned": 0
+ },
+ "categories": {
+  "clef": {
+   "total": 573,
+   "sub": 0,
+   "del": 0,
+   "ins": 0
+  },
+  "note": {
+   "total": 9413,
+   "sub": 188,
+   "del": 3,
+   "ins": 0
+  },
+  "barline": {
+   "total": 2761,
+   "sub": 0,
+   "del": 0,
+   "ins": 0
+  },
+  "keySignature": {
+   "total": 469,
+   "sub": 0,
+   "del": 0,
+   "ins": 0
+  },
+  "tie": {
+   "total": 98,
+   "sub": 0,
+   "del": 3,
+   "ins": 2
+  },
+  "rest": {
+   "total": 248,
+   "sub": 0,
+   "del": 0,
+   "ins": 0
+  },
+  "timeSignature": {
+   "total": 181,
+   "sub": 0,
+   "del": 0,
+   "ins": 0
+  },
+  "gracenote": {
+   "total": 0,
+   "sub": 0,
+   "del": 0,
+   "ins": 1
+  }
+ },
+ "staff_level": {
+  "n": 573,
+  "symbols_per_staff": 23.984293193717278,
+  "exact": 413,
+  "wrong": 160,
+  "pitch": 66,
+  "rhythm": 106,
+  "audible": 156,
+  "tie_only": 4,
+  "notation_only": 0,
+  "tie_notation": 0,
+  "frac_exact": 0.7207678883071553,
+  "frac_wrong": 0.2792321116928447,
+  "frac_pitch": 0.11518324607329843,
+  "frac_rhythm": 0.1849912739965096,
+  "frac_audible": 0.27225130890052357,
+  "frac_tie_only": 0.006980802792321117,
+  "frac_notation_only": 0.0,
+  "frac_tie_notation": 0.0
+ },
+ "n": 573,
+ "seconds": 6.802614688873291,
+ "worst": [
+  {
+   "id": "pagecrop_0059_11",
+   "ser": 0.25,
+   "pred": [
+    "clef-F4",
+    "keySignature-BbM",
+    "note-Bb2_half_fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-BbM",
+    "note-Bb2_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0059_08",
+   "ser": 0.25,
+   "pred": [
+    "clef-G2",
+    "keySignature-BbM",
+    "note-B4_half._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-BbM",
+    "note-Bb4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0143_11",
+   "ser": 0.25,
+   "pred": [
+    "clef-F4",
+    "keySignature-AM",
+    "note-A2_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-AM",
+    "note-A2_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0102_11",
+   "ser": 0.25,
+   "pred": [
+    "clef-F4",
+    "keySignature-BbM",
+    "note-Bb2_half_fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-BbM",
+    "note-Bb2_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0058_15",
+   "ser": 0.25,
+   "pred": [
+    "clef-F4",
+    "keySignature-DM",
+    "note-D3_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-DM",
+    "note-D3_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0135_10",
+   "ser": 0.25,
+   "pred": [
+    "clef-F4",
+    "keySignature-EbM",
+    "note-G3_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-EbM",
+    "note-G3_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0135_09",
+   "ser": 0.25,
+   "pred": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-Bb3_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-Bb3_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0102_10",
+   "ser": 0.25,
+   "pred": [
+    "clef-F4",
+    "keySignature-BbM",
+    "note-D4_half.",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-BbM",
+    "note-D4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0143_08",
+   "ser": 0.25,
+   "pred": [
+    "clef-G2",
+    "keySignature-AM",
+    "note-A4_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-AM",
+    "note-A4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0135_08",
+   "ser": 0.25,
+   "pred": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-Eb4_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-Eb4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0102_08",
+   "ser": 0.25,
+   "pred": [
+    "clef-G2",
+    "keySignature-BbM",
+    "note-B4_half._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-BbM",
+    "note-Bb4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0058_12",
+   "ser": 0.25,
+   "pred": [
+    "clef-G2",
+    "keySignature-DM",
+    "note-D4_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-DM",
+    "note-D4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0276_00",
+   "ser": 0.14285714285714285,
+   "pred": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-E5_quarter",
+    "note-Eb5_quarter",
+    "note-F5_quarter",
+    "note-F5_quarter_fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-E5_quarter",
+    "note-E5_quarter",
+    "note-F5_quarter",
+    "note-F5_quarter_fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0008_17",
+   "ser": 0.13333333333333333,
+   "pred": [
+    "clef-F4",
+    "keySignature-GM",
+    "note-A2_quarter._fermata",
+    "note-B2_eighth",
+    "note-G2_eighth",
+    "barline",
+    "note-D3_eighth",
+    "note-F#3_eighth",
+    "note-G3_eighth",
+    "note-C3_eighth",
+    "note-D3_quarter",
+    "note-D2_quarter",
+    "barline",
+    "note-G2_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-GM",
+    "note-A2_half._fermata",
+    "note-B2_eighth",
+    "note-G2_eighth",
+    "barline",
+    "note-D3_eighth",
+    "note-F#3_eighth",
+    "note-G3_eighth",
+    "note-C3_eighth",
+    "note-D3_quarter",
+    "note-D2_quarter",
+    "barline",
+    "note-G2_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0248_11",
+   "ser": 0.125,
+   "pred": [
+    "clef-F4",
+    "keySignature-FM",
+    "note-C3_quarter",
+    "note-G2_quarter",
+    "note-A2_half",
+    "barline",
+    "note-D3_half_fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-FM",
+    "note-C3_quarter",
+    "note-G2_quarter",
+    "note-A2_half",
+    "barline",
+    "note-D3_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0248_08",
+   "ser": 0.125,
+   "pred": [
+    "clef-G2",
+    "keySignature-FM",
+    "note-C5_quarter",
+    "note-Bb4_quarter",
+    "note-A4_half",
+    "barline",
+    "note-A4_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-FM",
+    "note-C5_quarter",
+    "note-Bb4_quarter",
+    "note-A4_half",
+    "barline",
+    "note-A4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0275_15",
+   "ser": 0.11904761904761904,
+   "pred": [
+    "clef-F4",
+    "keySignature-EbM",
+    "note-F3_eighth",
+    "note-Eb3_eighth",
+    "note-Db3_eighth",
+    "note-C3_eighth",
+    "note-Bb2_quarter",
+    "note-C3_eighth",
+    "note-D3_eighth",
+    "barline",
+    "note-Eb3_quarter",
+    "note-Eb3_quarter",
+    "note-Ab2_quarter",
+    "note-A2_quarter_fermata",
+    "barline",
+    "note-Db3_eighth",
+    "note-Eb3_eighth",
+    "note-D3_eighth",
+    "note-C3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_eighth",
+    "note-D3_eighth",
+    "note-Bb2_eighth",
+    "barline",
+    "note-Eb3_eighth",
+    "note-F3_eighth",
+    "note-Eb3_eighth",
+    "note-Db3_eighth",
+    "note-C3_eighth",
+    "note-D3_eighth",
+    "note-Eb3_eighth",
+    "note-C3_eighth",
+    "barline",
+    "note-F3_eighth",
+    "note-E3_eighth",
+    "note-F3_eighth",
+    "note-G3_eighth",
+    "note-Ab3_eighth",
+    "note-G3_eighth",
+    "note-Ab3_eighth",
+    "note-Bb3_eighth",
+    "barline"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-EbM",
+    "note-F3_eighth",
+    "note-Eb3_eighth",
+    "note-Db3_eighth",
+    "note-C3_eighth",
+    "note-Bb2_quarter",
+    "note-C3_eighth",
+    "note-Db3_eighth",
+    "barline",
+    "note-Eb3_quarter",
+    "note-Eb3_quarter",
+    "note-Ab2_quarter",
+    "note-Ab2_quarter_fermata",
+    "barline",
+    "note-Db3_eighth",
+    "note-Eb3_eighth",
+    "note-Db3_eighth",
+    "note-C3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_eighth",
+    "note-Db3_eighth",
+    "note-Bb2_eighth",
+    "barline",
+    "note-Eb3_eighth",
+    "note-F3_eighth",
+    "note-Eb3_eighth",
+    "note-Db3_eighth",
+    "note-C3_eighth",
+    "note-Db3_eighth",
+    "note-Eb3_eighth",
+    "note-C3_eighth",
+    "barline",
+    "note-F3_eighth",
+    "note-E3_eighth",
+    "note-F3_eighth",
+    "note-G3_eighth",
+    "note-Ab3_eighth",
+    "note-G3_eighth",
+    "note-Ab3_eighth",
+    "note-Bb3_eighth",
+    "barline"
+   ]
+  },
+  {
+   "id": "pagecrop_0054_11",
+   "ser": 0.11764705882352941,
+   "pred": [
+    "clef-F4",
+    "keySignature-GM",
+    "note-Bb2_half_fermata",
+    "note-E3_eighth",
+    "note-F#3_eighth",
+    "note-G3_eighth",
+    "note-E3_eighth",
+    "barline",
+    "note-C3_eighth",
+    "note-D3_eighth",
+    "note-E3_eighth",
+    "note-C3_eighth",
+    "note-A#2_quarter",
+    "note-B2_quarter",
+    "barline",
+    "note-E2_quarter_fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-GM",
+    "note-B2_half_fermata",
+    "note-E3_eighth",
+    "note-F#3_eighth",
+    "note-G3_eighth",
+    "note-E3_eighth",
+    "barline",
+    "note-C3_eighth",
+    "note-D3_eighth",
+    "note-E3_eighth",
+    "note-C3_eighth",
+    "note-A#2_quarter",
+    "note-B2_quarter",
+    "barline",
+    "note-E2_whole_fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0253_11",
+   "ser": 0.1111111111111111,
+   "pred": [
+    "clef-G2",
+    "keySignature-DM",
+    "note-G4_quarter",
+    "note-F#4_quarter",
+    "note-E4_quarter",
+    "note-A4_quarter",
+    "barline",
+    "note-F#4_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-DM",
+    "note-G4_quarter",
+    "note-F#4_quarter",
+    "note-E4_quarter",
+    "note-A4_quarter",
+    "barline",
+    "note-F#4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0040_11",
+   "ser": 0.1111111111111111,
+   "pred": [
+    "clef-F4",
+    "keySignature-DM",
+    "note-G3_quarter",
+    "note-G#3_quarter",
+    "note-A3_quarter",
+    "note-A2_quarter",
+    "barline",
+    "note-D3_half_fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-DM",
+    "note-G3_quarter",
+    "note-G#3_quarter",
+    "note-A3_quarter",
+    "note-A2_quarter",
+    "barline",
+    "note-D3_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0125_12",
+   "ser": 0.1111111111111111,
+   "pred": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-Ab4_quarter",
+    "note-G4_quarter",
+    "note-F4_quarter",
+    "note-Bb4_quarter",
+    "barline",
+    "note-G4_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-EbM",
+    "note-Ab4_quarter",
+    "note-G4_quarter",
+    "note-F4_quarter",
+    "note-Bb4_quarter",
+    "barline",
+    "note-G4_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0275_07",
+   "ser": 0.10810810810810811,
+   "pred": [
+    "clef-F4",
+    "keySignature-EbM",
+    "note-Db3_quarter",
+    "note-C3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_quarter",
+    "note-D3_quarter",
+    "barline",
+    "note-Bb2_quarter",
+    "note-C3_quarter",
+    "note-F2_half_fermata",
+    "barline",
+    "note-F3_eighth",
+    "note-G3_eighth",
+    "note-A3_eighth",
+    "note-F3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_eighth",
+    "note-Db3_eighth",
+    "note-Bb2_eighth",
+    "barline",
+    "note-Eb3_eighth",
+    "note-F3_eighth",
+    "note-G3_eighth",
+    "note-Eb3_eighth",
+    "note-Ab3_quarter",
+    "note-A3_quarter_fermata",
+    "barline",
+    "note-Db3_eighth",
+    "note-Eb3_eighth",
+    "note-F3_eighth",
+    "note-D3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_eighth",
+    "note-D3_eighth",
+    "note-Bb2_eighth",
+    "barline"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-EbM",
+    "note-Db3_quarter",
+    "note-C3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_quarter",
+    "note-Db3_quarter",
+    "barline",
+    "note-Bb2_quarter",
+    "note-C3_quarter",
+    "note-F2_half_fermata",
+    "barline",
+    "note-F3_eighth",
+    "note-G3_eighth",
+    "note-A3_eighth",
+    "note-F3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_eighth",
+    "note-Db3_eighth",
+    "note-Bb2_eighth",
+    "barline",
+    "note-Eb3_eighth",
+    "note-F3_eighth",
+    "note-G3_eighth",
+    "note-Eb3_eighth",
+    "note-Ab3_quarter",
+    "note-Ab3_quarter_fermata",
+    "barline",
+    "note-Db3_eighth",
+    "note-Eb3_eighth",
+    "note-F3_eighth",
+    "note-Db3_eighth",
+    "note-Bb2_eighth",
+    "note-C3_eighth",
+    "note-Db3_eighth",
+    "note-Bb2_eighth",
+    "barline"
+   ]
+  },
+  {
+   "id": "pagecrop_0098_07",
+   "ser": 0.1,
+   "pred": [
+    "clef-F4",
+    "note-G2_quarter._fermata",
+    "barline",
+    "note-C4_quarter",
+    "note-G#3_quarter",
+    "note-E3_quarter",
+    "barline",
+    "note-A3_half",
+    "note-A2_quarter",
+    "barline",
+    "note-D3_quarter",
+    "note-E3_quarter",
+    "note-F3_quarter",
+    "barline",
+    "note-G3_half_fermata",
+    "barline",
+    "note-E3_quarter",
+    "note-D3_quarter",
+    "note-C3_quarter",
+    "barline",
+    "note-F3_quarter",
+    "note-G3_quarter",
+    "note-A3_quarter",
+    "barline",
+    "note-F#3_quarter",
+    "note-G3_quarter",
+    "note-G2_quarter",
+    "barline",
+    "note-C3_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "note-G2_half._fermata",
+    "barline",
+    "note-C4_quarter",
+    "note-G#3_quarter",
+    "note-E3_quarter",
+    "barline",
+    "note-A3_half",
+    "note-A2_quarter",
+    "barline",
+    "note-D3_quarter",
+    "note-E3_quarter",
+    "note-F3_quarter",
+    "barline",
+    "note-G3_half._fermata",
+    "barline",
+    "note-E3_quarter",
+    "note-D3_quarter",
+    "note-C3_quarter",
+    "barline",
+    "note-F3_quarter",
+    "note-G3_quarter",
+    "note-A3_quarter",
+    "barline",
+    "note-F#3_quarter",
+    "note-G3_quarter",
+    "note-G2_quarter",
+    "barline",
+    "note-C3_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0040_10",
+   "ser": 0.1,
+   "pred": [
+    "clef-F4",
+    "keySignature-DM",
+    "note-G3_eighth",
+    "note-A3_eighth",
+    "note-B3_quarter",
+    "note-A3_quarter",
+    "note-A3_quarter",
+    "barline",
+    "note-A3_half_fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-F4",
+    "keySignature-DM",
+    "note-G3_eighth",
+    "note-A3_eighth",
+    "note-B3_quarter",
+    "note-A3_quarter",
+    "note-A3_quarter",
+    "barline",
+    "note-A3_half._fermata",
+    "barline-final"
+   ]
+  },
+  {
+   "id": "pagecrop_0040_09",
+   "ser": 0.1,
+   "pred": [
+    "clef-G2",
+    "keySignature-DM",
+    "note-D4_quarter",
+    "note-E4_quarter",
+    "note-E4_eighth",
+    "note-F#4_eighth",
+    "note-G4_quarter",
+    "barline",
+    "note-F#4_quarter._fermata",
+    "barline-final"
+   ],
+   "gt": [
+    "clef-G2",
+    "keySignature-DM",
+    "note-D4_quarter",
+    "note-E4_quarter",
+    "note-E4_eighth",
+    "note-F#4_eighth",
+    "note-G4_quarter",
+    "barline",
+    "note-F#4_half._fermata",
+    "barline-final"
+   ]
+  }
+ ]
+}

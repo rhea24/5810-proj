@@ -1,0 +1,205 @@
+{
+ "page": 1,
+ "file": "data/scores/rach2/pages/p001.png",
+ "roster_staves": 17,
+ "truth_staves": 17,
+ "correct": 16,
+ "correct_frac": 0.9411764705882353,
+ "braces": [
+  [
+   10,
+   11
+  ]
+ ],
+ "systems_on_page": 1,
+ "rows": [
+  {
+   "staff": 0,
+   "top": 421,
+   "truth": "Flute",
+   "found": "Flute",
+   "source": "ocr",
+   "ocr": "2Flauti",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 1,
+   "top": 516,
+   "truth": "Oboe",
+   "found": "Oboe",
+   "source": "ocr",
+   "ocr": "2Oboi",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 2,
+   "top": 610,
+   "truth": "Clarinet",
+   "found": "Clarinet",
+   "source": "ocr",
+   "ocr": "2ClarinettiB",
+   "transpose": -2,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 3,
+   "top": 703,
+   "truth": "Bassoon",
+   "found": "Bassoon",
+   "source": "ocr",
+   "ocr": "2Fagotti",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 4,
+   "top": 814,
+   "truth": "Horn",
+   "found": "Horn",
+   "source": "group-label",
+   "ocr": "4CorniF",
+   "transpose": -7,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 5,
+   "top": 903,
+   "truth": "Horn",
+   "found": "Horn",
+   "source": "group-label",
+   "ocr": "4CorniF",
+   "transpose": -7,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 6,
+   "top": 991,
+   "truth": "Trumpet",
+   "found": "Trumpet",
+   "source": "ocr",
+   "ocr": "2TrombeB",
+   "transpose": -2,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 7,
+   "top": 1077,
+   "truth": "Trombone",
+   "found": "Trombone",
+   "source": "ocr",
+   "ocr": "3Tromboni",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 8,
+   "top": 1167,
+   "truth": "Trombone",
+   "found": "Violin",
+   "source": "clef",
+   "ocr": "",
+   "transpose": 0,
+   "group": null,
+   "ok": false
+  },
+  {
+   "staff": 9,
+   "top": 1271,
+   "truth": "Timpani",
+   "found": "Timpani",
+   "source": "ocr",
+   "ocr": "Timpani c.as.c",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 10,
+   "top": 1435,
+   "truth": "Piano",
+   "found": "Piano",
+   "source": "ocr",
+   "ocr": "Piano",
+   "transpose": 0,
+   "group": "Piano",
+   "ok": true
+  },
+  {
+   "staff": 11,
+   "top": 1568,
+   "truth": "Piano",
+   "found": "Piano",
+   "source": "ocr",
+   "ocr": "Piano",
+   "transpose": 0,
+   "group": "Piano",
+   "ok": true
+  },
+  {
+   "staff": 12,
+   "top": 1734,
+   "truth": "Violin",
+   "found": "Violin",
+   "source": "ocr",
+   "ocr": "VioliniI",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 13,
+   "top": 1817,
+   "truth": "Violin",
+   "found": "Violin",
+   "source": "ocr",
+   "ocr": "VioliniIl",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 14,
+   "top": 1900,
+   "truth": "Viola",
+   "found": "Viola",
+   "source": "ocr",
+   "ocr": "Viole",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 15,
+   "top": 1982,
+   "truth": "Cello",
+   "found": "Cello",
+   "source": "ocr",
+   "ocr": "Violoncelli",
+   "transpose": 0,
+   "group": null,
+   "ok": true
+  },
+  {
+   "staff": 16,
+   "top": 2068,
+   "truth": "Contrabass",
+   "found": "Contrabass",
+   "source": "ocr",
+   "ocr": "Contrabassi",
+   "transpose": -12,
+   "group": null,
+   "ok": true
+  }
+ ],
+ "seconds": 2.8
+}

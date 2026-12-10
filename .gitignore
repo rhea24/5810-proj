@@ -1,0 +1,23 @@
+# the dataset folder at the repo root only, not omr/data
+/data/
+output/
+runs/
+checkpoints/
+*.tgz
+*.tar.gz
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.npy
+*.npz
+*.memmap
+weights/
+*.pt
+*.pth
+*.onnx
+# assets/examples/*.png are small demo inputs and are tracked
+!assets/
+assets/soundfonts/
+assets/samples/
+.pytest_cache/

@@ -1,0 +1,172 @@
+{
+ "written": "2026-12-07T17:34:00-05:00",
+ "what": "Five further iterations (11-15) on the reader itself: its output layer, its sequence model, a second decoder, weight averaging of fine-tuned readers, and its normalisation layers at reading time. Requested 2026-12-07 ('focus much more on the model ... different models, different architecture'). Rules written before any test set is read by a changed model. Read so far, validation only: iteration 11 step 1 (S1 validation).",
+ "starting_point": "reader v8 (runs/crnn_v8/best.pt): CNN (4 stages) -> projection (512) -> 2 BiLSTM layers (256 each way) -> linear output layer over 2,286 tokens + CTC blank; greedy CTC decoding. Pipeline for page tests: defaults + OMR_PAGE_TRACK_EXTENT=late (adopted in iteration 10), no mark detector",
+ "sets": {
+  "selection": "S1 validation (8,768 staves); 'dev' = 573 corrected real-music staff crops of 52 pieces rendered 2026-12-07 and held out of every training set used here",
+  "test": "S1 test (8,768 staves); 'p2c crops' = the corrected P2 pages (data/fonts/p2_Leipzig/meta_bench.json, 83 pages) cut into staff crops by the pipeline; through the whole pipeline: corrected P2 clean, P1 clean, E1 (seed 61), the three scanned violin pages (Tchaikovsky op. 35, pp. 52 / 61 / 70)",
+  "training data for the cached-feature experiments": "scripts/model_iters/cache_feats.py train: PrIMuS training staves with a rare class (5,516) and the 8,000-staff subset, 4,962 grace-note incipits, 3,038 synthetic page crops, 2,759 corrected real-music crops (263 pieces); rare-class staves and page crops a second time augmented"
+ },
+ "iterations": {
+  "11_output_layer_from_parts": {
+   "evidence": "output/model_iters/evidence_classes.json: 1,202 of the 1,793 note classes (pitch x value) have fewer than 100 training examples (63 have none). On S1 test the notes of those classes are 0.84 % of all notes and 82.5 % of the wrong notes (249 of 302): a class never seen is wrong 24 of 24 times, one seen 1-9 times 142 of 168, one seen 100 times or more 53 of 132,426. On the corrected P2 pages: 3.0 % of notes, 39.8 % of wrong notes",
+   "change": "the output layer's vector for a note class built from the parts the class is made of (staff position, accidental, value, dots, fermata), a class with little evidence of its own falling back on the composition",
+   "step_1_no_training": "least-squares composition of v8's trained vectors, shrinkage by training count (kappa). Decided on validation only: taken to the test sets only if wrong notes of classes under 100 examples fall by at least 25 % on S1 validation with no more total errors. Result (validation): 194 -> 237 / 267 / 348 at kappa 10 / 30 / 100, and vectors composed for well-known classes read 88 % of their notes wrong -> not taken further",
+   "step_2_trained_encoder_frozen": "the same parametrisation (W = R + X E, starting as v8's layer exactly) trained by CTC on the cached encoder outputs with a decay on the per-class rows R; control = the plain layer trained the same way; arms: decay leaving 1 / 0.5 / 0.1 / 0.01 of an unsupported row. The arm is selected on S1 validation and dev (fewest wrong notes of classes under 100 examples among arms with no more total errors than v8 on both)",
+   "rule": "ADOPT the selected layer (reader v8 with a new last layer) if on S1 test the wrong notes of classes under 100 training examples fall by at least 25 %, S1 test errors do not rise, and p2c-crop errors do not rise; then through the pipeline: corrected P2 clean and P1 clean staff SER each rise by at most 0.05 points, E1 keeps 48 parts on time with note-onset F1 within 0.01. The parts are credited only if the parts arm beats the plain control by at least 10 % on those wrong notes on S1 test; otherwise a passing plain layer is what is adopted",
+   "step_3_whole_reader": {
+    "written": "2026-12-07T19:31:00-05:00",
+    "known_when_written": "steps 1 and 2 on validation, dev, S1 test and the corrected P2 crops (cached features); nothing through the pipeline yet",
+    "change": "the encoder trained too (scripts/model_iters/train_parts.py): m11_full_parts = the reader with the selected parts layer (v8p), two passes over the 8,000-staff PrIMuS subset + the PrIMuS staves with a rare class + grace-note incipits + synthetic page crops + corrected real-music training crops twice, the per-class rows still decayed (keep 0.1); control m11_full_flat = v8 with its plain layer, same data and passes",
+    "rule": "ADOPT m11_full_parts in place of v8p if, through the pipeline, its corrected P2 clean errors are at least 5 % below v8p's and its S1 test SER (final barline aside) is not above v8p's; guards against v8: P1 clean staff SER at most 0.15 points higher, E1 48 parts on time with note-onset F1 within 0.01. The control is reported: what the same training does with the plain layer"
+   }
+  },
+  "12_sequence_model": {
+   "evidence": "output/model_iters/evidence_position.json: on the corrected P2 pages the pitch errors of notes the key signature alters are 0.2 / 0.9 / 0.5 / 0.7 / 0.9 % in the five fifths of a staff - no rise with distance from the signature. Prediction written here: self-attention will not beat recurrence by the margin below",
+   "change": "the two BiLSTM layers replaced by Transformer encoder layers, or self-attention added on top of them; CNN and projection kept from v8 and frozen (cached)",
+   "arms": "from scratch, equal data and passes: lstm, tf2, tf4, hybrid (CTC + v8's frame outputs as soft targets). On the trained reader: v8_ft (control) and v8_attn (two identity-initialised attention layers)",
+   "rule": "From scratch: self-attention 'wins' if the best Transformer arm's S1 test SER is at least 10 % (relative) below the re-initialised BiLSTM's. On the trained reader: ADOPT v8_attn if its S1 test errors are at least 5 % below v8_ft's and its p2c-crop errors are not higher; otherwise not adopted. No from-scratch arm is a candidate for adoption (none has v8's training)",
+   "verdict": {
+    "written": "2026-12-08T08:33:00-05:00",
+    "from_scratch": "by the rule's arms (with v8's frame outputs as soft targets): best Transformer arm tf4 S1 test SER 0.6807 % against the re-initialised BiLSTM's 0.7519 % = 9.5 % lower, under the 10 % bound -> self-attention does NOT 'win' by the rule, by half a point. Outside the rule's arms: labels only, tf4 0.6659 % against lstm 0.9382 % (29 % lower); hybrid (one BiLSTM layer + two attention layers) 0.5713 %, the best from-scratch arm (24 % below the BiLSTM). The prediction held by the letter and failed in substance",
+    "on_the_trained_reader": "ADOPT by the rule (output/model_iters/it12/report.json): v8_attn S1 test errors 896 against v8_ft's 970 (7.6 % lower; bound 5 %), p2c-crop errors 228 against 279",
+    "note": "v8_ft and v8_attn were both trained on the cached training set, which holds the corrected real-music crops reader v8 never saw; the rule compares them with each other, not with v8 (1,026 / 311) or v8p (860 / 238)"
+   },
+   "step_2_with_the_parts_layer": {
+    "written": "2026-12-08T08:33:00-05:00",
+    "why": "the rule adopts v8_attn against its control, but the reader in place since iteration 11 is v8p (v8 with the output layer built from parts), and v8_attn has a plain output layer. On crops the two are level (S1 test 896 against 860, p2c 228 against 238) and their gains may or may not add: v8_attn's are also mostly in the rare classes (wrong notes of classes under 100 examples, S1 test: v8 249, v8_ft 205, v8_attn 136, v8p 61)",
+    "change": "v8pa = v8_attn's sequence model (BiLSTM + two attention layers) frozen, its output layer refitted as a parts layer exactly as in iteration 11 (keep 0.01, the arm selected there, 3 passes, learning rate 1e-4, cached training features run through the frozen sequence model). The attention layers become an optional part of the reader class (config attn_layers, 0 by default). Also read through the pipeline: v8a = v8_attn as trained",
+    "rule": "Nothing read yet from v8pa. ADOPT v8pa in place of v8p if, through the pipeline, its S1 test errors and its corrected-P2 clean errors are both no higher than v8p's and at least one of the two is at least 5 % lower; guards against v8: P1 clean staff SER at most 0.15 points higher, E1 48 parts on time with note-onset F1 within 0.01. If v8pa fails and v8a meets the same conditions against v8p, v8a is adopted instead; otherwise v8p stays and the attention layers remain an option of the reader class. The scanned violin pages are reported, not part of the rule (they have been read many times)",
+    "verdict": {
+     "written": "2026-12-08T09:25:00-05:00",
+     "by_the_rule": "v8p STAYS (output/model_iters/it12/stack_judge.json). v8pa: S1 test SER 0.3898 % against v8p's 0.4041 % (3.5 % lower, bound 5 %), corrected P2 clean errors 351 against 342 (not allowed to be higher); guards met (P1 1.834 %, E1 48/48 and 0.9363). v8a: S1 0.4237 %, corrected P2 358, E1 onset F1 0.9091 against v8's 0.9313 (guard 0.01) - fails",
+     "beside_the_rule": "v8pa is the lowest of the four on S1 and P1 (P1 -0.12 points against v8p, interval -0.22 to -0.02), level on E1, within noise on corrected P2 (+0.04 points, interval -0.03 to +0.11), scanned violin pages 0.7872 against 0.7645. Kept as runs/crnn_v8pa/best.pt; the attention layers are an option of the reader class (attn_layers, default 0)"
+    }
+   },
+   "second_control": {
+    "written": "2026-12-08T08:36:00-05:00",
+    "why": "v8_ft differs from v8_attn in two things at once: the attention layers, and 4.5 M new weights trained at five times the learning rate of the old ones. The rule's control cannot tell them apart",
+    "arm": "v8_rnn: v8's BiLSTM with two more BiLSTM layers added in the same place and the same way as v8_attn's attention layers (each scaled by a weight that starts at 0, learning rate 5e-4 for the new layers, 1e-4 for the old, 4 passes, same seed and data); 3.2 M new weights against 4.5 M",
+    "rule": "nothing read yet. The gain is credited to self-attention if v8_attn's S1 test errors are at least 5 % below v8_rnn's and its p2c-crop errors are not higher; otherwise it is credited to added, freshly trained depth of either kind. Does not change the adoption verdict, which the first rule made",
+    "verdict": {
+     "written": "2026-12-08T09:53:00-05:00",
+     "by_the_rule": "NOT credited to self-attention as such: v8_attn S1 test errors 896 against v8_rnn's 939 (4.6 % lower, bound 5 %); p2c-crop errors 228 against 265 (not higher)",
+     "reading": "two more BiLSTM layers take 31 of the 74 S1 test errors the attention layers take off the first control, and 14 of the 51 on the corrected-P2 crops; the attention layers are ahead on every set (val 860 / 891, dev 98 / 126), by a clear margin only on the real-music crops"
+    }
+   }
+  },
+  "13_second_decoder": {
+   "evidence": "CTC decodes every frame independently given the encoder; an n-gram language model on the tokens was tried in October (D2) and rejected (1.00 vs 0.98 %): it never saw the image. Counted in the script before training: how many of v8's wrong S1 validation staves differ from the truth in one token only",
+   "change": "an autoregressive Transformer decoder (3 layers, 256 wide) attending to v8's frozen encoder outputs, trained with teacher forcing; used alone, combined with the CTC reading by a joint score (weight chosen on validation), and as a disagreement flag for the review list",
+   "rule": "ADOPT the combination if S1 test errors fall by at least 5 % and p2c-crop errors do not rise. Reported without a bound: the attention decoder alone; the share of wrong staves on which the two decoders disagree and the share of all staves flagged, against the lowest CTC token confidence at the same load",
+   "verdict_and_extension": {
+    "written": "2026-12-08T03:43:00-05:00",
+    "verdict_by_the_rule": "NOT ADOPTED (output/model_iters/it13/judge.json): combined S1 test errors 1,028 against CTC's 1,026; corrected-P2 crops 311 against 311. The decoder alone reads S1 validation at 13.3 % SER after its 8 passes (11 minutes) and its error was still halving every two passes",
+    "extension_outside_the_rule": "the same decoder, same data and settings, 40 passes instead of 8 (files *_long). Reported as an extension: it answers whether the verdict is about the idea or about the budget. It does not reopen the verdict; a combination that met the 5 % there would be named a candidate for a test of its own"
+   },
+   "extension_results": {
+    "written": "2026-12-08T10:30:00-05:00",
+    "40_passes_beside_v8": "output/model_iters/it13/judge_long.json: attention decoder alone S1 test 3,124 errors (1.49 % SER; 8 passes: 28,246); combined with CTC (weight 0.75 chosen on validation) S1 test 983 against 1,026 (4.2 % lower; the rule's bound was 5 %), corrected-P2 crops 290 against 311, dev 166 against 211, validation 926 against 955; oracle 877 on S1 test. Review flag: the decoders disagree on 17.5 % of the test staves and that catches 373 of the 686 wrong ones; the lowest CTC confidence at the same load catches 284. Outside the rule (the rule was applied to the 8-pass decoder); by its bound it would still not be adopted",
+    "second_extension_rule": "nothing read yet: the same 40-pass decoder beside the ADOPTED reader's CTC layer (v8p shares v8's encoder, so the decoder reads the same features). Weight re-chosen on S1 validation. It would be worth carrying forward if S1 test errors fall at least 5 % below v8p's CTC (860) and corrected-P2-crop errors (238) do not rise; reported either way, no adoption from an extension",
+    "beside_v8p": {
+     "written": "2026-12-08T10:41:00-05:00",
+     "result": "output/model_iters/it13/judge_long_v8p.json: weight chosen on validation 0 (length bonus 0.5); S1 test 859 against v8p's CTC 860, corrected-P2 crops 238 against 238, dev 82 against 82, validation 808 against 813. Not worth carrying forward as a decoder. Disagreement as a review flag: 17.5 % of the S1 test staves flagged hold 304 of v8p's 590 wrong staves, lowest CTC confidence at the same load 206"
+    }
+   }
+  },
+  "14_weight_averaging": {
+   "evidence": "output/final_iters/it7/verdict.json: the two fine-tunes of v8 made for iteration 7 each improve the page sets (corrected P2 Leipzig 2.63 -> 2.47 / 2.43 %) and lose on E1 (note-onset F1 0.931 -> 0.914 / 0.917), so neither passed its rule. All three share one starting point, which is the condition under which averaging weights is known to work",
+   "change": "one reader whose weights are an average of v8, v8c and v8f: uniform averages of pairs and of all three, and the line between v8 and each fine-tune at 0.25 / 0.5 / 0.75. No training. The mixture is selected on S1 validation and dev (lowest dev SER among mixtures whose S1 validation SER is not above v8's)",
+   "rule": "ADOPT the selected mixture if corrected P2 clean staff SER falls by at least 5 % (relative) against v8, S1 test SER with the final barline set aside rises by at most 0.02 points, P1 clean rises by at most 0.15 points, and E1 keeps 48 parts on time with note-onset F1 >= 0.9213 (iteration 7's guards)",
+   "amendment": {
+    "written": "2026-12-07T17:37:00-05:00",
+    "before": "any mixture was read on any set",
+    "what": "the 'dev' crops hold pieces that v8f saw in two other fonts (the same training pieces re-rendered), so they would favour mixtures heavy in v8f. The page-side selection set is replaced by the first 40 synthetic development pages (generator seed 77, on which no reader was trained), read through the pipeline: the mixture selected is the one with the lowest staff SER there among mixtures whose S1 validation SER is not above v8's. The dev crops are reported, not used"
+   },
+   "verdict_and_extension": {
+    "written": "2026-12-08T03:43:00-05:00",
+    "verdict_by_the_rule": "NOT ADOPTED: no mixture is selected (output/model_iters/it14/select.json). Every mixture's S1 validation SER is above v8's 0.4563 %; four of them by a single token (0.4568 %: v8f itself, v8+v8f, v8c+v8f, v8-v8c 0.25)",
+    "extension_outside_the_rule": "the mixture the selection would have taken had the one-token margin been met, v8c+v8f (lowest synthetic-dev SER among those four mixtures, 2.686 %), read through the pipeline once and reported without a verdict: does averaging keep the fine-tunes' page gains without their E1 loss?"
+   },
+   "extension_result": {
+    "written": "2026-12-08T10:41:00-05:00",
+    "result": "output/model_iters/it14/pipeline_v8c_v8f.json (outside the rule; the mixture was not selected): v8c+v8f through the pipeline against v8 - corrected P2 clean 1.740 % (403 errors) against 1.904 % (441), S1 test SER final barline aside 0.3655 against 0.3621 %, P1 clean 2.518 against 2.391 % (interval of the change +0.01 to +0.24 points), E1 48/48 with onset F1 0.9156 against the guard 0.9213 - it would have FAILED the rule on E1, as v8c (0.914) and v8f (0.917) did"
+   }
+  },
+  "15_normalisation_at_reading_time": {
+   "evidence": "to be measured first: the mean and variance each batch-normalisation layer of the CNN sees on rendered crops, on simulated photos and on the scanned violin pages, against the statistics stored in the reader (the training domain)",
+   "change": "before a page is read, the CNN's seven batch-normalisation layers take their statistics from that page's own staff strips, mixed with the stored ones by a weight alpha (OMR_ADABN). No training, no labels. alpha is chosen on development pages only: the Mendelssohn violin development pages and the real-music development pages as simulated photos",
+   "rule": "ADOPT if on the three scanned violin test pages note F1 rises by at least 0.02 over the pipeline with the staff-start fix (0.774), corrected P2 photo staff SER does not rise, and corrected P2 clean rises by at most 0.02 points",
+   "verdict_and_what_was_read_afterwards": {
+    "written": "2026-12-08T03:57:00-05:00",
+    "evidence_measured": "output/model_iters/it15/stats.json: on the scanned Mendelssohn development pages the layers' inputs are 1.33-1.43 times as spread as the stored statistics (rendered pages 1.05-1.27, simulated photos 0.87-1.04) and their means lie 0.18 stored standard deviations off (0.08 / 0.07)",
+    "verdict_by_the_rule": "NOT ADOPTED: no alpha is selected. On the Mendelssohn development pages note F1 falls with every step of alpha (0.581, 0.574, 0.560, 0.548, 0.538 at alpha 0 / 0.25 / 0.5 / 0.75 / 1); the page checks are flat",
+    "read_anyway_and_disclosed": "the test function read the test sets at alpha 0.25 (the least harmful on development) although nothing had been selected. There the three clauses would have held (Tchaikovsky test pages note F1 0.774 -> 0.805, corrected P2 photo 1.782 -> 1.770 %, clean 1.904 -> 1.917 %). This does not make it adopted: the alpha was not chosen by the development pages, which pointed the other way",
+    "post_hoc": "because development and test scans disagree in sign, every typed scanned page the project has (Mendelssohn dev and test, Tchaikovsky test and tests 2-4: 19 pages) is read at alpha 0, 0.25, 0.5 and 1 (it15_adabn.py more). Analysis only"
+   }
+  }
+ },
+ "final_system_read": {
+  "written": "2026-12-08 12:51:28 EST",
+  "what": "For the final report's summary table: the three adopted changes together (reader v8p from iteration 11, the staff-start fix of iteration 10 as OMR_PAGE_TRACK_EXTENT=late, the fermata fusion of iteration 6 as OMR_FERMATA_SIDE=1), read once on P1 and P2 (clean and photo, seed 0) and on the corrected P2 pages (clean and photo). The three were adopted separately and never read together; the photo sets were never read with v8p.",
+  "rule": "None. Descriptive only: no adoption decision depends on it, and whatever it reads is reported. Compared with output/final_iters/testbase (code defaults), output/final_iters/combined_final and output/final_iters/p2c/final (v8 with the two pipeline steps).",
+  "out": "output/model_iters/final_system",
+  "result": {
+   "recorded": "2026-12-08 13:35:43 EST",
+   "files": "output/model_iters/final_system/{pages,corpus,p2c}_{clean,photo}.json, vs_start.json, vs_v8_both.json, summary_for_report.json",
+   "staff SER % (errors): default v8 -> v8 with both steps -> v8p with both steps": {
+    "P1 clean": "2.890 % (498) -> 2.217 % (382) -> 1.718 % (296)",
+    "P1 photo": "3.931 % (669) -> 2.186 % (372) -> 1.798 % (306)",
+    "P2 clean": "2.383 % (548) -> 1.709 % (393) -> 1.496 % (344)",
+    "P2 photo": "2.541 % (563) -> 1.183 % (262) -> 1.043 % (231)",
+    "Corrected P2 clean": "2.634 % (610) -> 1.611 % (373) -> 1.187 % (275)",
+    "Corrected P2 photo": "2.740 % (638) -> 1.520 % (354) -> 1.069 % (249)"
+   },
+   "v8p minus v8 with both steps on, SER points (95 % interval)": {
+    "P1 clean": {
+     "diff": -0.499,
+     "ci95": [
+      -0.6597,
+      -0.3449
+     ]
+    },
+    "P1 photo": {
+     "diff": -0.3878,
+     "ci95": [
+      -0.5718,
+      -0.2058
+     ]
+    },
+    "P2 clean": {
+     "diff": -0.2131,
+     "ci95": [
+      -0.3167,
+      -0.1116
+     ]
+    },
+    "P2 photo": {
+     "diff": -0.1399,
+     "ci95": [
+      -0.2404,
+      -0.0449
+     ]
+    },
+    "Corrected P2 clean": {
+     "diff": -0.4232,
+     "ci95": [
+      -0.601,
+      -0.2549
+     ]
+    },
+    "Corrected P2 photo": {
+     "diff": -0.451,
+     "ci95": [
+      -0.6285,
+      -0.2889
+     ]
+    }
+   },
+   "note": "Every interval excludes zero, on the photo sets too. Fermata errors on P2 and corrected P2: 0. Staff recall unchanged."
+  }
+ }
+}

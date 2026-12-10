@@ -1,0 +1,1589 @@
+{
+ "record": "D32",
+ "generated_by": "scripts/error_analysis_v7.py",
+ "anchors": {
+  "s1_test": {
+   "source": "output\\eval_v7\\verdict.json S1.v7",
+   "ok": true,
+   "checks": {
+    "note": {
+     "mine": {
+      "total": 133549,
+      "sub": 297,
+      "del": 17,
+      "ins": 2,
+      "errors": 316
+     },
+     "verdict": {
+      "total": 133549,
+      "sub": 297,
+      "del": 17,
+      "ins": 2,
+      "errors": 316
+     },
+     "ok": true
+    },
+    "gracenote": {
+     "mine": {
+      "total": 2478,
+      "sub": 216,
+      "del": 27,
+      "ins": 25,
+      "errors": 268
+     },
+     "verdict": {
+      "total": 2478,
+      "sub": 216,
+      "del": 27,
+      "ins": 25,
+      "errors": 268
+     },
+     "ok": true
+    },
+    "tie": {
+     "mine": {
+      "total": 1254,
+      "sub": 2,
+      "del": 53,
+      "ins": 70,
+      "errors": 125
+     },
+     "verdict": {
+      "total": 1254,
+      "sub": 2,
+      "del": 53,
+      "ins": 70,
+      "errors": 125
+     },
+     "ok": true
+    },
+    "barline": {
+     "mine": {
+      "total": 32674,
+      "sub": 4,
+      "del": 89,
+      "ins": 199,
+      "errors": 292
+     },
+     "verdict": {
+      "total": 32674,
+      "sub": 4,
+      "del": 89,
+      "ins": 199,
+      "errors": 292
+     },
+     "ok": true
+    },
+    "SER": {
+     "mine": 0.004948768778810098,
+     "verdict": 0.004948768778810098,
+     "ok": true
+    },
+    "SER_final_barline_set_aside": {
+     "mine": 0.003659621041110883,
+     "verdict": 0.003659621041110883,
+     "ok": true
+    },
+    "staves_exact": {
+     "mine": 8068,
+     "verdict": 8068,
+     "ok": true
+    },
+    "staves_audible": {
+     "mine": 342,
+     "verdict": 342,
+     "ok": true
+    },
+    "n": {
+     "mine": 8768,
+     "verdict": 8768,
+     "ok": true
+    }
+   }
+  },
+  "s1_val": {
+   "file": "output/eval_v7/primus_val.json",
+   "what": "the greedy dump against primus_val.json (greedy); the analysed rows are the greedy dump with v7's tie thresholds",
+   "greedy_categories_ok": true,
+   "greedy_SER_ok": true,
+   "rescored_tie_errors": 120,
+   "tie_tuning_report_validation_after_tie_errors": 120,
+   "rescored_tie_ok": true,
+   "ok": true
+  },
+  "s2_camera": {
+   "file": "output/eval_v7/camera_test.json",
+   "SER_ok": true,
+   "categories_ok": true,
+   "staves_audible_ok": true,
+   "ok": true
+  },
+  "p1_pages": {
+   "file": "output/eval_v7/pages_clean.json",
+   "SER_ok": true,
+   "categories_ok": true,
+   "staff_recall": 1.0,
+   "staves_audible_ok": true,
+   "ok": true
+  },
+  "p2_pages": {
+   "file": "output/eval_v7/corpus_clean.json",
+   "SER_ok": true,
+   "categories_ok": true,
+   "staff_recall": 0.9879518072289156,
+   "staves_audible_ok": true,
+   "ok": true
+  }
+ },
+ "per_benchmark": {
+  "s1_test": {
+   "label": "S1 PRIMUS test (v7 + tie rescoring, as scored by the verdict)",
+   "staves": 8768,
+   "tokens": 209345,
+   "errors": 1036,
+   "SER_pct": 0.4949,
+   "audible_errors": 616,
+   "grace_order_only": 235,
+   "remaining_audible_errors": 381,
+   "staves_exact": 8068,
+   "staves_audible": 342,
+   "ranked_classes": [
+    {
+     "class": "grace: order only (label order vs drawn order; official - order-free)",
+     "count": 235,
+     "share_of_all_errors": 0.2268,
+     "audible_count": 235
+    },
+    {
+     "class": "barline insertion: final position",
+     "count": 198,
+     "share_of_all_errors": 0.1911,
+     "audible_count": 0
+    },
+    {
+     "class": "note substitution: pitch only",
+     "count": 165,
+     "share_of_all_errors": 0.1593,
+     "audible_count": 165
+    },
+    {
+     "class": "note substitution: duration only",
+     "count": 108,
+     "share_of_all_errors": 0.1042,
+     "audible_count": 108
+    },
+    {
+     "class": "barline deletion: final position",
+     "count": 84,
+     "share_of_all_errors": 0.0811,
+     "audible_count": 0
+    },
+    {
+     "class": "tie deletion",
+     "count": 53,
+     "share_of_all_errors": 0.0512,
+     "audible_count": 0
+    },
+    {
+     "class": "tie insertion: same pitch across one barline (set-aside class)",
+     "count": 45,
+     "share_of_all_errors": 0.0434,
+     "audible_count": 0
+    },
+    {
+     "class": "grace residual substitution (order-free)",
+     "count": 28,
+     "share_of_all_errors": 0.027,
+     "audible_count": 28
+    },
+    {
+     "class": "tie insertion: other",
+     "count": 25,
+     "share_of_all_errors": 0.0241,
+     "audible_count": 0
+    },
+    {
+     "class": "note deletion",
+     "count": 17,
+     "share_of_all_errors": 0.0164,
+     "audible_count": 17
+    },
+    {
+     "class": "multirest substitution",
+     "count": 14,
+     "share_of_all_errors": 0.0135,
+     "audible_count": 14
+    },
+    {
+     "class": "note substitution: pitch+duration",
+     "count": 10,
+     "share_of_all_errors": 0.0097,
+     "audible_count": 10
+    },
+    {
+     "class": "timeSignature substitution",
+     "count": 9,
+     "share_of_all_errors": 0.0087,
+     "audible_count": 0
+    },
+    {
+     "class": "note read as barline",
+     "count": 6,
+     "share_of_all_errors": 0.0058,
+     "audible_count": 6
+    },
+    {
+     "class": "barline deletion: internal",
+     "count": 5,
+     "share_of_all_errors": 0.0048,
+     "audible_count": 0
+    },
+    {
+     "class": "barline substitution",
+     "count": 4,
+     "share_of_all_errors": 0.0039,
+     "audible_count": 4
+    },
+    {
+     "class": "clef substitution",
+     "count": 3,
+     "share_of_all_errors": 0.0029,
+     "audible_count": 3
+    },
+    {
+     "class": "keySignature substitution",
+     "count": 3,
+     "share_of_all_errors": 0.0029,
+     "audible_count": 3
+    },
+    {
+     "class": "grace residual deletion (order-free)",
+     "count": 3,
+     "share_of_all_errors": 0.0029,
+     "audible_count": 3
+    },
+    {
+     "class": "note read as timeSignature",
+     "count": 2,
+     "share_of_all_errors": 0.0019,
+     "audible_count": 2
+    },
+    {
+     "class": "note insertion",
+     "count": 2,
+     "share_of_all_errors": 0.0019,
+     "audible_count": 2
+    },
+    {
+     "class": "clef insertion",
+     "count": 2,
+     "share_of_all_errors": 0.0019,
+     "audible_count": 2
+    },
+    {
+     "class": "tie substitution",
+     "count": 2,
+     "share_of_all_errors": 0.0019,
+     "audible_count": 2
+    },
+    {
+     "class": "keySignature deletion",
+     "count": 2,
+     "share_of_all_errors": 0.0019,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as rest",
+     "count": 2,
+     "share_of_all_errors": 0.0019,
+     "audible_count": 2
+    },
+    {
+     "class": "grace residual insertion (order-free)",
+     "count": 2,
+     "share_of_all_errors": 0.0019,
+     "audible_count": 2
+    },
+    {
+     "class": "barline insertion: internal",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 0
+    },
+    {
+     "class": "note read as clef",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "note read as tie",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "multirest deletion",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "note read as gracenote",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "note read as keySignature",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "rest substitution",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    }
+   ],
+   "top20_ids": [
+    "211006653-1_1_1",
+    "201008734-1_1_1",
+    "000109994-1_1_1",
+    "201008249-1_1_1",
+    "000120814-1_1_1",
+    "000121224-10_1_1",
+    "000124971-1_1_1",
+    "000135117-1_1_1",
+    "230005074-1_16_1",
+    "190101402-1_1_1",
+    "000106339-1_1_1",
+    "000114383-1_1_1",
+    "000114863-1_1_1",
+    "000123823-1_2_1",
+    "210021663-1_5_1",
+    "220001509-1_13_1",
+    "230005404-1_1_1",
+    "201003440-1_1_1",
+    "220017377-1_8_2",
+    "000101774-1_1_1"
+   ],
+   "audible_staves_dominant_class": {
+    "duration": 77,
+    "pitch": 129,
+    "other": 31,
+    "grace order": 92,
+    "insertion": 1,
+    "deletion": 6,
+    "pitch+duration": 6
+   },
+   "errors_per_staff": {
+    "0": 8068,
+    "1": 503,
+    "2": 134,
+    "3+": 63
+   }
+  },
+  "s1_val": {
+   "label": "S1 PRIMUS validation (greedy dump + v7 tie thresholds; the 'chosen on' split)",
+   "staves": 8768,
+   "tokens": 209290,
+   "errors": 964,
+   "SER_pct": 0.4606,
+   "audible_errors": 555,
+   "grace_order_only": 221,
+   "remaining_audible_errors": 334,
+   "staves_exact": 8103,
+   "staves_audible": 300,
+   "ranked_classes": [
+    {
+     "class": "grace: order only (label order vs drawn order; official - order-free)",
+     "count": 221,
+     "share_of_all_errors": 0.2293,
+     "audible_count": 221
+    },
+    {
+     "class": "barline insertion: final position",
+     "count": 196,
+     "share_of_all_errors": 0.2033,
+     "audible_count": 0
+    },
+    {
+     "class": "note substitution: pitch only",
+     "count": 150,
+     "share_of_all_errors": 0.1556,
+     "audible_count": 150
+    },
+    {
+     "class": "barline deletion: final position",
+     "count": 85,
+     "share_of_all_errors": 0.0882,
+     "audible_count": 0
+    },
+    {
+     "class": "note substitution: duration only",
+     "count": 72,
+     "share_of_all_errors": 0.0747,
+     "audible_count": 72
+    },
+    {
+     "class": "tie insertion: same pitch across one barline (set-aside class)",
+     "count": 54,
+     "share_of_all_errors": 0.056,
+     "audible_count": 0
+    },
+    {
+     "class": "tie deletion",
+     "count": 42,
+     "share_of_all_errors": 0.0436,
+     "audible_count": 0
+    },
+    {
+     "class": "grace residual substitution (order-free)",
+     "count": 35,
+     "share_of_all_errors": 0.0363,
+     "audible_count": 35
+    },
+    {
+     "class": "tie insertion: other",
+     "count": 21,
+     "share_of_all_errors": 0.0218,
+     "audible_count": 0
+    },
+    {
+     "class": "note substitution: pitch+duration",
+     "count": 20,
+     "share_of_all_errors": 0.0207,
+     "audible_count": 20
+    },
+    {
+     "class": "timeSignature substitution",
+     "count": 11,
+     "share_of_all_errors": 0.0114,
+     "audible_count": 0
+    },
+    {
+     "class": "multirest substitution",
+     "count": 11,
+     "share_of_all_errors": 0.0114,
+     "audible_count": 11
+    },
+    {
+     "class": "note deletion",
+     "count": 11,
+     "share_of_all_errors": 0.0114,
+     "audible_count": 11
+    },
+    {
+     "class": "note read as barline",
+     "count": 5,
+     "share_of_all_errors": 0.0052,
+     "audible_count": 5
+    },
+    {
+     "class": "clef substitution",
+     "count": 4,
+     "share_of_all_errors": 0.0041,
+     "audible_count": 4
+    },
+    {
+     "class": "clef insertion",
+     "count": 4,
+     "share_of_all_errors": 0.0041,
+     "audible_count": 4
+    },
+    {
+     "class": "barline substitution",
+     "count": 4,
+     "share_of_all_errors": 0.0041,
+     "audible_count": 4
+    },
+    {
+     "class": "tie substitution",
+     "count": 3,
+     "share_of_all_errors": 0.0031,
+     "audible_count": 3
+    },
+    {
+     "class": "rest substitution",
+     "count": 3,
+     "share_of_all_errors": 0.0031,
+     "audible_count": 3
+    },
+    {
+     "class": "keySignature substitution",
+     "count": 2,
+     "share_of_all_errors": 0.0021,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as tie",
+     "count": 2,
+     "share_of_all_errors": 0.0021,
+     "audible_count": 2
+    },
+    {
+     "class": "multirest deletion",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "note insertion",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "note read as keySignature",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "keySignature deletion",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "rest deletion",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "rest read as note",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "note read as gracenote",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    },
+    {
+     "class": "grace residual deletion (order-free)",
+     "count": 1,
+     "share_of_all_errors": 0.001,
+     "audible_count": 1
+    }
+   ],
+   "top20_ids": [
+    "201008313-1_1_1",
+    "000126098-1_1_1",
+    "000121222-1_1_2",
+    "000101159-1_1_1",
+    "000122080-1_1_1",
+    "000128175-1_2_1",
+    "211002418-1_1_1",
+    "000116653-1_1_1",
+    "000122164-1_2_1",
+    "000125103-1_1_1",
+    "230005669-1_2_1",
+    "000120646-5_1_1",
+    "000102289-4_1_1",
+    "000105465-1_1_1",
+    "000108186-1_1_2",
+    "000110660-1_1_1",
+    "000112566-1_1_2",
+    "000113443-1_1_1",
+    "000115796-1_1_2",
+    "000116600-7_1_1"
+   ],
+   "audible_staves_dominant_class": {
+    "grace order": 87,
+    "pitch": 121,
+    "duration": 48,
+    "deletion": 10,
+    "other": 26,
+    "pitch+duration": 8
+   },
+   "errors_per_staff": {
+    "0": 8103,
+    "1": 485,
+    "2": 124,
+    "3+": 56
+   }
+  },
+  "s2_camera": {
+   "label": "S2 Camera-PrIMuS test (photographed staves)",
+   "staves": 8768,
+   "tokens": 209345,
+   "errors": 2393,
+   "SER_pct": 1.1431,
+   "audible_errors": 1840,
+   "grace_order_only": 207,
+   "remaining_audible_errors": 1633,
+   "staves_exact": 7377,
+   "staves_audible": 990,
+   "ranked_classes": [
+    {
+     "class": "note substitution: pitch only",
+     "count": 654,
+     "share_of_all_errors": 0.2733,
+     "audible_count": 654
+    },
+    {
+     "class": "note substitution: duration only",
+     "count": 332,
+     "share_of_all_errors": 0.1387,
+     "audible_count": 332
+    },
+    {
+     "class": "grace: order only (label order vs drawn order; official - order-free)",
+     "count": 207,
+     "share_of_all_errors": 0.0865,
+     "audible_count": 207
+    },
+    {
+     "class": "barline insertion: final position",
+     "count": 169,
+     "share_of_all_errors": 0.0706,
+     "audible_count": 0
+    },
+    {
+     "class": "grace residual substitution (order-free)",
+     "count": 129,
+     "share_of_all_errors": 0.0539,
+     "audible_count": 129
+    },
+    {
+     "class": "barline deletion: final position",
+     "count": 121,
+     "share_of_all_errors": 0.0506,
+     "audible_count": 0
+    },
+    {
+     "class": "note deletion",
+     "count": 114,
+     "share_of_all_errors": 0.0476,
+     "audible_count": 114
+    },
+    {
+     "class": "note substitution: pitch+duration",
+     "count": 94,
+     "share_of_all_errors": 0.0393,
+     "audible_count": 94
+    },
+    {
+     "class": "tie deletion",
+     "count": 84,
+     "share_of_all_errors": 0.0351,
+     "audible_count": 0
+    },
+    {
+     "class": "timeSignature substitution",
+     "count": 70,
+     "share_of_all_errors": 0.0293,
+     "audible_count": 0
+    },
+    {
+     "class": "multirest substitution",
+     "count": 51,
+     "share_of_all_errors": 0.0213,
+     "audible_count": 51
+    },
+    {
+     "class": "tie insertion: same pitch across one barline (set-aside class)",
+     "count": 39,
+     "share_of_all_errors": 0.0163,
+     "audible_count": 0
+    },
+    {
+     "class": "keySignature substitution",
+     "count": 36,
+     "share_of_all_errors": 0.015,
+     "audible_count": 36
+    },
+    {
+     "class": "note read as rest",
+     "count": 34,
+     "share_of_all_errors": 0.0142,
+     "audible_count": 34
+    },
+    {
+     "class": "tie insertion: other",
+     "count": 29,
+     "share_of_all_errors": 0.0121,
+     "audible_count": 0
+    },
+    {
+     "class": "barline deletion: internal",
+     "count": 29,
+     "share_of_all_errors": 0.0121,
+     "audible_count": 0
+    },
+    {
+     "class": "barline substitution",
+     "count": 25,
+     "share_of_all_errors": 0.0104,
+     "audible_count": 25
+    },
+    {
+     "class": "note read as barline",
+     "count": 21,
+     "share_of_all_errors": 0.0088,
+     "audible_count": 21
+    },
+    {
+     "class": "note insertion",
+     "count": 20,
+     "share_of_all_errors": 0.0084,
+     "audible_count": 20
+    },
+    {
+     "class": "rest substitution",
+     "count": 18,
+     "share_of_all_errors": 0.0075,
+     "audible_count": 18
+    },
+    {
+     "class": "rest deletion",
+     "count": 14,
+     "share_of_all_errors": 0.0059,
+     "audible_count": 14
+    },
+    {
+     "class": "rest read as note",
+     "count": 12,
+     "share_of_all_errors": 0.005,
+     "audible_count": 12
+    },
+    {
+     "class": "tie substitution",
+     "count": 12,
+     "share_of_all_errors": 0.005,
+     "audible_count": 11
+    },
+    {
+     "class": "grace residual deletion (order-free)",
+     "count": 11,
+     "share_of_all_errors": 0.0046,
+     "audible_count": 11
+    },
+    {
+     "class": "multirest deletion",
+     "count": 8,
+     "share_of_all_errors": 0.0033,
+     "audible_count": 8
+    },
+    {
+     "class": "rest insertion",
+     "count": 7,
+     "share_of_all_errors": 0.0029,
+     "audible_count": 7
+    },
+    {
+     "class": "barline insertion: internal",
+     "count": 6,
+     "share_of_all_errors": 0.0025,
+     "audible_count": 0
+    },
+    {
+     "class": "note read as gracenote",
+     "count": 6,
+     "share_of_all_errors": 0.0025,
+     "audible_count": 6
+    },
+    {
+     "class": "note read as tie",
+     "count": 4,
+     "share_of_all_errors": 0.0017,
+     "audible_count": 4
+    },
+    {
+     "class": "clef substitution",
+     "count": 4,
+     "share_of_all_errors": 0.0017,
+     "audible_count": 4
+    },
+    {
+     "class": "multirest read as note",
+     "count": 3,
+     "share_of_all_errors": 0.0013,
+     "audible_count": 3
+    },
+    {
+     "class": "keySignature insertion",
+     "count": 3,
+     "share_of_all_errors": 0.0013,
+     "audible_count": 3
+    },
+    {
+     "class": "clef insertion",
+     "count": 3,
+     "share_of_all_errors": 0.0013,
+     "audible_count": 3
+    },
+    {
+     "class": "keySignature deletion",
+     "count": 3,
+     "share_of_all_errors": 0.0013,
+     "audible_count": 3
+    },
+    {
+     "class": "multirest read as rest",
+     "count": 3,
+     "share_of_all_errors": 0.0013,
+     "audible_count": 3
+    },
+    {
+     "class": "timeSignature deletion",
+     "count": 3,
+     "share_of_all_errors": 0.0013,
+     "audible_count": 0
+    },
+    {
+     "class": "note read as keySignature",
+     "count": 2,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as timeSignature",
+     "count": 2,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 2
+    },
+    {
+     "class": "rest read as barline",
+     "count": 2,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 2
+    },
+    {
+     "class": "timeSignature insertion",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 0
+    },
+    {
+     "class": "timeSignature read as barline",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 0
+    },
+    {
+     "class": "rest read as multirest",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 1
+    },
+    {
+     "class": "timeSignature read as keySignature",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 1
+    },
+    {
+     "class": "multirest read as timeSignature",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 1
+    },
+    {
+     "class": "note read as multirest",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 1
+    },
+    {
+     "class": "clef read as note",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 1
+    },
+    {
+     "class": "multirest insertion",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 1
+    },
+    {
+     "class": "grace residual insertion (order-free)",
+     "count": 1,
+     "share_of_all_errors": 0.0004,
+     "audible_count": 1
+    }
+   ],
+   "top20_ids": [
+    "150201626-1_1_1",
+    "000138786-1_3_1",
+    "211006653-1_1_1",
+    "000140275-1_1_1",
+    "201004798-1_1_1",
+    "220034219-1_1_1",
+    "211007011-1_12_1",
+    "000103004-1_1_1",
+    "000118945-1_1_2",
+    "000140686-1_3_1",
+    "201002891-1_1_1",
+    "000110780-1_1_1",
+    "000117140-1_2_2",
+    "000135117-1_1_1",
+    "201008734-1_1_1",
+    "201009021-1_1_2",
+    "000109994-1_1_1",
+    "190026532-1_1_1",
+    "201008249-1_1_1",
+    "211007105-1_18_1"
+   ],
+   "audible_staves_dominant_class": {
+    "duration": 235,
+    "pitch": 424,
+    "other": 123,
+    "pitch+duration": 42,
+    "insertion": 16,
+    "deletion": 79,
+    "grace order": 71
+   },
+   "errors_per_staff": {
+    "0": 7377,
+    "1": 876,
+    "2": 315,
+    "3+": 200
+   }
+  },
+  "p1_pages": {
+   "label": "P1 synthetic pages, clean (staves the page pipeline cut; keySignature-CM ignored)",
+   "staves": 669,
+   "tokens": 17233,
+   "errors": 570,
+   "SER_pct": 3.3076,
+   "audible_errors": 516,
+   "grace_order_only": 0,
+   "remaining_audible_errors": 516,
+   "staves_exact": 370,
+   "staves_audible": 278,
+   "ranked_classes": [
+    {
+     "class": "note substitution: pitch only",
+     "count": 296,
+     "share_of_all_errors": 0.5193,
+     "audible_count": 296
+    },
+    {
+     "class": "note substitution: duration only",
+     "count": 133,
+     "share_of_all_errors": 0.2333,
+     "audible_count": 133
+    },
+    {
+     "class": "tie deletion",
+     "count": 31,
+     "share_of_all_errors": 0.0544,
+     "audible_count": 0
+    },
+    {
+     "class": "grace residual substitution (order-free)",
+     "count": 30,
+     "share_of_all_errors": 0.0526,
+     "audible_count": 30
+    },
+    {
+     "class": "note deletion",
+     "count": 21,
+     "share_of_all_errors": 0.0368,
+     "audible_count": 21
+    },
+    {
+     "class": "note substitution: pitch+duration",
+     "count": 17,
+     "share_of_all_errors": 0.0298,
+     "audible_count": 17
+    },
+    {
+     "class": "tie insertion: other",
+     "count": 12,
+     "share_of_all_errors": 0.0211,
+     "audible_count": 0
+    },
+    {
+     "class": "barline substitution",
+     "count": 7,
+     "share_of_all_errors": 0.0123,
+     "audible_count": 0
+    },
+    {
+     "class": "keySignature insertion",
+     "count": 4,
+     "share_of_all_errors": 0.007,
+     "audible_count": 4
+    },
+    {
+     "class": "clef substitution",
+     "count": 4,
+     "share_of_all_errors": 0.007,
+     "audible_count": 4
+    },
+    {
+     "class": "note insertion",
+     "count": 2,
+     "share_of_all_errors": 0.0035,
+     "audible_count": 2
+    },
+    {
+     "class": "rest substitution",
+     "count": 2,
+     "share_of_all_errors": 0.0035,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as gracenote",
+     "count": 2,
+     "share_of_all_errors": 0.0035,
+     "audible_count": 2
+    },
+    {
+     "class": "timeSignature insertion",
+     "count": 2,
+     "share_of_all_errors": 0.0035,
+     "audible_count": 0
+    },
+    {
+     "class": "barline insertion: internal",
+     "count": 2,
+     "share_of_all_errors": 0.0035,
+     "audible_count": 0
+    },
+    {
+     "class": "rest deletion",
+     "count": 2,
+     "share_of_all_errors": 0.0035,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as tie",
+     "count": 1,
+     "share_of_all_errors": 0.0018,
+     "audible_count": 1
+    },
+    {
+     "class": "clef deletion",
+     "count": 1,
+     "share_of_all_errors": 0.0018,
+     "audible_count": 1
+    },
+    {
+     "class": "keySignature read as clef",
+     "count": 1,
+     "share_of_all_errors": 0.0018,
+     "audible_count": 1
+    }
+   ],
+   "top20_ids": [
+    "page_00056_1.png#s5",
+    "page_00056_1.png#s7",
+    "page_00056_1.png#s9",
+    "page_00056_1.png#s3",
+    "page_00042_2.png#s1",
+    "page_00042_2.png#s5",
+    "page_00019_2.png#s3",
+    "page_00029_2.png#s1",
+    "page_00056_1.png#s1",
+    "page_00004_1.png#s3",
+    "page_00033_2.png#s10",
+    "page_00042_1.png#s9",
+    "page_00060_2.png#s9",
+    "page_00023_1.png#s6",
+    "page_00000_1.png#s7",
+    "page_00027_1.png#s0",
+    "page_00036_1.png#s1",
+    "page_00038_1.png#s6",
+    "page_00059_1.png#s5",
+    "page_00028_1.png#s7"
+   ],
+   "audible_staves_dominant_class": {
+    "pitch": 170,
+    "deletion": 8,
+    "duration": 95,
+    "other": 4,
+    "pitch+duration": 1
+   },
+   "errors_per_staff": {
+    "0": 370,
+    "1": 178,
+    "2": 67,
+    "3+": 54
+   }
+  },
+  "p2_pages": {
+   "label": "P2 real-music pages (Bach chorales, Monteverdi), clean (keySignature-CM ignored)",
+   "staves": 902,
+   "tokens": 22903,
+   "errors": 1240,
+   "SER_pct": 5.4141,
+   "audible_errors": 1180,
+   "grace_order_only": 0,
+   "remaining_audible_errors": 1180,
+   "staves_exact": 439,
+   "staves_audible": 450,
+   "ranked_classes": [
+    {
+     "class": "note substitution: pitch only",
+     "count": 437,
+     "share_of_all_errors": 0.3524,
+     "audible_count": 437
+    },
+    {
+     "class": "note substitution: duration only",
+     "count": 317,
+     "share_of_all_errors": 0.2556,
+     "audible_count": 317
+    },
+    {
+     "class": "note deletion",
+     "count": 118,
+     "share_of_all_errors": 0.0952,
+     "audible_count": 118
+    },
+    {
+     "class": "note substitution: pitch+duration",
+     "count": 88,
+     "share_of_all_errors": 0.071,
+     "audible_count": 88
+    },
+    {
+     "class": "note insertion",
+     "count": 88,
+     "share_of_all_errors": 0.071,
+     "audible_count": 88
+    },
+    {
+     "class": "tie deletion",
+     "count": 42,
+     "share_of_all_errors": 0.0339,
+     "audible_count": 0
+    },
+    {
+     "class": "tie substitution",
+     "count": 30,
+     "share_of_all_errors": 0.0242,
+     "audible_count": 30
+    },
+    {
+     "class": "grace residual insertion (order-free)",
+     "count": 20,
+     "share_of_all_errors": 0.0161,
+     "audible_count": 20
+    },
+    {
+     "class": "multirest insertion",
+     "count": 16,
+     "share_of_all_errors": 0.0129,
+     "audible_count": 16
+    },
+    {
+     "class": "barline substitution",
+     "count": 10,
+     "share_of_all_errors": 0.0081,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as gracenote",
+     "count": 9,
+     "share_of_all_errors": 0.0073,
+     "audible_count": 9
+    },
+    {
+     "class": "tie insertion: other",
+     "count": 9,
+     "share_of_all_errors": 0.0073,
+     "audible_count": 0
+    },
+    {
+     "class": "note read as rest",
+     "count": 8,
+     "share_of_all_errors": 0.0065,
+     "audible_count": 8
+    },
+    {
+     "class": "keySignature deletion",
+     "count": 6,
+     "share_of_all_errors": 0.0048,
+     "audible_count": 6
+    },
+    {
+     "class": "clef substitution",
+     "count": 5,
+     "share_of_all_errors": 0.004,
+     "audible_count": 5
+    },
+    {
+     "class": "note read as barline",
+     "count": 4,
+     "share_of_all_errors": 0.0032,
+     "audible_count": 4
+    },
+    {
+     "class": "clef deletion",
+     "count": 4,
+     "share_of_all_errors": 0.0032,
+     "audible_count": 4
+    },
+    {
+     "class": "rest read as keySignature",
+     "count": 4,
+     "share_of_all_errors": 0.0032,
+     "audible_count": 4
+    },
+    {
+     "class": "rest read as note",
+     "count": 4,
+     "share_of_all_errors": 0.0032,
+     "audible_count": 4
+    },
+    {
+     "class": "note read as tie",
+     "count": 3,
+     "share_of_all_errors": 0.0024,
+     "audible_count": 3
+    },
+    {
+     "class": "note read as clef",
+     "count": 2,
+     "share_of_all_errors": 0.0016,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as keySignature",
+     "count": 2,
+     "share_of_all_errors": 0.0016,
+     "audible_count": 2
+    },
+    {
+     "class": "rest deletion",
+     "count": 2,
+     "share_of_all_errors": 0.0016,
+     "audible_count": 2
+    },
+    {
+     "class": "keySignature read as clef",
+     "count": 2,
+     "share_of_all_errors": 0.0016,
+     "audible_count": 2
+    },
+    {
+     "class": "rest substitution",
+     "count": 2,
+     "share_of_all_errors": 0.0016,
+     "audible_count": 2
+    },
+    {
+     "class": "note read as multirest",
+     "count": 2,
+     "share_of_all_errors": 0.0016,
+     "audible_count": 2
+    },
+    {
+     "class": "rest read as clef",
+     "count": 1,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 1
+    },
+    {
+     "class": "rest insertion",
+     "count": 1,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 1
+    },
+    {
+     "class": "rest read as tie",
+     "count": 1,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 1
+    },
+    {
+     "class": "rest read as barline",
+     "count": 1,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 1
+    },
+    {
+     "class": "rest read as multirest",
+     "count": 1,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 1
+    },
+    {
+     "class": "tie insertion: same pitch across one barline (set-aside class)",
+     "count": 1,
+     "share_of_all_errors": 0.0008,
+     "audible_count": 0
+    }
+   ],
+   "top20_ids": [
+    "bach_bwv846_2.png#s7",
+    "bach_bwv52.6_1.png#s11",
+    "bach_bwv846_2.png#s11",
+    "bach_bwv846_2.png#s3",
+    "bach_bwv846_2.png#s5",
+    "bach_bwv52.6_1.png#s17",
+    "bach_bwv52.6_1.png#s15",
+    "monteverdi_madrigal.3.14_1.png@66#s2",
+    "bach_bwv846_2.png#s15",
+    "bach_bwv52.6_1.png#s9",
+    "bach_bwv846_2.png#s13",
+    "bach_bwv846_2.png#s14",
+    "bach_bwv846_2.png#s9",
+    "bach_bwv52.6_1.png#s16",
+    "bach_bwv52.6_1.png#s10",
+    "bach_bwv52.6_1.png#s13",
+    "bach_bwv846_2.png#s1",
+    "bach_bwv52.6_1.png#s12",
+    "bach_bwv52.6_1.png#s14",
+    "monteverdi_madrigal.3.13_2.png#s3"
+   ],
+   "audible_staves_dominant_class": {
+    "insertion": 22,
+    "pitch": 215,
+    "pitch+duration": 12,
+    "duration": 155,
+    "deletion": 38,
+    "other": 8
+   },
+   "errors_per_staff": {
+    "0": 439,
+    "1": 216,
+    "2": 98,
+    "3+": 149
+   }
+  }
+ },
+ "largest_real_classes": [
+  {
+   "benchmark": "s1_test",
+   "class": "note substitution: pitch only",
+   "count": 165,
+   "share_of_all_errors": 0.1593,
+   "audible_count": 165,
+   "remaining_audible": 381,
+   "share_of_remaining_audible": 0.4331,
+   "next_real_classes": [
+    {
+     "class": "note substitution: duration only",
+     "count": 108
+    },
+    {
+     "class": "tie deletion",
+     "count": 53
+    },
+    {
+     "class": "grace residual substitution (order-free)",
+     "count": 28
+    }
+   ]
+  },
+  {
+   "benchmark": "s2_camera",
+   "class": "note substitution: pitch only",
+   "count": 654,
+   "share_of_all_errors": 0.2733,
+   "audible_count": 654,
+   "remaining_audible": 1633,
+   "share_of_remaining_audible": 0.4005,
+   "next_real_classes": [
+    {
+     "class": "note substitution: duration only",
+     "count": 332
+    },
+    {
+     "class": "grace residual substitution (order-free)",
+     "count": 129
+    },
+    {
+     "class": "note deletion",
+     "count": 114
+    }
+   ]
+  },
+  {
+   "benchmark": "p2_pages",
+   "class": "note substitution: pitch only",
+   "count": 437,
+   "share_of_all_errors": 0.3524,
+   "audible_count": 437,
+   "remaining_audible": 1180,
+   "share_of_remaining_audible": 0.3703,
+   "next_real_classes": [
+    {
+     "class": "note substitution: duration only",
+     "count": 317
+    },
+    {
+     "class": "note deletion",
+     "count": 118
+    },
+    {
+     "class": "note substitution: pitch+duration",
+     "count": 88
+    }
+   ]
+  }
+ ],
+ "pooled_remaining_audible": 3194,
+ "pooled_real_classes": [
+  {
+   "class": "note substitution: pitch only",
+   "count": 1256,
+   "by_benchmark": {
+    "s1_test": 165,
+    "s2_camera": 654,
+    "p2_pages": 437
+   },
+   "audible_count": 1256,
+   "share_of_pooled_remaining_audible": 0.3932
+  },
+  {
+   "class": "note substitution: duration only",
+   "count": 757,
+   "by_benchmark": {
+    "s1_test": 108,
+    "s2_camera": 332,
+    "p2_pages": 317
+   },
+   "audible_count": 757,
+   "share_of_pooled_remaining_audible": 0.237
+  },
+  {
+   "class": "note deletion",
+   "count": 249,
+   "by_benchmark": {
+    "s1_test": 17,
+    "s2_camera": 114,
+    "p2_pages": 118
+   },
+   "audible_count": 249,
+   "share_of_pooled_remaining_audible": 0.078
+  },
+  {
+   "class": "note substitution: pitch+duration",
+   "count": 192,
+   "by_benchmark": {
+    "s1_test": 10,
+    "s2_camera": 94,
+    "p2_pages": 88
+   },
+   "audible_count": 192,
+   "share_of_pooled_remaining_audible": 0.0601
+  },
+  {
+   "class": "tie deletion",
+   "count": 179,
+   "by_benchmark": {
+    "s1_test": 53,
+    "s2_camera": 84,
+    "p2_pages": 42
+   },
+   "audible_count": 0,
+   "share_of_pooled_remaining_audible": 0.0
+  },
+  {
+   "class": "grace residual substitution (order-free)",
+   "count": 157,
+   "by_benchmark": {
+    "s1_test": 28,
+    "s2_camera": 129
+   },
+   "audible_count": 157,
+   "share_of_pooled_remaining_audible": 0.0492
+  },
+  {
+   "class": "note insertion",
+   "count": 110,
+   "by_benchmark": {
+    "s1_test": 2,
+    "s2_camera": 20,
+    "p2_pages": 88
+   },
+   "audible_count": 110,
+   "share_of_pooled_remaining_audible": 0.0344
+  },
+  {
+   "class": "timeSignature substitution",
+   "count": 79,
+   "by_benchmark": {
+    "s1_test": 9,
+    "s2_camera": 70
+   },
+   "audible_count": 0,
+   "share_of_pooled_remaining_audible": 0.0
+  },
+  {
+   "class": "multirest substitution",
+   "count": 65,
+   "by_benchmark": {
+    "s1_test": 14,
+    "s2_camera": 51
+   },
+   "audible_count": 65,
+   "share_of_pooled_remaining_audible": 0.0204
+  },
+  {
+   "class": "tie insertion: other",
+   "count": 63,
+   "by_benchmark": {
+    "s1_test": 25,
+    "s2_camera": 29,
+    "p2_pages": 9
+   },
+   "audible_count": 0,
+   "share_of_pooled_remaining_audible": 0.0
+  },
+  {
+   "class": "tie substitution",
+   "count": 44,
+   "by_benchmark": {
+    "s1_test": 2,
+    "s2_camera": 12,
+    "p2_pages": 30
+   },
+   "audible_count": 43,
+   "share_of_pooled_remaining_audible": 0.0135
+  },
+  {
+   "class": "note read as rest",
+   "count": 44,
+   "by_benchmark": {
+    "s1_test": 2,
+    "s2_camera": 34,
+    "p2_pages": 8
+   },
+   "audible_count": 44,
+   "share_of_pooled_remaining_audible": 0.0138
+  }
+ ],
+ "recommendations": [
+  {
+   "benchmark": "s1_test",
+   "class": "note substitution: pitch only",
+   "count": 165,
+   "share_of_remaining_audible": 0.4331,
+   "definition": "a main note read at the wrong pitch with the right duration: 165 of S1's 1,036 errors (175 pitch errors in all once the 10 pitch+duration ones are added).  The predicted pitch differs from the true one only by its ACCIDENTAL in 89 of the 175; over all 175 the reader drops the true accidental in 99, adds one in 12, changes it in 9; and the true note carries one of the rare spellings E#, B#, Cb, Fb or a double accidental in 40: those spellings are 98 of S1's 133,549 notes (0.07 %) and 40.8 % of them are read wrong, against 0.13 % of all notes.  The rest: a third off 48 (ledger-line miscounts 32; the true note outside the staff in 73, 0.29 % of such notes wrong), one step 9, other 29; by clef clef-G2 71, clef-F4 41, clef-C1 36, clef-C4 14; top pairs E#5->E5 9, F#6->F6 8, Cb5->C5 7, D#6->D6 7, Ab4->A4 6, G3->F4 5.  The agnostic labels say what the page showed at those notes: of the 99 dropped accidentals, 66 were NOT drawn - the alteration is the key signature's (keys keySignature-DM 13, keySignature-EbM 13, keySignature-EM 12, keySignature-AM 4, keySignature-BbM 4) and the reader failed to apply it - and 33 were drawn glyphs it missed; of S1's 27,682 accidental-carrying notes, 24,770 take theirs from the key signature (0.27 % read at the wrong pitch) and 2,912 carry a drawn glyph (1.44 % wrong, 11 times the all-note rate); of the 98 rare spellings 85 are drawn glyphs and 13 key-signature notes (F#M, C#M, GbM, CbM), wrong in 28 and 12; of the 12 ADDED accidentals 1 stands where the page draws a natural.  Two mechanisms, then, and the larger one is the key signature, not a glyph.  The complementary duration-only class (108) is dot_only 49, one_flag_or_beam_level 47, fermata_only 15 - sixty_fourth->thirty_second 23, quarter..->quarter. 13, sixteenth.->sixteenth 10, eighth..->eighth. 9.",
+   "data_change": "synthetic incipits from the S3 / S4 generator (omr/data/synth.py random_piece, data/synth_incipits_v4's recipe, PRIMUS staff scale) changed where the two mechanisms are.  (i) Key signatures: the generator draws `fifths` from a list that stops at 5 sharps / flats, so F#M, C#M, GbM and CbM - the keys in which E#, B#, Cb and Fb are key-signature notes - never occur in S3 / S4; extend the draw to 6 and 7 and re-weight it so that half the staves carry 3 or more (the random walk already lands on the altered degrees, so most notes of such a staff need the key signature applied, the mechanism behind 66 of the 99 dropped accidentals).  (ii) Drawn glyphs: raise `p_accidental` from 0.12 to 0.25 and lift the generator's rule that never draws a sharp on E or B or a flat on F or C, adding double sharps / flats, so that E#, B#, Cb, Fb and doubles make 10 % of the drawn glyphs (PRIMUS: 85 of 2,912 drawn glyphs - 2.2 % of its notes carry a glyph, 20.7 % an alteration in the semantic label), one third of the glyph-carrying notes on or beyond the first ledger line; 20,000 staves mixed into v7's training mix at the v5 chain's extra_frac; fine-tune from v7 for two epochs at 1e-4 (the D30 recipe).",
+   "measurement": "adopt v8 only if, on S1 test (output/eval_v8/primus_test_preds.json scored by this script with v8's validation-tuned tie thresholds), the class 'note substitution: pitch only' (ranked_classes in s1_test.json) falls by at least 20 % relative (165 -> at most 132) AND its accidental-dropped subclass (notes.pitch_errors.accidental_change.dropped) by at least 30 % (99 -> at most 69), the fall reported split by mechanism (notes.pitch_errors.accidental_mechanism.dropped_by_mechanism: key signature 66, drawn glyph 33) so the record says which mechanism moved; the accidental-ADDED subclass may rise by at most 6 (the over-correction risk) and S2's pitch-only class by at most 5 %.  Guards, every one read once on the held-out sets and all required: S1 SER with the final barline set aside rises by at most 0.005 points and S1 staves with an audible error by at most 5 (D30 clause c); the S1 ORDER-FREE grace row rises by at most 3 tokens (33 -> at most 36 of 2,478) and the official grace row by at most 5 % relative; S3 / S4 grace substitutions rise by at most 4 / 3 (D30 clause d); P1 and P2 clean staff-level SER within +0.2 points unless named as the target; E1 keeps 48 of 48 parts on time and its onset F1 is at least the base's - 0.01.  Every choice (epochs, mix, tie thresholds) on PRIMUS validation only; the rule is committed before the run."
+  },
+  {
+   "benchmark": "s2_camera",
+   "class": "note substitution: pitch only",
+   "count": 654,
+   "share_of_remaining_audible": 0.4005,
+   "definition": "a photographed main note read at the wrong pitch with the right duration: 654 on S2 (the S1 staves under one camera; S1 has 165).  Of the 748 pitch errors, accidental-only confusions 266 (over all 748: the true accidental dropped in 297, one added in 143, changed in 25), one step 192, a third 188, other 99; the true note outside the staff in 251 (1.01 % of such notes wrong against 0.56 % of all); ledger-line miscounts 127; by clef clef-G2 369, clef-C1 167, clef-F4 118, clef-C4 46; top pairs Bb4->B4 18, F#5->F5 14, E4->Eb4 12, B4->Bb4 10, Ab4->A4 10, Eb5->E5 10.  The agnostic labels (the S1 labels, same staves) say what the page showed: of the 297 dropped accidentals, 243 are key-signature notes with no glyph on the page (keys keySignature-BbM 46, keySignature-EbM 41, keySignature-DM 40, keySignature-FM 28, keySignature-AM 25, keySignature-GM 23 - the common keys, so under a camera the reader loses the key signature itself, not a rare glyph) and 54 drawn glyphs it missed; key-signature notes are read wrong at 1.01 %, glyph-carrying ones at 2.44 %.  Beside it the duration-only class (332): one_flag_or_beam_level 234, dot_only 122, level_and_dot 27 - sixteenth->eighth 38, quarter->half 29, eighth->sixteenth 28, thirty_second->sixteenth 26, sixty_fourth->thirty_second 25; the error rate rises with staff width (11.53 errors per 1,000 tokens under 800 px, 15.96 above 2,000 px).",
+   "data_change": "photo degradation on the page crops and the synthetic incipits: the evaluator's seeded PhotoAugment (omr.data.augment - blur, uneven lighting, noise, JPEG, tilt and perspective at strengths 0.6-0.9) rendered ONCE per staff into copies of data/page_crops_v5 and data/synth_incipits_v4 (about 8,000 staves) so the training mix holds photographed key signatures, beams, flags, accidentals and ledger lines at page scale beside Camera-PrIMuS's single camera; the incipit copies take the key-signature and drawn-glyph re-weighting of the S1 candidate; fine-tune from v7 for two epochs.",
+   "measurement": "adopt v8 only if, on S2 (output/eval_v8/camera_test_preds.json scored by this script), the pitch-only class falls by at least 20 % relative (654 -> at most 523) AND S2 staves with an audible error fall by at least 50 (990 -> at most 940), the pitch-only fall reported split by accidental mechanism (key signature 243, drawn glyph 54 dropped today); the S2 duration-only class (332) must not rise, and the P2 photo row (corpus_photo, seed 0) by at most 0.2 points.  Guards, every one read once on the held-out sets and all required: S1 SER with the final barline set aside rises by at most 0.005 points and S1 staves with an audible error by at most 5 (D30 clause c); the S1 ORDER-FREE grace row rises by at most 3 tokens (33 -> at most 36 of 2,478) and the official grace row by at most 5 % relative; S3 / S4 grace substitutions rise by at most 4 / 3 (D30 clause d); P1 and P2 clean staff-level SER within +0.2 points unless named as the target; E1 keeps 48 of 48 parts on time and its onset F1 is at least the base's - 0.01.  Every choice (epochs, mix, tie thresholds) on PRIMUS validation only; the rule is committed before the run."
+  },
+  {
+   "benchmark": "p2_pages",
+   "class": "note substitution: pitch only",
+   "count": 437,
+   "share_of_remaining_audible": 0.3703,
+   "definition": "a main note on a real engraved page read at the wrong pitch with the right duration: 437 on P2 (525 pitch errors in all).  The true note sits at or beyond the SECOND ledger line in 216 of the 525, and 146 of those are exactly a third off - one ledger line miscounted (top pairs G3->B3 25, F#4->D4 25, F4->D4 21, F#3->F3 21, G4->E4 19, A3->C4 18; a third is 200 of all P2 pitch errors).  Such notes are 955 of P2's 15,649 notes (6.1 %, against 1.8 % on PRIMUS) and 22.6 % of them are read wrong, against 3.4 % of all P2 notes.  Where they sit: 129 of the 216 on Tenor staves - the chorale tenor is engraved in the bass clef and its range lies above the staff (630 of P2's 955 second-ledger-line notes are the tenor's) - and 36 on bwv846.mxl (keyboard writing on two pages).  Accidental-only confusions 190 (over all 525: the true accidental dropped in 207, one added in 94).  By staff clef: clef-F4: 753 errors in 380 staves (75.66 per 1,000 tokens; pitch 286); clef-G2: 487 errors in 522 staves (37.61 per 1,000 tokens; pitch 239).  Staves whose detected crop box is unusual (crop box vs the page's median over its detected staves: wide > 1.2x, narrow < 0.8x, tall > 1.33x, short < 0.75x (height only known from the page analysis)) carry 68 of the errors (5.5 %) on 14.6 % of the staves (41.24 vs 55.14 per 1,000 tokens), so page analysis owns at most that share.  Beside it the duration-only class (317): one_flag_or_beam_level 207, fermata_only 81, dot_only 76 - half_fermata->quarter_fermata 54, sixteenth.->sixteenth 52, quarter->eighth 48, quarter_fermata->quarter 45, quarter->half 42.",
+   "data_change": "page crops from real-music renders of music21 corpus pieces OUTSIDE P2's 80 pages: the Bach chorales P2 does not use (the corpus holds over 300; P2 draws 60 on 64 pages), rendered as P2's are (music21's default layout, the tenor in the bass clef, so the crops carry the tenor's second-ledger-line notes at P2's density - 6 % of notes against 1.8 % in PRIMUS, the gap the breakdown shows), plus the Well-Tempered Clavier preludes other than bwv846 for two-handed keyboard writing and the Monteverdi madrigals outside P2; rendered by scripts/render_corpus.py and cut by the page pipeline exactly as scripts/make_page_crops.py cuts them (matched by mean line distance, keySignature-CM dropped), about 5,000 staves, three times over in v7's mix; fine-tune from v7 for two epochs.",
+   "measurement": "adopt v8 only if P2 clean staff-level SER falls by at least 0.3 points (v5's rule: 5.41 % -> at most 5.11 %) AND the P2 class 'note substitution: pitch only' falls by at least 20 % relative (437 -> at most 349) with its second-ledger-line subclass falling by at least 30 % (216 -> at most 151), all on output/eval_v8/corpus_clean_staves.json scored by this script; P1 clean within +0.2 points (its generator is not the new data's) and the P2 photo row (corpus_photo, seed 0) not up by more than 0.2 points.  Guards, every one read once on the held-out sets and all required: S1 SER with the final barline set aside rises by at most 0.005 points and S1 staves with an audible error by at most 5 (D30 clause c); the S1 ORDER-FREE grace row rises by at most 3 tokens (33 -> at most 36 of 2,478) and the official grace row by at most 5 % relative; S3 / S4 grace substitutions rise by at most 4 / 3 (D30 clause d); P1 and P2 clean staff-level SER within +0.2 points unless named as the target; E1 keeps 48 of 48 parts on time and its onset F1 is at least the base's - 0.01.  Every choice (epochs, mix, tie thresholds) on PRIMUS validation only; the rule is committed before the run."
+  }
+ ]
+}

@@ -1,0 +1,2863 @@
+{
+ "page": "p059",
+ "systems": [
+  {
+   "system": 0,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ],
+       "note": "no tuplet number printed; each beat read as 3 sixteenths + eighth/sixteenth (two 16th-triplet halves) so the bar adds to 4/4"
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "eighth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 1,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "C5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "rest": "thirty_second"
+      },
+      {
+       "beat": 0.875,
+       "heads": [
+        {
+         "p": "C5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "rest": "thirty_second"
+      },
+      {
+       "beat": 1.875,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "D#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "A#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "D#5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "D#6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "rest": "thirty_second"
+      },
+      {
+       "beat": 0.875,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "rest": "thirty_second"
+      },
+      {
+       "beat": 1.875,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "D#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 2,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "B#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "F6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "B#4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 3,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "Eb6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "Eb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "Eb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "Eb4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "F#4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "Eb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "Eb6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 4,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.167,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.333,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "Db6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.667,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 0.833,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.167,
+       "heads": [
+        {
+         "p": "Db5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.333,
+       "heads": [
+        {
+         "p": "Eb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.667,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 1.833,
+       "heads": [
+        {
+         "p": "C5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "Db5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.167,
+       "heads": [
+        {
+         "p": "Bb4",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.333,
+       "heads": [
+        {
+         "p": "Db5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.667,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 2.833,
+       "heads": [
+        {
+         "p": "Db6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.167,
+       "heads": [
+        {
+         "p": "Db6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.333,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ],
+       "ottava": "8va",
+       "note": "8va line starts over this note and runs into system 5"
+      },
+      {
+       "beat": 3.667,
+       "heads": [
+        {
+         "p": "Db6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ],
+       "ottava": "8va"
+      },
+      {
+       "beat": 3.833,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "sixteenth",
+         "tuplet": 6
+        }
+       ],
+       "ottava": "8va"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 5,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "F6",
+         "d": "eighth"
+        }
+       ],
+       "ottava": "8va"
+      },
+      {
+       "beat": 0.5,
+       "rest": "eighth"
+      },
+      {
+       "beat": 1.0,
+       "rest": "quarter"
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "F4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.125,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.375,
+       "heads": [
+        {
+         "p": "C5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.625,
+       "heads": [
+        {
+         "p": "Eb5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.875,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.125,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.375,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.625,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "Eb6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.875,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "F6",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "rest": "eighth"
+      },
+      {
+       "beat": 1.0,
+       "rest": "quarter"
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "F4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.125,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.375,
+       "heads": [
+        {
+         "p": "C5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.625,
+       "heads": [
+        {
+         "p": "Eb5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.875,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.125,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.375,
+       "heads": [
+        {
+         "p": "C6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.625,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "Eb6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.875,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 6,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "F6",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "rest": "eighth"
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "G4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.125,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.375,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.625,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.875,
+       "heads": [
+        {
+         "p": "G6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "G6",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "rest": "eighth"
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.125,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.375,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.625,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "G6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.875,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "thirty_second"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "eighth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "rest": "eighth"
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.125,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.375,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ],
+       "ottava": "8va"
+      },
+      {
+       "beat": 1.625,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second"
+        }
+       ],
+       "ottava": "8va"
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "Bb5",
+         "d": "thirty_second"
+        }
+       ],
+       "ottava": "8va"
+      },
+      {
+       "beat": 1.875,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ],
+       "ottava": "8va"
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "eighth"
+        }
+       ],
+       "ottava": "8va"
+      },
+      {
+       "beat": 2.5,
+       "rest": "eighth"
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "F5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.125,
+       "heads": [
+        {
+         "p": "G5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.375,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.625,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "F6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.875,
+       "heads": [
+        {
+         "p": "G#6",
+         "d": "thirty_second"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 7,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.25,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.875,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.875,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.125,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.375,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.625,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.875,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.125,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.375,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.625,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.875,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 8,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.25,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.875,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "sixteenth"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.875,
+       "heads": [
+        {
+         "p": "B6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.125,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.375,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.625,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "A4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.875,
+       "heads": [
+        {
+         "p": "B4",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.125,
+       "heads": [
+        {
+         "p": "D5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.375,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.625,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.875,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ],
+       "note": "head sits on the C6 ledger with no ledger through it (D6); system 7 has E6 here"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "system": 9,
+   "key": 2,
+   "time": null,
+   "bars": [
+    {
+     "onsets": [
+      {
+       "beat": 0.0,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.125,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.25,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.375,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.5,
+       "heads": [
+        {
+         "p": "C#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.625,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.75,
+       "heads": [
+        {
+         "p": "F#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 0.875,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.0,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.125,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.25,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.375,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.5,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.625,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.75,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 1.875,
+       "heads": [
+        {
+         "p": "F#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.0,
+       "heads": [
+        {
+         "p": "G6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.125,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.25,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.375,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.5,
+       "heads": [
+        {
+         "p": "E5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.625,
+       "heads": [
+        {
+         "p": "G#5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.75,
+       "heads": [
+        {
+         "p": "A5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 2.875,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.0,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.125,
+       "heads": [
+        {
+         "p": "B5",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.25,
+       "heads": [
+        {
+         "p": "C#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.375,
+       "heads": [
+        {
+         "p": "D6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.5,
+       "heads": [
+        {
+         "p": "E6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.625,
+       "heads": [
+        {
+         "p": "F#6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.75,
+       "heads": [
+        {
+         "p": "G6",
+         "d": "thirty_second"
+        }
+       ]
+      },
+      {
+       "beat": 3.875,
+       "heads": [
+        {
+         "p": "A6",
+         "d": "thirty_second"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "adjudication": [
+  {
+   "points": 84,
+   "decision": "A",
+   "reason": "every disagreement is the tuplet number of an unnumbered group of six sixteenths on one beat (A: 6 where one beam spans the six, 3 where the beam splits 3+3; B: 3 throughout) - same notes, values and beats, the same timing (both 2/3); no measurement uses the number. A's labels kept."
+  }
+ ],
+ "typing": {
+  "A": "tchaik_p059_A.json",
+  "B": "tchaik_p059_B.json",
+  "reconciled_by": "no pitch, value, beat, rest, key or time disagreement (scripts/violin_t2_reconcile.py); the 84 tuplet-label points decided for A by rule"
+ }
+}

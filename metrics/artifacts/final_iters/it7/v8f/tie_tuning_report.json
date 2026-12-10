@@ -1,0 +1,35 @@
+{
+ "tune": "output/final_iters/it7/v8f/val_ties.json",
+ "validation_before": {
+  "SER": 0.004567824549667925,
+  "NLA": 0.9964130306950488,
+  "tie_errors": 122,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 2,
+   "del": 56,
+   "ins": 64
+  },
+  "n": 8768
+ },
+ "validation_after": {
+  "SER": 0.004543934253906063,
+  "NLA": 0.9964130306950488,
+  "tie_errors": 116,
+  "tie_total": 1259,
+  "tie": {
+   "total": 1259,
+   "sub": 3,
+   "del": 40,
+   "ins": 73
+  },
+  "n": 8768
+ },
+ "params": {
+  "t_ins": 0.4,
+  "t_del": 0.9,
+  "t_del_same": null
+ },
+ "applied": {}
+}

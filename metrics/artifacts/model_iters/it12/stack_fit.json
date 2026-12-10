@@ -1,0 +1,196 @@
+{
+ "keep": 0.01,
+ "epochs": 3,
+ "lr": 0.0001,
+ "training_loss": [
+  0.0408,
+  0.0417,
+  0.0398
+ ],
+ "sets": {
+  "val": {
+   "v8_attn as trained (v8a)": {
+    "SER_pct": 0.4109,
+    "errors": 860,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8174,
+    "wrong_notes": {
+     "never": [
+      24,
+      24
+     ],
+     "1-9": [
+      57,
+      143
+     ],
+     "10-99": [
+      29,
+      825
+     ],
+     "100-999": [
+      21,
+      5591
+     ],
+     "1,000-9,999": [
+      30,
+      46934
+     ],
+     "10,000+": [
+      13,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     110,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     64,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   },
+   "v8_attn + parts layer (v8pa)": {
+    "SER_pct": 0.3928,
+    "errors": 822,
+    "tokens": 209290,
+    "staves": 8768,
+    "staves_exact": 8201,
+    "wrong_notes": {
+     "never": [
+      17,
+      24
+     ],
+     "1-9": [
+      8,
+      143
+     ],
+     "10-99": [
+      23,
+      825
+     ],
+     "100-999": [
+      28,
+      5591
+     ],
+     "1,000-9,999": [
+      38,
+      46934
+     ],
+     "10,000+": [
+      16,
+      80261
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     48,
+     992
+    ],
+    "wrong_notes_100_or_more": [
+     82,
+     132786
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     19
+    ]
+   }
+  },
+  "dev": {
+   "v8_attn as trained (v8a)": {
+    "SER_pct": 0.7131,
+    "errors": 98,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 493,
+    "wrong_notes": {
+     "never": [
+      2,
+      2
+     ],
+     "1-9": [
+      21,
+      80
+     ],
+     "10-99": [
+      16,
+      289
+     ],
+     "100-999": [
+      28,
+      733
+     ],
+     "1,000-9,999": [
+      14,
+      4352
+     ],
+     "10,000+": [
+      11,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     39,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     53,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     165
+    ]
+   },
+   "v8_attn + parts layer (v8pa)": {
+    "SER_pct": 0.553,
+    "errors": 76,
+    "tokens": 13743,
+    "staves": 573,
+    "staves_exact": 510,
+    "wrong_notes": {
+     "never": [
+      0,
+      2
+     ],
+     "1-9": [
+      5,
+      80
+     ],
+     "10-99": [
+      8,
+      289
+     ],
+     "100-999": [
+      30,
+      733
+     ],
+     "1,000-9,999": [
+      16,
+      4352
+     ],
+     "10,000+": [
+      10,
+      3957
+     ]
+    },
+    "wrong_notes_under_100_examples": [
+     13,
+     371
+    ],
+    "wrong_notes_100_or_more": [
+     56,
+     9042
+    ],
+    "dotted_half_under_a_fermata_value_wrong": [
+     0,
+     165
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,894 @@
+{
+ "record": "D27",
+ "title": "the ensemble of successive readers, measured on PRIMUS validation by its oracle ceilings and judged under a pre-declared bar",
+ "generated": "2026-11-01T19:56:24",
+ "script": "scripts/d27_ensemble_oracle.py",
+ "command": "python scripts/d27_ensemble_oracle.py",
+ "split": "val",
+ "n_common_staves": 8768,
+ "base": "v5",
+ "tie_rescoring": {
+  "path": "assets/recognizer/tie_rescoring_v5.json",
+  "params": {
+   "t_ins": 0.05,
+   "t_del": 0.7,
+   "t_del_same": null
+  },
+  "applied": "omr.inference.postprocess.rescore_ties on every member's archived greedy decode, with that member's own confidences and tie-gap probabilities, before any scoring"
+ },
+ "scoring": {
+  "audible": "omr.eval.metrics.error_kinds(pred, gt) & AUDIBLE_KINDS ('pitch', 'rhythm')",
+  "exact": "pred == gt",
+  "categories": "omr.eval.metrics.per_category_errors, sub + del + ins by ground-truth category",
+  "vote": "plurality over identical decoded sequences; the base's sequence whenever it is among the most frequent"
+ },
+ "bar": {
+  "text": "an ensemble is run on test only if the validation oracle ceiling on audibly wrong staves is >= 2.5x the minimum effect of -10 % (i.e. >= 25 % of the base's audibly wrong staves recoverable) AND the risk pool is smaller than the ceiling",
+  "minimum_effect_relative": -0.1,
+  "multiple_of_minimum_effect": 2.5,
+  "ceiling_share_required": 0.25,
+  "ceiling": "staves the base reads with an audible error on which some member has no audible error",
+  "risk_pool": "staves the base reads exactly or with an inaudible error on which some member has an audible error",
+  "risk_rule": "risk_pool < ceiling (strictly)",
+  "declared": "plan_v2.md, 2026-11-01 19:40, before this script was written or run (rule 8)"
+ },
+ "members": {
+  "v3": {
+   "ckpt": "runs/crnn_v3/best.pt",
+   "index": "data/primus_index.json",
+   "split": "val",
+   "n": 8768,
+   "staves_whose_tie_count_the_rule_changed": 91,
+   "dump": "output/postproc/v3_primus_val_ties.json",
+   "exact": 8045,
+   "wrong": 723,
+   "audible": 331,
+   "pitch": 255,
+   "rhythm": 115,
+   "tie_only": 100,
+   "notation_only": 286,
+   "tie_notation": 6,
+   "frac_exact": 0.9175410583941606,
+   "frac_audible": 0.03775091240875912,
+   "SER": 0.005069520760667017,
+   "SeqER": 0.08245894160583941,
+   "NLA": 0.9957882512054569,
+   "SER_final_barline_set_aside": 0.00371930716296528,
+   "errors": {
+    "note": 285,
+    "gracenote": 304,
+    "barline": 302,
+    "tie": 130,
+    "timeSignature": 12,
+    "clef": 8,
+    "keySignature": 4,
+    "rest": 5,
+    "multirest": 11
+   },
+   "categories": {
+    "gracenote": {
+     "total": 2270,
+     "sub": 279,
+     "del": 14,
+     "ins": 11
+    },
+    "tie": {
+     "total": 1259,
+     "sub": 3,
+     "del": 7,
+     "ins": 120
+    }
+   }
+  },
+  "v4": {
+   "ckpt": "runs/crnn_v4/best.pt",
+   "index": "data/primus_index.json",
+   "split": "val",
+   "n": 8768,
+   "staves_whose_tie_count_the_rule_changed": 99,
+   "dump": "output/postproc/v4_primus_val_ties.json",
+   "exact": 8061,
+   "wrong": 707,
+   "audible": 325,
+   "pitch": 250,
+   "rhythm": 111,
+   "tie_only": 98,
+   "notation_only": 277,
+   "tie_notation": 7,
+   "frac_exact": 0.9193658759124088,
+   "frac_audible": 0.03706660583941606,
+   "SER": 0.004940513163552965,
+   "SeqER": 0.08063412408759124,
+   "NLA": 0.9958911862637726,
+   "SER_final_barline_set_aside": 0.0036411088520487958,
+   "errors": {
+    "note": 274,
+    "gracenote": 300,
+    "barline": 292,
+    "tie": 129,
+    "timeSignature": 11,
+    "clef": 8,
+    "keySignature": 4,
+    "rest": 5,
+    "multirest": 11
+   },
+   "categories": {
+    "gracenote": {
+     "total": 2270,
+     "sub": 277,
+     "del": 12,
+     "ins": 11
+    },
+    "tie": {
+     "total": 1259,
+     "sub": 3,
+     "del": 6,
+     "ins": 120
+    }
+   }
+  },
+  "v5": {
+   "ckpt": "runs/crnn_v5/best.pt",
+   "index": "data/primus_index.json",
+   "split": "val",
+   "n": 8768,
+   "staves_whose_tie_count_the_rule_changed": 99,
+   "dump": "output/postproc/v5_primus_val_ties.json",
+   "exact": 8064,
+   "wrong": 704,
+   "audible": 330,
+   "pitch": 256,
+   "rhythm": 112,
+   "tie_only": 100,
+   "notation_only": 268,
+   "tie_notation": 6,
+   "frac_exact": 0.9197080291970803,
+   "frac_audible": 0.03763686131386861,
+   "SER": 0.004959625400162454,
+   "SeqER": 0.08029197080291971,
+   "NLA": 0.9958544347992268,
+   "SER_final_barline_set_aside": 0.003665545824210197,
+   "errors": {
+    "note": 281,
+    "gracenote": 299,
+    "barline": 287,
+    "tie": 130,
+    "timeSignature": 11,
+    "clef": 9,
+    "keySignature": 4,
+    "rest": 5,
+    "multirest": 12
+   },
+   "categories": {
+    "gracenote": {
+     "total": 2270,
+     "sub": 278,
+     "del": 10,
+     "ins": 11
+    },
+    "tie": {
+     "total": 1259,
+     "sub": 3,
+     "del": 7,
+     "ins": 120
+    }
+   }
+  }
+ },
+ "members_unavailable": {
+  "v2": {
+   "dump": "output/postproc/v2_primus_val_ties.json",
+   "reason": "output/postproc/v2_primus_val_ties.json does not exist - no validation decode of v2 with confidences and tie gaps was ever archived",
+   "dumps_that_exist": [
+    "output/postproc/v2_camera_test.json",
+    "output/postproc/v2_camera_test_preds.json",
+    "output/postproc/v2_primus_test.json",
+    "output/postproc/v2_primus_test_preds.json"
+   ],
+   "note": "output/ensemble/val_dump.json (the archived pick/TTA run) holds only the v4, TTA and pick configurations, not a plain v2 decode; v2's only dumps are test-split ones, which no member choice may read"
+  },
+  "v6": {
+   "dump": "output/postproc/v6_primus_val_ties.json",
+   "reason": "output/postproc/v6_primus_val_ties.json does not exist - no validation decode of v6 with confidences and tie gaps was ever archived",
+   "dumps_that_exist": [],
+   "note": "written by scripts/run_v6_chain.sh (D26) when the v6 run finishes; rerun with --members v3,v4,v5,v6"
+  }
+ },
+ "sets": {
+  "{v3,v4,v5}": {
+   "members": [
+    "v3",
+    "v4",
+    "v5"
+   ],
+   "base": "v5",
+   "n": 8768,
+   "all_identical": 8523,
+   "not_identical": 245,
+   "exact": {
+    "base": 8064,
+    "base_wrong": 704,
+    "recoverable": 48,
+    "oracle": 8112,
+    "share_of_base_wrong": 0.06818181818181818,
+    "recoverable_by_member": {
+     "v3": 39,
+     "v4": 32
+    },
+    "risk_pool": 66,
+    "risk_pool_by_member": {
+     "v3": 58,
+     "v4": 35
+    }
+   },
+   "audible": {
+    "base": 330,
+    "recoverable": 22,
+    "oracle": 308,
+    "share_of_base_audible": 0.06666666666666667,
+    "recoverable_by_member": {
+     "v3": 19,
+     "v4": 17
+    },
+    "base_inaudible": 8438,
+    "risk_pool": 23,
+    "risk_pool_by_member": {
+     "v3": 20,
+     "v4": 12
+    }
+   },
+   "majority_vote": {
+    "rule": "3-way plurality over identical sequences; v5 breaks ties",
+    "n": 8768,
+    "exact": 8060,
+    "wrong": 708,
+    "audible": 326,
+    "pitch": 253,
+    "rhythm": 111,
+    "tie_only": 99,
+    "notation_only": 277,
+    "tie_notation": 6,
+    "frac_exact": 0.9192518248175182,
+    "frac_audible": 0.03718065693430657,
+    "SER": 0.004978737636771943,
+    "SeqER": 0.08074817518248176,
+    "NLA": 0.9958470845063175,
+    "SER_final_barline_set_aside": 0.0036704332186424772,
+    "errors": {
+     "note": 281,
+     "gracenote": 300,
+     "barline": 292,
+     "tie": 129,
+     "timeSignature": 11,
+     "clef": 9,
+     "keySignature": 4,
+     "rest": 5,
+     "multirest": 11
+    },
+    "categories": {
+     "gracenote": {
+      "total": 2270,
+      "sub": 276,
+      "del": 12,
+      "ins": 12
+     },
+     "tie": {
+      "total": 1259,
+      "sub": 3,
+      "del": 6,
+      "ins": 120
+     }
+    },
+    "delta_vs_base": {
+     "exact": -4,
+     "wrong": 4,
+     "audible": -4
+    },
+    "delta_errors_vs_base": {
+     "note": 0,
+     "gracenote": 1,
+     "barline": 5,
+     "tie": -1,
+     "timeSignature": 0,
+     "clef": 0,
+     "keySignature": 0,
+     "rest": 0,
+     "multirest": -1
+    }
+   },
+   "categories": {
+    "gracenote": {
+     "base_errors": 299,
+     "oracle_errors": 276,
+     "vote_errors": 300,
+     "share_removed_by_oracle": 0.07692307692307687,
+     "base_staves_with_error": 142,
+     "recoverable_staves": 6,
+     "risk_staves": 9
+    },
+    "tie": {
+     "base_errors": 130,
+     "oracle_errors": 127,
+     "vote_errors": 129,
+     "share_removed_by_oracle": 0.023076923076923106,
+     "base_staves_with_error": 111,
+     "recoverable_staves": 2,
+     "risk_staves": 3
+    }
+   },
+   "bar": {
+    "ceiling": 22,
+    "base_audible": 330,
+    "ceiling_share": 0.06666666666666667,
+    "ceiling_required": 83,
+    "ceiling_ok": false,
+    "risk_pool": 23,
+    "risk_ok": false,
+    "passes": false
+   },
+   "disagreement": {
+    "all_differ": 25,
+    "odd_one_out": {
+     "v3": {
+      "staves": 86,
+      "odd_member_exact": 16,
+      "others_exact": 31,
+      "neither_exact": 39
+     },
+     "v4": {
+      "staves": 39,
+      "odd_member_exact": 7,
+      "others_exact": 8,
+      "neither_exact": 24
+     },
+     "v5": {
+      "staves": 95,
+      "odd_member_exact": 27,
+      "others_exact": 23,
+      "neither_exact": 45
+     }
+    }
+   }
+  },
+  "{v4,v5}": {
+   "members": [
+    "v4",
+    "v5"
+   ],
+   "base": "v5",
+   "n": 8768,
+   "all_identical": 8609,
+   "not_identical": 159,
+   "exact": {
+    "base": 8064,
+    "base_wrong": 704,
+    "recoverable": 32,
+    "oracle": 8096,
+    "share_of_base_wrong": 0.045454545454545456,
+    "recoverable_by_member": {
+     "v4": 32
+    },
+    "risk_pool": 35,
+    "risk_pool_by_member": {
+     "v4": 35
+    }
+   },
+   "audible": {
+    "base": 330,
+    "recoverable": 17,
+    "oracle": 313,
+    "share_of_base_audible": 0.051515151515151514,
+    "recoverable_by_member": {
+     "v4": 17
+    },
+    "base_inaudible": 8438,
+    "risk_pool": 12,
+    "risk_pool_by_member": {
+     "v4": 12
+    }
+   },
+   "majority_vote": {
+    "rule": "2-way plurality over identical sequences; v5 breaks ties",
+    "n": 8768,
+    "exact": 8064,
+    "wrong": 704,
+    "audible": 330,
+    "pitch": 256,
+    "rhythm": 112,
+    "tie_only": 100,
+    "notation_only": 268,
+    "tie_notation": 6,
+    "frac_exact": 0.9197080291970803,
+    "frac_audible": 0.03763686131386861,
+    "SER": 0.004959625400162454,
+    "SeqER": 0.08029197080291971,
+    "NLA": 0.9958544347992268,
+    "SER_final_barline_set_aside": 0.003665545824210197,
+    "errors": {
+     "note": 281,
+     "gracenote": 299,
+     "barline": 287,
+     "tie": 130,
+     "timeSignature": 11,
+     "clef": 9,
+     "keySignature": 4,
+     "rest": 5,
+     "multirest": 12
+    },
+    "categories": {
+     "gracenote": {
+      "total": 2270,
+      "sub": 278,
+      "del": 10,
+      "ins": 11
+     },
+     "tie": {
+      "total": 1259,
+      "sub": 3,
+      "del": 7,
+      "ins": 120
+     }
+    },
+    "delta_vs_base": {
+     "exact": 0,
+     "wrong": 0,
+     "audible": 0
+    },
+    "delta_errors_vs_base": {
+     "note": 0,
+     "gracenote": 0,
+     "barline": 0,
+     "tie": 0,
+     "timeSignature": 0,
+     "clef": 0,
+     "keySignature": 0,
+     "rest": 0,
+     "multirest": 0
+    }
+   },
+   "categories": {
+    "gracenote": {
+     "base_errors": 299,
+     "oracle_errors": 285,
+     "vote_errors": 299,
+     "share_removed_by_oracle": 0.04682274247491636,
+     "base_staves_with_error": 142,
+     "recoverable_staves": 2,
+     "risk_staves": 4
+    },
+    "tie": {
+     "base_errors": 130,
+     "oracle_errors": 128,
+     "vote_errors": 130,
+     "share_removed_by_oracle": 0.01538461538461533,
+     "base_staves_with_error": 111,
+     "recoverable_staves": 2,
+     "risk_staves": 1
+    }
+   },
+   "bar": {
+    "ceiling": 17,
+    "base_audible": 330,
+    "ceiling_share": 0.051515151515151514,
+    "ceiling_required": 83,
+    "ceiling_ok": false,
+    "risk_pool": 12,
+    "risk_ok": true,
+    "passes": false
+   }
+  }
+ },
+ "sets_unavailable": {
+  "{v2,v3,v4,v5}": {
+   "members": [
+    "v2",
+    "v3",
+    "v4",
+    "v5"
+   ],
+   "missing": [
+    "v2"
+   ],
+   "reason": "no validation dump for v2"
+  }
+ },
+ "verdict": {
+  "passing_sets": [],
+  "rejected": true,
+  "text": "REJECTED - no member set reaches the bar: the best oracle ceiling on audibly wrong staves is 22 of 330 (6.7 %, {v3,v4,v5}) against the 25 % required (83 staves), and its risk pool is 23; no ensemble is run on the test split"
+ },
+ "archived_inference_time_ensembles": {
+  "note": "GPU runs of scripts/eval_ensemble_tta.py on 2026-11-01 (members v2/v3/v4, tie rule v4, base v4 of the time); copied here with their paths so the record cites one artifact",
+  "val": {
+   "path": "output/ensemble/val.json",
+   "split": "val",
+   "n": 8768,
+   "models": {
+    "v2": "runs/crnn_v2/best.pt",
+    "v3": "runs/crnn_v3/best.pt",
+    "v4": "runs/crnn_v4/best.pt"
+   },
+   "tie_rescoring": "assets/recognizer/tie_rescoring_v4.json",
+   "seconds": 595.2,
+   "configs": {
+    "v4": {
+     "kind": "single reader (control)",
+     "models": [
+      "v4"
+     ],
+     "shifts": [
+      0
+     ],
+     "SER": 0.004940513163552965,
+     "SER_final_barline_set_aside": 0.0036411088520487958,
+     "NLA": 0.9958911862637726,
+     "staff_level": {
+      "n": 8768,
+      "exact": 8061,
+      "wrong": 707,
+      "audible": 325,
+      "tie_only": 98,
+      "notation_only": 277,
+      "tie_notation": 7
+     },
+     "errors": {
+      "note": 274,
+      "gracenote": 300,
+      "barline": 292,
+      "tie": 129,
+      "timeSignature": 11,
+      "clef": 8,
+      "keySignature": 4,
+      "rest": 5,
+      "multirest": 11
+     }
+    },
+    "v4_tta2": {
+     "kind": "TTA: CTC posteriors averaged over vertically shifted copies of the staff",
+     "models": [
+      "v4"
+     ],
+     "shifts": [
+      -2,
+      0,
+      2
+     ],
+     "SER": 0.004940513163552965,
+     "SER_final_barline_set_aside": 0.0036215592743196745,
+     "NLA": 0.9959058868495909,
+     "staff_level": {
+      "n": 8768,
+      "exact": 8062,
+      "wrong": 706,
+      "audible": 322,
+      "tie_only": 98,
+      "notation_only": 278,
+      "tie_notation": 8
+     },
+     "errors": {
+      "note": 274,
+      "gracenote": 295,
+      "barline": 296,
+      "tie": 130,
+      "timeSignature": 11,
+      "clef": 8,
+      "keySignature": 4,
+      "rest": 5,
+      "multirest": 11
+     },
+     "delta_vs_control": {
+      "exact": 1,
+      "audible": -3,
+      "SER": 0.0,
+      "errors": {
+       "note": 0,
+       "gracenote": -5,
+       "barline": 4,
+       "tie": 1,
+       "timeSignature": 0,
+       "clef": 0,
+       "keySignature": 0,
+       "rest": 0,
+       "multirest": 0
+      }
+     }
+    },
+    "v4_tta4": {
+     "kind": "TTA: CTC posteriors averaged over vertically shifted copies of the staff",
+     "models": [
+      "v4"
+     ],
+     "shifts": [
+      -4,
+      0,
+      4
+     ],
+     "SER": 0.0049500692818577096,
+     "SER_final_barline_set_aside": 0.0036557710353456365,
+     "NLA": 0.9958691353850451,
+     "staff_level": {
+      "n": 8768,
+      "exact": 8064,
+      "wrong": 704,
+      "audible": 325,
+      "tie_only": 97,
+      "notation_only": 274,
+      "tie_notation": 8
+     },
+     "errors": {
+      "note": 277,
+      "gracenote": 297,
+      "barline": 291,
+      "tie": 129,
+      "timeSignature": 11,
+      "clef": 8,
+      "keySignature": 4,
+      "rest": 7,
+      "multirest": 12
+     },
+     "delta_vs_control": {
+      "exact": 3,
+      "audible": 0,
+      "SER": 9.556118304744447e-06,
+      "errors": {
+       "note": 3,
+       "gracenote": -3,
+       "barline": -1,
+       "tie": 0,
+       "timeSignature": 0,
+       "clef": 0,
+       "keySignature": 0,
+       "rest": 2,
+       "multirest": 1
+      }
+     }
+    },
+    "pick_v3v4": {
+     "kind": "per-staff pick: the reader whose decode has the highest mean log confidence",
+     "models": [
+      "v3",
+      "v4"
+     ],
+     "shifts": [
+      0
+     ],
+     "SER": 0.004978737636771943,
+     "SER_final_barline_set_aside": 0.003665545824210197,
+     "NLA": 0.995861785092136,
+     "staff_level": {
+      "n": 8768,
+      "exact": 8057,
+      "wrong": 711,
+      "audible": 327,
+      "tie_only": 98,
+      "notation_only": 278,
+      "tie_notation": 8
+     },
+     "errors": {
+      "note": 279,
+      "gracenote": 300,
+      "barline": 294,
+      "tie": 130,
+      "timeSignature": 11,
+      "clef": 8,
+      "keySignature": 4,
+      "rest": 5,
+      "multirest": 11
+     },
+     "delta_vs_control": {
+      "exact": -4,
+      "audible": 2,
+      "SER": 3.822447321897779e-05,
+      "errors": {
+       "note": 5,
+       "gracenote": 0,
+       "barline": 2,
+       "tie": 1,
+       "timeSignature": 0,
+       "clef": 0,
+       "keySignature": 0,
+       "rest": 0,
+       "multirest": 0
+      }
+     }
+    },
+    "pick_v2v3v4": {
+     "kind": "per-staff pick: the reader whose decode has the highest mean log confidence",
+     "models": [
+      "v2",
+      "v3",
+      "v4"
+     ],
+     "shifts": [
+      0
+     ],
+     "SER": 0.005031296287448039,
+     "SER_final_barline_set_aside": 0.0036948701908038786,
+     "NLA": 0.9957882821630442,
+     "staff_level": {
+      "n": 8768,
+      "exact": 8047,
+      "wrong": 721,
+      "audible": 335,
+      "tie_only": 95,
+      "notation_only": 282,
+      "tie_notation": 9
+     },
+     "errors": {
+      "note": 286,
+      "gracenote": 299,
+      "barline": 299,
+      "tie": 130,
+      "timeSignature": 11,
+      "clef": 7,
+      "keySignature": 4,
+      "rest": 5,
+      "multirest": 12
+     },
+     "delta_vs_control": {
+      "exact": -14,
+      "audible": 10,
+      "SER": 9.078312389507355e-05,
+      "errors": {
+       "note": 12,
+       "gracenote": -1,
+       "barline": 7,
+       "tie": 1,
+       "timeSignature": 0,
+       "clef": -1,
+       "keySignature": 0,
+       "rest": 0,
+       "multirest": 1
+      }
+     }
+    }
+   }
+  },
+  "smoke": {
+   "path": "output/ensemble/smoke.json",
+   "split": "val",
+   "n": 300,
+   "models": {
+    "v3": "runs/crnn_v3/best.pt",
+    "v4": "runs/crnn_v4/best.pt"
+   },
+   "tie_rescoring": "assets/recognizer/tie_rescoring_v4.json",
+   "seconds": 7.8,
+   "configs": {
+    "v4": {
+     "kind": "single reader (control)",
+     "models": [
+      "v4"
+     ],
+     "shifts": [
+      0
+     ],
+     "SER": 0.0071068996150429374,
+     "SER_final_barline_set_aside": 0.004887734840384909,
+     "NLA": 0.9943767572633552,
+     "staff_level": {
+      "n": 300,
+      "exact": 269,
+      "wrong": 31,
+      "audible": 12,
+      "tie_only": 4,
+      "notation_only": 15,
+      "tie_notation": 0
+     },
+     "errors": {
+      "note": 6,
+      "gracenote": 19,
+      "barline": 16,
+      "tie": 5,
+      "timeSignature": 1,
+      "clef": 0,
+      "keySignature": 0,
+      "rest": 0,
+      "multirest": 1
+     }
+    },
+    "v4_tta4": {
+     "kind": "TTA: CTC posteriors averaged over vertically shifted copies of the staff",
+     "models": [
+      "v4"
+     ],
+     "shifts": [
+      -4,
+      0,
+      4
+     ],
+     "SER": 0.0071068996150429374,
+     "SER_final_barline_set_aside": 0.004887734840384909,
+     "NLA": 0.9946110590440488,
+     "staff_level": {
+      "n": 300,
+      "exact": 268,
+      "wrong": 32,
+      "audible": 13,
+      "tie_only": 4,
+      "notation_only": 15,
+      "tie_notation": 0
+     },
+     "errors": {
+      "note": 6,
+      "gracenote": 18,
+      "barline": 16,
+      "tie": 5,
+      "timeSignature": 1,
+      "clef": 0,
+      "keySignature": 0,
+      "rest": 0,
+      "multirest": 2
+     },
+     "delta_vs_control": {
+      "exact": -1,
+      "audible": 1,
+      "SER": 0.0,
+      "errors": {
+       "note": 0,
+       "gracenote": -1,
+       "barline": 0,
+       "tie": 0,
+       "timeSignature": 0,
+       "clef": 0,
+       "keySignature": 0,
+       "rest": 0,
+       "multirest": 1
+      }
+     }
+    },
+    "v3v4": {
+     "kind": "frame-wise CTC posterior averaging over readers",
+     "models": [
+      "v3",
+      "v4"
+     ],
+     "shifts": [
+      0
+     ],
+     "SER": 0.027391175599644654,
+     "SER_final_barline_set_aside": 0.026271574767068887,
+     "NLA": 0.9632146204311153,
+     "staff_level": {
+      "n": 300,
+      "exact": 175,
+      "wrong": 125,
+      "audible": 114,
+      "tie_only": 3,
+      "notation_only": 8,
+      "tie_notation": 0
+     },
+     "errors": {
+      "note": 143,
+      "gracenote": 16,
+      "barline": 15,
+      "tie": 5,
+      "timeSignature": 1,
+      "clef": 0,
+      "keySignature": 0,
+      "rest": 0,
+      "multirest": 5
+     },
+     "delta_vs_control": {
+      "exact": -94,
+      "audible": 102,
+      "SER": 0.020284275984601717,
+      "errors": {
+       "note": 137,
+       "gracenote": -3,
+       "barline": -1,
+       "tie": 0,
+       "timeSignature": 0,
+       "clef": 0,
+       "keySignature": 0,
+       "rest": 0,
+       "multirest": 4
+      }
+     }
+    }
+   }
+  }
+ },
+ "seconds": 19.4,
+ "peak_rss_mb": 139.2
+}

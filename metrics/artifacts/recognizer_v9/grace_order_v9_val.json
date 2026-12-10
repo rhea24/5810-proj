@@ -1,0 +1,126 @@
+{
+ "n_staves": 8768,
+ "official": {
+  "total": 2270,
+  "sub": 201,
+  "del": 25,
+  "ins": 25,
+  "errors": 251,
+  "error_pct": 11.057
+ },
+ "order_free": {
+  "total": 2270,
+  "sub": 26,
+  "del": 0,
+  "ins": 0,
+  "errors": 26,
+  "error_pct": 1.145
+ },
+ "errors_removed_by_order": 225,
+ "share_of_errors_that_are_order": 0.8964,
+ "official_breakdown": {
+  "tokens": {
+   "single": {
+    "tokens": 1786,
+    "sub": 19,
+    "del": 0,
+    "ins": 0,
+    "wrong": 19,
+    "wrong_pct": 1.06
+   },
+   "run": {
+    "tokens": 484,
+    "sub": 182,
+    "del": 25,
+    "ins": 25,
+    "wrong": 232,
+    "wrong_pct": 47.93
+   }
+  },
+  "insertions_away_from_grace": 0,
+  "by_label_direction": {
+   "asc": {
+    "runs": 73,
+    "runs_wrong": 14,
+    "tokens": 156,
+    "tokens_wrong": 26,
+    "exactly_reversed": 12,
+    "runs_wrong_pct": 19.2,
+    "tokens_wrong_pct": 16.7
+   },
+   "desc": {
+    "runs": 77,
+    "runs_wrong": 56,
+    "tokens": 169,
+    "tokens_wrong": 112,
+    "exactly_reversed": 53,
+    "runs_wrong_pct": 72.7,
+    "tokens_wrong_pct": 66.3
+   },
+   "mixed": {
+    "runs": 46,
+    "runs_wrong": 45,
+    "tokens": 159,
+    "tokens_wrong": 94,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 97.8,
+    "tokens_wrong_pct": 59.1
+   }
+  }
+ },
+ "order_free_breakdown": {
+  "tokens": {
+   "single": {
+    "tokens": 1786,
+    "sub": 19,
+    "del": 0,
+    "ins": 0,
+    "wrong": 19,
+    "wrong_pct": 1.06
+   },
+   "run": {
+    "tokens": 484,
+    "sub": 7,
+    "del": 0,
+    "ins": 0,
+    "wrong": 7,
+    "wrong_pct": 1.45
+   }
+  },
+  "insertions_away_from_grace": 0,
+  "by_label_direction": {
+   "asc": {
+    "runs": 73,
+    "runs_wrong": 2,
+    "tokens": 156,
+    "tokens_wrong": 2,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 2.7,
+    "tokens_wrong_pct": 1.3
+   },
+   "desc": {
+    "runs": 77,
+    "runs_wrong": 1,
+    "tokens": 169,
+    "tokens_wrong": 1,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 1.3,
+    "tokens_wrong_pct": 0.6
+   },
+   "mixed": {
+    "runs": 46,
+    "runs_wrong": 2,
+    "tokens": 159,
+    "tokens_wrong": 4,
+    "exactly_reversed": 0,
+    "runs_wrong_pct": 4.3,
+    "tokens_wrong_pct": 2.5
+   }
+  }
+ },
+ "label": "",
+ "dump": "output/postproc/v9_primus_val_ties.json",
+ "ignore": [],
+ "tie_rescoring": null,
+ "record": "D29"
+}

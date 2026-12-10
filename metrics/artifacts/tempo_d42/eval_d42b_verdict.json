@@ -1,0 +1,261 @@
+{
+ "design_iteration": "D42b",
+ "created": "2026-11-03",
+ "rule": "Adopt D42b (= D42's change as the default) only if, with T1 (assets/benchmarks/rach2_tempo_marks.json) run by\nscripts/eval_tempo_marks.py on pages 1-114 once with OMR_TEMPO_D42=0 (the base: D41c) and once with OMR_TEMPO_D42=1:\n  (a) development pages 1-100: false absolute events fewer than the base's, no mark the base hits lost;\n  (b) held-out pages 101-114 (typed after D42's verdict, the score's last pages, read by no code before this run): marks\n      hit not fewer than the base's and no mark the base hits lost; wrong-bpm readings and false absolute events not more;\n  (c) guard: the synthetic tempo headings (scripts/check_tempo_ocr.py, seed 21, --glyph-unit, --photo-seed 21) read with\n      OMR_TEMPO_D42=0 and =1: correct clean and photo each identical.\nReported: the readings dropped, the words.",
+ "adopted": true,
+ "clauses": {
+  "a_development_false_readings": {
+   "false_absolute": {
+    "base": 11,
+    "d42": 5
+   },
+   "marks_hit": {
+    "base": 5,
+    "d42": 5
+   },
+   "marks_lost": [],
+   "false_d42": [
+    {
+     "page": 62,
+     "system": 2,
+     "bpm": 66,
+     "path": "system-start",
+     "ocr": "4. ad. Ria cn Adagio sostenuto. Tempe"
+    },
+    {
+     "page": 80,
+     "system": 0,
+     "bpm": 132,
+     "path": "system-start",
+     "ocr": "ca. a ritard. i. Allegro sehe"
+    },
+    {
+     "page": 83,
+     "system": 0,
+     "bpm": 240,
+     "path": "system-start",
+     "ocr": "Aaa mosso=120"
+    },
+    {
+     "page": 95,
+     "system": 1,
+     "bpm": 172,
+     "path": "system-start",
+     "ocr": "0eraO=172\nr7A4 rit. a. re"
+    },
+    {
+     "page": 100,
+     "system": 0,
+     "bpm": 132,
+     "path": "system-start",
+     "ocr": "ritard. Alleg\nanay.d.t.t I toy f"
+    }
+   ],
+   "ok": true
+  },
+  "b_T1_held_out_101_114": {
+   "marks": 5,
+   "hit": {
+    "base": 1,
+    "d42": 1
+   },
+   "marks_lost": [],
+   "wrong_bpm": {
+    "base": 0,
+    "d42": 0
+   },
+   "false_absolute": {
+    "base": 4,
+    "d42": 2
+   },
+   "rows_d42": [
+    {
+     "page": 103,
+     "system": 0,
+     "text": "[39] Alla breve. Agitato (half = 76)",
+     "truth_quarter_bpm": 152,
+     "read": [
+      [
+       156,
+       "system-start",
+       "38 ia O=78 o"
+      ]
+     ],
+     "hit": true
+    },
+    {
+     "page": 106,
+     "system": 0,
+     "text": "Presto (half = 132)",
+     "truth_quarter_bpm": 264,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 107,
+     "system": 1,
+     "text": "Maestoso (half = 60)",
+     "truth_quarter_bpm": 120,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 110,
+     "system": 0,
+     "text": "Più vivo (half = 80)",
+     "truth_quarter_bpm": 160,
+     "read": [],
+     "hit": false
+    },
+    {
+     "page": 111,
+     "system": 0,
+     "text": "Risoluto (half = 100)",
+     "truth_quarter_bpm": 200,
+     "read": [],
+     "hit": false
+    }
+   ],
+   "false_d42": [
+    {
+     "page": 110,
+     "system": 0,
+     "bpm": 160,
+     "path": "system-start",
+     "ocr": "vt. OR 27 erwvavords80"
+    },
+    {
+     "page": 111,
+     "system": 1,
+     "bpm": 400,
+     "path": "system-start",
+     "ocr": "A ieoave =200 1"
+    }
+   ],
+   "false_base": [
+    {
+     "page": 102,
+     "system": 1,
+     "bpm": 140,
+     "path": "system-start",
+     "ocr": "ov .\n70"
+    },
+    {
+     "page": 107,
+     "system": 0,
+     "bpm": 96,
+     "path": "system-start",
+     "ocr": "bBeetlEeif48Eet"
+    },
+    {
+     "page": 110,
+     "system": 0,
+     "bpm": 160,
+     "path": "system-start",
+     "ocr": "vt. OR 27 erwvavords80"
+    },
+    {
+     "page": 111,
+     "system": 1,
+     "bpm": 400,
+     "path": "system-start",
+     "ocr": "A ieoave =200 1"
+    }
+   ],
+   "ok": true
+  },
+  "c_synthetic_headings_unchanged": {
+   "clean_correct": {
+    "base": 37,
+    "d42": 37
+   },
+   "photo_correct": {
+    "base": 38,
+    "d42": 38
+   },
+   "ok": true
+  }
+ },
+ "also_reported": {
+  "dropped_readings": [
+   {
+    "page": 13,
+    "system": 0,
+    "x": 165,
+    "kind": "dropped",
+    "figure": 41,
+    "path": "system-start",
+    "ocr": "41"
+   },
+   {
+    "page": 50,
+    "system": 0,
+    "x": 99,
+    "kind": "dropped",
+    "figure": 50,
+    "path": "system-start",
+    "ocr": "50 dim.\ndaa Te vi Ze"
+   },
+   {
+    "page": 52,
+    "system": 0,
+    "x": 91,
+    "kind": "dropped",
+    "figure": 52,
+    "path": "system-start",
+    "ocr": "52 4 rit. aten"
+   },
+   {
+    "page": 69,
+    "system": 3,
+    "x": 146,
+    "kind": "dropped",
+    "figure": 71,
+    "path": "system-start",
+    "ocr": ".lCOMeRElett71e8tt1."
+   },
+   {
+    "page": 91,
+    "system": 0,
+    "x": 154,
+    "kind": "dropped",
+    "figure": 42,
+    "path": "system-start",
+    "ocr": "4 42. 1."
+   },
+   {
+    "page": 95,
+    "system": 2,
+    "x": 160,
+    "kind": "dropped",
+    "figure": 141,
+    "path": "system-start",
+    "ocr": "ad\nA141 . 7"
+   },
+   {
+    "page": 102,
+    "system": 1,
+    "x": 136,
+    "kind": "dropped",
+    "figure": 70,
+    "path": "system-start",
+    "ocr": "ov .\n70"
+   },
+   {
+    "page": 107,
+    "system": 0,
+    "x": 168,
+    "kind": "dropped",
+    "figure": 48,
+    "path": "system-start",
+    "ocr": "bBeetlEeif48Eet"
+   }
+  ]
+ },
+ "inputs": {
+  "t1_base": "output/eval_d42b/t1_base.json",
+  "t1_d42": "output/eval_d42b/t1_d42.json",
+  "guard_base": "output/eval_d42b/tempo_ocr_base.json",
+  "guard_d42": "output/eval_d42b/tempo_ocr_d42.json"
+ }
+}

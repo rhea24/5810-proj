@@ -1,0 +1,11 @@
+{
+ "mode": "arbiter",
+ "t_add": 0.3,
+ "t_rm": 0.05,
+ "reach_sp": 1.0,
+ "add_reach_sp": 1.0,
+ "assign": "the staff a fermata stands over (omr.inference.fermata.assign_by_side)",
+ "chosen_on": "development pages only (output/final_iters/it6/dev.json): synthetic pages of seed 77 and 60 real-music development pages, clean and photo",
+ "written": "2026-12-06T23:02:48-05:00",
+ "switch": "OMR_FERMATA_SIDE (on by default; 0 = the nearest-staff rule)"
+}
